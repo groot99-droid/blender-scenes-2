@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/heartstream/heart-atrium/heart-atrium.final.ok",
+"size": 70,
+"sha256": "6c63d7ca79c1ba5ac532d9699d7fc76958432b3ea3add43a2e7d8b8a35b3dc32",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/logs/sheet.log",
+"size": 183,
+"sha256": "8810fda48264d236fb604529f18b094e3b0201df4cf205ecc73ba7926eaef380",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/logs/stills_final.log",
+"size": 2660,
+"sha256": "ad0c13eb91aba1a7a17927e22684981dd721f8cf3fc8934a3a59e84e58bd9ebd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/sheet.jpg",
+"size": 1140624,
+"sha256": "c62fe3ecfb286b4532e4f5781dded69d15af28f7014192d49f2a12ddeb5334e5",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Detail.jpg",
+"size": 304032,
+"sha256": "8f120b3f8f2b79f6583f7ff2eb7c1a1d826cf108d154e16d2fe7af513e6939e9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Entrance.jpg",
+"size": 378405,
+"sha256": "09f562435d40dd2a6e9e139c17584dfb5f658628095fa382294d349a30be96b7",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Fix_Nave.jpg",
+"size": 423169,
+"sha256": "801fd98fc22d1d29bb2b017b71fb1d7bb48e08b2eaadcf5d26f9ede2e62a22ca",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Fix_Side.jpg",
+"size": 383218,
+"sha256": "60188af198c0c2c0d94d0b33844c884dbbf682f7c40caf6a0d39e4879f031254",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Group.jpg",
+"size": 382781,
+"sha256": "a336d7dc07d54f1b82e192867e092e39866787a9278a123f12b3f1637a161d86",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 429204,
+"sha256": "b701ffadd6c556a68d6fd393f24dac0c1192abbb80b98e0164667ac1fb2f1cc4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 324093,
+"sha256": "4ce8d1bf1806649dbdf8b166d7799d771042dfc5e2747dd7c2ee26fa9d9d0960",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 411692,
+"sha256": "607ba673df20b4028360e135ec8aeb8e3e5e2037164be041156bb8da6f6ef9ca",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/RF_Cam_Wide.jpg",
+"size": 407594,
+"sha256": "bf9131f2185234a50796b0fdeed11aea28a3feb123e9fdd383cce5a806138ca1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/s3_heart.jpg",
+"size": 349672,
+"sha256": "feee9c314666c4c39fb464e061d29ce283eb0d6ec59947a1817c01c1117e4f86",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/heart-atrium/stills_final/stills.json",
+"size": 1408,
+"sha256": "4e82eb9432c019d0cce91f91095fb66dc409ee9fcacd4dae37966eada79932c2",
+"parts": 0
+}
+]
