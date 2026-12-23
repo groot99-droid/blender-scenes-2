@@ -1,0 +1,20 @@
+[
+{
+"path": "out/wdi/outskirts_hermit/build.log",
+"size": 1618,
+"sha256": "f698b62688e6f19638d2e6d20bbdf1df79ddf6cb461dc7dd93d52485f2259774",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/build.log",
+"size": 1865,
+"sha256": "33791a5c0cef7fc602b7560ee539144b04407d3cd4580decd44b7d0a23305a9e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/outskirts_hermit.fail",
+"size": 282,
+"sha256": "8d7e6b619fa511a839bbd4b3b6b66223fccd0a1eeb46fb8edb93d7b777deb8a4",
+"parts": 0
+}
+]
