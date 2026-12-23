@@ -1,0 +1,48 @@
+00:00.681  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/hospital-room/refined.blend"
+00:02.468  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.405  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+04:13.845  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 251s
+04:18.210  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+08:08.851  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 235s
+08:14.866  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+12:16.730  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 248s
+12:21.472  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+16:25.679  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 249s
+16:31.780  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+20:30.300  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 245s
+20:36.318  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+24:24.508  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 234s
+SKIPPED RF_Cam_Story_04_insert: fix: macro of faceted flask, mesh shards on the tray
+24:30.164  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+28:12.039  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 228s
+28:18.348  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+32:31.179  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 259s
+32:36.393  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+36:24.153  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 233s
+SKIPPED RF_Cam_Story_08_insert: fix: no clear view
+36:28.633  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+40:18.994  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 235s
+40:24.975  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+44:21.515  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/s3_hospital_2217.jpg'
+RENDERED s3_hospital_2217 in 242s
+44:27.191  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+46:45.307  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/s3_hospital_walkout.jpg'
+RENDERED s3_hospital_walkout in 144s
+46:46.733  render           | Saved: '/tmp/cat_probe_cxsn7jpa/probe.jpg'
+47:47.500  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final/s3_injection_first.jpg'
+RENDERED s3_injection_first in 62s
+CAT DONE /workspace/job/out/esc/dr-tox-rise/hospital-room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

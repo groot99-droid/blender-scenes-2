@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/dr-tox-rise/hospital-room/hospital-room.final.ok",
+"size": 70,
+"sha256": "6ae5a5fdbf6dc63d248c3a90fb6f71b204c84de12f6f9821b711741f0c48df29",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/logs/sheet.log",
+"size": 184,
+"sha256": "b7f9e866e52f8969f2c82957514faf11543cdac497ae89b351914277e259a589",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/logs/stills_final.log",
+"size": 3572,
+"sha256": "120333b29ed4a9d97cd655db5a00165e5911502e9308ecc2c9c9095e357b29d1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/sheet.jpg",
+"size": 1261713,
+"sha256": "e45fa635f7c74e39903ffa4f07bf3190a534ffb9ccc9dffe98a970498c1e506d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Detail.jpg",
+"size": 346438,
+"sha256": "3edaf061a492415a8ce15d11b80ffeb01bb0359374ca987ba960d2d3be0350af",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Entrance.jpg",
+"size": 349491,
+"sha256": "caf1bd0ef44e29166845845d80512678840dd2844827b3247c2d23879760509b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Group.jpg",
+"size": 374920,
+"sha256": "77f110748c7ddef1943cbb6f52c323fe8339020d9987b273ca324ffae16046fa",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 369730,
+"sha256": "435672a2c581c75fa3cb5439672a44e63c00365ee6c60b40d9070d6989fe1542",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 376590,
+"sha256": "ec2afa399d1d1aa162e111a425b557b77c2aaf8fec2e4f33c6f9619c1952f3be",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 363364,
+"sha256": "0ad675c4d31a8fcceba5a504faa9997b1a83f11250f82db9e45cfd98a3bd6d44",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 165613,
+"sha256": "899752d7442ac923e8f5654382b3590867e6807c1121a2c9d87b6db3195bcf17",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 270623,
+"sha256": "52388be46a2d91dc2d21850385cc7da464152269a965cf96af4063eb54da5386",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Story_07_high.jpg",
+"size": 357104,
+"sha256": "f48e76cc59084ee50ffed495e18afa5a1e2eb493aa68f312b67aae79699d1989",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/RF_Cam_Wide.jpg",
+"size": 368426,
+"sha256": "df7afce1e0cdfcf915ca198ad79561389ef7509c7ff9ca30cf1afb241fd9335a",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/s3_hospital_2217.jpg",
+"size": 310533,
+"sha256": "f47eba82fdaec623f654a81b3599a2f2ae173c75890cdedebeb056049c5b08af",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/s3_hospital_walkout.jpg",
+"size": 344037,
+"sha256": "aa702f179983e8fea9b27c78154595f4652fb2f30baf87abd8c6bb5a35fdd0f5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/s3_injection_first.jpg",
+"size": 323548,
+"sha256": "21c8a258ff94a6a05aec94003de3525423cfb64ff2c5b57f463f719cd8b5ec78",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/hospital-room/stills_final/stills.json",
+"size": 2206,
+"sha256": "354977701943895ef44a70ecb88e9d142cf82ff376cec4f4664cc5a1736a8296",
+"parts": 0
+}
+]
