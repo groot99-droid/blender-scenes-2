@@ -1,0 +1,39 @@
+00:00.660  blend            | Read blend: "/workspace/job/out/wdi/pal_lighthouse/refined.blend"
+00:01.334  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.588  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+00:23.542  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_01_the_tower_on_the_reef.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Story_01_the_tower_on_the_reef in 22s
+00:25.195  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+00:26.886  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+EXPOSURE RF_Cam_Story_02_the_scratched_seal: mean 0.086, +1.76 EV gives 0.193
+00:53.003  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_02_the_scratched_seal.jpg'
+RENDERED RF_Cam_Story_02_the_scratched_seal in 29s
+00:54.420  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+01:15.128  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_03_the_ordinance.jpg'
+RENDERED RF_Cam_Story_03_the_ordinance in 22s
+01:16.997  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+01:18.316  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+01:20.530  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+EXPOSURE RF_Cam_Story_04_up_the_stair: mean 0.066, +1.53 EV gives 0.163
+01:41.714  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_04_up_the_stair.jpg'
+RENDERED RF_Cam_Story_04_up_the_stair in 27s
+01:43.674  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+02:07.490  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_05_the_sill.jpg'
+RENDERED RF_Cam_Story_05_the_sill in 26s
+02:09.634  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+02:30.175  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_06_struck_through.jpg'
+RENDERED RF_Cam_Story_06_struck_through in 23s
+02:32.012  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+03:00.045  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_07_the_landward_turn.jpg'
+RENDERED RF_Cam_Story_07_the_landward_turn in 30s
+03:01.515  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+03:42.208  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_08_the_beam_on_the_town.jpg'
+RENDERED RF_Cam_Story_08_the_beam_on_the_town in 42s
+03:43.367  render           | Saved: '/tmp/cat_probe__ig3kczt/probe.jpg'
+04:04.919  render           | Saved: '/workspace/job/out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_09_the_hatch.jpg'
+RENDERED RF_Cam_Story_09_the_hatch in 23s
+CAT DONE /workspace/job/out/wdi/pal_lighthouse/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

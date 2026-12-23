@@ -1,0 +1,278 @@
+[
+{
+"path": "out/wdi/pal_lighthouse/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/logs/build.log",
+"size": 723,
+"sha256": "ad02c9cf9edf87e0ff2cd6fb0d65734283c37adf2640f30ffd0d78017d0f4532",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/logs/sheet_r1.log",
+"size": 175,
+"sha256": "1630f90a029584d4318c980bb4dde7cfc2b58393584ac50f9b40c41a46c02a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/logs/stills_r1.log",
+"size": 2932,
+"sha256": "1c5355ea73163ef451f02dd3e4416a3636ce40364ae99eab28d22f43b690290c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/logs/support.log",
+"size": 4975,
+"sha256": "0b4653b12c119ec8e92d9d01a537194690f2682439c1166ddf744b7e12c8162f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/pal_lighthouse.ok",
+"size": 103,
+"sha256": "30ddb8230770c8393733d773b933c1b7b52a1d6c9a294366b11a1ef03e7687a7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/pal_report.json",
+"size": 97,
+"sha256": "b69091ff17827a80683fc27d35a42a9492fb1291f86ae82082ba42ae5981e6e8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/refine.json",
+"size": 164,
+"sha256": "2753761a49942007f7dcf3e0b1fb087c0cf425da1884a1b7490d5a1f9cc545a5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/refined.blend",
+"size": 25899762,
+"sha256": "37879b306298f46775322ebb78efb9ed578408c602884d58db66d559ba7b63f1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/sheet_r1.jpg",
+"size": 829607,
+"sha256": "63d7ee31b41b353c750940ab65b889cc99aec9743ebcba0fc5edcbef20b3c418",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_01_the_tower_on_the_reef.jpg",
+"size": 162677,
+"sha256": "3174484ad201b6efef945543dbda22a9b715e9e4a53eee2e394cdbb53e3ea839",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_02_the_scratched_seal.jpg",
+"size": 258502,
+"sha256": "5a7f10118b6ee8d2e3968621fe0b649407affacafada32d28e3e5d2a08675217",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_03_the_ordinance.jpg",
+"size": 468547,
+"sha256": "2285257fdbd5d58cbb486fa97d60906e71cf569ad190dbbe65c2b3c052929827",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_04_up_the_stair.jpg",
+"size": 658363,
+"sha256": "aa35155122a66d749a48927ac4ae73fc0306cf0137940b7633dde8ac122f1673",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_05_the_sill.jpg",
+"size": 261623,
+"sha256": "ad1b34a57da67ebd3865ee807b540f6c48c40524b41ad84871387bfabde998a7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_06_struck_through.jpg",
+"size": 192199,
+"sha256": "8fa1bddf0fff063291dcd3ec3728242c42fa7a2ed366779bb5c323f8a2c930c3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_07_the_landward_turn.jpg",
+"size": 339488,
+"sha256": "9b21ed2b8f8948980fca1676af9012e2d84a0cdc927778591e8fdfb7d952cb07",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_08_the_beam_on_the_town.jpg",
+"size": 124862,
+"sha256": "10b2058bfee3d324198204d24cea810b4b60816031fda5a78d4735911895a2c2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/RF_Cam_Story_09_the_hatch.jpg",
+"size": 145613,
+"sha256": "5763d3b49c9835843151bbcb89dc7cb4716485329c0f5fd6c3ea8770b0b89668",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_r1/stills.json",
+"size": 1411,
+"sha256": "2d1f1d205fbd15c9a197c8e4d97b24883fb4ccaea5d55ff42aee4ad9abd39a74",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support.json",
+"size": 132991,
+"sha256": "70d419a702b4ecf53e6141495bec81ba3a7488a567d69895d38e4e74df285d89",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_sheet.png",
+"size": 2445708,
+"sha256": "13f60413a54dd51364954f98684cfe5fb7917d14e6975713fa28c92ad9fc30b9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s00.png",
+"size": 122930,
+"sha256": "df8b57c671e767ac9eb3d3170dc3311f40ce0c9f725dc56e6c7530fc071f7dec",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s01.png",
+"size": 133117,
+"sha256": "1939337d7f668a3ed3a36b4a92f8316a0e7407b335eb7fb281c293448ee9ecbd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s02.png",
+"size": 126902,
+"sha256": "2afc6b0e32524a23307a51a64e74e914c4e54f0c68663ac7f20a1d62c15e278a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s03.png",
+"size": 133584,
+"sha256": "f19d897f775af45de50dbb26415b39a2b40f19ea4f9a6eef0605120eb7b343ca",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s04.png",
+"size": 32682,
+"sha256": "986b6f1f16c0c4486205df79ec2537821acfb7b998669ef5a51d223b604ee2cf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s05.png",
+"size": 63261,
+"sha256": "bdc6fa3d7f4bbdf972212a7d29ee6d24a9f182a3299cbc0d866f8a3bd26915b9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s06.png",
+"size": 56101,
+"sha256": "48191ca2f518807f985f22c982fd44361f3ad31f6b0d1531d0bfa21ed0ad901c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s07.png",
+"size": 118192,
+"sha256": "ee864c6a95a8e8cd0d9f51c3372eeb28f045a2d89cf360b27bc9a0c1929d613f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s08.png",
+"size": 119163,
+"sha256": "d4d657660f3d2277004c185082ccc6341c6532082d9f0d1337e1f9ff17c56f29",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s09.png",
+"size": 87803,
+"sha256": "9cd227d379f9683eefb329bc10117a6cd1f9e11180dca3937787dfac869aff49",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s10.png",
+"size": 62396,
+"sha256": "fa2d0c2962510796eae69a280b45990e1878bc533030deab1b0e96a7383718f8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s11.png",
+"size": 149577,
+"sha256": "a8c6dbc31b4c1738d9eb6226c0fe56e4fbc8cd0b0c8f4cd0cd2f96c96fa25e74",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s12.png",
+"size": 173958,
+"sha256": "b6270c52ba67dbd0f903bad8a6602efccaad7af2a8fd276ef7a6d06b83d4f37f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s13.png",
+"size": 177952,
+"sha256": "103299874c2a70f234b218e3c4ec2be3494cbd889475f7895d6b61f48f394914",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s14.png",
+"size": 66658,
+"sha256": "43d1c6781f17a6407f2b8d3cc5eba2dfaba6df9c47015ec34a269141bd605afa",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s15.png",
+"size": 71440,
+"sha256": "a6d62bbe48fbe4adbf1aaf7d79d5b23826cb589fdc43d5421306d1cca9bcfaa2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s16.png",
+"size": 63513,
+"sha256": "bb68ee0dbd2b0e6cbf6148ddd6a6c7f721736f7f168cbc2ebe4df41ac84a109c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s17.png",
+"size": 73307,
+"sha256": "a31c3ca8229cca31f5d922adf618e02c8f3a096e4a5a5b5b682c8efeea422957",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s18.png",
+"size": 96869,
+"sha256": "4c87c7ba3d02ac9eb0157708bd6718d77b4dd185edf7cb9b8d2d25f6c1ae4e3c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s19.png",
+"size": 78277,
+"sha256": "ae4442effcfa9eea1dbf6e7cc62899effa6dfb9a8aa366d56bff8ad1bc80d137",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s20.png",
+"size": 62924,
+"sha256": "a3855cf0b7b5328eff3761ee2034e620d0ffed4821fd58835f0c61603eb1ee14",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s21.png",
+"size": 80916,
+"sha256": "d5d7789af39b7eb8fe124bacd3b5e3c7187f433b6a5e5785590ff97680701764",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s22.png",
+"size": 81429,
+"sha256": "b8dcfba1b560b453227037546d59a404cd1d49c3b8c2f0599fefd1b9be7436f1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/support_stills/s23.png",
+"size": 72454,
+"sha256": "facf50dc9954d0f9a7ce6a71ee5b8f84a4abf7ebccb539ec695298665e56a370",
+"parts": 0
+}
+]
