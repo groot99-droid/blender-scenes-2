@@ -1,0 +1,124 @@
+{
+ "cameras": {
+  "HM_StillCam": {
+   "mean_luma": 0.2258,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2326,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.4221,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.1921,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_silhouette": {
+   "mean_luma": 0.2379,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_ots": {
+   "mean_luma": 0.1951,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_leading": {
+   "mean_luma": 0.2035,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.2406,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_insert": {
+   "mean_luma": 0.2753,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_silhouette": {
+   "mean_luma": 0.3868,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2078,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ce_arrival": {
+   "mean_luma": 0.3821,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ce_looking_out": {
+   "mean_luma": 0.2176,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ce_overview": {
+   "mean_luma": 0.3981,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ce_pool_niche": {
+   "mean_luma": 0.2287,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ce_sea_door": {
+   "mean_luma": 0.1803,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_09_dutch": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: above the roof of the set; the pool has its own view"
+  }
+ },
+ "warnings": []
+}
