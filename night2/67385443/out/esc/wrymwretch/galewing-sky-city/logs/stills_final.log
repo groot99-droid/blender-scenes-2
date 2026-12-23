@@ -1,0 +1,40 @@
+00:01.663  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/galewing-sky-city/refined.blend"
+00:03.249  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.823  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+04:28.715  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 265s
+04:32.835  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+08:40.742  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 252s
+08:45.384  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+12:58.397  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Fix_Sleeper.jpg'
+RENDERED RF_Cam_Fix_Sleeper in 258s
+13:01.600  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+15:28.940  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 150s
+15:33.024  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+18:12.150  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 163s
+18:16.587  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+21:43.659  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 211s
+21:49.964  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+23:57.936  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 134s
+24:01.845  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+24:58.717  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 61s
+25:02.881  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+28:35.670  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 217s
+28:41.580  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+30:04.583  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/s_cloud_platform.jpg'
+RENDERED s_cloud_platform in 89s
+30:09.609  render           | Saved: '/tmp/cat_probe_yndczz9v/probe.jpg'
+34:03.717  render           | Saved: '/workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final/s_galewing_ward.jpg'
+RENDERED s_galewing_ward in 239s
+CAT DONE /workspace/job/out/esc/wrymwretch/galewing-sky-city/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
