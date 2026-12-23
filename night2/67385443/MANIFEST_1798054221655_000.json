@@ -1,0 +1,152 @@
+[
+{
+"path": "out/lot/gbi_L3_3/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/gbi_L3_3.ok",
+"size": 142,
+"sha256": "a641c28f2e8a2b8aeb161ec8133c95035e3de91d34979a814e38cc7870bb14d5",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/logs/refine.log",
+"size": 63449,
+"sha256": "12233fcde50b0b03466519bee9d06db334c3b2b0f7180de7cf77db4d90dfe275",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/logs/stills_r1.log",
+"size": 3823,
+"sha256": "40e1102465ef93454e38382ed83271189952f8364915a1c33884c76e5c25da67",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/refine.json",
+"size": 35110,
+"sha256": "eb91e02581648ac057677b879488797fed41b2009b98a1efd1fdaefd16fd96f1",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/refined.blend",
+"size": 113169278,
+"sha256": "741c2f4bd69520b253eafe99d898f70ce85839a1e05acecefcfc000ff8fc3e6a",
+"parts": 2
+},
+{
+"path": "out/lot/gbi_L3_3/sheet_r1.jpg",
+"size": 1406880,
+"sha256": "4642e7a2f57fa94d81d82839a014052d3cf7b144adeeeab8312f06dd4459ac96",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/1_arrival.jpg",
+"size": 337682,
+"sha256": "074fe3b062daffb9fee090bde5ce4de99e918ec608b87005b707825656c81cc6",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/2_wide.jpg",
+"size": 358836,
+"sha256": "4c8e2941553101387347942a81f4c215618eb5bae40f636d5de8fd00fedc659f",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/3_detail.jpg",
+"size": 319859,
+"sha256": "a05b9e0d92be782eb7b761de19904cb24f9b73354425423522d58cf911a9a15b",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/4_night.jpg",
+"size": 320849,
+"sha256": "c12118dc59ffe6e63b38698381ddfa52af0ba46b51b7b3ff9a0078782bda629b",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Entrance.jpg",
+"size": 285462,
+"sha256": "4df66e7cfaac6ed7d1d07e363812052a7c459b3f9b79cbabc950664f21184f42",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Fix_Desks.jpg",
+"size": 331750,
+"sha256": "b4c5426210887b4ef3dbdf7a1cd877e1ea20a9d85ebfefae266b8c25b79e125d",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Fix_Lounge.jpg",
+"size": 347763,
+"sha256": "8db19ef5f219c4b3d2ad8c2bdc17575c6e23a624630c278140abc78355e4aa21",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Group.jpg",
+"size": 292489,
+"sha256": "556df4791f4eff2c83ecf4c2baaffa8b833d8addd348acddc5dfa94023d87014",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_01_high.jpg",
+"size": 263053,
+"sha256": "25aba3e23308276b51e735e838f4859b291c15d6e91ca0883ba626dde7a60b2c",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 292886,
+"sha256": "c167204e78b4658575dadfb3a48730835edfb10083054b9b28c30e0df73e7a28",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 124540,
+"sha256": "1c13fb5b61d3ff6637c154af6a299cc1f42a99c384458998d30dde6758476726",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 355976,
+"sha256": "bc8ef4684382070a54f9b9990b30d871dd16774de67ce7bca2ad495ae4d03d42",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 296464,
+"sha256": "8344cc68f98f9f7be088f61f25d236ad8f7cca66e897df00babd1428c7284cc4",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 230800,
+"sha256": "5bc1603afd72a2821a42e0b7a63fdd2faa23d943234484588d351cc5eaa78d47",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 301345,
+"sha256": "8b0dc74073784c938c19e8f09f4cd45c2b6df856ead13b4d8b0ea993e87ecb34",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/RF_Cam_Wide.jpg",
+"size": 318212,
+"sha256": "e9114615a4dfeb428bfc3f80bef3013e2ef98dd9736bdf5c4d7637913a68831c",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/stills_r1/stills.json",
+"size": 2584,
+"sha256": "75f6c97ae487afd07402f9e01399252e6a1b75e18be739451e8404f793a6d568",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L3_3/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
