@@ -1,0 +1,104 @@
+[
+{
+"path": "out/esc/wrymwretch/astral-expanse/astral-expanse.final.ok",
+"size": 70,
+"sha256": "a20c765aa7b4d061f3aa8db2825b040b255cfbb86c5e937719dbab6d3f6662ad",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/logs/sheet.log",
+"size": 184,
+"sha256": "afbfa9e26f63ed2690181d88c0db8a6f7e832ddae1ef8de9d5344f158d5ad2e3",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/logs/stills_final.log",
+"size": 3166,
+"sha256": "3b296837111c944330a932163409585e684cb14b5293e36088c500b157040958",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/sheet.jpg",
+"size": 1491553,
+"sha256": "1df17ce39df9080f59020f87d2d1faf500f78c7b591cca00d58a16ac64a4ed78",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Detail.jpg",
+"size": 442893,
+"sha256": "76e94b2e49003e2790e85fbfbd8388d93ef4d1c36212766390f527756519ff89",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Entrance.jpg",
+"size": 425781,
+"sha256": "9cab5b651650fb62822517003eb2e823bb1354dc5c2123481c04e3159d9e7b34",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Fix_Camp.jpg",
+"size": 550425,
+"sha256": "dde90e760625d39579d3555d21361810a0c5deb6b191a15ea0652dbe0e90ae18",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Fix_Outcrop.jpg",
+"size": 420792,
+"sha256": "46d47d822e38b82f1ef8af279030ed9b486bfa565f2bd6845a05a98dcca8e765",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 326527,
+"sha256": "45b88cc3d664dd9717d697f0960f5c3171aa91aa16c96b4c0ce099aa3e4a9d99",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 470785,
+"sha256": "4893df9fca790905ca57b9e9e9cf8534e218fee0f7f8257653f6c545719190fd",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_03_reveal.jpg",
+"size": 526695,
+"sha256": "d80d86aea38ba2526715ab48b45d93e669c2a643c1ffc5f937abff4264ef265f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_04_dutch.jpg",
+"size": 385152,
+"sha256": "e64ebfc02ff779adb938c59b3071e83220f98ee0f02dc7f862750714d973cc01",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 537352,
+"sha256": "bbcd10765a54f71c220d9ae11208824a6ee0bd0d9aef4d43f85a7e661690bf55",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Wide.jpg",
+"size": 389653,
+"sha256": "bf95e1a7219bb1fe9fcac4b36e7fa1d1a01fa15aa84ede926aa96e01baa778f6",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/s_battle_unwriter.jpg",
+"size": 272257,
+"sha256": "d71ba45bf6a163eb81e6691f976f6fb3f60d3ba637f4e39b0e8bd4040f7127da",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/s_expanse.jpg",
+"size": 545631,
+"sha256": "de5b710759a5f61cfe46c8ea4ffec74682e1856aa37f25b36fa18f55ce880b91",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/astral-expanse/stills_final/stills.json",
+"size": 1706,
+"sha256": "69d575c226efbfac6abc5e08ec165773119852fc86dd294e0fb6ef28a3abcecf",
+"parts": 0
+}
+]

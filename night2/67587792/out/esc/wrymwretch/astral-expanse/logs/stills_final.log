@@ -1,0 +1,43 @@
+00:00.620  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/astral-expanse/refined.blend"
+00:01.561  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.048  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+00:53.626  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 52s
+00:56.640  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+01:30.697  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 37s
+01:33.028  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+02:21.182  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Fix_Camp.jpg'
+RENDERED RF_Cam_Fix_Camp in 50s
+02:23.780  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+03:03.527  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Fix_Outcrop.jpg'
+RENDERED RF_Cam_Fix_Outcrop in 42s
+03:06.122  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+03:36.127  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 33s
+03:40.054  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+04:24.286  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 48s
+04:26.947  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+05:03.414  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 39s
+05:06.071  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+05:46.202  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 43s
+05:48.935  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+06:36.760  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 51s
+06:39.362  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+07:13.914  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 37s
+07:16.503  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+07:44.090  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/s_battle_unwriter.jpg'
+RENDERED s_battle_unwriter in 30s
+07:47.734  render           | Saved: '/tmp/cat_probe_n76nd_0v/probe.jpg'
+08:21.923  render           | Saved: '/workspace/job/out/esc/wrymwretch/astral-expanse/stills_final/s_expanse.jpg'
+RENDERED s_expanse in 38s
+CAT DONE /workspace/job/out/esc/wrymwretch/astral-expanse/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
