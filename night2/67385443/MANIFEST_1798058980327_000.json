@@ -1,0 +1,98 @@
+[
+{
+"path": "out/esc/lira-calyx/shear-tunnel/logs/sheet.log",
+"size": 182,
+"sha256": "72090c5469947a345c73f71fe10f498a2c26f3e7f4b50295867578dcb8518db3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/logs/stills_final.log",
+"size": 3213,
+"sha256": "5917a46efebd88fa08f3b563358ab62c3d1077724e8d75a1682e962ae7159c26",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/shear-tunnel.final.ok",
+"size": 70,
+"sha256": "18be78014227bdbda3ad181e4e5ec5716ddfbfec5441047adb8859d068d2bd1f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/sheet.jpg",
+"size": 1824937,
+"sha256": "77b5288cddd830aab730458b358c74ac369204f11fdc9836e13d7382ed43bead",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Detail.jpg",
+"size": 780206,
+"sha256": "dae95911f05551a48257ed23829cf95c3a9c40bac9893ab47b0b8b21f219cdb9",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Entrance.jpg",
+"size": 684015,
+"sha256": "e44918bfb061cdcd2dd15262d095c47946623c8b5e8011d867c07ae6f809f693",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Fix_Journal.jpg",
+"size": 586574,
+"sha256": "29f07a93ea1fef4decc63b0d89043458ef177db92094d478d3e0ffdb915e6113",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Fix_ShaftBack.jpg",
+"size": 632937,
+"sha256": "52f678e0a474d4a1614b47f6fa1b00d58421fe4b7b315c140c52bbc03d5564aa",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 441983,
+"sha256": "acd39e1c2423356a2b83805a73e20168e7e0ead8ce2d189cb9a8cfe1762e8433",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Story_02_dutch.jpg",
+"size": 586324,
+"sha256": "fefd445e7e0275e145d5d58ea8ff39ad426938d4983d661d0d3994c9f62dd6cc",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Story_03_high.jpg",
+"size": 783777,
+"sha256": "cc2ae126ca69ded545af3bd25ed109bdd28b6d39e347255e8c90d48aaeac36a0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/RF_Cam_Wide.jpg",
+"size": 739934,
+"sha256": "b4877e1b2e84651496e61db6c69979dff7a0e5db57662e8c13567791c7df607a",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/b4-collapse.jpg",
+"size": 540649,
+"sha256": "8aa8b003f70978bc2e97de26f8a7cf93dd60d184ef701229d289a3caf46e61e5",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/co-tunnel.jpg",
+"size": 711876,
+"sha256": "4db1f807e9bd4aabc7172da33449ee6662f39abb3fd49700eb8165a9dbd923b8",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/ep-tunnel.jpg",
+"size": 711539,
+"sha256": "16d69b554e4c735e4084d11efebc52a9b066dec837da7014573b3923e2500485",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/shear-tunnel/stills_final/stills.json",
+"size": 1547,
+"sha256": "2957f97339a0d6ebc54cbd736aef8d2faab153eb2fa7e7bf5c039335b25adb8f",
+"parts": 0
+}
+]
