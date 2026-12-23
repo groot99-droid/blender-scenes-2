@@ -1,0 +1,50 @@
+00:00.557  blend            | Read blend: "/workspace/job/out/wdi/village_west_woods/refined.blend"
+00:04.275  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:39.075  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+01:57.129  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 113s
+02:14.777  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+03:58.555  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 121s
+04:16.306  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+06:28.089  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 150s
+06:44.119  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+07:33.428  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 65s
+07:45.422  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+08:26.991  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 54s
+08:36.114  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+09:21.931  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 55s
+09:31.617  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+10:18.418  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 56s
+SKIPPED RF_Cam_Story_04_leading: view: one object (HM_Ground) fills 99% of the frame
+10:29.118  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+11:20.170  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_05_reveal.jpg'
+RENDERED RF_Cam_Story_05_reveal in 62s
+11:30.133  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+12:29.857  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 70s
+12:39.471  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+13:24.966  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_07_silhouette.jpg'
+RENDERED RF_Cam_Story_07_silhouette in 55s
+13:34.714  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+14:48.886  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Story_08_ots.jpg'
+RENDERED RF_Cam_Story_08_ots in 84s
+14:57.697  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+15:51.371  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 62s
+16:01.218  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+16:39.916  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/WDI_Cam_final.jpg'
+RENDERED WDI_Cam_final in 49s
+16:48.884  render           | Saved: '/tmp/cat_probe_6cm975et/probe.jpg'
+17:29.810  render           | Saved: '/workspace/job/out/wdi/village_west_woods/stills_r1/WDI_Cam_pullback.jpg'
+RENDERED WDI_Cam_pullback in 50s
+CAT DONE /workspace/job/out/wdi/village_west_woods/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

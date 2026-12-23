@@ -1,0 +1,182 @@
+[
+{
+"path": "out/wdi/village_west_woods/build.json",
+"size": 179,
+"sha256": "cd12b60a8d63a4427ffe6c104c50e7265496d309171bcbb4f82dc6e805c1da3a",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/build.log",
+"size": 1620,
+"sha256": "0170b5e6b81c6f5ff9b9c79324f5ebbe8e1ea97a563909c2eb67e4bbbc698480",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/logs/build.log",
+"size": 221,
+"sha256": "d56a7b75f202d9fe84c6b4ee7677de013efbfe7abaee832acc4514b890eb97e5",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/logs/refine.log",
+"size": 4230,
+"sha256": "365430cfa70d8c170300d38bdff98086de038ec593d4c0d1a105cbac31ab18f1",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/logs/sheet_r1.log",
+"size": 180,
+"sha256": "f37765a839590e1be93c8786b7b371da01d0efbd272327362b5f84f6a2525c58",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/logs/stills_r1.log",
+"size": 3575,
+"sha256": "e775389d9b58a3573c3dc58a2e53542a89cf16a16557a9be7e170f0039e8bec6",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/logs/support.log",
+"size": 5836,
+"sha256": "571616d4cbcb99da820b5626b005fd65d748716203011710006099a107278e82",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/refine.json",
+"size": 16703,
+"sha256": "f1a71f4dba453b04f8e2377295cc844b9576af89b838789227e39dff9027b986",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/refined.blend",
+"size": 787066719,
+"sha256": "d3f62772cc74748c7f114e033eb83e49196d2c98bebe396fc305aa1df52b2e42",
+"parts": 9
+},
+{
+"path": "out/wdi/village_west_woods/sheet_r1.jpg",
+"size": 1628021,
+"sha256": "2fbb0ec1ca108c691801540d1e3cd9be9ca9907d3fddc752f347d3a539e7539a",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/shotlist.json",
+"size": 7543,
+"sha256": "4551c3b9b987f0eb42288489c87c4d97ade3ecdbf7576ef4c38a744e8fcaa036",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/HM_StillCam.jpg",
+"size": 428329,
+"sha256": "89f641bfe8daeaa74565136f3a352b6873721b7ce72f6b4b9e7f5afe265bf27b",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Detail.jpg",
+"size": 348681,
+"sha256": "95ac84d3e814931786af90839db43a67789b5df1b1d50268ec491c066a9ce1d8",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Entrance.jpg",
+"size": 400927,
+"sha256": "ad13feec3b557e14faaf3d1fadd834c1af78dd9de1f7b2aae858871d8d8af2b6",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Group.jpg",
+"size": 525741,
+"sha256": "3539d44fd6c3424b91a2b22cbc08718b7f282d9d55c146c115f03cff13b8aa2c",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 597245,
+"sha256": "e75d4bdfc3b359fa1e0935ab21a5b50c166665332a6d96157c343868bb0bfdca",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_02_low.jpg",
+"size": 383314,
+"sha256": "7b67b35629dbae7490bea97c122267f6e9a2c43168eb790d7296356c9fdbc816",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_03_silhouette.jpg",
+"size": 348878,
+"sha256": "3a633eb2d7865489457685a1883079dd36117afb2baf3ab112df916aee4cb917",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_05_reveal.jpg",
+"size": 456252,
+"sha256": "477a2bca79638b2401207e8ce4a2432b014ca30c63b8c93fc3413d25a38f4de7",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 260170,
+"sha256": "33abdde41659c5898c9cb4cea0cc7cb895c05b377cc3af8592bec4f070ed5f70",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_07_silhouette.jpg",
+"size": 522041,
+"sha256": "27162b404da1d9903e3dbd91404527bcaa28f3b486b7b41a84e758460ac36879",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Story_08_ots.jpg",
+"size": 349697,
+"sha256": "de3e28d4ed677b8fb2acd892b40fa66594f80bb94523b5b851fbeb1ae0686492",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/RF_Cam_Wide.jpg",
+"size": 291167,
+"sha256": "82655f8e033639163277ac957648bf88cdc7e86918d3715ae7fd41328c47e669",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/WDI_Cam_final.jpg",
+"size": 423814,
+"sha256": "ed3c5e52df25f6ebf8156458ed44e5fea8bb2d42181b0a5ab9c37dedaa6f14c9",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/WDI_Cam_pullback.jpg",
+"size": 424899,
+"sha256": "696cdf0aeab8cf91ff419f8d992777b19507b145ba596cde7e1329d923ad9ea8",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/stills_r1/stills.json",
+"size": 2179,
+"sha256": "3afd0a4fff2889ea7f428563819c31291ff11eb444cf9505ed734c364c3abf21",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/story.json",
+"size": 3380,
+"sha256": "2923bec1e45a69264b1d3ddf90b1ff81fa336839df3b80041408e8fe49778357",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/support.json",
+"size": 18948209,
+"sha256": "d692172b6504892ff2bedf79e4e49ab1242892ddfeb3ad98277cd14a46b0d333",
+"parts": 0
+},
+{
+"path": "out/wdi/village_west_woods/village_west_woods.ok",
+"size": 162,
+"sha256": "a6700e306431cd7bb7661e7a8626de95d2f199aaa6c16bbcc0e42780f48f07b8",
+"parts": 0
+}
+]

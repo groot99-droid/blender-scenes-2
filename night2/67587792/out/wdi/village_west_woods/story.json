@@ -1,0 +1,148 @@
+{
+ "scene": "village_west_woods",
+ "family": "village",
+ "props": [
+  {
+   "id": "stub_a",
+   "make": "candle",
+   "why": "a candle stub in the snow on the mass path, alight",
+   "invented": false,
+   "status": "placed",
+   "contact": {
+    "pen_mm": 0.08,
+    "gap_mm": 1.95,
+    "against": "HM_Ground"
+   },
+   "at": [
+    -90.0,
+    40.0,
+    1.031
+   ],
+   "objects": 6
+  },
+  {
+   "id": "stub_b",
+   "make": "candle",
+   "why": "another, a pace on",
+   "invented": false,
+   "status": "placed (spot 2)",
+   "contact": {
+    "pen_mm": 1.02,
+    "gap_mm": 0.0,
+    "against": "pine_tall@0.192"
+   },
+   "at": [
+    -86.938,
+    45.103,
+    0.811
+   ],
+   "objects": 6
+  },
+  {
+   "id": "three",
+   "make": "prints",
+   "why": "prints in threes, no lantern (The Holy War)",
+   "invented": false,
+   "status": "placed (spot 3)",
+   "contact": {
+    "pen_mm": 0.0,
+    "gap_mm": 4.14,
+    "against": ""
+   },
+   "at": [
+    -59.77,
+    -14.93,
+    4.35
+   ],
+   "objects": 9
+  }
+ ],
+ "lost": [],
+ "beats": [
+  {
+   "id": "crypt",
+   "what": "The Frozen Crypt of the Vane dead.",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "status": "planned",
+   "names": [
+    "Frozen_Crypt_of_Bones@0.001"
+   ]
+  },
+  {
+   "id": "candles",
+   "what": "Candle stubs in the snow along the mass path.",
+   "kind": "leading",
+   "status": "planned",
+   "names": [
+    "RF_Villagewestwoods_Story_StubA_M_Stick",
+    "RF_Villagewestwoods_Story_StubA_M_Handle",
+    "RF_Villagewestwoods_Story_StubA_M_Wax",
+    "RF_Villagewestwoods_Story_StubA_M_Drips",
+    "RF_Villagewestwoods_Story_StubA_M_Wick",
+    "RF_Villagewestwoods_Story_StubA_M_Flame"
+   ]
+  },
+  {
+   "id": "cabin",
+   "what": "The trapper's cabin, smoke from the chimney.",
+   "kind": "reveal",
+   "status": "planned",
+   "names": [
+    "Frosted_Hearth_Cabin@0.001"
+   ]
+  },
+  {
+   "id": "prints",
+   "what": "Three sets of prints abreast, no lantern among them.",
+   "kind": "high",
+   "status": "planned",
+   "names": [
+    "RF_Villagewestwoods_Story_Three_M_00",
+    "RF_Villagewestwoods_Story_Three_M_01",
+    "RF_Villagewestwoods_Story_Three_M_02",
+    "RF_Villagewestwoods_Story_Three_M_03",
+    "RF_Villagewestwoods_Story_Three_M_04",
+    "RF_Villagewestwoods_Story_Three_M_05"
+   ]
+  },
+  {
+   "id": "chapel",
+   "what": "The Dark Mass chapel through the pines.",
+   "kind": "silhouette",
+   "status": "planned",
+   "names": [
+    "Frostgrave_Chapel@0.001"
+   ]
+  },
+  {
+   "id": "gate",
+   "what": "The shore-trail gate out of the woods.",
+   "kind": "ots",
+   "status": "planned",
+   "names": []
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_leading",
+  "RF_Cam_Story_05_reveal",
+  "RF_Cam_Story_06_high",
+  "RF_Cam_Story_07_silhouette",
+  "RF_Cam_Story_08_ots"
+ ],
+ "interface": {
+  "status": "surveyed",
+  "found": [],
+  "applied": [],
+  "note": "HollowMere is 1893: no screens, keypads or switches; interface presets left unapplied, period dials built instead"
+ },
+ "retouched": [],
+ "backings": [],
+ "cleared": [],
+ "story": "Off the shore trail: the trapper's cabin, the Frozen Crypt of the Vane dead, the hermit's hut, the Dark Mass chapel on the mass path, and the Swallow Gate, where the lake-shore notch goes down into the Undermere. Those the Holy War brought over walk the lanes after dark in threes and carry no lantern."
+}

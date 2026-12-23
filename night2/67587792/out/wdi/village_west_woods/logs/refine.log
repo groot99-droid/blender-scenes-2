@@ -1,0 +1,70 @@
+00:01.456  blend            | Read blend: "/workspace/job/out/wdi/village_west_woods/built.blend"
+[rf    1s] built scene: 1462 objects, 6673642 triangles, 3 cameras
+[rf    2s] section village_west_woods: box (-112, -40, -49.1, 142), 224 models near, 2 seams, 3 barriers
+20:34:33 | INFO: Data are loaded, start creating Blender stuff
+20:34:33 | INFO: Blender create Mesh node 0
+20:34:37 | INFO: glTF import finished in 4.07s
+[rf    7s] prop RF_village_west_woods_wdi_drystone_snow: 1 objects from wdi_drystone_snow.glb
+[rf   10s] step ok: wall b01b_west_wall 0
+[rf   11s] step ok: wall b06a_mass_wall 0
+[rf   11s] note: barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used
+20:34:42 | INFO: Data are loaded, start creating Blender stuff
+20:34:42 | INFO: Blender create Mesh node Mesh_0
+20:34:43 | INFO: glTF import finished in 0.43s
+[rf   12s] prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb
+[rf   12s] note: step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed
+[rf   12s] Traceback (most recent call last):
+  File "/workspace/job/refine/wdi/wdi_common.py", line 111, in step
+    out = fn(*a, **kw)
+  File "/workspace/job/refine/wdi/village/refine_village.py", line 298, in meshy_gate
+    raise RuntimeError(f"the ground under the gate falls {float(hz.max() - hz.min()):.1f} m (a bank): "
+                       "the project's exporter cuts its own bed there; not placed")
+RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed
+
+[rf   12s] step ok: lamp shore_trail_gate
+20:34:43 | INFO: Data are loaded, start creating Blender stuff
+20:34:43 | INFO: Blender create Mesh node Mesh_0
+20:34:44 | INFO: glTF import finished in 1.31s
+[rf   13s] prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb
+[rf   14s] step ok: gate mass_path_gate
+[rf   14s] step ok: track shore_trail_gate
+[rf   14s] step ok: track mass_path_gate
+20:34:45 | INFO: Data are loaded, start creating Blender stuff
+20:34:45 | INFO: Blender create Mesh node 0
+20:34:51 | INFO: glTF import finished in 5.99s
+[rf   21s] prop RF_village_west_woods_wdi_dray_casks: 1 objects from wdi_dray_casks.glb
+[rf   21s] step ok: street prop wdi_dray_casks
+[rf   21s] step ok: snow on wdi_dray_casks
+20:34:52 | INFO: Data are loaded, start creating Blender stuff
+20:34:52 | INFO: Blender create Mesh node 0
+20:34:53 | INFO: glTF import finished in 1.55s
+[rf   23s] prop RF_village_west_woods_wdi_notice_board: 1 objects from wdi_notice_board.glb
+[rf   23s] step ok: street prop wdi_notice_board
+[rf   23s] step ok: snow on wdi_notice_board
+20:34:54 | INFO: Data are loaded, start creating Blender stuff
+20:34:54 | INFO: Blender create Mesh node 0
+20:34:59 | INFO: glTF import finished in 5.42s
+[rf   29s] prop RF_village_west_woods_wdi_churn_handcart: 1 objects from wdi_churn_handcart.glb
+[rf   29s] step ok: street prop wdi_churn_handcart
+[rf   29s] step ok: snow on wdi_churn_handcart
+[rf   29s] step ok: dung
+[rf   29s] step ok: straw
+[rf   29s] step ok: dress
+[rf   31s] step ok: icicles
+[rf   31s] step ok: detail bump
+[rf   32s] step ok: mist
+[rf   45s] step ok: cameras
+[rf  138s] interface: found 0 devices: 
+[rf  261s] storycam: plan: 3 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_reveal, RF_Cam_StoryW_04_high, RF_Cam_StoryW_05_ots, RF_Cam_StoryW_06_silhouette, RF_Cam_Wide)
+[rf  262s] storycam: set 508.6 x 289.0 x 62.1 m, exterior, floor 8.40; 35 doors, 0 entries, 54 lights, 37 lamps, 0 mirrors
+[rf  355s] storycam: placed 2 of 3 shots (6704 rays)
+[rf  355s] step ok: story
+[rf  401s] checks: 15 cameras looked through, 0 re-aimed, 1 left out
+[rf  401s] checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  402s] saved refined.blend: 6673642 -> 30155812 triangles, 208 objects added
+[rf  402s] REFINE OK village_west_woods in 402s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
