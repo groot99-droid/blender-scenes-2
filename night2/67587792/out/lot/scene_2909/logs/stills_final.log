@@ -1,0 +1,34 @@
+00:00.635  blend            | Read blend: "/workspace/job/out/lot/scene_2909/refined.blend"
+00:01.311  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.314  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+02:48.325  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 167s
+02:53.818  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+05:18.774  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 150s
+05:25.303  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+08:15.475  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 177s
+08:20.743  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+10:52.694  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 157s
+10:58.422  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+13:28.456  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 156s
+13:34.679  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+16:00.335  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Story_03_establishing.jpg'
+RENDERED RF_Cam_Story_03_establishing in 152s
+16:06.099  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+18:54.026  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 174s
+19:00.788  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+21:56.788  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 183s
+22:01.469  render           | Saved: '/tmp/cat_probe_2j7mpw3u/probe.jpg'
+24:22.374  render           | Saved: '/workspace/job/out/lot/scene_2909/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 146s
+CAT DONE /workspace/job/out/lot/scene_2909/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
