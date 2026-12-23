@@ -1,0 +1,82 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1985,
+   "dark_share": 0.0502,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2309,
+   "dark_share": 0.0339,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_FireBowl": {
+   "mean_luma": 0.4997,
+   "dark_share": 0.0034,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2087,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.2152,
+   "dark_share": 0.0214,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.1912,
+   "dark_share": 0.0632,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_leading": {
+   "mean_luma": 0.2211,
+   "dark_share": 0.0325,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2071,
+   "dark_share": 0.0388,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_bone_choir": {
+   "mean_luma": 0.2166,
+   "dark_share": 0.0452,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: both film a plain box that stands for the saddle; no saddle model exists"
+  },
+  "s_empty_saddle": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: both film a plain box that stands for the saddle; no saddle model exists"
+  }
+ },
+ "warnings": []
+}

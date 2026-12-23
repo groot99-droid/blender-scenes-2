@@ -1,0 +1,929 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/bone-choir",
+ "tag": "bone_choir",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/wrymwretch/bone-choir/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 21:55:21",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1071.3,
+  "measure_after": 0.9,
+  "checks": 72.7,
+  "patch": 49.6,
+  "pack": 0.0,
+  "save": 0.7,
+  "total": 1195.6
+ },
+ "tris_before": {
+  "objects": 32,
+  "tris": 1616,
+  "tris_with_instances": 1616
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "bone-e1": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-e2": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-e3": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-e4": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-e5": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-e6": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w1": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w2": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w3": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w4": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w5": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "bone-w6": {
+    "model_dims_m": [
+     3.995,
+     6.326,
+     8.0
+    ],
+    "box_m": [
+     1.0,
+     4.0,
+     8.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.5409,
+    "worst_side_ratio": 2.16
+   },
+   "crystal-choir": {
+    "model_dims_m": [
+     1.899,
+     1.112,
+     1.895
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6861,
+    "worst_side_ratio": 2.17
+   },
+   "wyrm-skull": {
+    "model_dims_m": [
+     1.054,
+     1.899,
+     1.444
+    ],
+    "box_m": [
+     6.0,
+     9.0,
+     5.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 4.5365,
+    "worst_side_ratio": 1.31
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, bone",
+   "wall-east -> bevelled solid, bone",
+   "floor -> floor as a dressed solid, bone",
+   "spine -> bevelled solid, bone",
+   "skull-plinth -> bevelled solid, bone",
+   "hum-crack-floor -> bevelled solid, glow",
+   "vertebra-w1 -> bevelled solid, bone",
+   "vertebra-e1 -> bevelled solid, bone",
+   "vertebra-w2 -> bevelled solid, bone",
+   "vertebra-e2 -> bevelled solid, bone",
+   "vertebra-w3 -> bevelled solid, bone",
+   "vertebra-e3 -> bevelled solid, bone",
+   "vertebra-w4 -> bevelled solid, bone",
+   "vertebra-e4 -> bevelled solid, bone",
+   "vertebra-w5 -> bevelled solid, bone",
+   "vertebra-e5 -> bevelled solid, bone",
+   "silver-crack-west -> bevelled solid, glow",
+   "empty-saddle -> bevelled solid, bone",
+   "18 shell solids roughened as bone/crystal/glow/rock/void (320724 points)",
+   "prop bone-e1 -> model wyrm-rib",
+   "prop bone-e2 -> model wyrm-rib",
+   "prop bone-e3 -> model wyrm-rib",
+   "prop bone-e4 -> model wyrm-rib",
+   "prop bone-e5 -> model wyrm-rib",
+   "prop bone-e6 -> model wyrm-rib",
+   "prop bone-w1 -> model wyrm-rib",
+   "prop bone-w2 -> model wyrm-rib",
+   "prop bone-w3 -> model wyrm-rib",
+   "prop bone-w4 -> model wyrm-rib",
+   "prop bone-w5 -> model wyrm-rib",
+   "prop bone-w6 -> model wyrm-rib",
+   "prop crystal-choir -> model memory-crystal",
+   "prop wyrm-skull -> model wyrm-skull",
+   "film dressing: boneshards on 4 floor patch(es)",
+   "film dressing: ash on 4 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 2 baked textures: Material_0 (metal flecks 17.4%), Material_0 (normal map 1.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 5 placed from 6 beats",
+   "contact fix: RF_bone_choir_PropFit_bone-e3 lifted 6 mm out of RF_bone_choir_Solid_floor"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -28.9,
+     1.5
+    ],
+    "look_at": [
+     -0.214,
+     -0.179,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s_bone_choir",
+    "why": "the whole room from its far corner",
+    "openness": 8.01
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -3.626,
+     -24.572,
+     1.765
+    ],
+    "look_at": [
+     -6.0,
+     -22.0,
+     0.715
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s_bone_choir",
+    "why": "close on 'crystal-choir' (2 interactions)",
+    "openness": 6.88
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -24.0,
+     1.6
+    ],
+    "look_at": [
+     -0.429,
+     -0.357,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_bone_choir",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.89
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s_bone_choir",
+    "key": "bone-hum-south",
+    "type": "AREA",
+    "energy": 2500,
+    "world_strength": 0.06,
+    "lights": 5,
+    "fills_above_a_tenth_of_the_key": [
+     "bone-hum-north"
+    ]
+   },
+   {
+    "scene": "s_empty_saddle",
+    "key": "door-silver",
+    "type": "AREA",
+    "energy": 1800,
+    "world_strength": 0.05,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "bone-hum-north"
+    ]
+   }
+  ],
+  "notes": [
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'bone-w4' moved +0.020 m to stand on what is under it",
+   "prop 'crystal-choir' moved -0.021 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 4 (reveal, skull) not placed: outside the set x36, subject share 1.00 off x20, subject share 0.99 off x6",
+   "storycam: shot 7 (high, crack) not placed: outside the set x50, not high x14",
+   "storycam: shot 8 (insert, marks) not placed: against or inside geometry x23, subject cut by the frame edge x11, in the floor x10",
+   "story contact: dust seated at (slid attempt 30); STILL CROSSES RF_bone_choir_Solid_vertebra-e4; uneven support (33 mm); draped 121 vertices (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 106,
+ "cameras": {
+  "kept": [
+   "s_bone_choir",
+   "s_empty_saddle"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 52,
+  "tris": 2610562,
+  "tris_with_instances": 6060242
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.007,
+     "objects": 7,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.597,
+     "plane_share": 0.729,
+     "thing_share": 0.229,
+     "one_plane": false,
+     "median_m": 5.36
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.319,
+     "objects": 20,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.396,
+     "plane_share": 0.458,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 11.18
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.34,
+     "objects": 16,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.403,
+     "plane_share": 0.486,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 7.8
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.333,
+     "objects": 20,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.486,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 19.17
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.264,
+     "objects": 12,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.493,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 10.68
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.458,
+     "objects": 1,
+     "top_object": "RF_bone_choir_Prop_wyrm-skull_Mesh_0.001",
+     "top_share": 0.542,
+     "plane_share": 0.174,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 1.86
+    },
+    "RF_Cam_Story_04_leading": {
+     "miss": 0.34,
+     "objects": 14,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.299,
+     "plane_share": 0.382,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 8.74
+    },
+    "s_bone_choir": {
+     "miss": 0.167,
+     "objects": 16,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.562,
+     "plane_share": 0.674,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 13.55
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.007,
+     "objects": 6,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.347,
+     "plane_share": 0.451,
+     "thing_share": 0.326,
+     "one_plane": false,
+     "median_m": 2.68
+    },
+    "s_empty_saddle": {
+     "miss": 0.16,
+     "objects": 12,
+     "top_object": "RF_bone_choir_Solid_floor",
+     "top_share": 0.319,
+     "plane_share": 0.417,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 10.47
+    }
+   }
+  },
+  "materials": {
+   "objects": 70,
+   "materials": 20,
+   "fallback_given": {
+    "count": 18,
+    "list": [
+     {
+      "object": "RF_bone_choir_Ash_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Ash_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_BoneShards_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_bone_choir_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_bone_choir_Grit_0_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 72.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/wrymwretch/bone-choir.json",
+  "ops": 61,
+  "done": 61,
+  "failed": [],
+  "notes": [
+   "op 26: no surface to give a material (empties?), left alone: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 29 more",
+   "op 60: RF_Cam_Fix_FireBowl films story frame 2, like RF_Cam_Story_05_insert, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_FireBowl",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Wide",
+   "s_bone_choir"
+  ],
+  "seconds": 49.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 143183327,
+ "polyhaven": [
+  {
+   "id": "medieval_blocks_05",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/medieval_blocks_05",
+   "in_catalogue": false,
+   "files": [
+    "medieval_blocks_05_ao_2k.jpg",
+    "medieval_blocks_05_arm_2k.jpg",
+    "medieval_blocks_05_diff_2k.jpg",
+    "medieval_blocks_05_disp_2k.jpg",
+    "medieval_blocks_05_nor_gl_2k.jpg",
+    "medieval_blocks_05_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_ground",
+   "type": "texture",
+   "title": "Rock Ground",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_ground",
+   "in_catalogue": true,
+   "files": [
+    "rock_ground_ao_2k.jpg",
+    "rock_ground_arm_2k.jpg",
+    "rock_ground_diff_2k.jpg",
+    "rock_ground_disp_2k.jpg",
+    "rock_ground_nor_gl_2k.jpg",
+    "rock_ground_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 17
+  },
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_crystal_shard",
+   "section": "scp_sets",
+   "file": "esc_crystal_shard.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wyrm_skull",
+   "section": "scp_sets",
+   "file": "esc_wyrm_skull.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wrymwretch/candle-stand",
+   "section": "esc_comfy",
+   "file": "candle-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "wrymwretch/moot-fire",
+   "section": "esc_comfy",
+   "file": "moot-fire.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 12
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 62 objects, 1616 triangles, 2 cameras",
+  "0s esc wrymwretch/bone-choir: interior, 18 pieces, 14 props, 2 scenes, tier 2",
+  "50s prop RF_bone_choir_Prop_bone-e1: 1 objects from wyrm-rib.glb",
+  "52s prop RF_bone_choir_Prop_crystal-choir: 1 objects from esc_crystal_shard.glb",
+  "59s prop RF_bone_choir_Prop_wyrm-skull: 1 objects from esc_wyrm_skull.glb",
+  "61s props: 14 swapped, 0 without a usable model",
+  "239s interface: found 0 devices: ",
+  "239s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "240s storycam: set 24.6 x 60.6 x 25.6 m, exterior, floor -0.00; 0 doors, 2 entries, 5 lights, 1 lamps, 0 mirrors",
+  "1043s storycam: placed 5 of 15 shots (5657 rays)",
+  "1145s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "1145s checks: 0 images relinked, 0 missing, 18 objects given a fallback material, 0 black materials",
+  "1145s patch 0 camera_skip s_empty_saddle, RF_Cam_Story_05_insert: both film a plain box that stands for the saddle; no saddle model exists",
+  "1145s patch 1 hide 13 objects with what hangs on them (13): RF_bone_choir_Solid_vertebra-e1, RF_bone_choir_Solid_vertebra-e2, RF_bone_choir_Solid_vertebra-e3, RF_bone_choir_Solid_vertebra-e4 and 9 more",
+  "1145s prop RF_Fix_RockN_1: 1 objects from rock_face_01_1k.gltf",
+  "1145s patch 2 add_model 1 copies of prop rock_face_01, 27.80 x 21.48 x 20.00 m: RF_Fix_RockN_1",
+  "1145s patch 3 scale RF_Fix_RockN_1 by [1, 0.5, 1]",
+  "1145s patch 4 duplicate 12 copies of RF_Fix_RockN_1: RF_Fix_RockShell_1, RF_Fix_RockShell_2, RF_Fix_RockShell_3, RF_Fix_RockShell_4 and 8 more",
+  "1145s patch 5 add_model 1 copies of prop rock_face_01, 38.92 x 30.07 x 28.00 m: RF_Fix_Roof_1",
+  "1145s patch 6 rotate RF_Fix_Roof_1 euler [90, 0, 0]",
+  "1145s patch 7 scale RF_Fix_Roof_1 by [1, 0.3, 1]",
+  "1145s patch 8 duplicate 2 copies of RF_Fix_Roof_1: RF_Fix_RoofMore_1, RF_Fix_RoofMore_2",
+  "1145s patch 9 move RF_bone_choir_WallCore_wall-east by [0.3, 0, -0.4]",
+  "1145s patch 10 move RF_bone_choir_WallCore_wall-west, RF_bone_choir_Solid_silver-crack-west by [-0.3, 0, -0.4]",
+  "1145s ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough",
+  "1145s patch 11 texture rock_ground, 3.5 m, on RF_bone_choir_Solid_floor",
+  "1145s ph_texture medieval_blocks_05: ao, arm, diff, disp, nor_gl, rough",
+  "1145s patch 12 texture medieval_blocks_05, 2.5 m, on RF_bone_choir_Solid_skull-plinth",
+  "1145s patch 13 scale RF_bone_choir_Solid_hum-crack-floor by [0.3, 1, 1]",
+  "1145s patch 14 scale RF_bone_choir_Solid_silver-crack-west by [1, 1, 0.3]",
+  "1145s patch 15 duplicate 1 copies of RF_bone_choir_PropFit_bone-w2: RF_Fix_RibE_1",
+  "1145s patch 16 scale RF_Fix_RibE_1 by [0.65, 1, 1.12]",
+  "1145s patch 17 duplicate 4 copies of RF_Fix_RibE_1: RF_Fix_RibEMore_1, RF_Fix_RibEMore_2, RF_Fix_RibEMore_3, RF_Fix_RibEMore_4",
+  "1146s patch 18 duplicate 1 copies of RF_bone_choir_PropFit_bone-e2: RF_Fix_RibW_1",
+  "1146s patch 19 scale RF_Fix_RibW_1 by [0.65, 1, 1.12]",
+  "1146s patch 20 duplicate 4 copies of RF_Fix_RibW_1: RF_Fix_RibWMore_1, RF_Fix_RibWMore_2, RF_Fix_RibWMore_3, RF_Fix_RibWMore_4",
+  "1146s patch 21 move RF_bone_choir_PropFit_bone-e1, RF_bone_choir_PropFit_bone-e2, RF_bone_choir_PropFit_bone-e3, RF_bone_choir_PropFit_bone-e4 and 10 more by [0, 0, -0.5]",
+  "1146s patch 22 move RF_bone_choir_PropFit_wyrm-skull to [0.005, 24.996, 3.99]",
+  "1146s prop RF_Fix_SkullRock_1: 1 objects from boulder_set.glb",
+  "1146s patch 23 add_model 1 copies of prop boulder_set, 4.80 x 4.42 x 2.32 m: RF_Fix_SkullRock_1",
+  "1147s patch 24 add_model 9 copies of prop boulder_set, 3.64 x 3.50 x 1.40 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 5 more",
+  "1147s patch 25 add_model 7 copies of prop boulder_set, 1.90 x 1.89 x 0.68 m: RF_Fix_Rubble_1, RF_Fix_Rubble_2, RF_Fix_Rubble_3, RF_Fix_Rubble_4 and 3 more",
+  "1147s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "1147s patch 26 texture rock_face_03, 4 m, on RF_Fix_Boulder_1_Mesh_0, RF_Fix_Boulder_2_Mesh_0, RF_Fix_Boulder_3_Mesh_0, RF_Fix_Boulder_4_Mesh_0 and 31 more",
+  "1147s patch 27 duplicate 1 copies of RF_bone_choir_WallCore_wall-east: RF_Fix_Back_1",
+  "1147s patch 28 rotate RF_Fix_Back_1 euler [0, 30, 0]",
+  "1148s patch 29 scale RF_Fix_Back_1 by [1.6, 1.25, 5.2]",
+  "1148s patch 30 duplicate 2 copies of RF_Fix_Back_1: RF_Fix_BackMore_1, RF_Fix_BackMore_2",
+  "1148s patch 31 duplicate 1 copies of RF_Fix_Back_1: RF_Fix_Corner_1",
+  "1148s patch 32 rotate RF_Fix_Corner_1 euler [0, -50, 0]",
+  "1148s patch 33 duplicate 1 copies of RF_Fix_Corner_1: RF_Fix_CornerMore_1",
+  "1149s prop RF_Fix_FallenBone_1: 1 objects from giant-bone.glb",
+  "1149s patch 34 add_model 1 copies of prop endless-temple/giant-bone, 3.40 x 3.21 x 1.05 m: RF_Fix_FallenBone_1",
+  "1149s patch 35 rotate RF_Fix_FallenBone_1 euler [9.2, -14.8, 35]",
+  "1149s patch 36 duplicate 4 copies of RF_Fix_FallenBone_1: RF_Fix_FallenBoneMore_1, RF_Fix_FallenBoneMore_2, RF_Fix_FallenBoneMore_3, RF_Fix_FallenBoneMore_4",
+  "1151s prop RF_Fix_Brazier_1: 1 objects from moot-fire.glb",
+  "1156s patch 37 add_model 6 copies of prop wrymwretch/moot-fire, 1.60 x 1.60 x 1.37 m: RF_Fix_Brazier_1, RF_Fix_Brazier_2, RF_Fix_Brazier_3, RF_Fix_Brazier_4 and 2 more",
+  "1157s prop RF_Fix_Candles_1: 1 objects from candle-stand.glb",
+  "1161s patch 38 add_model 3 copies of prop wrymwretch/candle-stand, 0.95 x 0.87 x 2.20 m: RF_Fix_Candles_1, RF_Fix_Candles_2, RF_Fix_Candles_3",
+  "1161s patch 39 light_add RF_Fix_Light_Fire1 POINT 800",
+  "1161s patch 40 light_add RF_Fix_Light_Fire2 POINT 800",
+  "1161s patch 41 light_add RF_Fix_Light_Fire3 POINT 800",
+  "1161s patch 42 light_add RF_Fix_Light_Fire4 POINT 800",
+  "1161s patch 43 light_add RF_Fix_Light_Fire5 POINT 800",
+  "1161s patch 44 light_add RF_Fix_Light_Fire6 POINT 800",
+  "1161s patch 45 light_add RF_Fix_Light_Hum1 POINT 15000",
+  "1161s patch 46 light_add RF_Fix_Light_Hum2 POINT 15000",
+  "1161s patch 47 light_add RF_Fix_Light_Hum3 POINT 15000",
+  "1161s patch 48 light_add RF_Fix_Light_CleftE POINT 60",
+  "1161s patch 49 light_add RF_Fix_Light_CleftW POINT 60",
+  "1161s patch 50 light_add RF_Fix_Light_CleftHighE POINT 60",
+  "1161s patch 51 light_add RF_Fix_Light_CleftN POINT 30",
+  "1161s patch 52 light_add RF_Fix_Light_CleftRoofN POINT 200",
+  "1161s patch 53 light_set lt-s_bone_choir-bone-hum-north, lt-s_bone_choir-bone-hum-south",
+  "1161s patch 54 light_set lt-s_bone_choir-silver-glints",
+  "1161s patch 55 light_set lt-s_bone_choir-skull-gold",
+  "1169s patch 56 camera_pose s_bone_choir: position 1 of 3 accepted",
+  "1175s patch 57 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "1181s patch 58 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "1188s patch 59 camera_pose RF_Cam_Story_04_leading: position 1 of 3 accepted",
+  "1195s patch 60 camera_add RF_Cam_Fix_FireBowl: position 1 of 3 accepted",
+  "1195s patch bone-choir.json: 61 of 61 ops done, 0 failed",
+  "1196s saved refined.blend: 1616 -> 2610562 triangles, 106 objects added"
+ ]
+}
