@@ -1,0 +1,194 @@
+[
+{
+"path": "out/lot/clue_room/build.json",
+"size": 841,
+"sha256": "3de1c8d4f1b7929e586f82feb956175e44553d9c91e0b689957dea3c7e384e57",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/build.log",
+"size": 417,
+"sha256": "547f39c0ae9091573905935108a45b2cc1c25e1e49e9439a19af88132c599e62",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/built_layout.json",
+"size": 40681,
+"sha256": "2a3c6af61e154f07b7084856c0ee6410954db4e2ac4d3d5895765ed6b9dce9d0",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/clue_room.ok",
+"size": 158,
+"sha256": "db8ccd0f9d65e6ae02df735fbc612bdfe606e2b025301d6423d4746e4e0ef26d",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/build.log",
+"size": 498,
+"sha256": "5d9b34f25fc39ad86044633f32f413bc050ae5514c19eb274b90dfa886d38f3f",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/refine.log",
+"size": 7461,
+"sha256": "df1ba2aed9b9788dbda85e4386e24a5c0dd10c4711622da361ada0906dd7c41c",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/sheet_r1.log",
+"size": 171,
+"sha256": "c57b763dfa9aa9f4ed1a1dafd4af4d546d244fd5c2c737bb55e1f5e963c2a319",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/stills_r1.log",
+"size": 3604,
+"sha256": "e95065ccc599e8a3c87d811401df095b9d3379a1b23652bef33666a8a8577fc1",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/support.log",
+"size": 698,
+"sha256": "613bd68739cf2223f6bae017f72066cec6a401981e56d42ea07c531eeba04c4a",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/refine.json",
+"size": 16393,
+"sha256": "9eb30106523f7c1bc390835b501304e4e13fb5b2d6a1834e5d22bf5ea182aa24",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/refined.blend",
+"size": 53490168,
+"sha256": "e7aa726b8c916b945232e298308a82d4f1050efc1884dc6ad3d8290e909ceb35",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/rf_cams.json",
+"size": 1230,
+"sha256": "ecbe12536118955f7ed5a9221c72c6ce888f7e041c89c6158c434c2bc60eee74",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/rf_gen/RF_ClueRoom_paths.png",
+"size": 935,
+"sha256": "6fab6330b55b72e3e2ad93249a8e0440474c63e547ba449ad4f7f426c99df4bc",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/sheet_r1.jpg",
+"size": 1362510,
+"sha256": "b2db5e1f36ceaafa06a15eab287091998a936f6e9fe267bbb654427a127ed5dd",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/shotlist.json",
+"size": 5489,
+"sha256": "f08ed3db43c612f2c5eb812bc74f45da8af4fc418b908fe9658c52b3a673d0ab",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/1_arrival.jpg",
+"size": 386386,
+"sha256": "0ac40e8324bcd01b566cc3d82d92a82ca8c9965b74d0f37496642ae972e31692",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/2_wide.jpg",
+"size": 421154,
+"sha256": "30f8354e180dac3a4b90931eeb0391fd9802409ee964227f66e1e7b7cb98c151",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/3_detail.jpg",
+"size": 458479,
+"sha256": "e63582c73bb45da0299924dfbe50d215167b4fab4c1d035819367918032dde18",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Detail.jpg",
+"size": 228504,
+"sha256": "29d18c70abe6d89f33ec8fa970fbfff4e1c558b7c33821529db04b5953273cd5",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Entrance.jpg",
+"size": 172939,
+"sha256": "b71261e6c11354e7b93c409655d6806b476a7a016d447092e44621b81bbaa460",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Group.jpg",
+"size": 371062,
+"sha256": "bf4437fb664e2e065ba5dcccf3d1ab27bb91aa19fb0ba85ebbceda0cfbf3f576",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_01_entrance.jpg",
+"size": 345728,
+"sha256": "3edc4b0d286e8913204b6d921d24fce504598011a2e54ef9293acc11a4096d4a",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_02_reveal.jpg",
+"size": 104980,
+"sha256": "95b0ef09b878d74736ada7899207661bf737742bc3832381e11d9befef859062",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 471470,
+"sha256": "37d3bd649f5bb47de012cbb1594cd8235c150e958ff4944710420372b137eed4",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 279938,
+"sha256": "9992061ff03d418e1deb8f88288907f29c2e53f9f2b63415d94c39ac8207d298",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 242628,
+"sha256": "98f36a63edbe881443894b4d7a7879cdbd73de49b07c39f03f70da1dde3f409f",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 234528,
+"sha256": "f30de0462c0a0b0bf2665951df77a3e7046fb8cf3b0e050e94367756f70bb32a",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/RF_Cam_Wide.jpg",
+"size": 414892,
+"sha256": "7910ef63101e7d96406409149c9c4dc73b39dc47cc916d06ad98caea8caccfd5",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/plan.jpg",
+"size": 428520,
+"sha256": "25cc1eec5366dee21957cd20dce8763247321745d3aa9c835169e563bd8541a6",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_r1/stills.json",
+"size": 1946,
+"sha256": "6661f3c776de35a7486919981cfad912a6208468bb2c3df410b6ebf21e2dbaa0",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/story.json",
+"size": 2771,
+"sha256": "d978a7864267cb7c448653213e45de4535c464f1f567c04e5af6ae26fbd73313",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/support.json",
+"size": 126245,
+"sha256": "50aaf3065136a26433e716beff5413cdbcdd0234ebffce92078d849c291f4d36",
+"parts": 0
+}
+]

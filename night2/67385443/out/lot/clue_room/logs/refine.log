@@ -1,0 +1,71 @@
+00:01.364  blend            | Read blend: "/workspace/job/out/lot/clue_room/built.blend"
+[rf    0s] built scene: 164 objects, 2574 triangles, 4 cameras
+[rf    0s] note: scene read: 107 Art meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 0 step, 3 furniture boxes), 5 layout points, 6 lights that render, 4 cameras
+[rf    0s] changed: 1 bake stand-in door leaf (a plain slab) hidden from render
+RF survey: material Wood_Laminate lightness 0.48
+RF survey: not a window at u 0.20-6.20 z 0.10-2.80 (1313 cells, 120 glass/frame): kept as a block
+RF survey: not a window at u 2.80-3.60 z 0.00-0.70 (52 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 3.20-3.80 z 0.80-0.90 (6 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.20-6.20 z 0.10-2.80 (1380 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -2.70--0.50 z 0.00-2.80 (389 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -1.90--1.50 z 2.30-2.80 (12 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.47-2.67 z 0.00-2.80 (308 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.97-1.47 z 1.70-2.30 (15 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 1.47-1.77 z 2.30-2.50 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 1.67-2.07 z 0.90-1.30 (11 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -0.47-0.43 z 2.16-2.76 (54 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -2.70-2.70 z 0.00-2.80 (1088 cells, 0 glass/frame): kept as a block
+[rf    2s] note: wall survey: 6 runs on 4 faces; -/panel band None holes 0 blocks 7 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 2 (2.2 m, z 0.00-2.80); -/panel band None holes 0 blocks 4 (2.2 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (0.9 m, z 2.16-2.80); -/panel band None holes 0 blocks 2 (5.4 m, z 0.00-2.80)
+[rf    2s] changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 6 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling
+[rf    3s] changed: openings rebuilt: 1 doorways with four-panel mahogany doors (frame, stops, linings, architraves, butts, rim locks, brass knobs; the narrow ones a little ajar), 0 blind doors the same, 0 box-sash windows (ovolo bars, putty, frosted panes, moulded architraves, sills) with the street's sodium glow behind; 4 of the game's door, casing and window meshes to RF_replaced
+[rf    4s] changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 22 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 22 m of plaster cornice; 8 of the game's wall-dressing meshes to RF_replaced
+RF beam scan: []
+[rf    4s] changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 1 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced
+[rf    4s] changed: 1 counters rebuilt as the pub's panelled mahogany counter fronts (plinth, frame-and-panel bays, pilasters, frieze, moulded top) facing the public; 17 game meshes to RF_replaced
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    4s] ph_texture marble_01: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] changed: 0 bentwood chairs (setkit), 1 tables rebuilt (moulded marble tops on cast-iron stands or turned mahogany frames); 11 game meshes to RF_replaced
+[rf    4s] changed: plaster coving under the ceiling on 4 wall faces (above head height)
+[rf    4s] changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf    4s] changed: ceiling services: 1 sprinkler heads, 0 smoke detectors, 0 air diffusers (the scene's own kinds kept)
+[rf    4s] changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    4s] changed: 425 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf    4s] changed: arrises rounded on 75 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 32 left: scaled, smooth or soft things)
+[rf    4s] changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier
+[rf    5s] changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 7 brass and gilt materials
+RF scene fit RF_ClueRoom_CashRegister: 0.0 mm as placed, 0.0 mm after, against 10 scene objects
+[rf    5s] changed: left about, built in code: a brass cash register
+[rf    5s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf    5s] note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works
+[rf    6s] interface: found 0 devices: 
+[rf    6s] interface: 0 screens rebuilt (0 live feeds)
+[rf    6s] interface: 0 controls rebuilt
+[rf    9s] storycam: plan: 8 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf    9s] storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors
+[rf    9s] storycam: placed 1 of 1 shots (1513 rays)
+[rf   10s] storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors
+[rf   10s] storycam: placed 1 of 1 shots (243 rays)
+[rf   10s] storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors
+[rf   10s] storycam: placed 1 of 1 shots (2948 rays)
+[rf   10s] storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors
+[rf   10s] storycam: placed 1 of 1 shots (6383 rays)
+[rf   13s] storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors
+[rf   13s] storycam: placed 0 of 1 shots (1431 rays)
+00:15.531  render           | Saved: '/tmp/lotstory_dark_467946.png'
+00:16.164  render           | Saved: '/tmp/lotstory_dark_467946.png'
+00:16.990  render           | Saved: '/tmp/lotstory_dark_467946.png'
+00:17.914  render           | Saved: '/tmp/lotstory_dark_467946.png'
+00:18.878  render           | Saved: '/tmp/lotstory_dark_467946.png'
+00:19.849  render           | Saved: '/tmp/lotstory_dark_467946.png'
+[rf   18s] lotstory: story round 13s: 5 props, 0 devices, 6 cameras
+[rf   25s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   25s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials
+[rf   25s] WARNING checks: 1 materials can only render black, first: Window_Void
+Info: Packed 41 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   25s] saved refined.blend: 2574 -> 46812 triangles, 41 objects added
+[rf   25s] REFINE OK clue_room in 25s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
