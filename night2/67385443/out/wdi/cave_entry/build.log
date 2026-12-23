@@ -1,0 +1,110 @@
+wdi.sh: cave_entry (woods) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_wild_build.py -- --scene cave_entry --save /workspace/job/out/wdi/cave_entry/build/cave_entry_base.blend
+GRID HM_Ground: 37250 points, 36676 quads
+SHELL HM_Rock: 1 wall loops, 18747 points, 17592 faces
+WATER HM_Mere: z -0.05, 538 quads
+WATER HM_Water_puddles: z -0.01, 1126 quads
+WATER HM_Water_seep: z 0.02, 296 quads
+18:12:24 | INFO: Data are loaded, start creating Blender stuff
+18:12:24 | INFO: Blender create Mesh node 0
+18:12:24 | INFO: glTF import finished in 0.25s
+18:12:24 | INFO: Data are loaded, start creating Blender stuff
+18:12:24 | INFO: Blender create Mesh node low.001
+18:12:24 | INFO: Blender create Mesh node moss rock 10.001
+18:12:24 | INFO: Blender create Mesh node moss rock 13
+18:12:24 | INFO: Blender create Mesh node moss rock 14.001
+18:12:24 | INFO: Blender create Mesh node moss rock 11.001
+18:12:24 | INFO: Blender create Mesh node moss rock 12
+18:12:24 | INFO: Blender create Mesh node low.004
+18:12:24 | INFO: glTF import finished in 0.30s
+PH rock_moss_set_02: 7 pieces, longest 1.69, 1.21, 1.63, 2.20, 1.95, 1.58, 2.09
+18:12:24 | INFO: Data are loaded, start creating Blender stuff
+18:12:24 | INFO: Blender create Mesh node rock_face_section_2_proxy
+18:12:25 | INFO: glTF import finished in 0.17s
+PH rock_face_02: 1 pieces, longest 2.71
+18:12:25 | INFO: Data are loaded, start creating Blender stuff
+18:12:25 | INFO: Blender create Mesh node rock_face_section_1_proxy
+18:12:25 | INFO: glTF import finished in 0.11s
+PH rock_face_01: 1 pieces, longest 4.95
+18:12:25 | INFO: Data are loaded, start creating Blender stuff
+18:12:25 | INFO: Blender create Mesh node Cylinder
+18:12:25 | INFO: glTF import finished in 0.04s
+PH picke_dirty_01: 1 pieces, longest 1.12
+18:12:25 | INFO: Data are loaded, start creating Blender stuff
+18:12:25 | INFO: Blender create Mesh node Cylinder.001
+18:12:25 | INFO: glTF import finished in 0.07s
+PH rusted_spade_01: 1 pieces, longest 1.10
+18:12:25 | INFO: Data are loaded, start creating Blender stuff
+18:12:25 | INFO: Blender create Mesh node realCap_Model_3
+18:12:25 | INFO: glTF import finished in 0.09s
+PH rock_07: 1 pieces, longest 0.32
+18:12:26 | INFO: Data are loaded, start creating Blender stuff
+18:12:26 | INFO: Blender create Mesh node modelShape.005
+18:12:26 | INFO: Blender create Mesh node modelShape.002
+18:12:26 | INFO: Blender create Mesh node modelShape
+18:12:26 | INFO: Blender create Mesh node medium.001
+18:12:26 | INFO: Blender create Mesh node modelShape.003
+18:12:26 | INFO: Blender create Mesh node mesh1-geometry.003
+18:12:26 | INFO: glTF import finished in 0.32s
+PH rock_moss_set_01: 6 pieces, longest 3.37, 3.26, 2.11, 2.13, 3.00, 2.76
+18:12:26 | INFO: Data are loaded, start creating Blender stuff
+18:12:26 | INFO: Blender create Mesh node realCap_Model_7
+18:12:27 | INFO: glTF import finished in 0.35s
+PH single_root: 1 pieces, longest 1.84
+18:12:28 | INFO: Data are loaded, start creating Blender stuff
+18:12:28 | INFO: Blender create Mesh node 0
+18:12:28 | INFO: glTF import finished in 0.31s
+18:12:29 | INFO: Data are loaded, start creating Blender stuff
+18:12:29 | INFO: Blender create Mesh node 0
+18:12:30 | INFO: glTF import finished in 0.41s
+18:12:32 | INFO: Data are loaded, start creating Blender stuff
+18:12:32 | INFO: Blender create Mesh node 0
+18:12:32 | INFO: glTF import finished in 0.44s
+CUT dead_tree lantern: 252 faces
+18:12:33 | INFO: Data are loaded, start creating Blender stuff
+18:12:33 | INFO: Blender create Mesh node 0
+18:12:34 | INFO: glTF import finished in 0.29s
+18:12:36 | INFO: Data are loaded, start creating Blender stuff
+18:12:36 | INFO: Blender create Mesh node branches_b_dynamesh.001
+18:12:36 | INFO: Blender create Mesh node branches_b_dynamesh.002
+18:12:36 | INFO: Blender create Mesh node branches_b_dynamesh.003
+18:12:36 | INFO: glTF import finished in 0.13s
+PH dry_branches_medium_01: 3 pieces, longest 1.30, 1.04, 0.78
+PH grass_medium_02: 5 pieces, longest 0.16, 0.20, 0.26, 0.36, 0.43
+PH fern_02: 4 pieces, longest 0.61, 0.99, 0.87, 0.59
+CUTAWAY at z 3.00: outline 484 points (1 loops), 1 holes, land 26423 quads, 14 boulders, 15 pines, fill 438 W
+SWEPT 10 scatter pieces within 2.8 m of an eye-level camera
+SHARPEN trees by the eye-level views: 5 near full, 5 near 0.6, 0 removed; 0 raised to 0.6 by the high views
+BUILT cave_entry objects 299 faces 729304 triangles 806528 trees 18 lights 12 {'moss': 4, 'moss_glow': 5, 'shaft': 1, 'bounce': 1, 'moon_pool': 1}
+  LIGHT moss       L_moss_ce.lt_moss_0          (  -9.75,    6.75,   1.64) POINT    24.0 W gain   1.00 shadow True
+  LIGHT moss_glow  L_moss_glow_ce.lt_moss_glow_0 (  -9.75,    6.75,   0.29) AREA     30.0 W gain   1.00 shadow True
+  LIGHT moss       L_moss_ce.lt_moss_1          (   9.75,    2.25,   1.65) POINT    24.0 W gain   1.00 shadow True
+  LIGHT moss_glow  L_moss_glow_ce.lt_moss_glow_1 (   9.75,    2.25,   0.30) AREA     30.0 W gain   1.00 shadow True
+  LIGHT moss       L_moss_ce.lt_moss_2          (  -8.25,   -6.75,   1.65) POINT    24.0 W gain   0.42 shadow True
+  LIGHT moss_glow  L_moss_glow_ce.lt_moss_glow_2 (  -8.25,   -6.75,   0.30) AREA     30.0 W gain   0.50 shadow True
+  LIGHT moss       L_moss_ce.lt_moss_tuft       ( -12.85,   -2.70,   0.75) POINT    24.0 W gain   0.22 shadow True
+  LIGHT moss_glow  L_moss_glow_ce.lt_moss_glow_niche ( -13.95,   -5.25,   0.01) AREA     30.0 W gain   0.35 shadow True
+  LIGHT moss_glow  L_moss_glow_ce.lt_pool_bed   ( -11.90,   -5.30,   1.40) AREA     30.0 W gain   0.40 shadow True
+  LIGHT shaft      L_shaft_ce.lt_mouth          (   0.75,  -11.60,   1.70) AREA     30.0 W gain   1.00 shadow True
+  LIGHT bounce     L_bounce_ce.lt_apron_bounce  (   0.75,   -8.60,   0.12) AREA     80.0 W gain   0.12 shadow True
+  LIGHT moon_pool  L_moon_pool_ce.lt_moon_strip (  25.78,  -35.35,  10.42) AREA   2800.0 W gain  70.00 shadow True
+Info: Saved as "cave_entry_base.blend"
+SAVED /workspace/job/out/wdi/cave_entry/build/cave_entry_base.blend
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/cave_entry/build/cave_entry_base.blend -t 16 --python-exit-code 1 --python /workspace/job/refine/wdi/apply_look.py -- --tools /workspace/job/src/wdi/Who-Did-It-reland/tools/blender --look /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_looks/wild_cave.json --views-file /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_views/cave_entry.json --save /workspace/job/out/wdi/cave_entry/built.blend
+00:02.765  blend            | Read blend: "/workspace/job/out/wdi/cave_entry/build/cave_entry_base.blend"
+LOOK wild_cave applied; keys ['color', 'emissive', 'fog', 'lights', 'moon', 'name', 'post', 'render', 'sky', 'snow', 'snowfall', 'water']
+CAMERAS ['WDI_Cam_ce_overview', 'WDI_Cam_ce_arrival', 'WDI_Cam_ce_looking_out', 'WDI_Cam_ce_pool_niche', 'WDI_Cam_ce_sea_door']
+Info: Saved as "built.blend"
+SAVED /workspace/job/out/wdi/cave_entry/built.blend missing images: 0 []
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/cave_entry/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/cave_entry/contract_built.json
+00:01.887  blend            | Read blend: "/workspace/job/out/wdi/cave_entry/built.blend"
+CONTRACT /workspace/job/out/wdi/cave_entry/contract_built.json {'nodes': 0, 'openings': 0, 'models': 175, 'meshy_tris': 49}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

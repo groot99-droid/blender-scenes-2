@@ -1,0 +1,69 @@
+00:02.827  blend            | Read blend: "/workspace/job/out/wdi/cave_entry/refined.blend"
+00:06.237  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:18.703  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+06:06.515  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 360s
+06:17.404  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+19:50.420  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 824s
+20:00.548  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+22:52.270  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 182s
+23:03.744  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+26:06.386  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 194s
+26:15.853  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+26:24.554  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+26:33.275  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+26:42.314  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+EXPOSURE RF_Cam_Story_03_silhouette: mean 0.090, +1.28 EV gives 0.191
+28:09.588  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 123s
+28:18.954  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+29:58.746  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_04_ots.jpg'
+RENDERED RF_Cam_Story_04_ots in 109s
+30:10.164  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+33:57.406  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_05_leading.jpg'
+RENDERED RF_Cam_Story_05_leading in 239s
+34:05.517  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+37:11.759  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 194s
+37:19.741  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+37:27.567  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+37:35.364  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+37:43.455  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+EXPOSURE RF_Cam_Story_07_insert: mean 0.095, +1.17 EV gives 0.190
+38:51.748  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 100s
+39:00.143  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+40:42.696  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_08_silhouette.jpg'
+RENDERED RF_Cam_Story_08_silhouette in 111s
+40:52.775  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+41:03.165  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+41:10.567  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+EXPOSURE RF_Cam_Story_09_dutch: mean 0.098, +0.85 EV gives 0.163
+42:17.599  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Story_09_dutch.jpg'
+RENDERED RF_Cam_Story_09_dutch in 95s
+42:29.482  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+45:03.177  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 166s
+45:11.554  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+46:42.407  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/WDI_Cam_ce_arrival.jpg'
+RENDERED WDI_Cam_ce_arrival in 99s
+46:51.475  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+49:00.033  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/WDI_Cam_ce_looking_out.jpg'
+RENDERED WDI_Cam_ce_looking_out in 138s
+49:12.531  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+51:01.023  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/WDI_Cam_ce_overview.jpg'
+RENDERED WDI_Cam_ce_overview in 121s
+51:10.798  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+54:12.597  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/WDI_Cam_ce_pool_niche.jpg'
+RENDERED WDI_Cam_ce_pool_niche in 192s
+54:22.132  render           | Saved: '/tmp/cat_probe_y_0gmq2v/probe.jpg'
+58:17.784  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_r1/WDI_Cam_ce_sea_door.jpg'
+RENDERED WDI_Cam_ce_sea_door in 245s
+CAT DONE /workspace/job/out/wdi/cave_entry/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

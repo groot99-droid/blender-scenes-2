@@ -1,0 +1,17 @@
+00:01.380  blend            | Read blend: "/workspace/job/out/wdi/cave_entry/refined.blend"
+[sc 0s] instancers: 0 instances: 0
+[sc 5s] gathered 201 objects, 8051 islands, 1084061 tris; skipped hang/scatter/hidden: 4 0 1
+[sc 11s] BVH built over 1084061 tris
+[sc 19s] contacts 2000 / 6935
+[sc 21s] contacts 4000 / 6935
+[sc 37s] contacts 6000 / 6935
+[sc 38s] contacts done in 27s
+[sc 45s] rigid bodies: 2715 from 6935 islands
+[sc 45s] support resolved in 6 rounds; 2567 unsupported bodies of 2715
+[sc 48s] supported-only BVH built
+[sc 50s] findings: 977 {'floating': 916, 'leaning on air': 28, 'overlapping': 33}
+[sc 50s] wrote /workspace/job/out/wdi/cave_entry/support.json
+[sc 50s] wrote /workspace/job/out/wdi/cave_entry/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
