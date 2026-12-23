@@ -1,0 +1,14 @@
+00:01.819  blend            | Read blend: "/workspace/job/out/lot/escalators/refined.blend"
+[sc 0s] instancers: 1 instances: 623
+[sc 1s] gathered 518 objects, 815 islands, 80454 tris; skipped hang/scatter/hidden: 10 7 193
+[sc 2s] BVH built over 80454 tris
+[sc 14s] contacts done in 12s
+[sc 19s] rigid bodies: 270 from 799 islands
+[sc 19s] support resolved in 3 rounds; 0 unsupported bodies of 270
+[sc 19s] supported-only BVH built
+[sc 19s] findings: 605 {'floating': 0, 'leaning on air': 0, 'overlapping': 605}
+[sc 19s] wrote /workspace/job/out/lot/escalators/support.json
+[sc 19s] wrote /workspace/job/out/lot/escalators/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

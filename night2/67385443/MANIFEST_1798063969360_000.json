@@ -1,0 +1,194 @@
+[
+{
+"path": "out/lot/escalators/build.json",
+"size": 1919,
+"sha256": "04ec4d556750cd1f39187561761f1566207847d42320102cf4ccbf4ccf84d6a9",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/build.log",
+"size": 425,
+"sha256": "4c31ce164313e7dc6785bf01472d425e55e941eb799a8325b5536690034b12ca",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/built_layout.json",
+"size": 199272,
+"sha256": "083d686404a3a6a4a4e51998478bda4aeb60d048625793d98e00b245d888e593",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/escalators.ok",
+"size": 158,
+"sha256": "02f890c1400e366fa899484abe239d9741eb7e706a4ca632dafe95d1e0f240e2",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/logs/build.log",
+"size": 513,
+"sha256": "0953bdd864ffafe4347f09f082f40abedcd241f4872343435766e9bd52306b17",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/logs/refine.log",
+"size": 4032,
+"sha256": "2cf3a3df925c9c92c29d8425c79e680ca78590fc4df5f0dbc62f6b824312e655",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/logs/sheet_r1.log",
+"size": 172,
+"sha256": "ae29a39c403419bd1efd12d110851e55617debbf45ce26c5e6905bbe19522e4c",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/logs/stills_r1.log",
+"size": 3355,
+"sha256": "2bb5e1c79333ad044ea9ca641cc72c45eec24c165c9631b2c02bfb0cf0bb2289",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/logs/support.log",
+"size": 713,
+"sha256": "2afabba17b1b64fb422d2e5aecf54aa9b0145b23f460cdd4805e7a0942139451",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/refine.json",
+"size": 11687,
+"sha256": "a65110b1b13080f8d1a93d7692ea9640dbbfd6c38e902e63a52c994463183a4b",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/refined.blend",
+"size": 3431982,
+"sha256": "817ea8a8feafedaabfe1d59d9488b93aae574270197330fc1c3d7ff0fc471f67",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/rf_cams.json",
+"size": 1287,
+"sha256": "e0d1d64fe6dc5d9d8c2c7e6b0bf7ee675ca9b6849c248012f14191a000786be6",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/rf_gen/RF_Escalators_paths.png",
+"size": 462,
+"sha256": "d5125056db3da0c5988cd560c3b522d17afb9a3e2266e8cb544d703ca79afa18",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/sheet_r1.jpg",
+"size": 1346080,
+"sha256": "537bab0573f152a6df5d1e82bb6ed7bf157273e26b57279ebf6ad63bcd98a7ae",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/shotlist.json",
+"size": 5079,
+"sha256": "ed6086436f6254a6622db555e7aa59adedb34d0d65c9c142626cc3555d7eee22",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/1_arrival.jpg",
+"size": 326712,
+"sha256": "63538fcefa9d384d69943cfe12e0aad88216bad3de85b2ebf8cdb541ea149848",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/2_wide.jpg",
+"size": 310456,
+"sha256": "e45bec46d46c86ce31e4630a37fbf45c3e6dc4a999c66d4395005b3a17626133",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/3_detail.jpg",
+"size": 389143,
+"sha256": "d579c1cf1e52007c6527b3f8aad029435ec134786b636337fc1b0dda482381c3",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Detail.jpg",
+"size": 269240,
+"sha256": "a22abfb974f694f39e9b461af29776fc24ec4705bfd1f21c0d9bb78a1ed8e921",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Entrance.jpg",
+"size": 297002,
+"sha256": "b2b6748988a87dd11ecdf1b43b9c1899f4d628ab50c9ccee5b6122d0f05368d7",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Group.jpg",
+"size": 294836,
+"sha256": "0c57d0d53261103d7e3a887e40e85a76b3187db7a163ae746200d59b728decf7",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 337936,
+"sha256": "0a0ba4e6f1c62110ab9d8574fd0d1c64458fe4fde71390403834c17984f0cde8",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 274029,
+"sha256": "de1cd5d834a40198c07e072438b74e5786845895797bd2f74b9ec598332b9960",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_03_leading.jpg",
+"size": 328236,
+"sha256": "4804818d4f0e7672cfccfab8b554b242cca6845f1ada0f545a5ccb5222e546c5",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 561156,
+"sha256": "c58049f92375d93c4e959fd31f5264392554a9d3f0308f15d1ca4c084064fc3e",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 205429,
+"sha256": "cb30d9e10efd339d23776a7eed414a35629ea0d445f70f91d2595efb011d84b9",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 319646,
+"sha256": "824d2e29bb99a5f34b62a63082714b37aaef9b63cdf3eac6232695d4a085d79c",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/RF_Cam_Wide.jpg",
+"size": 492282,
+"sha256": "b32264c74fa148b61adbc9a4dcd6d186df6b32a9d9d3833a3433d3a70c33fceb",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/plan.jpg",
+"size": 222951,
+"sha256": "4fbd1d35a5733e1a900ca1de3e0738e35c5534228244895dfb1739643c1f0a8a",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/stills_r1/stills.json",
+"size": 1956,
+"sha256": "d0511e8fdb99542addad647df0ade2a3e6f565ce7eaa611e46ff9046a172f48c",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/story.json",
+"size": 2170,
+"sha256": "99ea05a59a6e5b4a58b94c4edfcc28ee5727d5eb6e08dea7cc52bd50739907ca",
+"parts": 0
+},
+{
+"path": "out/lot/escalators/support.json",
+"size": 331052,
+"sha256": "8e162f38298f2910ecac76c3a4e8779093376324b8d1c842abc701ffa1272d80",
+"parts": 0
+}
+]

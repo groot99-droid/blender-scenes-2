@@ -1,0 +1,46 @@
+00:01.672  blend            | Read blend: "/workspace/job/out/lot/escalators/built.blend"
+[rf    0s] built scene: 789 objects, 18958 triangles, 4 cameras
+[rf    0s] note: scene read: 494 Art meshes, 21 materials, 192 colliders from COL_ objects (20 wall, 4 floor, 1 ceiling, 48 step, 119 furniture boxes), 9 layout points, 45 lights that render, 4 cameras
+[rf    2s] changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 45 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling
+[rf    2s] changed: plaster coving under the ceiling on 5 wall faces (above head height)
+[rf    2s] changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf    3s] changed: ceiling services: 2 sprinkler heads, 1 smoke detectors, 0 air diffusers
+[rf    3s] changed: surface life spliced into 16 of the scene's 21 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    3s] changed: 623 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf    3s] changed: arrises rounded on 448 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 46 left: scaled, smooth or soft things)
+[rf    3s] changed: dust laid on 2 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier
+[rf    3s] changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials
+[rf    4s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf    4s] note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works
+[rf    5s] interface: found 2 devices: control/panel, control/panel
+[rf    6s] interface: 0 screens rebuilt (0 live feeds)
+[rf    6s] interface: 2 controls rebuilt
+[rf    9s] storycam: plan: 7 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf    9s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   11s] storycam: placed 1 of 1 shots (4104 rays)
+[rf   11s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   11s] storycam: placed 1 of 1 shots (1587 rays)
+[rf   12s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   12s] storycam: placed 1 of 1 shots (1276 rays)
+[rf   12s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   13s] storycam: placed 1 of 1 shots (2010 rays)
+[rf   15s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   17s] storycam: placed 1 of 1 shots (8908 rays)
+[rf   18s] storycam: set 6.0 x 9.2 x 15.3 m, interior, floor 0.00; 48 doors, 5 entries, 46 lights, 51 lamps, 1 mirrors
+[rf   18s] storycam: placed 0 of 1 shots (41 rays)
+00:22.133  render           | Saved: '/tmp/lotstory_dark_482463.png'
+00:23.262  render           | Saved: '/tmp/lotstory_dark_482463.png'
+00:24.447  render           | Saved: '/tmp/lotstory_dark_482463.png'
+00:25.407  render           | Saved: '/tmp/lotstory_dark_482463.png'
+00:26.625  render           | Saved: '/tmp/lotstory_dark_482463.png'
+00:27.626  render           | Saved: '/tmp/lotstory_dark_482463.png'
+[rf   25s] lotstory: story round 21s: 2 props, 2 devices, 6 cameras
+[rf   34s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   34s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials
+Info: Packed 1 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   34s] saved refined.blend: 18958 -> 86804 triangles, 35 objects added
+[rf   34s] REFINE OK escalators in 34s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
