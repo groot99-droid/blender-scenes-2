@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/outskirts_hermit/logs/sheet.log",
+"size": 174,
+"sha256": "2855cd5d9c6f4240ec31430f57519714cb8ce6622cdd7b378778d4352fc9886a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/stills_final.log",
+"size": 3643,
+"sha256": "3a9cb89bf100823a0d5e33c7d2d30983e7b1a131522413f8f9e372bc6db77e8f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/outskirts_hermit.final.ok",
+"size": 69,
+"sha256": "8e5c6f450b2f7a02818b5f573fff4ec26c345292430b12d93c57ab46059da1b8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/sheet.jpg",
+"size": 1121341,
+"sha256": "da1e3932a01ae3675201c6ed7c83d2e073dc2a50e98331a5b98a053968db43da",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Approach.jpg",
+"size": 484957,
+"sha256": "828f2f3bb6daca6a965759c24adb8147840c9b5fd727a8a6e5befde2389d57c4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Door.jpg",
+"size": 522918,
+"sha256": "055340452490a090b1f96a5ab61bb044ae0979ccd02f8dae06a99148f4f87382",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Hero.jpg",
+"size": 517148,
+"sha256": "bf8a2856fc3ca2952ba0be865c1494e2d35f3fcddd07c05b3576ba14cf516ba2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Reverse.jpg",
+"size": 404491,
+"sha256": "de57d6bc29ecb13522d9ce766447a93705d2110e68bb57af6aab397fdbe71616",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 368864,
+"sha256": "b974ac465c07564a33bb1d99ac99960f407c18005c06167f0c3ad03fec6d2c3f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Story_02_dutch.jpg",
+"size": 510268,
+"sha256": "08cbc6db6cceeadd970f7615bd590e006d60c5133a13f0065be539fefa41b116",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 314438,
+"sha256": "f8320f4ef11eb3499a211053d04c2e9677797a9d7268f91e818d0a668ca09651",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 492886,
+"sha256": "6f941f136d716608083763482ed14697be265688e68a454ff0eca8e8c0d504f1",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/RF_Cam_Wide.jpg",
+"size": 459722,
+"sha256": "9d59bce0d0e04d45b2d930d50bcbc72a42001c08b122567a46d63919dd8d0b0a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_final/stills.json",
+"size": 4237,
+"sha256": "05d59ca03ed2ea74d3e82d6494e51488d2e13081d5ba91fac36fa732ca33adc5",
+"parts": 0
+}
+]
