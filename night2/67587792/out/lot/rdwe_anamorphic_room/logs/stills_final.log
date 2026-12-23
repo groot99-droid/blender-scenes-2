@@ -1,0 +1,57 @@
+00:00.600  blend            | Read blend: "/workspace/job/out/lot/rdwe_anamorphic_room/refined.blend"
+00:01.127  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.190  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+00:55.730  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 55s
+00:59.768  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+01:46.900  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/2_wide.jpg'
+RENDERED 2_wide in 51s
+01:49.686  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+02:35.598  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/3_detail.jpg'
+RENDERED 3_detail in 49s
+02:39.184  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+03:18.380  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 43s
+03:21.534  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+04:06.395  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 48s
+04:09.788  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+04:51.649  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Fix_Alignment.jpg'
+RENDERED RF_Cam_Fix_Alignment in 45s
+04:54.221  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+05:22.226  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Fix_East.jpg'
+RENDERED RF_Cam_Fix_East in 31s
+05:26.420  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+06:02.900  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Fix_Workdesk.jpg'
+RENDERED RF_Cam_Fix_Workdesk in 41s
+06:06.575  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+06:44.503  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 42s
+06:47.299  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+07:25.976  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 41s
+07:28.797  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+08:04.849  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Story_02_high.jpg'
+RENDERED RF_Cam_Story_02_high in 39s
+SKIPPED RF_Cam_Story_03_insert: fix: tripod legs against a bare corner
+08:07.673  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+08:39.581  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 35s
+08:42.759  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+09:15.064  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 35s
+SKIPPED RF_Cam_Story_06_insert: fix: tripod foot on bare floor, near repeat of Story_05
+09:17.994  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+09:59.158  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 44s
+10:02.555  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+10:39.647  render           | Saved: '/workspace/job/out/lot/rdwe_anamorphic_room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 40s
+10:41.813  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+10:43.665  render           | Saved: '/tmp/cat_probe_725zye3t/probe.jpg'
+SKIPPED plan: plan view is black (mean 0.000 at +0.00 EV); the overview job makes the map
+CAT DONE /workspace/job/out/lot/rdwe_anamorphic_room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
