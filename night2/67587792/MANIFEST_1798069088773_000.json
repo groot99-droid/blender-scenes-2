@@ -1,0 +1,158 @@
+[
+{
+"path": "out/wdi/under_gallery/.redo",
+"size": 2,
+"sha256": "1121cfccd5913f0a63fec40a6ffd44ea64f9dc135c66634ba001d10bcf4302a2",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/build.json",
+"size": 171,
+"sha256": "4dddf8e9c106db95e7ce7f9fe0061902e669af047417e886f80672e61c3445e9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/build.log",
+"size": 21305,
+"sha256": "a76f2fe818cc0c63bce0a647fafe977afe815ad9799586f59bbf7b888cdfd72f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/contract_built.json",
+"size": 3281,
+"sha256": "f345badd7596f0b1de6f09de26de8ca6fe8d117345a43d23e543f0863582359c",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/logs/build.log",
+"size": 208,
+"sha256": "5946cda7938ce12cfe440ae2ae47d40cae91100d13790e6caf82d769dc996754",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/logs/refine.log",
+"size": 9279,
+"sha256": "b21fb974c6c831eebb077c5d95d30177d51ccf0dd20c712b9ebcc60746626ea6",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/logs/sheet_r1.log",
+"size": 174,
+"sha256": "ab7104b1effc4f2971fcc59090fa61ea9eeac5373b404c3354ae38de92278be7",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/logs/stills_r1.log",
+"size": 2317,
+"sha256": "2ce54f4fe121fce75c0ae89511f331cd0b797583ebc34c0b79aafbc0e2852e8e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/refine.json",
+"size": 22730,
+"sha256": "3e5cdf449d3681759146e56299c1463b55b2a7908291e941b62406cc4fe203ba",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/refined.blend",
+"size": 186487039,
+"sha256": "562e1e81289abd016b11b91984b72990f0f762336a4bd9e833637f7688198084",
+"parts": 2
+},
+{
+"path": "out/wdi/under_gallery/sheet_r1.jpg",
+"size": 1145579,
+"sha256": "98eaf4361c70d00a0821fdef99a3e8809a61bb7708ab4a086a4e9e1b29bfaee1",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/shotlist.json",
+"size": 5218,
+"sha256": "a04f282af0f1095763e655462c8e0d066e2e288cf785edddbc9a8fc5b2be8a93",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Detail.jpg",
+"size": 539633,
+"sha256": "f1c5b85ca6e3a0833321153706c210ac9810c82f802e11aa82b7673588617a27",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Entrance.jpg",
+"size": 493234,
+"sha256": "845cd894d8b261fe5697cc2d3613d645bd3f3bf4c27d31f8b774060d300eb82f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Fix_Stores.jpg",
+"size": 522127,
+"sha256": "86479bc3fe534e5d9ef78073db769ae3720f960e3b63a048fe7d279d2c7e850d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Group.jpg",
+"size": 638529,
+"sha256": "0bf196a2b3dfc983a1640a7aeb63e3087373e4ad9676ecf6d3e639cdf96c9a3d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 598558,
+"sha256": "7ac107726beef7d4d852eb881f333cdba2d93903f9bac6facf1f6f1598b5c3a0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Story_02_high.jpg",
+"size": 653269,
+"sha256": "057b3972d98a25cf352fa833b153694f1d852ec360b6a1fa201e2ee832f4c8b0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Story_03_leading.jpg",
+"size": 454532,
+"sha256": "6ecb1d7d306f6d2925ebbe121df134a5d5c4cf55d299c55fa05193d534d26dc9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Story_04_ots.jpg",
+"size": 284670,
+"sha256": "9a608e2ad2df2b4527ec56d0c9d160d396ae3ff086e95a3d22a7368f7c9ce841",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/RF_Cam_Wide.jpg",
+"size": 504882,
+"sha256": "4d89d42da687b0b0d83e71c9de0412d41252bfe5819758802cbd5429251281ea",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_r1/stills.json",
+"size": 1292,
+"sha256": "cea6e340dab122892d7f751e6c5cd8e74a5ed2ecc7be7ad9677ac5ec62555590",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/story.json",
+"size": 1673,
+"sha256": "cff940e0fb3f10d17cdcdd69e8dd70a665a1f3c7f82ff8c8d9fea28451562d3a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/support.json",
+"size": 79,
+"sha256": "6b91d23b61b00c64d90058677e57c9a030d0e8b623600a46681af06906b6708c",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/under_gallery.ok",
+"size": 141,
+"sha256": "8894476ec762bd07bd8e820642f3167e74e8173b3d59fa0f106ef9792851fbb5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/under_gallery_manifest.json",
+"size": 9131,
+"sha256": "1418be728f90842d02704457d421aea3247b2d5fe912d1c92fb41b7c1ea6c21a",
+"parts": 0
+}
+]
