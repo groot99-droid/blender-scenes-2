@@ -1,0 +1,150 @@
+00:01.879  blend            | Read blend: "/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/built.blend"
+[rf    0s] built scene: 66 objects, 264 triangles, 6 cameras
+[rf    0s] esc dr-tox-fall/snakehead-fortress: interior, 15 pieces, 12 props, 6 scenes, tier 1
+18:30:13 | INFO: Data are loaded, start creating Blender stuff
+18:30:13 | INFO: Blender create Mesh node steel-shelving-rack
+18:30:14 | INFO: glTF import finished in 1.41s
+[rf    2s] prop RF_snakehead_fortress_Row_archive-row-1_0: 1 objects from steel-shelving-rack.glb
+18:30:17 | INFO: Data are loaded, start creating Blender stuff
+18:30:17 | INFO: Blender create Mesh node clean-water-tank
+18:30:18 | INFO: glTF import finished in 1.62s
+[rf    6s] prop RF_snakehead_fortress_Prop_tank: 1 objects from clean-water-tank.glb
+18:30:19 | INFO: Data are loaded, start creating Blender stuff
+18:30:19 | INFO: Blender create Mesh node folding-cot
+18:30:20 | INFO: glTF import finished in 1.07s
+[rf    7s] prop RF_snakehead_fortress_Prop_cot-1: 1 objects from folding-cot.glb
+18:30:20 | INFO: Data are loaded, start creating Blender stuff
+18:30:20 | INFO: Blender create Mesh node batch-bench
+18:30:22 | INFO: glTF import finished in 1.49s
+[rf    9s] prop RF_snakehead_fortress_Prop_bench: 1 objects from batch-bench.glb
+18:30:22 | INFO: Data are loaded, start creating Blender stuff
+18:30:22 | INFO: Blender create Mesh node blade-cloth
+18:30:23 | INFO: glTF import finished in 1.31s
+[rf   11s] prop RF_snakehead_fortress_Prop_blades: 1 objects from blade-cloth.glb
+18:30:23 | INFO: Data are loaded, start creating Blender stuff
+18:30:23 | INFO: Blender create Mesh node shielded-locker
+18:30:25 | INFO: glTF import finished in 1.27s
+[rf   12s] prop RF_snakehead_fortress_Prop_locker: 1 objects from shielded-locker.glb
+18:30:25 | INFO: Data are loaded, start creating Blender stuff
+18:30:25 | INFO: Blender create Mesh node shroud-stand
+18:30:25 | INFO: glTF import finished in 0.60s
+[rf   13s] prop RF_snakehead_fortress_Prop_shroud: 1 objects from shroud-stand.glb
+18:30:26 | INFO: Data are loaded, start creating Blender stuff
+18:30:26 | INFO: Blender create Mesh node gauntlet-vise
+18:30:26 | INFO: glTF import finished in 0.75s
+[rf   14s] prop RF_snakehead_fortress_Prop_vise: 1 objects from gauntlet-vise.glb
+18:30:26 | INFO: Data are loaded, start creating Blender stuff
+18:30:26 | INFO: Blender create Mesh node fortress-work-lamp
+18:30:28 | INFO: glTF import finished in 1.11s
+[rf   15s] prop RF_snakehead_fortress_Prop_lamp: 1 objects from fortress-work-lamp.glb
+18:30:28 | INFO: Data are loaded, start creating Blender stuff
+18:30:28 | INFO: Blender create Mesh node names-board
+18:30:30 | INFO: glTF import finished in 1.96s
+[rf   17s] prop RF_snakehead_fortress_Prop_names: 1 objects from names-board.glb
+[rf   17s] props: 12 swapped, 0 without a usable model
+18:30:30 | INFO: Data are loaded, start creating Blender stuff
+18:30:30 | INFO: Blender create Mesh node supply-crate
+18:30:32 | INFO: glTF import finished in 1.64s
+[rf   19s] prop RF_snakehead_fortress_Dressing_supply-crate_0: 1 objects from supply-crate.glb
+18:30:32 | INFO: Data are loaded, start creating Blender stuff
+18:30:32 | INFO: Blender create Mesh node water-drum
+18:30:34 | INFO: glTF import finished in 1.29s
+[rf   21s] prop RF_snakehead_fortress_Dressing_water-drum_0: 1 objects from water-drum.glb
+18:30:34 | INFO: Data are loaded, start creating Blender stuff
+18:30:34 | INFO: Blender create Mesh node sandbag-pile
+18:30:35 | INFO: glTF import finished in 0.64s
+[rf   23s] prop RF_snakehead_fortress_Dressing_sandbag-pile_0: 1 objects from sandbag-pile.glb
+18:30:36 | INFO: Data are loaded, start creating Blender stuff
+18:30:36 | INFO: Blender create Mesh node broken-barricade
+18:30:36 | INFO: glTF import finished in 0.60s
+[rf   24s] prop RF_snakehead_fortress_Dressing_broken-barricade_0: 1 objects from broken-barricade.glb
+18:30:36 | INFO: Data are loaded, start creating Blender stuff
+18:30:36 | INFO: Blender create Mesh node crt-monitor-cart
+18:30:37 | INFO: glTF import finished in 0.74s
+[rf   25s] prop RF_snakehead_fortress_Dressing_crt-monitor-cart_0: 1 objects from crt-monitor-cart.glb
+18:30:37 | INFO: Data are loaded, start creating Blender stuff
+18:30:37 | INFO: Blender create Mesh node salvaged-tools-bundle
+18:30:38 | INFO: glTF import finished in 0.62s
+[rf   25s] prop RF_snakehead_fortress_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb
+18:30:39 | INFO: Data are loaded, start creating Blender stuff
+18:30:39 | INFO: Blender create Mesh node dented-bucket
+18:30:39 | INFO: glTF import finished in 0.53s
+[rf   27s] prop RF_snakehead_fortress_Floor_dented-bucket_0: 1 objects from dented-bucket.glb
+18:30:40 | INFO: Data are loaded, start creating Blender stuff
+18:30:40 | INFO: Blender create Mesh node road-flare
+18:30:40 | INFO: glTF import finished in 0.41s
+[rf   28s] prop RF_snakehead_fortress_Floor_road-flare_0: 1 objects from road-flare.glb
+18:30:40 | INFO: Data are loaded, start creating Blender stuff
+18:30:40 | INFO: Blender create Mesh node queue-rail
+18:30:42 | INFO: glTF import finished in 1.31s
+[rf   29s] prop RF_snakehead_fortress_Floor_queue-rail_1: 1 objects from queue-rail.glb
+[rf  124s] story: PROBLEM lore prop name_card_1 left out: wall not flat under a corner
+[rf  125s] story: PROBLEM lore prop name_card_2 left out: wall not flat under a corner
+[rf  334s] story: PROBLEM lore prop blanket left out: surface under it steps 567 mm (an edge); surface under it steps 568 mm (an edge); surface under it steps 569 mm (an edge); surface under it steps 570 mm (an edge); the surface under it is too steep
+[rf  335s] interface: found 0 devices: 
+[rf  335s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  335s] storycam: set 44.6 x 32.6 x 7.6 m, interior, floor -0.08; 0 doors, 6 entries, 11 lights, 0 lamps, 0 mirrors
+[rf  378s] storycam: placed 8 of 16 shots (2020 rays)
+[rf  539s] checks: 18 cameras looked through, 0 re-aimed, 0 left out
+[rf  539s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+[rf  539s] patch 0 hide 1 objects with what hangs on them (1): RF_snakehead_fortress_Litter1
+[rf  539s] patch 1 hide 1 objects with what hangs on them (1): RF_snakehead_fortress_Solid_rubble
+[rf  539s] patch 2 move RF_snakehead_fortress_Rubble_rubble_0, RF_snakehead_fortress_Heap_rubble_0 by [0, 0, -1.1]
+18:39:11 | INFO: Data are loaded, start creating Blender stuff
+18:39:11 | INFO: Blender create Mesh node realCap_Model_3
+18:39:12 | INFO: glTF import finished in 0.34s
+[rf  539s] prop RF_Fix_RubbleCore_1: 1 objects from rock_07_1k.gltf
+[rf  540s] patch 3 add_model 2 copies of prop rock_07, 3.17 x 4.24 x 1.70 m: RF_Fix_RubbleCore_1, RF_Fix_RubbleCore_2
+[rf  541s] patch 4 add_model 5 copies of prop rock_07, 2.37 x 1.77 x 0.95 m: RF_Fix_RubbleRing_1, RF_Fix_RubbleRing_2, RF_Fix_RubbleRing_3, RF_Fix_RubbleRing_4 and 1 more
+[rf  543s] patch 5 add_model 5 copies of prop rock_07, 1.01 x 1.12 x 0.45 m: RF_Fix_RubbleFoot_1, RF_Fix_RubbleFoot_2, RF_Fix_RubbleFoot_3, RF_Fix_RubbleFoot_4 and 1 more
+[rf  543s] patch 6 move RF_snakehead_fortress_Lore_batch_log by [0, 0, 0.012]
+[rf  545s] patch 7 duplicate 2 copies of RF_snakehead_fortress_RowFit_archive-row-1_5: RF_Fix_LabRack_1, RF_Fix_LabRack_2
+[rf  546s] patch 8 duplicate 1 copies of RF_snakehead_fortress_RowFit_archive-row-1_3: RF_Fix_PartRack_1
+18:39:18 | INFO: Data are loaded, start creating Blender stuff
+18:39:18 | INFO: Blender create Mesh node generator-cart
+18:39:20 | INFO: glTF import finished in 2.13s
+[rf  548s] prop RF_Fix_Generator_1: 1 objects from generator-cart.glb
+[rf  550s] patch 9 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.27 x 1.27 x 1.20 m: RF_Fix_Generator_1, RF_Fix_Generator_2
+18:39:22 | INFO: Data are loaded, start creating Blender stuff
+18:39:22 | INFO: Blender create Mesh node Cylinder.010
+18:39:23 | INFO: glTF import finished in 0.15s
+[rf  550s] prop RF_Fix_Stool_1: 1 objects from metal_stool_01.glb
+[rf  551s] patch 10 add_model 1 copies of library ph/metal_stool_01, 0.29 x 0.29 x 0.60 m: RF_Fix_Stool_1
+[rf  552s] patch 11 duplicate 2 copies of RF_snakehead_fortress_FloorFit_supply-crate_1: RF_Fix_ArchiveCrate_1, RF_Fix_ArchiveCrate_2
+[rf  553s] patch 12 duplicate 1 copies of RF_snakehead_fortress_FloorFit_supply-crate_1: RF_Fix_ShopCrate_1
+18:39:26 | INFO: Data are loaded, start creating Blender stuff
+18:39:26 | INFO: Blender create Mesh node amber-lantern
+18:39:28 | INFO: glTF import finished in 1.98s
+[rf  555s] prop RF_Fix_CrateLantern_1: 1 objects from amber-lantern.glb
+[rf  559s] patch 13 add_model 2 copies of prop dr-tox-finale/amber-lantern, 0.18 x 0.16 x 0.38 m: RF_Fix_CrateLantern_1, RF_Fix_CrateLantern_2
+18:39:31 | INFO: Data are loaded, start creating Blender stuff
+18:39:31 | INFO: Blender create Mesh node tarp-tent
+18:39:33 | INFO: glTF import finished in 1.73s
+[rf  561s] prop RF_Fix_Tent_1: 1 objects from tarp-tent.glb
+[rf  562s] patch 14 add_model 1 copies of prop dr-tox-finale/tarp-tent, 2.70 x 2.54 x 2.20 m: RF_Fix_Tent_1
+18:39:34 | INFO: Data are loaded, start creating Blender stuff
+18:39:34 | INFO: Blender create Mesh node blade-crate
+18:39:36 | INFO: glTF import finished in 1.79s
+[rf  564s] prop RF_Fix_BladeCrate_1: 1 objects from blade-crate.glb
+[rf  565s] patch 15 add_model 1 copies of prop dr-tox-finale/blade-crate, 1.35 x 1.30 x 0.72 m: RF_Fix_BladeCrate_1
+[rf  566s] patch 16 add_model 1 copies of prop dr-tox-finale/amber-lantern, 0.21 x 0.23 x 0.38 m: RF_Fix_TentLantern_1
+[rf  567s] patch 17 add_model 2 copies of prop dr-tox-fall/folding-cot, 0.77 x 1.76 x 0.68 m: RF_Fix_MoreCots_1, RF_Fix_MoreCots_2
+[rf  567s] patch 18 light_add RF_Fix_Light_ArchiveLantern POINT 35
+[rf  567s] patch 19 light_add RF_Fix_Light_ShopLantern POINT 40
+[rf  567s] patch 20 light_add RF_Fix_Light_TentLantern POINT 25
+[rf  567s] patch 21 light_add RF_Fix_Light_Lab AREA 40
+[rf  567s] patch 22 light_add RF_Fix_Light_Vise AREA 40
+[rf  567s] patch 23 light_add RF_Fix_Light_Names AREA 40
+[rf  567s] patch 24 light_add RF_Fix_Light_Archive AREA 50
+[rf  567s] patch 25 light_add RF_Fix_Light_Cavern AREA 60
+[rf  567s] patch 26 light_set lt-s3_fortress_following-lanterns, lt-s3_fortress_rite-lanterns
+[rf  577s] patch 27 camera_pose RF_Cam_Entrance: position 1 of 4 accepted
+[rf  594s] patch 28 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  594s] patch snakehead-fortress.json: 29 of 29 ops done, 0 failed
+Info: Packed 3 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  596s] saved refined.blend: 264 -> 6534378 triangles, 325 objects added
+[rf  596s] REFINE OK dr-tox-fall/snakehead-fortress in 596s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
