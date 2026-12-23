@@ -1,0 +1,52 @@
+00:01.952  blend            | Read blend: "/workspace/job/out/esc/missing-campsites/tam-flat/refined.blend"
+00:05.802  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:33.445  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+04:26.017  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 260s
+04:45.575  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+08:48.763  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 263s
+09:06.109  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+11:13.822  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Hall.jpg'
+RENDERED RF_Cam_Fix_Hall in 145s
+11:26.897  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+13:53.409  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Kitchen.jpg'
+RENDERED RF_Cam_Fix_Kitchen in 160s
+14:12.965  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+17:50.180  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Study.jpg'
+RENDERED RF_Cam_Fix_Study in 237s
+18:11.574  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+21:28.057  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_StudyDesk.jpg'
+RENDERED RF_Cam_Fix_StudyDesk in 218s
+21:48.743  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+25:17.143  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 229s
+25:37.457  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+29:20.005  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 243s
+29:42.142  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+33:51.807  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 272s
+34:10.420  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+37:58.730  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 247s
+38:17.038  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+42:09.361  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 251s
+42:28.881  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+45:52.912  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_05_reveal.jpg'
+RENDERED RF_Cam_Story_05_reveal in 223s
+46:09.813  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+49:22.092  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 209s
+49:41.981  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+53:07.843  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 226s
+53:26.201  render           | Saved: '/tmp/cat_probe_sml0en5b/probe.jpg'
+56:54.893  render           | Saved: '/workspace/job/out/esc/missing-campsites/tam-flat/stills_r1/home_apartment.jpg'
+RENDERED home_apartment in 227s
+CAT DONE /workspace/job/out/esc/missing-campsites/tam-flat/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

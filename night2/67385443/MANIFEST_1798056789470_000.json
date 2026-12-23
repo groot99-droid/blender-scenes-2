@@ -1,0 +1,164 @@
+[
+{
+"path": "out/esc/missing-campsites/tam-flat/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/logs/refine.log",
+"size": 19744,
+"sha256": "bf4e2e2007e439b844e7f97a4f1a885e0bfbd1a1214b03da3d4748a08c32c35c",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/logs/sheet_r1.log",
+"size": 188,
+"sha256": "ca5d78d36d71cf3d4296b26827616cb25351e02ff57854c3bd7441bcff9f14c6",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/logs/stills_r1.log",
+"size": 3870,
+"sha256": "ec33afcabeb0f1e3d2793523d5c521c7ace8fb0714e619f91abc1e29cc70b84f",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/refine.json",
+"size": 32693,
+"sha256": "9900ee5506e2146003728016c55dd3913a3a6a80331dce858d378889c58ef944",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/refined.blend",
+"size": 317811609,
+"sha256": "51f2c2f0a4b993c1ecdcf8a74b1073690afb1d057a32247eb824647afd2afa84",
+"parts": 4
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/sheet_r1.jpg",
+"size": 1500952,
+"sha256": "b9421fa93d99450400dc1d58a0a371e452ee9a30e2f47aadf8a17957912e0132",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/shotlist.json",
+"size": 5172,
+"sha256": "8538d7ad722a0a45ffc108c9447984b449e8f76750e4c3c31fbdd5cbcd02aa5d",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Detail.jpg",
+"size": 295328,
+"sha256": "6a1722d0977279cfd304957b132c467bd5219c4efea6515dfd77d654d3578386",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Entrance.jpg",
+"size": 418931,
+"sha256": "6e078f52efe6e87a1a49e4fc6410dad6739e1a760acd186089cbfc3ce8908fef",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Hall.jpg",
+"size": 346700,
+"sha256": "8f6d3fb4465fd4de8de43a443f32b6f6e4b080f975621a67f7c5cedf776a0410",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Kitchen.jpg",
+"size": 333079,
+"sha256": "048d8f8aa72fbc02f1bc0b54cd3a7ad5328b9e54c9ea69449b28abe37b2e85e3",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_Study.jpg",
+"size": 441649,
+"sha256": "be37dfd40a5f34e254bedc3376e48858d3e8f3a3ed5baa986abb02a9955f0375",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Fix_StudyDesk.jpg",
+"size": 326785,
+"sha256": "cd0778def9aec73c32e4ea5cf2e5975641c521e4c3a28512c03e3978e7aaec4b",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Group.jpg",
+"size": 412806,
+"sha256": "d51b873e21b8ac73aef981c7305ada92650658baa75b78b3aafa50450efa9e54",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 375375,
+"sha256": "eeec3dfd1433b1540f7758d27dcefa09fb89d322ac844dd02d10bfb28648591d",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 390971,
+"sha256": "af4200a3c1e23e70c6c8170f869b310892562e632d3b4e34efd66b6f43067433",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 140118,
+"sha256": "17342a527639516804b554ae6f4997a220af437a1d7a29548ac86e4795fe39a4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 200746,
+"sha256": "56d83c07fb8ec1947a336a86a49a299d57014922732a52d83439d256ecfc1ef4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_05_reveal.jpg",
+"size": 388591,
+"sha256": "39d038dd295a553ac81886fe664128391e13f08a5e6774f4b6bdf65390a95e4a",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 162081,
+"sha256": "4b70cf50366d4c91c3b350d922d819dee6a463fb0b85e38a5bfd0760676729ae",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/RF_Cam_Wide.jpg",
+"size": 399833,
+"sha256": "49fb9db39db91cbcad7ca87fc5e815c3b4df19bf836b2b87dea7dc23d32820a0",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/home_apartment.jpg",
+"size": 359310,
+"sha256": "7a450c740f75116e1d8013f684e92f7fb6c26d276e062e8e7d8153be37e3e0a5",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/stills_r1/stills.json",
+"size": 2128,
+"sha256": "832e16959188da26eaa332650b59f8ef9439eddc7ed2658e62f090b9023fa674",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/story.json",
+"size": 1349,
+"sha256": "78fd50fb6a3fe670651c77ae2dfadb39c84784d26e189d625514ba5d556c01f4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/tam-flat/tam-flat.ok",
+"size": 187,
+"sha256": "31d3dab36a2c81c8fc8b52e2ef58704716f8222c7294dc4f4a0eacdb68aae93a",
+"parts": 0
+}
+]
