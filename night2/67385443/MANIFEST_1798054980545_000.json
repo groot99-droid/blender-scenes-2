@@ -1,0 +1,206 @@
+[
+{
+"path": "out/esc/man-eater/sams-office/build.json",
+"size": 302,
+"sha256": "2acad3bc868511e2f9b142559d4b9a12e85b3bb016f8f0d5875e047b0a49d55e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/build.log",
+"size": 952,
+"sha256": "a36e60b5b3b8305feb2cdf1304548b00b059bd40a2ff28439c7cf145a38a1b7f",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/compile.log",
+"size": 70,
+"sha256": "2a24fe1e3753404da3f535e1c9d0b658467057ff04ea7563ad78f4b3ba6e1503",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/compiled/d5_sam_office/assembly.json",
+"size": 1613,
+"sha256": "8ba8a88d506c640b429e2bd377e5c281fb0bd532b9edc44a8233b7fefb127925",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/compiled/d5_sam_office/blockout.json",
+"size": 7240,
+"sha256": "3275eee107a6705d521fed1e5f4aa48e3e6343882ecfaf4dd2307c25a1495289",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/compiled/n4_office/assembly.json",
+"size": 2472,
+"sha256": "e349146d96a63c1bc45116f796a6aeb5c4823503296b10325871307f61dbc9a2",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/compiled/n4_office/blockout.json",
+"size": 7576,
+"sha256": "1bdfd39a541d3bae98485aeaf034c70e08c2526113d3bb916a4041e4320e9cac",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/build.log",
+"size": 860,
+"sha256": "bb33257378932726109f4443622c7726c54e77f5ad7cbb89f4eda45734b86337",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/refine.log",
+"size": 3032,
+"sha256": "9c06be37242cc19e3697371dc1f41467fccc1d04a3dbe3998df23ebdb5333687",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/sheet_r1.log",
+"size": 183,
+"sha256": "5d9c3cd6e832b3517f428d30f725d3c18b75c20464df656f9428b3aa9b5a99f9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/stills_r1.log",
+"size": 3696,
+"sha256": "4a7b842fdec433b0d8e52e2d4519ab2e7de65dfbf60f2c036fd38528d01710fc",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/support.log",
+"size": 747,
+"sha256": "ee9f0624ca9c659f9ca3bcca6854e01a06ab4042cdb8a4ce95d9cf5172d0c0e1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/refine.json",
+"size": 17966,
+"sha256": "7004096e31ed36909084e5dcea35faaa9425b1118ea826406414873e1b0c091d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/refined.blend",
+"size": 102540840,
+"sha256": "a678d6e3d9ebbc0986036fe2d71e4d594042e0cd5eb94db2a5b8880dff1b78c6",
+"parts": 2
+},
+{
+"path": "out/esc/man-eater/sams-office/sams-office.ok",
+"size": 154,
+"sha256": "6bde731d47952e9a40be98e5d9afbfbf8a4d771e80bda506f60c51cc119d0a88",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/sheet_r1.jpg",
+"size": 1010706,
+"sha256": "12ca02a1948d240687c4e2e44c754f1fa030ee89bd27e101dabc1f1ff73579cb",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/shotlist.json",
+"size": 7172,
+"sha256": "96ee7802cec5f291b318842737a68a12aee1d09183186e875f7120e851baf7e1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Detail.jpg",
+"size": 377638,
+"sha256": "11d4a0b7678006b94bee064b6ceee78162b8410e2dc3a0f2baf259bc38f8d4e4",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Entrance.jpg",
+"size": 215737,
+"sha256": "4868014193e0c95db47ea1f11310e77cc6630306f6f4e507cb9edd4ecee4c29a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Group.jpg",
+"size": 170153,
+"sha256": "1b3c3356d8a3dc3c7b36ed44d32c82178d334e86601008d4f58c9381f781396b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 192479,
+"sha256": "53a18ddea430a3225c54b0cc36300dff7bd67ad4679c9730da2c12a5f71dd0e3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 213112,
+"sha256": "ecc8b1964f7a12ffe3c6d8cff4e73e17e47a4c95da2193784ded87c2b89c59f8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 385596,
+"sha256": "82a2276a7e8ba563818614c3f12aa11174f7acddca9885a65536e5e039b2a3bd",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 267358,
+"sha256": "a724af1245420292faf1ae1eb2604e3a65624e29618a04d6f69ef01d5b67fcce",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 203108,
+"sha256": "9059b7e4a6de24192ba5e382c681989f9e3cc78aa64df26df6df31f434882427",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_06_silhouette.jpg",
+"size": 195632,
+"sha256": "e69f7552519444d17bdf87d3e4f60e41096f01ccee3e4e2e8c9e66471146a588",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 168042,
+"sha256": "92368110fea35773653e5e57c9ea50da4e7ac8486914e613e2114cfd2e6f545a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_08_insert.jpg",
+"size": 154909,
+"sha256": "75ba3eb23da4812c4bd248a7beb468fb5bc0a44bb8b918b5f913c40ddf5977d6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Wide.jpg",
+"size": 252160,
+"sha256": "e87961238ebf272c4163f926226c1b18f752aa3d0e2c2dcbaf258ad1cf9b6b31",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/d5_sam_office.jpg",
+"size": 248017,
+"sha256": "8c78eccbe25613ce56fe28066c80179a0942085f5ca8ad82cd3d9079ec3de099",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/n4_office.jpg",
+"size": 220441,
+"sha256": "dccdc470aea19fe1183a57397a03187888fe8c7acc6ec3eef57db7e1a5b401d9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/stills.json",
+"size": 2000,
+"sha256": "3ea65cafbc7567d1f57f3340b3b0d5547e801a4a022e9a328ce4c7c9e07c14a7",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/story.json",
+"size": 1214,
+"sha256": "2242b1f89a781258bf8820bca867dd9a44e2471bab2e56432e318840cfbabea5",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/support.json",
+"size": 1576,
+"sha256": "91f32e1f59506c6387f2ff068e5e1b2dbe6dea175dcbbb2962aebc5a765547af",
+"parts": 0
+}
+]

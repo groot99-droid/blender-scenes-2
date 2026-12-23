@@ -1,0 +1,49 @@
+00:01.223  blend            | Read blend: "/workspace/job/out/esc/man-eater/sams-office/built.blend"
+[rf    0s] built scene: 42 objects, 398 triangles, 2 cameras
+[rf    0s] esc man-eater/sams-office: interior, 24 pieces, 5 props, 2 scenes, tier 2
+18:02:13 | INFO: Data are loaded, start creating Blender stuff
+18:02:13 | INFO: Blender create Mesh node heavy-wooden-desk
+18:02:18 | INFO: glTF import finished in 4.55s
+[rf    5s] prop RF_sams_office_Model_desk: 1 objects from heavy-wooden-desk.glb
+18:02:18 | INFO: Data are loaded, start creating Blender stuff
+18:02:18 | INFO: Blender create Mesh node green-desk-lamp
+18:02:18 | INFO: glTF import finished in 0.54s
+[rf    5s] prop RF_sams_office_Model_desk-lamp: 1 objects from green-desk-lamp.glb
+18:02:19 | INFO: Data are loaded, start creating Blender stuff
+18:02:19 | INFO: Blender create Mesh node office-chair
+18:02:19 | INFO: glTF import finished in 0.57s
+[rf    6s] prop RF_sams_office_Model_office-chair: 1 objects from office-chair.glb
+18:02:19 | INFO: Data are loaded, start creating Blender stuff
+18:02:19 | INFO: Blender create Mesh node wooden-chair
+18:02:20 | INFO: glTF import finished in 0.73s
+[rf    7s] prop RF_sams_office_Model_side-chair: 1 objects from wooden-chair.glb
+18:02:20 | INFO: Data are loaded, start creating Blender stuff
+18:02:20 | INFO: Blender create Mesh node mess-shelf-tins
+18:02:21 | INFO: glTF import finished in 0.86s
+[rf    8s] prop RF_sams_office_Model_mess-shelf: 1 objects from mess-shelf-tins.glb
+18:02:21 | INFO: Data are loaded, start creating Blender stuff
+18:02:21 | INFO: Blender create Mesh node mess-table
+18:02:22 | INFO: glTF import finished in 1.01s
+[rf    9s] prop RF_sams_office_Model_mess-table: 1 objects from mess-table.glb
+18:02:30 | INFO: Data are loaded, start creating Blender stuff
+18:02:30 | INFO: Blender create Mesh node meal-tray
+18:02:31 | INFO: glTF import finished in 0.75s
+[rf   18s] prop RF_sams_office_Prop_staff-plate: 1 objects from meal-tray.glb
+18:02:31 | INFO: Data are loaded, start creating Blender stuff
+18:02:31 | INFO: Blender create Mesh node wall-clock
+18:02:32 | INFO: glTF import finished in 1.05s
+[rf   19s] prop RF_sams_office_Prop_clock: 1 objects from wall-clock.glb
+[rf   19s] props: 2 swapped, 3 without a usable model
+[rf   56s] interface: found 0 devices: 
+[rf   56s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   56s] storycam: set 11.6 x 5.6 x 4.6 m, interior, floor -0.01; 0 doors, 2 entries, 3 lights, 4 lamps, 0 mirrors
+[rf   72s] storycam: placed 8 of 16 shots (4862 rays)
+[rf   94s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   94s] checks: 0 images relinked, 0 missing, 18 objects given a fallback material, 0 black materials
+Info: Packed 40 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   95s] saved refined.blend: 398 -> 1349139 triangles, 122 objects added
+[rf   95s] REFINE OK man-eater/sams-office in 95s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

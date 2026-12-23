@@ -1,0 +1,14 @@
+00:00.891  blend            | Read blend: "/workspace/job/out/esc/man-eater/sams-office/refined.blend"
+[sc 0s] instancers: 18 instances: 7693
+[sc 4s] gathered 114 objects, 11086 islands, 1351049 tris; skipped hang/scatter/hidden: 0 70 0
+[sc 8s] BVH built over 1351049 tris
+[sc 28s] contacts done in 20s
+[sc 34s] rigid bodies: 76 from 1457 islands
+[sc 34s] support resolved in 3 rounds; 2 unsupported bodies of 76
+[sc 39s] supported-only BVH built
+[sc 39s] findings: 2 {'floating': 2, 'leaning on air': 0, 'overlapping': 0}
+[sc 39s] wrote /workspace/job/out/esc/man-eater/sams-office/support.json
+[sc 39s] wrote /workspace/job/out/esc/man-eater/sams-office/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
