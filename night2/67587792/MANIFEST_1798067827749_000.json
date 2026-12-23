@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/logs/sheet.log",
+"size": 185,
+"sha256": "e1aa0cbab382713755c5bc8c31b5d9a2ab1d0097c2c3c1ddd2a73a350d1b5cc7",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/logs/stills_final.log",
+"size": 2798,
+"sha256": "188cebbae2e0f8b00de298c475908f660c2a02a8e293b7d27123c561269d65fb",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/salt-steps.final.ok",
+"size": 70,
+"sha256": "ac0f1b13036d87ab9e916a56247d4d9fd103a70b1c7ef368de015e0f98b38337",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/sheet.jpg",
+"size": 1030397,
+"sha256": "170c86f0f053537f0a27e831f103dcbbd97e5e4ec4a03f765e674261c581afef",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Entrance.jpg",
+"size": 411776,
+"sha256": "903674df1afb82524bff6eebc08b060e8e49069750b4771380d1e7feac601525",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Fix_Pans.jpg",
+"size": 235817,
+"sha256": "4c19cf7d4ab26824d8d385bb5783c6c46d578557cb69f63eea552e74e25af7ed",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Fix_Quay.jpg",
+"size": 341129,
+"sha256": "ceb36ba8c4203100e0425fded9b4d438c872f880d21f84fc1c657d866834aba0",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Group.jpg",
+"size": 457092,
+"sha256": "dc8bda6d79910e52a37cae532faa63494fc8868ce63a661de9f637d13c19881d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 424945,
+"sha256": "d06a9ce0d822e79190e0c82bed243302c0569e978698ce20cf136d83dd8b20c4",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 182758,
+"sha256": "dea3aba4986013828e5dedd6f5e6eda26de656aad1c0f80633a0e12d213c0ec6",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 446445,
+"sha256": "ff8e00f50e0dd519f26d57385bf26d8c18241acd3fd47f88721e2871121814b8",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 309394,
+"sha256": "6338780fd9b5dcad09aaba442f30430f730edf0d01257cb0d4212ffbda1862d3",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/RF_Cam_Wide.jpg",
+"size": 464099,
+"sha256": "610adbacc360ad4e4f71330c01c2f652b667b822d5c7667625cb309c7a5cdd34",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/s-salt-steps.jpg",
+"size": 321420,
+"sha256": "2af2e320ccd710064cbf76867695372d16661e2d50d655c2246c0eaba9301412",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/salt-steps/stills_final/stills.json",
+"size": 1620,
+"sha256": "4b8689ad0bd4ac09f6078d70b23e66336538c7d941d7e4b1297ff6a6c73886b3",
+"parts": 0
+}
+]
