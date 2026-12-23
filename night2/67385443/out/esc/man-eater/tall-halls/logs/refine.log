@@ -1,0 +1,132 @@
+00:02.731  blend            | Read blend: "/workspace/job/out/esc/man-eater/tall-halls/built.blend"
+[rf    0s] built scene: 78 objects, 468 triangles, 4 cameras
+[rf    0s] esc man-eater/tall-halls: interior, 26 pieces, 15 props, 4 scenes, tier 2
+18:35:15 | INFO: Data are loaded, start creating Blender stuff
+18:35:15 | INFO: Blender create Mesh node two-handle-door
+18:35:19 | INFO: glTF import finished in 3.25s
+[rf   13s] prop RF_tall_halls_Prop_door-1: 1 objects from two-handle-door.glb
+18:35:20 | INFO: Data are loaded, start creating Blender stuff
+18:35:20 | INFO: Blender create Mesh node ladder
+18:35:21 | INFO: glTF import finished in 0.97s
+[rf   15s] prop RF_tall_halls_Prop_ladder: 1 objects from ladder.glb
+18:35:21 | INFO: Data are loaded, start creating Blender stuff
+18:35:21 | INFO: Blender create Mesh node paint-tin
+18:35:23 | INFO: glTF import finished in 1.70s
+[rf   17s] prop RF_tall_halls_Prop_paint-tin: 1 objects from paint-tin.glb
+18:35:23 | INFO: Data are loaded, start creating Blender stuff
+18:35:23 | INFO: Blender create Mesh node door-log-clipboard
+18:35:25 | INFO: glTF import finished in 1.95s
+[rf   19s] prop RF_tall_halls_Prop_door-log: 1 objects from door-log-clipboard.glb
+[rf   19s] props: 15 swapped, 0 without a usable model
+[rf  203s] interface: found 0 devices: 
+[rf  203s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  203s] storycam: set 7.1 x 120.6 x 5.2 m, exterior, floor -0.30; 15 doors, 4 entries, 6 lights, 19 lamps, 0 mirrors
+[rf  239s] storycam: placed 4 of 16 shots (2037 rays)
+[rf  300s] checks: 12 cameras looked through, 0 re-aimed, 0 left out
+[rf  300s] checks: 0 images relinked, 0 missing, 28 objects given a fallback material, 0 black materials
+[rf  300s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_insert
+[rf  300s] patch 0 move RF_tall_halls_PropFit_door-1, RF_tall_halls_PropFit_door-3, RF_tall_halls_PropFit_door-5, RF_tall_halls_PropFit_door-9 and 3 more by [-0.34, 0, 0]
+[rf  300s] patch 1 move RF_tall_halls_PropFit_door-2, RF_tall_halls_PropFit_door-4, RF_tall_halls_PropFit_door-6, RF_tall_halls_PropFit_door-8 and 1 more by [0.34, 0, 0]
+[rf  300s] patch 2 move RF_tall_halls_PropFit_door-yard by [0, -0.27, 0]
+[rf  300s] patch 3 move RF_tall_halls_WallCore_wall-west-lower by [0.015, 0, 0]
+[rf  300s] patch 4 move RF_tall_halls_WallCore_wall-east-lower by [-0.015, 0, 0]
+[rf  300s] patch 5 move RF_tall_halls_WallCore_wall-north-lower by [0, -0.015, 0]
+[rf  300s] patch 6 move RF_tall_halls_WallCore_wall-yard-end-lower, RF_tall_halls_WallCore_wall-leg-south-lower by [0, 0.015, 0]
+[rf  300s] patch 7 material_new RF_Fix_GreenDado on RF_tall_halls_WallCore_wall-west-lower, RF_tall_halls_WallCore_wall-east-lower, RF_tall_halls_WallCore_wall-north-lower, RF_tall_halls_WallCore_wall-yard-end-lower and 1 more
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  300s] ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough
+[rf  300s] patch 8 texture concrete_floor_worn_001, 2 m, on RF_tall_halls_Solid_floor, RF_tall_halls_Solid_floor-corner
+[rf  300s] patch 9 hide 12 objects with what hangs on them (24): RF_tall_halls_Scraps_floor_0_0, RF_tall_halls_Scraps_floor_0_1, RF_tall_halls_Scraps_floor_1_0, RF_tall_halls_Scraps_floor_1_1 and 8 more
+[rf  300s] patch 10 material_assign MAT_vic_deal on RF_tall_halls_Solid_claw-marks-west, RF_tall_halls_Solid_claw-marks-bunk
+[rf  300s] patch 11 scale RF_tall_halls_Solid_claw-marks-west by [7, 0.024, 0.6]
+[rf  300s] patch 12 scale RF_tall_halls_Solid_claw-marks-bunk by [7, 0.34, 0.06]
+[rf  300s] patch 13 move RF_tall_halls_Solid_claw-marks-west to [0.6, -45.45, 3.5]
+[rf  300s] patch 14 move RF_tall_halls_Solid_claw-marks-bunk to [0.6, -45, 3.2]
+[rf  300s] patch 15 duplicate 17 copies of RF_tall_halls_Solid_claw-marks-west: RF_Fix_WinPost_1, RF_Fix_WinPost_2, RF_Fix_WinPost_3, RF_Fix_WinPost_4 and 13 more
+[rf  301s] patch 16 duplicate 11 copies of RF_tall_halls_Solid_claw-marks-bunk: RF_Fix_WinRail_1, RF_Fix_WinRail_2, RF_Fix_WinRail_3, RF_Fix_WinRail_4 and 7 more
+[rf  301s] patch 17 scale RF_tall_halls_Solid_claw-marks-corner by [1, 0.015, 0.2]
+[rf  301s] patch 18 rotate RF_tall_halls_Solid_claw-marks-corner euler [14, 0, 0]
+[rf  301s] patch 19 move RF_tall_halls_Solid_claw-marks-corner to [0.599, 30.815, 3.65]
+[rf  301s] patch 20 duplicate 19 copies of RF_tall_halls_Solid_claw-marks-corner: RF_Fix_Gash_1, RF_Fix_Gash_2, RF_Fix_Gash_3, RF_Fix_Gash_4 and 15 more
+[rf  301s] patch 21 duplicate 1 copies of bo-window-1: RF_Fix_TubeA_1
+[rf  301s] patch 22 scale RF_Fix_TubeA_1 by [2.4, 1.33, 0.1]
+[rf  301s] patch 23 duplicate 9 copies of RF_Fix_TubeA_1: RF_Fix_Tube_1, RF_Fix_Tube_2, RF_Fix_Tube_3, RF_Fix_Tube_4 and 5 more
+[rf  301s] patch 24 duplicate 1 copies of RF_tall_halls_WallCore_stair-lintel: RF_Fix_HousingA_1
+[rf  301s] patch 25 scale RF_Fix_HousingA_1 by [1, 1.05, 0.2]
+[rf  301s] patch 26 duplicate 9 copies of RF_Fix_HousingA_1: RF_Fix_Housing_1, RF_Fix_Housing_2, RF_Fix_Housing_3, RF_Fix_Housing_4 and 5 more
+[rf  301s] patch 27 duplicate 1 copies of RF_tall_halls_Solid_claw-marks-west: RF_Fix_RodA_1
+[rf  301s] patch 28 scale RF_Fix_RodA_1 by [0.2, 0.25, 0.84]
+[rf  301s] patch 29 duplicate 19 copies of RF_Fix_RodA_1: RF_Fix_Rod_1, RF_Fix_Rod_2, RF_Fix_Rod_3, RF_Fix_Rod_4 and 15 more
+[rf  301s] patch 30 light_add RF_Fix_Light_Strip57 AREA 60
+[rf  301s] patch 31 light_add RF_Fix_Light_Strip43 AREA 120
+[rf  301s] patch 32 light_add RF_Fix_Light_Strip14 AREA 140
+[rf  301s] patch 33 light_add RF_Fix_Light_Strip10 AREA 140
+[rf  301s] patch 34 duplicate 1 copies of RF_tall_halls_WallCore_stair-lintel: RF_Fix_StairWall_1
+[rf  301s] patch 35 scale RF_Fix_StairWall_1 by [1, 1.5, 13]
+[rf  301s] patch 36 light_add RF_Fix_Light_CornerMoon POINT 40
+[rf  301s] patch 37 duplicate 2 copies of RF_tall_halls_Solid_rail-west: RF_Fix_Conduit_1, RF_Fix_Conduit_2
+[rf  301s] patch 38 move RF_tall_halls_PropFit_ladder to [0.16, 31.6, 0.005]
+[rf  301s] patch 39 rotate RF_tall_halls_PropFit_ladder euler [5.2, 0, 90]
+18:40:07 | INFO: Data are loaded, start creating Blender stuff
+18:40:07 | INFO: Blender create Mesh node painted-steel-radiator
+18:40:08 | INFO: glTF import finished in 1.25s
+[rf  303s] prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb
+[rf  304s] patch 40 add_model 5 copies of prop man-eater/painted-steel-radiator, 0.24 x 0.90 x 0.60 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2, RF_Fix_Radiator_3, RF_Fix_Radiator_4 and 1 more
+18:40:10 | INFO: Data are loaded, start creating Blender stuff
+18:40:10 | INFO: Blender create Mesh node wooden-chair
+18:40:11 | INFO: glTF import finished in 1.50s
+[rf  306s] prop RF_Fix_Chair_1: 1 objects from wooden-chair.glb
+[rf  307s] patch 41 add_model 2 copies of prop man-eater/wooden-chair, 0.63 x 0.67 x 0.85 m: RF_Fix_Chair_1, RF_Fix_Chair_2
+18:40:12 | INFO: Data are loaded, start creating Blender stuff
+18:40:12 | INFO: Blender create Mesh node kit-bag
+18:40:13 | INFO: glTF import finished in 1.18s
+[rf  308s] prop RF_Fix_KitBag_1: 1 objects from kit-bag.glb
+[rf  308s] patch 42 add_model 1 copies of prop man-eater/kit-bag, 0.40 x 0.37 x 0.60 m: RF_Fix_KitBag_1
+18:40:14 | INFO: Data are loaded, start creating Blender stuff
+18:40:14 | INFO: Blender create Mesh node 02_low
+18:40:14 | INFO: glTF import finished in 0.09s
+[rf  308s] prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb
+[rf  309s] patch 43 add_model 3 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1, RF_Fix_Extinguisher_2, RF_Fix_Extinguisher_3
+18:40:14 | INFO: Data are loaded, start creating Blender stuff
+18:40:14 | INFO: Blender create Mesh node frame.001
+18:40:14 | INFO: Blender create Mesh node hours.001
+18:40:14 | INFO: Blender create Mesh node minutes.001
+18:40:14 | INFO: Blender create Mesh node hub.001
+18:40:14 | INFO: glTF import finished in 0.09s
+[rf  309s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf  309s] patch 44 add_model 1 copies of library ph/wall_clock, 0.05 x 0.35 x 0.35 m: RF_Fix_Clock_1
+18:40:15 | INFO: Data are loaded, start creating Blender stuff
+18:40:15 | INFO: Blender create Mesh node supply-crate
+18:40:16 | INFO: glTF import finished in 0.99s
+[rf  310s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf  311s] patch 45 add_model 2 copies of prop man-eater/supply-crate, 0.28 x 0.60 x 0.26 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+18:40:16 | INFO: Data are loaded, start creating Blender stuff
+18:40:16 | INFO: Blender create Mesh node wicker-laundry-basket
+18:40:19 | INFO: glTF import finished in 2.49s
+[rf  313s] prop RF_Fix_Basket_1: 1 objects from wicker-laundry-basket.glb
+[rf  314s] patch 46 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.60 x 0.59 x 0.47 m: RF_Fix_Basket_1
+18:40:19 | INFO: Data are loaded, start creating Blender stuff
+18:40:19 | INFO: Blender create Mesh node dented-bucket
+18:40:21 | INFO: glTF import finished in 1.51s
+[rf  316s] prop RF_Fix_Bucket_1: 1 objects from dented-bucket.glb
+[rf  317s] patch 47 add_model 3 copies of prop dr-tox-fall/dented-bucket, 0.40 x 0.38 x 0.30 m: RF_Fix_Bucket_1, RF_Fix_Bucket_2, RF_Fix_Bucket_3
+[rf  319s] patch 48 add_model 3 copies of prop man-eater/paint-tin, 0.26 x 0.26 x 0.20 m: RF_Fix_Tins_1, RF_Fix_Tins_2, RF_Fix_Tins_3
+[rf  319s] patch 49 material_set Material_0.003: metallic, roughness
+[rf  323s] patch 50 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  324s] patch 51 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  326s] patch 52 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  328s] patch 53 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  330s] patch 54 camera_pose RF_Cam_Story_01_insert: position 1 of 3 accepted
+[rf  331s] patch 55 camera_pose RF_Cam_Story_03_dutch: position 1 of 3 accepted
+[rf  333s] patch 56 camera_pose RF_Cam_Story_04_dutch: position 1 of 3 accepted
+[rf  334s] patch 57 camera_pose d7_duty_walk: position 1 of 3 accepted
+[rf  336s] patch 58 camera_add RF_Cam_Fix_Painter: position 1 of 3 accepted
+[rf  336s] patch tall-halls.json: 59 of 59 ops done, 0 failed
+Info: Packed 13 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  337s] saved refined.blend: 468 -> 1463840 triangles, 146 objects added
+[rf  337s] REFINE OK man-eater/tall-halls in 337s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

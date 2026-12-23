@@ -1,0 +1,146 @@
+[
+{
+"path": "out/esc/man-eater/tall-halls/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/logs/refine.log",
+"size": 10594,
+"sha256": "78b14208961aa348ca65cb9d336c4357515cf16cbd268c81b7d693c0cf57c31f",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/logs/sheet_r1.log",
+"size": 182,
+"sha256": "4d7b3e9ec79992e7ff3736b80df04632ff3da93a23d7446fd69fe7559b3b4873",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/logs/stills_r1.log",
+"size": 3238,
+"sha256": "0881d5bb3e2571a3c2b83b993b4ac6b54466c9e656613a40900b6cebede52564",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/refine.json",
+"size": 31770,
+"sha256": "a4062f9ebae637462dcc297ebe3445f0f4273a001b1dda6798df44c522e15271",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/refined.blend",
+"size": 97099681,
+"sha256": "fcf4392bd34125aa90d9b2d370b161006531fc79d6f53e3208c895f3d3e52a53",
+"parts": 2
+},
+{
+"path": "out/esc/man-eater/tall-halls/sheet_r1.jpg",
+"size": 748913,
+"sha256": "e067410847cdbffb6526b09a35724eae5ad6ba34326582b99fe5a629a3aab0c1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/shotlist.json",
+"size": 5134,
+"sha256": "b772dc47200c4e6814f5b0b32405d72c9cc41d8c984c99cd2cf2fbf58bc95e7b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Detail.jpg",
+"size": 207210,
+"sha256": "0505340d8dbdf461f82fca50baf6da143dd6e8d2c77784f1f0e0e9c7574b0d98",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Entrance.jpg",
+"size": 180334,
+"sha256": "a03d0ad6197bff61458144114318173ee17c3c8ea84ea2714cea1a9d6954bbb8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Fix_Painter.jpg",
+"size": 163031,
+"sha256": "4c503630dd6bcb0da0db54e3a14f07194b66db5e755a818ec327fa8bd4c95e11",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Group.jpg",
+"size": 180685,
+"sha256": "cc465facfcf82d4247e4015761dd9daa56c8643bb699a7b9bb6b3d1aa02fb60c",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Story_01_insert.jpg",
+"size": 208941,
+"sha256": "ff93df1a6c6c8d9b75bcc228885d9cb0d0e256c9ed0d958fc90c2611dffcdc42",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 174239,
+"sha256": "f12f34122381a0f4e6ee0e0cfe603d4cbfb7fb1ffdff6527c397677e980d22c9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Story_03_dutch.jpg",
+"size": 161045,
+"sha256": "51f7db050cd5163a69f182a44891558d425f6f3dac470e6dc598b759301005f8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 172008,
+"sha256": "c2ad4aee6280a9f6df84ace2727c9923ee43ccf69eede33294ae23fafb6effb6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/RF_Cam_Wide.jpg",
+"size": 177703,
+"sha256": "a6b779ef084c66afd28290630f9c059aae2600f60e83c12e22137e9273300117",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/c1_halls.jpg",
+"size": 199303,
+"sha256": "5f0a65b5141edc8263f00bb9c7c1efb83e662485b6fc8b0d50c671a89ef0d819",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/d2_duty_paint.jpg",
+"size": 185959,
+"sha256": "1e104659ad1a05e1234a650323f8a53a9eb843a137fa41c2d974ee4ca52d7c28",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/d7_duty_walk.jpg",
+"size": 240501,
+"sha256": "cf3dd52dea9c6a4b370289e919699070364586cc46531531dcc7923776899d54",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/n7_windigo.jpg",
+"size": 189083,
+"sha256": "c98c12bcb900dce36b979400e670f1a0131b346a61c81e2557988892da4f36b5",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/stills_r1/stills.json",
+"size": 1819,
+"sha256": "2733ab393969014c8ee20eda0c3861218b71b9683d743854d313087ec24eb486",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/tall-halls/tall-halls.ok",
+"size": 142,
+"sha256": "3036136fc03a2844db2bf69e011a18f36070293386b24948a5c7bf25daab4a6e",
+"parts": 0
+}
+]

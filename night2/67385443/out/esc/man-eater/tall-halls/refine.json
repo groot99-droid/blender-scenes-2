@@ -1,0 +1,1094 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/tall-halls",
+ "tag": "tall_halls",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/man-eater/tall-halls/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:35:06",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 265.2,
+  "measure_after": 0.2,
+  "checks": 34.2,
+  "patch": 35.8,
+  "pack": 0.0,
+  "save": 1.2,
+  "total": 337.1
+ },
+ "tris_before": {
+  "objects": 39,
+  "tris": 468,
+  "tris_with_instances": 468
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "door-1": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-10": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-2": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-3": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-4": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-5": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-6": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-8": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-9": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-bunk": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-stair": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "door-yard": {
+    "model_dims_m": [
+     1.214,
+     0.725,
+     4.2
+    ],
+    "box_m": [
+     1.1,
+     0.08,
+     4.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9517,
+    "worst_side_ratio": 2.94
+   },
+   "ladder": {
+    "model_dims_m": [
+     0.76,
+     0.153,
+     4.0
+    ],
+    "box_m": [
+     0.5,
+     0.15,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.52
+   },
+   "paint-tin": {
+    "model_dims_m": [
+     0.2,
+     0.214,
+     0.216
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9259,
+    "worst_side_ratio": 1.08
+   },
+   "door-log": {
+    "model_dims_m": [
+     1.683,
+     1.166,
+     0.32
+    ],
+    "box_m": [
+     0.23,
+     0.02,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.1937,
+    "worst_side_ratio": 1.76
+   }
+  },
+  "changed": [
+   "wall-west-lower -> wall core under plaster",
+   "wall-west-upper -> wall core under plaster",
+   "wall-east-lower -> wall core under plaster",
+   "wall-east-upper -> wall core under plaster",
+   "stair-lintel -> bevelled solid, plaster",
+   "wall-yard-end-lower -> wall core under plaster",
+   "wall-yard-end-upper -> wall core under plaster",
+   "wall-leg-south-lower -> wall core under plaster",
+   "wall-leg-south-upper -> wall core under plaster",
+   "wall-north-lower -> wall core under plaster",
+   "wall-north-upper -> wall core under plaster",
+   "floor -> floor as a dressed solid, concrete",
+   "floor-corner -> floor as a dressed solid, concrete",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "ceiling-corner -> ceiling body, plaster",
+   "ceiling-corner: sagging lath-and-plaster skin under it",
+   "rail-west -> bevelled solid, plaster",
+   "rail-east -> bevelled solid, plaster",
+   "claw-marks-bunk -> bevelled solid, paint",
+   "claw-marks-west -> bevelled solid, paint",
+   "claw-marks-corner -> bevelled solid, paint",
+   "prop door-1 -> model two-handle-door",
+   "prop door-10 -> model two-handle-door",
+   "prop door-2 -> model two-handle-door",
+   "prop door-3 -> model two-handle-door",
+   "prop door-4 -> model two-handle-door",
+   "prop door-5 -> model two-handle-door",
+   "prop door-6 -> model two-handle-door",
+   "prop door-8 -> model two-handle-door",
+   "prop door-9 -> model two-handle-door",
+   "prop door-bunk -> model two-handle-door",
+   "prop door-stair -> model two-handle-door",
+   "prop door-yard -> model two-handle-door",
+   "prop ladder -> model ladder",
+   "prop paint-tin -> model paint-tin",
+   "prop door-log -> model door-log-clipboard",
+   "film dressing: grit on 6 floor patch(es)",
+   "film dressing: scraps on 6 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 5 of 5 things the story leaves behind built and seated",
+   "story: black flecks lifted in 7 baked textures: Material_0 (metal flecks 13.5%), Material_0 (unwelded bake: inside shown in its own colour), Material_0.003 (metal flecks 8.9%), Material_0.003 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.003 (unwelded bake: inside shown in its own colour), Material_0.002 (normal map 0.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 4 placed from 7 beats",
+   "contact fix: RF_tall_halls_PropFit_door-1 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-10 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-2 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-3 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-4 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-5 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-6 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-8 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-9 lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-bunk lifted 1 mm out of RF_tall_halls_Solid_floor",
+   "contact fix: RF_tall_halls_PropFit_door-stair lifted 1 mm out of RF_tall_halls_Solid_floor-corner"
+  ],
+  "kept": [
+   "wall run Run_x-68_-6000: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x68_-6000: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-6008_-76: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y5748_61: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y5886_-76: 2 boxes kept as dressed cores behind the new faces",
+   "window-1: kept as built (emissive glass)",
+   "window-2: kept as built (emissive glass)",
+   "window-3: kept as built (emissive glass)",
+   "window-4: kept as built (emissive glass)",
+   "window-5: kept as built (emissive glass)",
+   "window-corner: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     2.15,
+     -58.9,
+     1.5
+    ],
+    "look_at": [
+     0.098,
+     1.895,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "c1_halls",
+    "why": "the whole room from its far corner",
+    "openness": 7.08
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.01,
+     -58.237,
+     2.8
+    ],
+    "look_at": [
+     -0.58,
+     -58.6,
+     1.626
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "c1_halls",
+    "why": "close on 'door-log' (1 interactions)",
+    "openness": -1.04
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     -58.0,
+     1.6
+    ],
+    "look_at": [
+     0.195,
+     4.401,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "c1_halls",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -2.86
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     0.012,
+     27.095,
+     1.409
+    ],
+    "look_at": [
+     -0.007,
+     30.8,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "c1_halls",
+    "why": "the largest group of props (3: door-bunk, paint-tin, ladder)",
+    "openness": 2.93
+   },
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_dutch"
+  ],
+  "lights": [
+   {
+    "scene": "c1_halls",
+    "key": "strip-1",
+    "type": "AREA",
+    "energy": 140,
+    "world_strength": 0.25,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "strip-2",
+     "strip-3",
+     "strip-4",
+     "strip-5",
+     "strip-6"
+    ]
+   },
+   {
+    "scene": "d2_duty_paint",
+    "key": "strip-1",
+    "type": "AREA",
+    "energy": 140,
+    "world_strength": 0.25,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "strip-2",
+     "strip-3",
+     "strip-4",
+     "strip-5",
+     "strip-6"
+    ]
+   },
+   {
+    "scene": "d7_duty_walk",
+    "key": "strip-1",
+    "type": "AREA",
+    "energy": 140,
+    "world_strength": 0.2,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "strip-2",
+     "strip-3",
+     "strip-4",
+     "strip-5",
+     "strip-6"
+    ]
+   },
+   {
+    "scene": "n7_windigo",
+    "key": "moon-corner",
+    "type": "AREA",
+    "energy": 260,
+    "world_strength": 0.08,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "moon-window-5",
+     "moon-window-4"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'door-1': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-10': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-2': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-3': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-4': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-5': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-6': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-8': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-9': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-bunk': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-yard': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'door-log': its model is deeper than its box and was moved out of the wall behind it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "still blockout primitives: window-1, window-2, window-3, window-4, window-5, window-corner",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: mostly sky x24, too few things in frame x4, a blank wall x3",
+   "storycam: shot 2 (entrance, arrival) not placed: the subject is not in the arrival frame x84, against or inside geometry x36",
+   "storycam: shot 3 (leading, hall) not placed: no candidates",
+   "storycam: shot 4 (insert, handles) not placed: subject not met by the centre ray x99, outside the set x6",
+   "storycam: shot 5 (low, handles) not placed: subject blocked x146, outside the set x18, against or inside geometry x4",
+   "storycam: shot 8 (ots, corner) not placed: subject blocked x97, subject share 1.00 off x37, against or inside geometry x34",
+   "storycam: shot 10 (high, ladder) not placed: subject blocked x42, outside the set x14, not high x8"
+  ]
+ },
+ "added_objects": 146,
+ "cameras": {
+  "kept": [
+   "c1_halls",
+   "d2_duty_paint",
+   "d7_duty_walk",
+   "n7_windigo"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 84,
+  "tris": 1463840,
+  "tris_with_instances": 2163120
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 12,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_tall_halls_Wall_x-68_-6000_p_Plaster",
+     "top_share": 0.792,
+     "plane_share": 0.972,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 1.38
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_tall_halls_Wall_x-68_-6000_p_Plaster",
+     "top_share": 0.444,
+     "plane_share": 0.486,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 1.85
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_tall_halls_Wall_x68_-6000_n_Plaster",
+     "top_share": 0.375,
+     "plane_share": 0.431,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 2.3
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.597,
+     "objects": 2,
+     "top_object": "RF_tall_halls_WallCore_wall-east-lower",
+     "top_share": 0.271,
+     "plane_share": 0.403,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 2.63
+    },
+    "RF_Cam_Story_04_dutch": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_tall_halls_Wall_x68_-6000_n_Plaster",
+     "top_share": 0.41,
+     "plane_share": 0.458,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 2.14
+    },
+    "c1_halls": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_tall_halls_Wall_x-68_-6000_p_Plaster",
+     "top_share": 0.424,
+     "plane_share": 0.479,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 1.87
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_tall_halls_Solid_claw-marks-bunk",
+     "top_share": 0.458,
+     "plane_share": 0.847,
+     "thing_share": 0.458,
+     "one_plane": false,
+     "median_m": 1.41
+    },
+    "d2_duty_paint": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_tall_halls_Wall_x68_-6000_n_Plaster",
+     "top_share": 0.479,
+     "plane_share": 0.549,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 1.74
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_tall_halls_Wall_x-68_-6000_p_Plaster",
+     "top_share": 0.472,
+     "plane_share": 0.986,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 0.57,
+     "blank": "one flat surface (RF_tall_halls_Wall_x-68_-6000_p_Plaster) fills 99% of the frame"
+    },
+    "d7_duty_walk": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_tall_halls_Wall_x-68_-6000_p_Plaster",
+     "top_share": 0.465,
+     "plane_share": 0.486,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 1.87
+    },
+    "RF_Cam_Story_03_dutch": {
+     "miss": 0.472,
+     "objects": 9,
+     "top_object": "RF_tall_halls_WallCore_wall-east-upper",
+     "top_share": 0.125,
+     "plane_share": 0.25,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.2
+    },
+    "n7_windigo": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_tall_halls_Wall_x68_-6000_n_Plaster",
+     "top_share": 0.458,
+     "plane_share": 0.5,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 1.71
+    }
+   }
+  },
+  "materials": {
+   "objects": 114,
+   "materials": 34,
+   "fallback_given": {
+    "count": 28,
+    "list": [
+     {
+      "object": "RF_tall_halls_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_tall_halls_Grit_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_tall_halls_Grit_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_tall_halls_Grit_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Grit_floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_tall_halls_Scraps_floor_5_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_insert"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 34.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/man-eater/tall-halls.json",
+  "ops": 59,
+  "done": 59,
+  "failed": [],
+  "notes": [
+   "op 58: RF_Cam_Fix_Painter films story frame 2, like d2_duty_paint, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Painter",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_dutch",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Wide",
+   "c1_halls",
+   "d2_duty_paint",
+   "d7_duty_walk",
+   "n7_windigo"
+  ],
+  "seconds": 35.8
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 97099681,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_worn_001",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "in_catalogue": false,
+   "files": [
+    "concrete_floor_worn_001_ao_2k.jpg",
+    "concrete_floor_worn_001_arm_2k.jpg",
+    "concrete_floor_worn_001_diff_2k.jpg",
+    "concrete_floor_worn_001_disp_2k.jpg",
+    "concrete_floor_worn_001_nor_gl_2k.jpg",
+    "concrete_floor_worn_001_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/door-log-clipboard",
+   "section": "esc_comfy",
+   "file": "door-log-clipboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/kit-bag",
+   "section": "esc_comfy",
+   "file": "kit-bag.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/ladder",
+   "section": "esc_comfy",
+   "file": "ladder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/paint-tin",
+   "section": "esc_comfy",
+   "file": "paint-tin.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "man-eater/painted-steel-radiator",
+   "section": "esc_comfy",
+   "file": "painted-steel-radiator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 5
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/two-handle-door",
+   "section": "esc_comfy",
+   "file": "two-handle-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 12
+  },
+  {
+   "id": "man-eater/wicker-laundry-basket",
+   "section": "esc_comfy",
+   "file": "wicker-laundry-basket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/wooden-chair",
+   "section": "esc_comfy",
+   "file": "wooden-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "ph/korean_fire_extinguisher_01",
+   "section": "library",
+   "file": "korean_fire_extinguisher_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_insert"
+ ],
+ "log": [
+  "0s built scene: 78 objects, 468 triangles, 4 cameras",
+  "0s esc man-eater/tall-halls: interior, 26 pieces, 15 props, 4 scenes, tier 2",
+  "13s prop RF_tall_halls_Prop_door-1: 1 objects from two-handle-door.glb",
+  "15s prop RF_tall_halls_Prop_ladder: 1 objects from ladder.glb",
+  "17s prop RF_tall_halls_Prop_paint-tin: 1 objects from paint-tin.glb",
+  "19s prop RF_tall_halls_Prop_door-log: 1 objects from door-log-clipboard.glb",
+  "19s props: 15 swapped, 0 without a usable model",
+  "203s interface: found 0 devices: ",
+  "203s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "203s storycam: set 7.1 x 120.6 x 5.2 m, exterior, floor -0.30; 15 doors, 4 entries, 6 lights, 19 lamps, 0 mirrors",
+  "239s storycam: placed 4 of 16 shots (2037 rays)",
+  "300s checks: 12 cameras looked through, 0 re-aimed, 0 left out",
+  "300s checks: 0 images relinked, 0 missing, 28 objects given a fallback material, 0 black materials",
+  "300s WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_insert",
+  "300s patch 0 move RF_tall_halls_PropFit_door-1, RF_tall_halls_PropFit_door-3, RF_tall_halls_PropFit_door-5, RF_tall_halls_PropFit_door-9 and 3 more by [-0.34, 0, 0]",
+  "300s patch 1 move RF_tall_halls_PropFit_door-2, RF_tall_halls_PropFit_door-4, RF_tall_halls_PropFit_door-6, RF_tall_halls_PropFit_door-8 and 1 more by [0.34, 0, 0]",
+  "300s patch 2 move RF_tall_halls_PropFit_door-yard by [0, -0.27, 0]",
+  "300s patch 3 move RF_tall_halls_WallCore_wall-west-lower by [0.015, 0, 0]",
+  "300s patch 4 move RF_tall_halls_WallCore_wall-east-lower by [-0.015, 0, 0]",
+  "300s patch 5 move RF_tall_halls_WallCore_wall-north-lower by [0, -0.015, 0]",
+  "300s patch 6 move RF_tall_halls_WallCore_wall-yard-end-lower, RF_tall_halls_WallCore_wall-leg-south-lower by [0, 0.015, 0]",
+  "300s patch 7 material_new RF_Fix_GreenDado on RF_tall_halls_WallCore_wall-west-lower, RF_tall_halls_WallCore_wall-east-lower, RF_tall_halls_WallCore_wall-north-lower, RF_tall_halls_WallCore_wall-yard-end-lower and 1 more",
+  "300s ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough",
+  "300s patch 8 texture concrete_floor_worn_001, 2 m, on RF_tall_halls_Solid_floor, RF_tall_halls_Solid_floor-corner",
+  "300s patch 9 hide 12 objects with what hangs on them (24): RF_tall_halls_Scraps_floor_0_0, RF_tall_halls_Scraps_floor_0_1, RF_tall_halls_Scraps_floor_1_0, RF_tall_halls_Scraps_floor_1_1 and 8 more",
+  "300s patch 10 material_assign MAT_vic_deal on RF_tall_halls_Solid_claw-marks-west, RF_tall_halls_Solid_claw-marks-bunk",
+  "300s patch 11 scale RF_tall_halls_Solid_claw-marks-west by [7, 0.024, 0.6]",
+  "300s patch 12 scale RF_tall_halls_Solid_claw-marks-bunk by [7, 0.34, 0.06]",
+  "300s patch 13 move RF_tall_halls_Solid_claw-marks-west to [0.6, -45.45, 3.5]",
+  "300s patch 14 move RF_tall_halls_Solid_claw-marks-bunk to [0.6, -45, 3.2]",
+  "300s patch 15 duplicate 17 copies of RF_tall_halls_Solid_claw-marks-west: RF_Fix_WinPost_1, RF_Fix_WinPost_2, RF_Fix_WinPost_3, RF_Fix_WinPost_4 and 13 more",
+  "301s patch 16 duplicate 11 copies of RF_tall_halls_Solid_claw-marks-bunk: RF_Fix_WinRail_1, RF_Fix_WinRail_2, RF_Fix_WinRail_3, RF_Fix_WinRail_4 and 7 more",
+  "301s patch 17 scale RF_tall_halls_Solid_claw-marks-corner by [1, 0.015, 0.2]",
+  "301s patch 18 rotate RF_tall_halls_Solid_claw-marks-corner euler [14, 0, 0]",
+  "301s patch 19 move RF_tall_halls_Solid_claw-marks-corner to [0.599, 30.815, 3.65]",
+  "301s patch 20 duplicate 19 copies of RF_tall_halls_Solid_claw-marks-corner: RF_Fix_Gash_1, RF_Fix_Gash_2, RF_Fix_Gash_3, RF_Fix_Gash_4 and 15 more",
+  "301s patch 21 duplicate 1 copies of bo-window-1: RF_Fix_TubeA_1",
+  "301s patch 22 scale RF_Fix_TubeA_1 by [2.4, 1.33, 0.1]",
+  "301s patch 23 duplicate 9 copies of RF_Fix_TubeA_1: RF_Fix_Tube_1, RF_Fix_Tube_2, RF_Fix_Tube_3, RF_Fix_Tube_4 and 5 more",
+  "301s patch 24 duplicate 1 copies of RF_tall_halls_WallCore_stair-lintel: RF_Fix_HousingA_1",
+  "301s patch 25 scale RF_Fix_HousingA_1 by [1, 1.05, 0.2]",
+  "301s patch 26 duplicate 9 copies of RF_Fix_HousingA_1: RF_Fix_Housing_1, RF_Fix_Housing_2, RF_Fix_Housing_3, RF_Fix_Housing_4 and 5 more",
+  "301s patch 27 duplicate 1 copies of RF_tall_halls_Solid_claw-marks-west: RF_Fix_RodA_1",
+  "301s patch 28 scale RF_Fix_RodA_1 by [0.2, 0.25, 0.84]",
+  "301s patch 29 duplicate 19 copies of RF_Fix_RodA_1: RF_Fix_Rod_1, RF_Fix_Rod_2, RF_Fix_Rod_3, RF_Fix_Rod_4 and 15 more",
+  "301s patch 30 light_add RF_Fix_Light_Strip57 AREA 60",
+  "301s patch 31 light_add RF_Fix_Light_Strip43 AREA 120",
+  "301s patch 32 light_add RF_Fix_Light_Strip14 AREA 140",
+  "301s patch 33 light_add RF_Fix_Light_Strip10 AREA 140",
+  "301s patch 34 duplicate 1 copies of RF_tall_halls_WallCore_stair-lintel: RF_Fix_StairWall_1",
+  "301s patch 35 scale RF_Fix_StairWall_1 by [1, 1.5, 13]",
+  "301s patch 36 light_add RF_Fix_Light_CornerMoon POINT 40",
+  "301s patch 37 duplicate 2 copies of RF_tall_halls_Solid_rail-west: RF_Fix_Conduit_1, RF_Fix_Conduit_2",
+  "301s patch 38 move RF_tall_halls_PropFit_ladder to [0.16, 31.6, 0.005]",
+  "301s patch 39 rotate RF_tall_halls_PropFit_ladder euler [5.2, 0, 90]",
+  "303s prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb",
+  "304s patch 40 add_model 5 copies of prop man-eater/painted-steel-radiator, 0.24 x 0.90 x 0.60 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2, RF_Fix_Radiator_3, RF_Fix_Radiator_4 and 1 more",
+  "306s prop RF_Fix_Chair_1: 1 objects from wooden-chair.glb",
+  "307s patch 41 add_model 2 copies of prop man-eater/wooden-chair, 0.63 x 0.67 x 0.85 m: RF_Fix_Chair_1, RF_Fix_Chair_2",
+  "308s prop RF_Fix_KitBag_1: 1 objects from kit-bag.glb",
+  "308s patch 42 add_model 1 copies of prop man-eater/kit-bag, 0.40 x 0.37 x 0.60 m: RF_Fix_KitBag_1",
+  "308s prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb",
+  "309s patch 43 add_model 3 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1, RF_Fix_Extinguisher_2, RF_Fix_Extinguisher_3",
+  "309s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "309s patch 44 add_model 1 copies of library ph/wall_clock, 0.05 x 0.35 x 0.35 m: RF_Fix_Clock_1",
+  "310s prop RF_Fix_Crate_1: 1 objects from supply-crate.glb",
+  "311s patch 45 add_model 2 copies of prop man-eater/supply-crate, 0.28 x 0.60 x 0.26 m: RF_Fix_Crate_1, RF_Fix_Crate_2",
+  "313s prop RF_Fix_Basket_1: 1 objects from wicker-laundry-basket.glb",
+  "314s patch 46 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.60 x 0.59 x 0.47 m: RF_Fix_Basket_1",
+  "316s prop RF_Fix_Bucket_1: 1 objects from dented-bucket.glb",
+  "317s patch 47 add_model 3 copies of prop dr-tox-fall/dented-bucket, 0.40 x 0.38 x 0.30 m: RF_Fix_Bucket_1, RF_Fix_Bucket_2, RF_Fix_Bucket_3",
+  "319s patch 48 add_model 3 copies of prop man-eater/paint-tin, 0.26 x 0.26 x 0.20 m: RF_Fix_Tins_1, RF_Fix_Tins_2, RF_Fix_Tins_3",
+  "319s patch 49 material_set Material_0.003: metallic, roughness",
+  "323s patch 50 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "324s patch 51 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "326s patch 52 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "328s patch 53 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "330s patch 54 camera_pose RF_Cam_Story_01_insert: position 1 of 3 accepted",
+  "331s patch 55 camera_pose RF_Cam_Story_03_dutch: position 1 of 3 accepted",
+  "333s patch 56 camera_pose RF_Cam_Story_04_dutch: position 1 of 3 accepted",
+  "334s patch 57 camera_pose d7_duty_walk: position 1 of 3 accepted",
+  "336s patch 58 camera_add RF_Cam_Fix_Painter: position 1 of 3 accepted",
+  "336s patch tall-halls.json: 59 of 59 ops done, 0 failed",
+  "337s saved refined.blend: 468 -> 1463840 triangles, 146 objects added"
+ ]
+}
