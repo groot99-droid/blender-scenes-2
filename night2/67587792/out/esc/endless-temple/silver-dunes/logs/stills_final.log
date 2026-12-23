@@ -1,0 +1,51 @@
+00:00.646  blend            | Read blend: "/workspace/job/out/esc/endless-temple/silver-dunes/refined.blend"
+00:01.467  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.424  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+04:26.367  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 265s
+04:33.448  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+05:38.129  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 72s
+05:44.750  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+07:02.434  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 84s
+07:07.528  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+08:13.237  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 71s
+SKIPPED RF_Cam_Story_02_insert: fix: looks straight down at a blank cloth
+08:18.083  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+10:29.437  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 136s
+10:34.804  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+12:35.321  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 126s
+12:40.498  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+14:07.676  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 92s
+SKIPPED RF_Cam_Story_06_high: view: one object (RF_silver_dunes_Ground) fills 99% of the frame
+14:11.032  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+14:58.189  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 50s
+15:05.019  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+16:36.896  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 99s
+16:41.083  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+18:04.760  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/s3_cairns.jpg'
+RENDERED s3_cairns in 88s
+18:09.450  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+19:48.752  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/s3_dunes_day.jpg'
+RENDERED s3_dunes_day in 104s
+19:51.998  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+20:27.497  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/s3_dunes_night.jpg'
+RENDERED s3_dunes_night in 39s
+20:33.879  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+22:25.767  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/s3_evening_camp.jpg'
+RENDERED s3_evening_camp in 118s
+22:28.577  render           | Saved: '/tmp/cat_probe_f8s1xpx3/probe.jpg'
+23:05.668  render           | Saved: '/workspace/job/out/esc/endless-temple/silver-dunes/stills_final/s3_moonlit_dunes.jpg'
+RENDERED s3_moonlit_dunes in 40s
+CAT DONE /workspace/job/out/esc/endless-temple/silver-dunes/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
