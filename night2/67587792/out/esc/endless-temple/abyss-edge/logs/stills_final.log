@@ -1,0 +1,37 @@
+00:00.645  blend            | Read blend: "/workspace/job/out/esc/endless-temple/abyss-edge/refined.blend"
+00:01.049  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.698  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+00:47.800  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 47s
+00:51.423  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+01:27.083  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 39s
+01:29.044  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+01:49.028  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 22s
+01:50.849  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+02:11.515  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 22s
+02:13.659  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+02:34.546  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 23s
+SKIPPED RF_Cam_Story_03_insert: fix: third close view of the cairn, looks over the paper-thin edge
+SKIPPED RF_Cam_Story_04_high: fix: framed on the slab ledge
+02:36.666  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+03:05.157  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_05_dutch.jpg'
+RENDERED RF_Cam_Story_05_dutch in 31s
+SKIPPED RF_Cam_Story_06_high: fix: empty plain with a seam across it; Establishing now has this view
+03:07.490  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+03:42.521  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 39s
+03:47.001  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+04:14.842  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/s3_abyss_dream.jpg'
+RENDERED s3_abyss_dream in 30s
+04:17.242  render           | Saved: '/tmp/cat_probe_g8fblhqr/probe.jpg'
+04:43.500  render           | Saved: '/workspace/job/out/esc/endless-temple/abyss-edge/stills_final/s3_abyss_return.jpg'
+RENDERED s3_abyss_return in 29s
+CAT DONE /workspace/job/out/esc/endless-temple/abyss-edge/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

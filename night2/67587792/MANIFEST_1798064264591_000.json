@@ -1,0 +1,86 @@
+[
+{
+"path": "out/esc/endless-temple/abyss-edge/abyss-edge.final.ok",
+"size": 69,
+"sha256": "9db3adbb904032e5ff39559ff33cce2833288ed87fdf969924d7a54a6731b795",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/logs/sheet.log",
+"size": 183,
+"sha256": "a5ed4c6a085cba5219466b935ff5073db7c0299d21e17553a15b034e1a62a83d",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/logs/stills_final.log",
+"size": 2718,
+"sha256": "5e0546cc5cd07e222d28fa7a525cb35ace7b9cd39bb6348ea1934b2ca920ff67",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/sheet.jpg",
+"size": 1404053,
+"sha256": "9189b66da3ab9ec1a7ceb1cddee5a3ded81cd95b9121b76352285c1290921124",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Detail.jpg",
+"size": 568519,
+"sha256": "cb72a5879b25d747f84c54d66f192dfb71b092b07e6bbc7e3bfaacb2479df71c",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Entrance.jpg",
+"size": 637880,
+"sha256": "08d2464f870c79965093dd9a62c74f3cc1bcca812cc1e62cc9b49d02e0f98ff3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Group.jpg",
+"size": 666353,
+"sha256": "e46f95894aae9718bb2d5209dce69323d78ccd7943b813bd7080cab00728fa79",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 647871,
+"sha256": "28f8c0166853203e6d9f06cb079d79cfdf90f1dc266d2cdba60a0d21d7c5d544",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 402130,
+"sha256": "d92e90416b1aae594dc8330d7321b2fd94eca87e153fcf641e586a62557391a2",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Story_05_dutch.jpg",
+"size": 647946,
+"sha256": "7458f48db037a25d50016a6cec887685573fb7cc63218bab91c945a0ca55528d",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/RF_Cam_Wide.jpg",
+"size": 646864,
+"sha256": "ded6d4a20e6e8a21787d0e7f75188681d7cd8a2427c306c53f2a49e2a1124ff3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/s3_abyss_dream.jpg",
+"size": 583421,
+"sha256": "45f28fc1a7245c2afd6d8b1114826974a459d17fe060466c71e1c0f2791ff2a0",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/s3_abyss_return.jpg",
+"size": 698864,
+"sha256": "33d261281086d7d4cefbf702c217b85127112419f0a1d5f3bef2894f6ed526b3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/abyss-edge/stills_final/stills.json",
+"size": 1859,
+"sha256": "d4604cf9a833713bde53c3597f604d498cf474c709b8a913f7ab1bbfd13cf261",
+"parts": 0
+}
+]
