@@ -1,0 +1,152 @@
+[
+{
+"path": "out/esc/lira-calyx/corporate-lab/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/corporate-lab.ok",
+"size": 142,
+"sha256": "a372d6c204124a6611037b3b5657ff227f2e03c2aeecdb8b1db04e7614359b30",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/logs/refine.log",
+"size": 12458,
+"sha256": "5533660d07edff3bc4d9ed0476dd4e3fe915c13cc342c70e47962841a05296ef",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/logs/sheet_r1.log",
+"size": 186,
+"sha256": "6b7e5cbcf8178d42387ba258e15f73c158a3a4122aaa8c34d4dba8705b4d1f17",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/logs/stills_r1.log",
+"size": 3755,
+"sha256": "c4be7425a9f62285e2574356a276bc8e5e43bac42e4bbb685e24b63728eb72f8",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/refine.json",
+"size": 27003,
+"sha256": "d63e71484e21231556666e7cba0e4d085acc86c81c19158671bd6d932a48e892",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/refined.blend",
+"size": 216746546,
+"sha256": "bb2498499d631a10bec691b9f4caa24d4e5163bffc9dbfef784b0334b9ce97fa",
+"parts": 3
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/sheet_r1.jpg",
+"size": 1059284,
+"sha256": "4d045cc325c7df38564cf38857a4dfbcc316e6d1dd8c80b5e8a3a39611758043",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/shotlist.json",
+"size": 6911,
+"sha256": "5c7281350a762d619e4dd3a15a662b1dce7467c486da02c64be1670ef69934b6",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Detail.jpg",
+"size": 217864,
+"sha256": "1b8c3b8e11ec7780365b12fdadaa385ce65c841695d355894e9a09a328b255ae",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Entrance.jpg",
+"size": 337657,
+"sha256": "2a1dadd27bf017e5f838554fa75a19ac27cb613a550a4bdad84b36a686131488",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Fix_Columns.jpg",
+"size": 288484,
+"sha256": "4d02b41feb98b2064bda77f60683ff4eb3f0e0416be6b38831728b0e3c4880b4",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Fix_Stair.jpg",
+"size": 269679,
+"sha256": "8fde0ea14ca4c2dc105222faad0e6f32bbe2b814d259356c89876a2eb2acd366",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 305247,
+"sha256": "f59075c8d30c6732d52353a6cc7750aae00afa092828c9b7df1982e0a4f22d66",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 319273,
+"sha256": "bc1538530b4df1ee493f0198a06fb45b7e1bb098fd560ec5d1a8426c61ec0f64",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 190144,
+"sha256": "89bf4a0d2d08af0daabf55fa32ec5eb3bc1666bd0b2a061cb6b495b2e218c942",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 104629,
+"sha256": "52f3b532149d27ea9a810952d36d2c1162b016c3e30786503fe1f78b951dea34",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 295983,
+"sha256": "4881ab54d6d43dd0545ca716f78c01adb3092ddca5ef891c9eb513e1e8181071",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_06_leading.jpg",
+"size": 281424,
+"sha256": "369c48d9a19c2b656b42590a924522f3a14ea444329af33a5dfa8a58ff2bece9",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_07_reveal.jpg",
+"size": 203940,
+"sha256": "0a920d72d23e9f48bdd9157a2589b3557d62ed71435fa84b3f253b92c907f314",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Story_08_insert.jpg",
+"size": 173133,
+"sha256": "2028a99079293f856cb39e7cdcdb6b64f93a2e8b31551ef0942615ccc446f38a",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/RF_Cam_Wide.jpg",
+"size": 297064,
+"sha256": "3edf26b78e59122797f9b633d27a65e9df1f03e325ea29c273516398815a5702",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/b2-lab.jpg",
+"size": 327217,
+"sha256": "7e6753d323e6b969132bb84d28ecd050accc90f16fb0cefb8fa93d350e726273",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/stills_r1/stills.json",
+"size": 2005,
+"sha256": "8f942efd5a7f03274859946662b10247ac981d6dc9fee4d3bdb12967bef85c47",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/corporate-lab/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

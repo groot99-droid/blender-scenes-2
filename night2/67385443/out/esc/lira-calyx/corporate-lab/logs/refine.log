@@ -1,0 +1,162 @@
+00:01.129  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/corporate-lab/built.blend"
+[rf    0s] built scene: 54 objects, 480 triangles, 1 cameras
+[rf    0s] esc lira-calyx/corporate-lab: interior, 31 pieces, 9 props, 1 scenes, tier 3
+18:32:30 | INFO: Data are loaded, start creating Blender stuff
+18:32:30 | INFO: Blender create Mesh node lab-console
+18:32:31 | INFO: glTF import finished in 1.03s
+[rf    7s] prop RF_corporate_lab_Prop_console: 1 objects from lab-console.glb
+18:32:31 | INFO: Data are loaded, start creating Blender stuff
+18:32:31 | INFO: Blender create Mesh node log-cabinet
+18:32:33 | INFO: glTF import finished in 1.42s
+[rf    9s] prop RF_corporate_lab_Prop_logs-1: 1 objects from log-cabinet.glb
+[rf    9s] props: 5 swapped, 4 without a usable model
+[rf   28s] interface: found 0 devices: 
+[rf   29s] storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   29s] storycam: set 40.6 x 25.6 x 8.6 m, interior, floor 0.00; 0 doors, 1 entries, 6 lights, 7 lamps, 0 mirrors
+[rf   34s] storycam: placed 8 of 17 shots (35622 rays)
+[rf   53s] checks: 12 cameras looked through, 0 re-aimed, 0 left out
+[rf   53s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   53s] ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough
+[rf   53s] patch 0 texture concrete_wall_008, 3 m, on RF_corporate_lab_Wall_y-1265_-2000_p_Plaster, RF_corporate_lab_Wall_x-2015_-1250_p_Plaster, RF_corporate_lab_WallCore_wall-east-lintel, RF_corporate_lab_WallCore_wall-east-n and 1 more
+[rf   53s] ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough
+[rf   53s] patch 1 texture hangar_concrete_floor, 4 m, on RF_corporate_lab_Solid_floor
+18:33:17 | INFO: Data are loaded, start creating Blender stuff
+18:33:17 | INFO: Blender create Mesh node service-door
+18:33:19 | INFO: glTF import finished in 1.20s
+[rf   54s] prop RF_Fix_Door_1: 1 objects from service-door.glb
+[rf   55s] patch 2 add_model 2 copies of prop dr-tox-fall/service-door, 0.28 x 1.39 x 2.40 m: RF_Fix_Door_1, RF_Fix_Door_2
+[rf   55s] patch 3 duplicate 1 copies of RF_corporate_lab_Solid_stair-1: RF_Fix_TreadA_1
+[rf   55s] patch 4 scale RF_Fix_TreadA_1 by [0.9286, 0.34, 0.1]
+[rf   55s] patch 5 duplicate 21 copies of RF_Fix_TreadA_1: RF_Fix_Tread_1, RF_Fix_Tread_2, RF_Fix_Tread_3, RF_Fix_Tread_4 and 17 more
+[rf   55s] patch 6 duplicate 1 copies of RF_corporate_lab_Solid_stair-2: RF_Fix_StringerA_1
+[rf   55s] patch 7 scale RF_Fix_StringerA_1 by [0.0429, 8.773584905660378, 0.3]
+[rf   55s] patch 8 rotate RF_Fix_StringerA_1 euler [25.03, 0, 0]
+[rf   55s] patch 9 duplicate 1 copies of RF_Fix_StringerA_1: RF_Fix_Stringer_1
+[rf   55s] patch 10 duplicate 1 copies of RF_corporate_lab_Solid_stair-4: RF_Fix_HandrailA_1
+[rf   55s] patch 11 scale RF_Fix_HandrailA_1 by [0.036, 8.773584905660378, 0.025]
+[rf   55s] patch 12 rotate RF_Fix_HandrailA_1 euler [25.03, 0, 0]
+[rf   55s] patch 13 duplicate 3 copies of RF_Fix_HandrailA_1: RF_Fix_Handrail_1, RF_Fix_Handrail_2, RF_Fix_Handrail_3
+[rf   55s] patch 14 duplicate 1 copies of RF_corporate_lab_Solid_stair-3: RF_Fix_PostA_1
+[rf   55s] patch 15 scale RF_Fix_PostA_1 by [0.0286, 0.0377, 0.69]
+[rf   55s] patch 16 duplicate 13 copies of RF_Fix_PostA_1: RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3, RF_Fix_Post_4 and 9 more
+[rf   55s] patch 17 material_assign MAT_rf_story_labsteel on RF_Fix_HandrailA_1, RF_Fix_Handrail_1, RF_Fix_Handrail_2, RF_Fix_Handrail_3 and 36 more
+[rf   55s] patch 18 hide 8 objects with what hangs on them (8): RF_corporate_lab_Solid_stair-1, RF_corporate_lab_Solid_stair-2, RF_corporate_lab_Solid_stair-3, RF_corporate_lab_Solid_stair-4 and 4 more
+18:33:19 | INFO: Data are loaded, start creating Blender stuff
+18:33:19 | INFO: Blender create Mesh node gallery-rail
+18:33:20 | INFO: glTF import finished in 0.71s
+[rf   56s] prop RF_Fix_MezzRail_1: 1 objects from gallery-rail.glb
+[rf   56s] patch 19 add_model 3 copies of prop dr-tox-finale/gallery-rail, 1.64 x 0.37 x 0.92 m: RF_Fix_MezzRail_1, RF_Fix_MezzRail_2, RF_Fix_MezzRail_3
+18:33:20 | INFO: Data are loaded, start creating Blender stuff
+18:33:20 | INFO: Blender create Mesh node clean-air-column
+18:33:21 | INFO: glTF import finished in 0.64s
+[rf   57s] prop RF_Fix_Column_1: 1 objects from clean-air-column.glb
+[rf   57s] patch 20 add_model 5 copies of prop dr-tox-fall/clean-air-column, 2.52 x 2.43 x 5.20 m: RF_Fix_Column_1, RF_Fix_Column_2, RF_Fix_Column_3, RF_Fix_Column_4 and 1 more
+18:33:21 | INFO: Data are loaded, start creating Blender stuff
+18:33:21 | INFO: Blender create Mesh node vat-unit
+18:33:22 | INFO: glTF import finished in 0.82s
+[rf   58s] prop RF_Fix_Vat_1: 1 objects from vat-unit.glb
+[rf   59s] patch 21 add_model 8 copies of prop dr-tox-rise/vat-unit, 1.21 x 1.03 x 2.60 m: RF_Fix_Vat_1, RF_Fix_Vat_2, RF_Fix_Vat_3, RF_Fix_Vat_4 and 4 more
+18:33:23 | INFO: Data are loaded, start creating Blender stuff
+18:33:23 | INFO: Blender create Mesh node air-handler
+18:33:24 | INFO: glTF import finished in 0.78s
+[rf   60s] prop RF_Fix_AirHandler_1: 1 objects from air-handler.glb
+[rf   60s] patch 22 add_model 1 copies of prop dr-tox-finale/air-handler, 4.48 x 3.13 x 4.20 m: RF_Fix_AirHandler_1
+18:33:24 | INFO: Data are loaded, start creating Blender stuff
+18:33:24 | INFO: Blender create Mesh node steel-shelving-rack
+18:33:25 | INFO: glTF import finished in 0.74s
+[rf   61s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf   61s] patch 23 add_model 10 copies of prop dr-tox-fall/steel-shelving-rack, 1.51 x 1.22 x 2.40 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 6 more
+[rf   62s] patch 24 add_model 8 copies of prop dr-tox-fall/steel-shelving-rack, 1.51 x 1.22 x 2.40 m: RF_Fix_MezzRack_1, RF_Fix_MezzRack_2, RF_Fix_MezzRack_3, RF_Fix_MezzRack_4 and 4 more
+18:33:26 | INFO: Data are loaded, start creating Blender stuff
+18:33:26 | INFO: Blender create Mesh node archive-cabinet
+18:33:27 | INFO: glTF import finished in 1.07s
+[rf   63s] prop RF_Fix_Cabinet_1: 1 objects from archive-cabinet.glb
+[rf   64s] patch 25 add_model 5 copies of prop dr-tox-rise/archive-cabinet, 0.78 x 0.64 x 1.65 m: RF_Fix_Cabinet_1, RF_Fix_Cabinet_2, RF_Fix_Cabinet_3, RF_Fix_Cabinet_4 and 1 more
+18:33:28 | INFO: Data are loaded, start creating Blender stuff
+18:33:28 | INFO: Blender create Mesh node vial-rack
+18:33:30 | INFO: glTF import finished in 1.15s
+[rf   65s] prop RF_Fix_VialRack_1: 1 objects from vial-rack.glb
+[rf   66s] patch 26 add_model 2 copies of prop dr-tox-finale/vial-rack, 1.26 x 0.58 x 1.70 m: RF_Fix_VialRack_1, RF_Fix_VialRack_2
+18:33:30 | INFO: Data are loaded, start creating Blender stuff
+18:33:30 | INFO: Blender create Mesh node switchboard-console
+18:33:31 | INFO: glTF import finished in 0.73s
+[rf   67s] prop RF_Fix_Switchboard_1: 1 objects from switchboard-console.glb
+[rf   68s] patch 27 add_model 3 copies of prop dr-tox-finale/switchboard-console, 0.98 x 1.38 x 2.40 m: RF_Fix_Switchboard_1, RF_Fix_Switchboard_2, RF_Fix_Switchboard_3
+18:33:32 | INFO: Data are loaded, start creating Blender stuff
+18:33:32 | INFO: Blender create Mesh node shielded-locker
+18:33:34 | INFO: glTF import finished in 2.41s
+[rf   70s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf   71s] patch 28 add_model 2 copies of prop dr-tox-finale/shielded-locker, 0.75 x 0.86 x 1.95 m: RF_Fix_Locker_1, RF_Fix_Locker_2
+18:33:35 | INFO: Data are loaded, start creating Blender stuff
+18:33:35 | INFO: Blender create Mesh node batch-bench
+18:33:37 | INFO: glTF import finished in 1.68s
+[rf   73s] prop RF_Fix_Bench_1: 1 objects from batch-bench.glb
+[rf   74s] patch 29 add_model 4 copies of prop dr-tox-fall/batch-bench, 2.20 x 1.00 x 1.95 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4
+18:33:38 | INFO: Data are loaded, start creating Blender stuff
+18:33:38 | INFO: Blender create Mesh node Plane.006
+18:33:38 | INFO: Blender create Mesh node Cube.012
+18:33:38 | INFO: Blender create Mesh node Cube.008
+18:33:38 | INFO: Blender create Mesh node Cube.004
+18:33:38 | INFO: Blender create Mesh node Cube.002
+18:33:38 | INFO: Blender create Mesh node Cube.006
+18:33:38 | INFO: Blender create Mesh node Cube.009
+18:33:38 | INFO: Blender create Mesh node Cube.011
+18:33:38 | INFO: Blender create Mesh node Cube.014
+18:33:38 | INFO: glTF import finished in 0.22s
+[rf   74s] prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb
+[rf   76s] patch 30 add_model 6 copies of library ph/metal_office_desk, 1.90 x 0.90 x 0.75 m: RF_Fix_Desk_1, RF_Fix_Desk_2, RF_Fix_Desk_3, RF_Fix_Desk_4 and 2 more
+18:33:40 | INFO: Data are loaded, start creating Blender stuff
+18:33:40 | INFO: Blender create Mesh node 0
+18:33:43 | INFO: glTF import finished in 2.41s
+[rf   79s] prop RF_Fix_Centrifuge_1: 1 objects from lot_centrifuge.glb
+[rf   80s] patch 31 add_model 3 copies of prop lot_centrifuge, 0.46 x 0.52 x 0.42 m: RF_Fix_Centrifuge_1, RF_Fix_Centrifuge_2, RF_Fix_Centrifuge_3
+18:33:44 | INFO: Data are loaded, start creating Blender stuff
+18:33:44 | INFO: Blender create Mesh node 0
+18:33:46 | INFO: glTF import finished in 2.10s
+[rf   82s] prop RF_Fix_Glassware_1: 1 objects from lot_glassware_rack.glb
+[rf   84s] patch 32 add_model 5 copies of prop lot_glassware_rack, 0.51 x 0.22 x 0.31 m: RF_Fix_Glassware_1, RF_Fix_Glassware_2, RF_Fix_Glassware_3, RF_Fix_Glassware_4 and 1 more
+18:33:48 | INFO: Data are loaded, start creating Blender stuff
+18:33:48 | INFO: Blender create Mesh node Cylinder.010
+18:33:48 | INFO: glTF import finished in 0.11s
+[rf   84s] prop RF_Fix_Stool_1: 1 objects from metal_stool_01.glb
+[rf   86s] patch 33 add_model 8 copies of library ph/metal_stool_01, 0.27 x 0.27 x 0.68 m: RF_Fix_Stool_1, RF_Fix_Stool_2, RF_Fix_Stool_3, RF_Fix_Stool_4 and 4 more
+18:33:50 | INFO: Data are loaded, start creating Blender stuff
+18:33:50 | INFO: Blender create Mesh node rcc-terminal
+18:33:51 | INFO: glTF import finished in 1.28s
+[rf   87s] prop RF_Fix_Terminal_1: 1 objects from rcc-terminal.glb
+[rf   87s] patch 34 add_model 3 copies of prop dr-tox-rise/rcc-terminal, 1.39 x 1.43 x 1.30 m: RF_Fix_Terminal_1, RF_Fix_Terminal_2, RF_Fix_Terminal_3
+18:33:52 | INFO: Data are loaded, start creating Blender stuff
+18:33:52 | INFO: Blender create Mesh node bench-rig
+18:33:52 | INFO: glTF import finished in 0.78s
+[rf   88s] prop RF_Fix_Trolley_1: 1 objects from bench-rig.glb
+[rf   89s] patch 35 add_model 3 copies of prop dr-tox-rise/bench-rig, 1.57 x 1.27 x 1.50 m: RF_Fix_Trolley_1, RF_Fix_Trolley_2, RF_Fix_Trolley_3
+18:33:53 | INFO: Data are loaded, start creating Blender stuff
+18:33:53 | INFO: Blender create Mesh node supply-crate
+18:33:54 | INFO: glTF import finished in 1.21s
+[rf   90s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf   92s] patch 36 add_model 4 copies of prop dr-tox-rise/supply-crate, 1.30 x 0.93 x 0.77 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4
+[rf   92s] patch 37 duplicate 7 copies of RF_corporate_lab_Solid_light-panel-1: RF_Fix_Panel_1, RF_Fix_Panel_2, RF_Fix_Panel_3, RF_Fix_Panel_4 and 3 more
+[rf   92s] patch 38 light_add RF_Fix_Light_SouthW AREA 300
+[rf   92s] patch 39 light_add RF_Fix_Light_MezzW AREA 250
+[rf   92s] patch 40 light_add RF_Fix_Light_SouthM AREA 300
+[rf   92s] patch 41 light_add RF_Fix_Light_MezzM AREA 250
+[rf   92s] patch 42 light_add RF_Fix_Light_SouthE AREA 300
+[rf   92s] patch 43 light_add RF_Fix_Light_MezzE AREA 250
+[rf   92s] patch 44 light_add RF_Fix_Light_Back AREA 180
+[rf   92s] patch 45 light_add RF_Fix_Light_VatA POINT 25
+[rf   92s] patch 46 light_add RF_Fix_Light_VatB POINT 25
+[rf   92s] patch 47 light_add RF_Fix_Light_VatC POINT 25
+[rf   92s] patch 48 light_add RF_Fix_Light_VatD POINT 25
+[rf   93s] patch 49 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   94s] patch 50 camera_add RF_Cam_Fix_Columns: position 1 of 3 accepted
+[rf   96s] patch 51 camera_add RF_Cam_Fix_Stair: position 1 of 3 accepted
+[rf   96s] patch corporate-lab.json: 52 of 52 ops done, 0 failed
+Info: Packed 48 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   98s] saved refined.blend: 480 -> 519658 triangles, 107 objects added
+[rf   98s] REFINE OK lira-calyx/corporate-lab in 98s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
