@@ -1,0 +1,128 @@
+[
+{
+"path": "out/lot/rdwe_god_hypnos/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/logs/refine.log",
+"size": 5398,
+"sha256": "3dfb25608b967737bdce40d75da42145ee0d190a81b99ab9d836a86b67279a3a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/logs/stills_r1.log",
+"size": 3018,
+"sha256": "9b4ef3ce37808530f2a9b0fa97cd118bc4d5a1f9336cf350bf674c550d4a9222",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/rdwe_god_hypnos.ok",
+"size": 142,
+"sha256": "3eb3e14916a48d4f3805db658668bf25bc2d43997882323639fe2431a1ec487a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/refine.json",
+"size": 12688,
+"sha256": "4ed38b5db180064204d902f7d69d296cc20a7feaf449a551ab83d371b1dbf1d6",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/refined.blend",
+"size": 39988718,
+"sha256": "5501c161b05444e873b34709ac3119f71fb54372c1eb46454bedc14b518f1eed",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/sheet_r1.jpg",
+"size": 1332432,
+"sha256": "5ff73c5bf42ef54ba4d5c3f3956b7f0b5b9df7431fb64df22e83f1ce171d927c",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Close_Book.jpg",
+"size": 318888,
+"sha256": "7dc80c84d811f572a7f64acf3c27f00f4e18d729b8ee1fe8d3a4510f060dcb31",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Detail.jpg",
+"size": 341211,
+"sha256": "3b6364ba4b242ed1a882d8c21eee730a320a2e41671d70417a64bee56adcef8c",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Entrance.jpg",
+"size": 384677,
+"sha256": "0e27f876331e5b00bd0e7755bd9f5c728fb392fa269242898732f6a380aa21e2",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Group.jpg",
+"size": 373236,
+"sha256": "5148de75ff7502dd59d32e6911e9a3ef51bbbb7081d9aace86e4bac21a522f1c",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 442974,
+"sha256": "a77e2e2f28a8e14663387b42008ac51415cebea158aa75691ac0cb23d15fda2a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 147040,
+"sha256": "7612dcccf296e32f44f33c3406a38a4251f3bdf0427b18c0a427c971ae464af6",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 278701,
+"sha256": "1b4ed46bf6191d9b82af9afc9b7ade301982d63cd792b730308d358b201fcb2a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 391901,
+"sha256": "af5df95cd89e8d861b0923e314fb25b7dc58847f38e273f4bf53e028b7986232",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_05_reveal.jpg",
+"size": 378773,
+"sha256": "2cf9f2e777195a7a3af249eb8cfd2611cfebae52cec3d32ae6a8f1a894b6bccc",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_06_low.jpg",
+"size": 371959,
+"sha256": "595a31485df0a05bc76768d997fb6844603f08cfa723108bf862ff2441d7af4f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Story_07_dutch.jpg",
+"size": 377244,
+"sha256": "3a58ce61dbca5a70acf6662eabeaf8d29ab856131703ccc40e30f79f09d5b349",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/RF_Cam_Wide.jpg",
+"size": 400220,
+"sha256": "2d087bffc2b8a991deedf3d36744caf45ec7261b64f13b09327926876c827768",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/stills_r1/stills.json",
+"size": 1715,
+"sha256": "6db15d1870eaafa19e72a920607147e84683b4c36640b2380707b366de558dec",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_god_hypnos/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
