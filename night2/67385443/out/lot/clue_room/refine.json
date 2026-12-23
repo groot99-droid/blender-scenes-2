@@ -1,0 +1,660 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "clue_room",
+ "tag": "clue_room",
+ "tier": 2,
+ "built": "/workspace/job/out/lot/clue_room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 23:05:07",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 15.6,
+  "measure_after": 0.1,
+  "checks": 3.2,
+  "patch": 14.6,
+  "pack": 0.1,
+  "save": 0.6,
+  "total": 34.3
+ },
+ "tris_before": {
+  "objects": 118,
+  "tris": 2574,
+  "tris_with_instances": 2574
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "1 bake stand-in door leaf (a plain slab) hidden from render",
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 6 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+   "openings rebuilt: 1 doorways with four-panel mahogany doors (frame, stops, linings, architraves, butts, rim locks, brass knobs; the narrow ones a little ajar), 0 blind doors the same, 0 box-sash windows (ovolo bars, putty, frosted panes, moulded architraves, sills) with the street's sodium glow behind; 4 of the game's door, casing and window meshes to RF_replaced",
+   "walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 22 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 22 m of plaster cornice; 8 of the game's wall-dressing meshes to RF_replaced",
+   "ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 1 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+   "1 counters rebuilt as the pub's panelled mahogany counter fronts (plinth, frame-and-panel bays, pilasters, frieze, moulded top) facing the public; 17 game meshes to RF_replaced",
+   "0 bentwood chairs (setkit), 1 tables rebuilt (moulded marble tops on cast-iron stands or turned mahogany frames); 11 game meshes to RF_replaced",
+   "plaster coving under the ceiling on 4 wall faces (above head height)",
+   "1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "ceiling services: 1 sprinkler heads, 0 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+   "surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "425 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 75 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 32 left: scaled, smooth or soft things)",
+   "dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 7 brass and gilt materials",
+   "left about, built in code: a brass cash register",
+   "story: map map: a floor plan with an X",
+   "story: photo photo1: a photograph of the grocery",
+   "story: photo photo2: a photograph of the lab's B2 door",
+   "story: case_file file: an intake file",
+   "story: papers papers: papers on the floor"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "skirting: the scene has its own",
+   "door casings: the scene has its own",
+   "6 lights of the scene (its own light set, as saved)",
+   "switches and sockets: the scene has its own",
+   "11 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_01_reveal",
+   "RF_Cam_Story_01_low"
+  ],
+  "lights": [
+   {
+    "role": "fill: a warm bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "L_sb_sconce_0_-2",
+    "kind": "POINT",
+    "role": "key (the scene's own)",
+    "watts": 144.0
+   }
+  ],
+  "notes": [
+   "scene read: 107 Art meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 0 step, 3 furniture boxes), 5 layout points, 6 lights that render, 4 cameras",
+   "wall survey: 6 runs on 4 faces; -/panel band None holes 0 blocks 7 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 2 (2.2 m, z 0.00-2.80); -/panel band None holes 0 blocks 4 (2.2 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (0.9 m, z 2.16-2.80); -/panel band None holes 0 blocks 2 (5.4 m, z 0.00-2.80)",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+   "storycam: shot 8 (silhouette, lamp) not placed: subject blocked x58, against or inside geometry x8",
+   "story: story camera RF_Cam_Story_T01_establishing dropped: camera inside or against geometry (10 of 12 rays meet a back face, 0 very near)"
+  ],
+  "checks": {
+   "prop_scene_penetration_mm": {
+    "RF_ClueRoom_CashRegister": 0.0
+   },
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 41,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 104,
+  "tris": 46812,
+  "tris_with_instances": 55312
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.111,
+     "objects": 9,
+     "top_object": "SB_Wall",
+     "top_share": 0.514,
+     "plane_share": 0.382,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 5.03
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "SB_Wall",
+     "top_share": 0.743,
+     "plane_share": 0.66,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 3.08
+    },
+    "RF_Cam_Group": {
+     "miss": 0.438,
+     "objects": 14,
+     "top_object": "RF_ClueRoom_Table_00",
+     "top_share": 0.104,
+     "plane_share": 0.201,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 4.56
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.431,
+     "objects": 21,
+     "top_object": "Wall_Clue",
+     "top_share": 0.104,
+     "plane_share": 0.146,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 4.14
+    },
+    "1_arrival": {
+     "miss": 0.354,
+     "objects": 16,
+     "top_object": "RF_ClueRoom_Coffer_00_Ceiling",
+     "top_share": 0.25,
+     "plane_share": 0.257,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 3.15
+    },
+    "2_wide": {
+     "miss": 0.521,
+     "objects": 16,
+     "top_object": "RF_ClueRoom_Coffer_00_Ceiling",
+     "top_share": 0.201,
+     "plane_share": 0.201,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 3.51
+    },
+    "3_detail": {
+     "miss": 0.424,
+     "objects": 16,
+     "top_object": "Pinboard_Cork",
+     "top_share": 0.403,
+     "plane_share": 0.576,
+     "thing_share": 0.403,
+     "one_plane": true,
+     "median_m": 1.73
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.458,
+     "objects": 21,
+     "top_object": "Wall_Clue",
+     "top_share": 0.104,
+     "plane_share": 0.264,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 5.17
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.424,
+     "objects": 11,
+     "top_object": "Wall_Clue",
+     "top_share": 0.16,
+     "plane_share": 0.285,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 3.91
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.292,
+     "objects": 16,
+     "top_object": "Pinboard_Cork",
+     "top_share": 0.319,
+     "plane_share": 0.597,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 1.75
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.403,
+     "objects": 7,
+     "top_object": "RF_ClueRoom_Counter_00_Front",
+     "top_share": 0.167,
+     "plane_share": 0.292,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 1.33
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.444,
+     "objects": 4,
+     "top_object": "RF_ClueRoom_Counter_00_Front",
+     "top_share": 0.278,
+     "plane_share": 0.306,
+     "thing_share": 0.278,
+     "one_plane": false,
+     "median_m": 0.35
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.389,
+     "objects": 6,
+     "top_object": "RF_ClueRoom_Table_00",
+     "top_share": 0.257,
+     "plane_share": 0.278,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 1.05
+    },
+    "plan": {
+     "miss": 0.25,
+     "objects": 3,
+     "top_object": "RF_ClueRoom_Coffer_00_Ceiling",
+     "top_share": 0.736,
+     "plane_share": 0.75,
+     "thing_share": 0.0,
+     "one_plane": true,
+     "median_m": 37.18
+    }
+   }
+  },
+  "materials": {
+   "objects": 95,
+   "materials": 47,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_ClueRoom_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Window_Void",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 1,
+      "for_example": [
+       "Win_Void"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Window_Void"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 3.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/clue_room.json",
+  "ops": 32,
+  "done": 32,
+  "failed": [],
+  "notes": [
+   "op 18: RF_Fix_Files_1: nothing below it within 20 m, not moved",
+   "op 22: RF_Fix_CoatStand_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 14.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 131978352,
+ "polyhaven": [
+  {
+   "id": "ClassicConsole_01",
+   "type": "model",
+   "title": "Classic Console 01",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ClassicConsole_01",
+   "in_catalogue": true,
+   "files": [
+    "ClassicConsole_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "dirty_carpet",
+   "type": "texture",
+   "title": "Dirty Carpet",
+   "authors": "Rohit Seervi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dirty_carpet",
+   "in_catalogue": true,
+   "files": [
+    "dirty_carpet_ao_2k.jpg",
+    "dirty_carpet_arm_2k.jpg",
+    "dirty_carpet_diff_2k.jpg",
+    "dirty_carpet_disp_2k.jpg",
+    "dirty_carpet_nor_gl_2k.jpg",
+    "dirty_carpet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "marble_01",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/marble_01",
+   "in_catalogue": true,
+   "files": [
+    "marble_01_ao_2k.jpg",
+    "marble_01_arm_2k.jpg",
+    "marble_01_diff_2k.jpg",
+    "marble_01_disp_2k.jpg",
+    "marble_01_nor_gl_2k.jpg",
+    "marble_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "painted_wooden_cabinet",
+   "type": "model",
+   "title": "Painted Wooden Cabinet",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_wooden_cabinet",
+   "in_catalogue": true,
+   "files": [
+    "painted_wooden_cabinet_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ClassicConsole_01",
+   "section": "polyhaven",
+   "file": "ClassicConsole_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/coat-stand",
+   "section": "esc_comfy",
+   "file": "coat-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/logbook",
+   "section": "esc_comfy",
+   "file": "logbook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/noticeboard",
+   "section": "esc_comfy",
+   "file": "noticeboard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/office-chair",
+   "section": "esc_comfy",
+   "file": "office-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "behind-the-peephole/telephone",
+   "section": "esc_comfy",
+   "file": "telephone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/archive-cabinet",
+   "section": "esc_comfy",
+   "file": "archive-cabinet.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/bookshelf",
+   "section": "esc_comfy",
+   "file": "bookshelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "man-eater/wooden-chair",
+   "section": "esc_comfy",
+   "file": "wooden-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/camera",
+   "section": "esc_comfy",
+   "file": "camera.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "painted_wooden_cabinet",
+   "section": "polyhaven",
+   "file": "painted_wooden_cabinet_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "ph/cardboard_box_01",
+   "section": "library",
+   "file": "cardboard_box_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  },
+  {
+   "id": "ph/wall_clock",
+   "section": "library",
+   "file": "wall_clock.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/coffee-mug",
+   "section": "esc_comfy",
+   "file": "coffee-mug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Window_Void"
+ ],
+ "log": [
+  "0s built scene: 164 objects, 2574 triangles, 4 cameras",
+  "0s note: scene read: 107 Art meshes, 18 materials, 11 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 0 step, 3 furniture boxes), 5 layout points, 6 lights that render, 4 cameras",
+  "0s changed: 1 bake stand-in door leaf (a plain slab) hidden from render",
+  "2s note: wall survey: 6 runs on 4 faces; -/panel band None holes 0 blocks 7 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (6.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 2 (2.2 m, z 0.00-2.80); -/panel band None holes 0 blocks 4 (2.2 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (0.9 m, z 2.16-2.80); -/panel band None holes 0 blocks 2 (5.4 m, z 0.00-2.80)",
+  "2s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 6 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling",
+  "3s changed: openings rebuilt: 1 doorways with four-panel mahogany doors (frame, stops, linings, architraves, butts, rim locks, brass knobs; the narrow ones a little ajar), 0 blind doors the same, 0 box-sash windows (ovolo bars, putty, frosted panes, moulded architraves, sills) with the street's sodium glow behind; 4 of the game's door, casing and window meshes to RF_replaced",
+  "4s changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 22 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 22 m of plaster cornice; 8 of the game's wall-dressing meshes to RF_replaced",
+  "5s changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 1 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced",
+  "5s changed: 1 counters rebuilt as the pub's panelled mahogany counter fronts (plinth, frame-and-panel bays, pilasters, frieze, moulded top) facing the public; 17 game meshes to RF_replaced",
+  "5s ph_texture marble_01: ao, arm, diff, disp, nor_gl, rough",
+  "5s changed: 0 bentwood chairs (setkit), 1 tables rebuilt (moulded marble tops on cast-iron stands or turned mahogany frames); 11 game meshes to RF_replaced",
+  "5s changed: plaster coving under the ceiling on 4 wall faces (above head height)",
+  "5s changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "5s changed: ceiling services: 1 sprinkler heads, 0 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+  "5s changed: surface life spliced into 15 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "5s changed: 425 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "5s changed: arrises rounded on 75 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 32 left: scaled, smooth or soft things)",
+  "5s changed: dust laid on 1 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "5s changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 7 brass and gilt materials",
+  "5s changed: left about, built in code: a brass cash register",
+  "5s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "5s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "6s interface: found 0 devices: ",
+  "6s interface: 0 screens rebuilt (0 live feeds)",
+  "6s interface: 0 controls rebuilt",
+  "8s storycam: plan: 8 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "8s storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "8s storycam: placed 1 of 1 shots (1513 rays)",
+  "8s storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "8s storycam: placed 1 of 1 shots (243 rays)",
+  "8s storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "8s storycam: placed 1 of 1 shots (2948 rays)",
+  "8s storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "8s storycam: placed 1 of 1 shots (6383 rays)",
+  "11s storycam: set 12.0 x 8.4 x 2.8 m, exterior, floor 0.00; 1 doors, 0 entries, 7 lights, 6 lamps, 0 mirrors",
+  "11s storycam: placed 0 of 1 shots (1431 rays)",
+  "16s lotstory: story round 10s: 5 props, 0 devices, 6 cameras",
+  "19s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "19s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials",
+  "19s WARNING checks: 1 materials can only render black, first: Window_Void",
+  "19s patch 0 hide 1 objects with what hangs on them (1): Desk_Chair_Back",
+  "19s patch 1 hide 1 objects with what hangs on them (1): RF_ClueRoom_CashRegister",
+  "19s patch 2 hide 1 objects with what hangs on them (1): RF_ClueRoom_Beams",
+  "19s patch 3 hide 1 objects with what hangs on them (1): RF_ClueRoom_W02_Cornice_Cornice",
+  "19s patch 4 hide 1 objects with what hangs on them (1): Desk_Mug",
+  "19s patch 5 duplicate 1 copies of RF_ClueRoom_W00_Skirting_Moulding: RF_Fix_SkirtN_1",
+  "19s patch 6 duplicate 2 copies of RF_ClueRoom_W00_Skirting_Moulding: RF_Fix_SkirtS_1, RF_Fix_SkirtS_2",
+  "19s patch 7 duplicate 1 copies of RF_ClueRoom_W00_Skirting_Moulding: RF_Fix_SkirtHall_1",
+  "19s patch 8 move Desk_Folder by [0.1, 0.3, 0]",
+  "19s patch 9 move Desk_Pen by [0, 0, 0.02]",
+  "19s prop RF_Fix_DeskCarton_1: 1 objects from cardboard_box_01.glb",
+  "20s patch 10 add_model 1 copies of library ph/cardboard_box_01, 0.38 x 0.49 x 0.30 m: RF_Fix_DeskCarton_1",
+  "21s prop RF_Fix_Phone_1: 1 objects from telephone.glb",
+  "21s patch 11 add_model 1 copies of prop behind-the-peephole/telephone, 0.26 x 0.33 x 0.21 m: RF_Fix_Phone_1",
+  "22s prop RF_Fix_Mug_1: 1 objects from coffee-mug.glb",
+  "22s patch 12 add_model 1 copies of prop stuffed-ones/coffee-mug, 0.15 x 0.14 x 0.09 m: RF_Fix_Mug_1",
+  "22s prop RF_Fix_Logbook_1: 1 objects from logbook.glb",
+  "22s patch 13 add_model 1 copies of prop behind-the-peephole/logbook, 0.32 x 0.38 x 0.05 m: RF_Fix_Logbook_1",
+  "24s prop RF_Fix_PhotoCamera_1: 1 objects from camera.glb",
+  "24s patch 14 add_model 1 copies of prop missing-campsites/camera, 0.19 x 0.18 x 0.08 m: RF_Fix_PhotoCamera_1",
+  "25s prop RF_Fix_SwivelChair_1: 1 objects from office-chair.glb",
+  "25s patch 15 add_model 1 copies of prop behind-the-peephole/office-chair, 0.91 x 0.90 x 0.88 m: RF_Fix_SwivelChair_1",
+  "27s prop RF_Fix_WoodChair_1: 1 objects from wooden-chair.glb",
+  "27s patch 16 add_model 1 copies of prop man-eater/wooden-chair, 0.78 x 0.74 x 0.88 m: RF_Fix_WoodChair_1",
+  "28s prop RF_Fix_Bookcase_1: 1 objects from bookshelf.glb",
+  "28s patch 17 add_model 1 copies of prop endless-temple/bookshelf, 0.57 x 1.42 x 1.95 m: RF_Fix_Bookcase_1",
+  "30s prop RF_Fix_Files_1: 1 objects from archive-cabinet.glb",
+  "30s patch 18 add_model 1 copies of prop dr-tox-rise/archive-cabinet, 0.69 x 0.57 x 1.45 m: RF_Fix_Files_1",
+  "30s patch 19 add_model 2 copies of library ph/cardboard_box_01, 0.41 x 0.52 x 0.33 m: RF_Fix_Cartons_1, RF_Fix_Cartons_2",
+  "30s prop RF_Fix_Cupboard_1: 5 objects from painted_wooden_cabinet_1k.gltf",
+  "30s patch 20 add_model 1 copies of prop painted_wooden_cabinet, 0.87 x 0.45 x 0.86 m: RF_Fix_Cupboard_1",
+  "32s prop RF_Fix_Notices_1: 1 objects from noticeboard.glb",
+  "32s patch 21 add_model 1 copies of prop behind-the-peephole/noticeboard, 0.95 x 0.13 x 0.84 m: RF_Fix_Notices_1",
+  "32s prop RF_Fix_CoatStand_1: 1 objects from coat-stand.glb",
+  "32s patch 22 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.65 x 0.65 x 1.75 m: RF_Fix_CoatStand_1",
+  "33s prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "33s patch 23 add_model 1 copies of prop fancy_picture_frame_02, 0.08 x 0.56 x 0.65 m: RF_Fix_Painting_1",
+  "33s prop RF_Fix_Clock_1: 4 objects from wall_clock.glb",
+  "33s patch 24 add_model 1 copies of library ph/wall_clock, 0.32 x 0.05 x 0.32 m: RF_Fix_Clock_1",
+  "33s patch 25 add_model 1 copies of prop fancy_picture_frame_02, 0.73 x 0.10 x 0.85 m: RF_Fix_HallPainting_1",
+  "33s prop RF_Fix_HallConsole_1: 1 objects from ClassicConsole_01_1k.gltf",
+  "33s patch 26 add_model 1 copies of prop ClassicConsole_01, 1.33 x 0.51 x 0.82 m: RF_Fix_HallConsole_1",
+  "33s ph_texture dirty_carpet: ao, arm, diff, disp, nor_gl, rough",
+  "33s patch 27 texture dirty_carpet, 1.5 m, on SB_Carpet",
+  "33s patch 28 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "33s patch 29 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted",
+  "34s patch 30 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "34s patch 31 camera_skip plan: working top view with void at both sides, not a film view",
+  "34s patch clue_room.json: 32 of 32 ops done, 0 failed",
+  "34s saved refined.blend: 2574 -> 46812 triangles, 41 objects added"
+ ]
+}
