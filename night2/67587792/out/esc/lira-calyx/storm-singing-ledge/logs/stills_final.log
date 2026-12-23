@@ -1,0 +1,40 @@
+00:00.591  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/storm-singing-ledge/refined.blend"
+00:01.492  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.052  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+01:16.364  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 75s
+01:18.724  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+02:17.318  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 61s
+02:20.115  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+03:31.702  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 74s
+03:34.384  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+04:40.046  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 68s
+04:43.061  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+05:36.901  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 57s
+05:39.673  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+06:47.640  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 71s
+06:50.275  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+07:44.919  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 57s
+07:47.503  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+09:09.475  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 85s
+09:12.349  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+10:02.852  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Story_06_silhouette.jpg'
+RENDERED RF_Cam_Story_06_silhouette in 53s
+10:05.352  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+10:59.869  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 57s
+11:02.221  render           | Saved: '/tmp/cat_probe_bqhr52th/probe.jpg'
+11:53.645  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final/b3-peakborn.jpg'
+RENDERED b3-peakborn in 54s
+CAT DONE /workspace/job/out/esc/lira-calyx/storm-singing-ledge/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
