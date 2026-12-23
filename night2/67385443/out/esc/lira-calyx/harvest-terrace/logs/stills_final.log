@@ -1,0 +1,44 @@
+00:01.250  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/harvest-terrace/refined.blend"
+00:02.858  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:12.592  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+02:19.118  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 136s
+02:22.568  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+03:57.942  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 99s
+04:02.004  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+06:02.607  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Fix_HayCart.jpg'
+RENDERED RF_Cam_Fix_HayCart in 125s
+06:06.963  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+07:53.539  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Fix_SluiceHouse.jpg'
+RENDERED RF_Cam_Fix_SluiceHouse in 111s
+07:57.953  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+09:44.397  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 111s
+09:48.041  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+11:30.276  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 106s
+11:34.118  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+13:07.468  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 97s
+13:11.391  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+14:23.809  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 76s
+SKIPPED RF_Cam_Story_04_reveal: fix: camera on the bare top of the far bank, nothing to see
+14:27.694  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+15:37.880  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 74s
+15:42.251  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+17:42.437  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 124s
+17:47.143  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+19:47.183  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 125s
+19:51.302  render           | Saved: '/tmp/cat_probe_2u3ydlrm/probe.jpg'
+21:30.461  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final/b3-midlander.jpg'
+RENDERED b3-midlander in 103s
+CAT DONE /workspace/job/out/esc/lira-calyx/harvest-terrace/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
