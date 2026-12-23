@@ -1,0 +1,50 @@
+00:01.739  blend            | Read blend: "/workspace/job/out/lot/rdwe_teal/refined.blend"
+00:03.208  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.747  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+02:02.023  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 119s
+02:07.338  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+04:25.028  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/2_wide.jpg'
+RENDERED 2_wide in 143s
+04:30.381  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+07:14.776  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/3_detail.jpg'
+RENDERED 3_detail in 170s
+07:21.223  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+09:11.658  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 117s
+09:18.378  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+11:41.878  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 150s
+11:48.208  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+13:58.963  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Fix_South.jpg'
+RENDERED RF_Cam_Fix_South in 137s
+14:04.671  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+16:00.054  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 121s
+16:05.346  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+18:28.673  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 149s
+18:35.628  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+20:30.839  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 122s
+20:36.069  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+22:01.400  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 90s
+22:07.077  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+24:04.490  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 123s
+24:10.591  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+26:08.851  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 124s
+26:14.894  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+28:33.881  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 145s
+28:39.921  render           | Saved: '/tmp/cat_probe_sfpu33rf/probe.jpg'
+31:03.496  render           | Saved: '/workspace/job/out/lot/rdwe_teal/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 150s
+SKIPPED plan: fix: top view with black round it, not a view of a set
+CAT DONE /workspace/job/out/lot/rdwe_teal/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
