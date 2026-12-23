@@ -1,0 +1,36 @@
+00:00.865  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/bone-choir/refined.blend"
+00:01.842  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.693  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+05:12.647  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 311s
+05:21.218  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+10:16.222  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 304s
+10:28.038  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+15:40.291  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Fix_FireBowl.jpg'
+RENDERED RF_Cam_Fix_FireBowl in 324s
+15:49.925  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+20:39.291  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 299s
+20:49.782  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+25:58.841  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 320s
+26:08.807  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+30:59.651  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 301s
+31:07.322  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+35:57.169  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 298s
+SKIPPED RF_Cam_Story_05_insert: fix: both film a plain box that stands for the saddle; no saddle model exists
+36:06.398  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+39:40.515  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 223s
+39:49.706  render           | Saved: '/tmp/cat_probe_m3t4o1ju/probe.jpg'
+43:43.178  render           | Saved: '/workspace/job/out/esc/wrymwretch/bone-choir/stills_final/s_bone_choir.jpg'
+RENDERED s_bone_choir in 243s
+SKIPPED s_empty_saddle: fix: both film a plain box that stands for the saddle; no saddle model exists
+CAT DONE /workspace/job/out/esc/wrymwretch/bone-choir/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
