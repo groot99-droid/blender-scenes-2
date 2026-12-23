@@ -1,0 +1,116 @@
+[
+{
+"path": "out/esc/endless-temple/hollin-streets/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/hollin-streets.ok",
+"size": 142,
+"sha256": "5f811b64075350c0264e061cd88fd09e6027f205fae2fa524276a3e5f1658a1c",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/logs/refine.log",
+"size": 11214,
+"sha256": "90511d937bb9b5242a062fb6eca8f558af101620e3c89fac09e491ec27d4c100",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/logs/stills_r1.log",
+"size": 3175,
+"sha256": "1f07a32bb63ce62d29e10f0388b115b4693af7b8b3f2f9efc51f866c57a8ccb2",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/refine.json",
+"size": 25215,
+"sha256": "21e047fa8d403e23d2d6362ac44c2497b3b1a4383865525eacf0086b3ca17011",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/refined.blend",
+"size": 196178904,
+"sha256": "16701eee8e3e026920c48f00f0e2db42d92bea6cdf02a00a21da86dc830c0b14",
+"parts": 3
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/sheet_r1.jpg",
+"size": 1515016,
+"sha256": "b98e371b648886b4d7dfd3d5d9c3155ee14bfec8aa6c4d53919e0b73b54d651f",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Detail.jpg",
+"size": 478852,
+"sha256": "dfc83c2c962ed6aa0ecc6e3aeb693323cd3160595af1ed90d49d2f2fdce8f63d",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Entrance.jpg",
+"size": 628947,
+"sha256": "da9f1636b085f42093824a08194f661dd8d735a86a039af18232c7ddca9015c3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_Crossing.jpg",
+"size": 542521,
+"sha256": "3c0696a4891ad1fbfda93ba549c421df96a17e97043f3984aeae580538ee21ef",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_High.jpg",
+"size": 457052,
+"sha256": "331d9787ff01ffd0243955c213b4a1b1ae634dd688c9280e11288389da31d0ce",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_Market.jpg",
+"size": 596703,
+"sha256": "15c31f3b8aae97c0404879bced2381925738a983c861a61b408af2db207c97ae",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_MidStreet.jpg",
+"size": 516765,
+"sha256": "e1e06353cab1441ddb7715b6021635b0a4ed9eac084b3040413a828c81374470",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_OfficeDoor.jpg",
+"size": 555266,
+"sha256": "28e0a34fe76400df89d8917a327dd4aeba557e9e78d06fd20960e909432b2000",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 538805,
+"sha256": "2be973c0fd82378612f161ae0ccd1b48c9a8decd804b39fad906de332c226c87",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Wide.jpg",
+"size": 523035,
+"sha256": "a45d2646ba63992734609c15e48e7de7c777f30bc33cc9b31c44c6b41ad4f67a",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/s3_hollin_streets.jpg",
+"size": 628739,
+"sha256": "d37f207c1d01d0d709322da10e23895bc66991f49e9249a81d3dcc0e6661cea6",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/stills_r1/stills.json",
+"size": 2303,
+"sha256": "9e2800e82ba1f5834fb9056b312ff6e000a12b0378577c8bbfab83c68da77c58",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/hollin-streets/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
