@@ -1,0 +1,61 @@
+{
+ "cameras": {
+  "RF_Cam_Fix_Beds": {
+   "mean_luma": 0.5112,
+   "dark_share": 0.0021,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_GoodsIn": {
+   "mean_luma": 0.3392,
+   "dark_share": 0.0135,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_LoadingBay": {
+   "mean_luma": 0.4667,
+   "dark_share": 0.0064,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_PickingAisle": {
+   "mean_luma": 0.3893,
+   "dark_share": 0.0404,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_RackAisle": {
+   "mean_luma": 0.3359,
+   "dark_share": 0.0246,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Reverse": {
+   "mean_luma": 0.5342,
+   "dark_share": 0.005,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_low": {
+   "mean_luma": 0.3825,
+   "dark_share": 0.0256,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4874,
+   "dark_share": 0.0059,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

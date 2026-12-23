@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/store_l3/logs/sheet.log",
+"size": 166,
+"sha256": "86407611e9157146747f5507cf426fd8fe55dfdbef845273a9150d836e330453",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/logs/stills_final.log",
+"size": 2094,
+"sha256": "3f7123169d964ff13d6b307fa7a7ce12607b9ed269d09a120a1b7dd0b0d8678a",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/sheet.jpg",
+"size": 928318,
+"sha256": "6b0ba771208a522df1c636f2c4fce37d987748ab0769483270f5a23de898c9e2",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_Beds.jpg",
+"size": 392650,
+"sha256": "ef0aee8da212dbc9df911e35d99d3f6ba4f8cbc061a289318e6cafe84c1c714b",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_GoodsIn.jpg",
+"size": 295659,
+"sha256": "5aca02bbe6ee4b8a7727d32f85d925592e4acabb05fc8d435a4aae1127318fa8",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_LoadingBay.jpg",
+"size": 463224,
+"sha256": "cb9c77ce646dd81c54e0f66ab8463aed71075144dd42ae54d79dc984787c58b3",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_PickingAisle.jpg",
+"size": 465953,
+"sha256": "88f7747b016291810b1dd52e78b699774e4a9fe0fe368d32b9ef17b7f1cfec2e",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_RackAisle.jpg",
+"size": 421259,
+"sha256": "f61e8e469f09b88c3ddc0514816cb3e0e299caaf6e42c86ad7d9cd8b6bd78d54",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Fix_Reverse.jpg",
+"size": 389370,
+"sha256": "c90d697c82610a8fbc3e618383cc5e896227fe20eeb7aa33df12d28444304d57",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 427879,
+"sha256": "360b0de731d638147cd8d08e3ef6b75541b198e4a9727c4c456d23e729a9cd95",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/RF_Cam_Wide.jpg",
+"size": 435608,
+"sha256": "61c390819256587cb57ea978bfc55a39e48678e5b7deefdc77a58422a36bb165",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/stills_final/stills.json",
+"size": 1157,
+"sha256": "d20fc9a494a5cdaec25e448f140e3bb32539b9bbedc1c75ab6a18ccaf31b1b98",
+"parts": 0
+},
+{
+"path": "out/lot/store_l3/store_l3.final.ok",
+"size": 69,
+"sha256": "09d0b3c0ad2a4a5246cc4eb341145150a790988ff59e6cbd02188ed6b56a82fc",
+"parts": 0
+}
+]

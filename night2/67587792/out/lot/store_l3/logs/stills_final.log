@@ -1,0 +1,31 @@
+00:00.631  blend            | Read blend: "/workspace/job/out/lot/store_l3/refined.blend"
+00:01.979  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:14.613  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+04:03.060  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_Beds.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_Beds in 241s
+04:11.013  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+07:33.196  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_GoodsIn.jpg'
+RENDERED RF_Cam_Fix_GoodsIn in 210s
+07:40.692  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+11:18.052  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_LoadingBay.jpg'
+RENDERED RF_Cam_Fix_LoadingBay in 225s
+11:25.640  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+15:39.644  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_PickingAisle.jpg'
+RENDERED RF_Cam_Fix_PickingAisle in 262s
+15:48.663  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+19:29.410  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_RackAisle.jpg'
+RENDERED RF_Cam_Fix_RackAisle in 230s
+19:38.367  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+24:13.979  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Fix_Reverse.jpg'
+RENDERED RF_Cam_Fix_Reverse in 285s
+24:22.617  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+27:48.497  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 214s
+27:55.846  render           | Saved: '/tmp/cat_probe_hm1bb636/probe.jpg'
+31:39.434  render           | Saved: '/workspace/job/out/lot/store_l3/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 231s
+CAT DONE /workspace/job/out/lot/store_l3/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
