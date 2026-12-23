@@ -1,0 +1,54 @@
+{
+ "cameras": {
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2444,
+   "dark_share": 0.0601,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Map": {
+   "mean_luma": 0.2108,
+   "dark_share": 0.0574,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Wheel": {
+   "mean_luma": 0.2033,
+   "dark_share": 0.0838,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.2478,
+   "dark_share": 0.0413,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_dutch": {
+   "mean_luma": 0.2602,
+   "dark_share": 0.0203,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1954,
+   "dark_share": 0.11,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a1_car": {
+   "mean_luma": 0.2092,
+   "dark_share": 0.0541,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

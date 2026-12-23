@@ -1,0 +1,28 @@
+00:00.626  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/car-interior/refined.blend"
+00:01.081  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.658  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+01:43.322  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Entrance.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Entrance in 102s
+01:46.770  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+04:05.609  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Fix_Map.jpg'
+RENDERED RF_Cam_Fix_Map in 142s
+04:09.328  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+06:22.587  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Fix_Wheel.jpg'
+RENDERED RF_Cam_Fix_Wheel in 137s
+06:26.453  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+08:30.685  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 128s
+08:33.258  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+10:14.091  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Story_03_dutch.jpg'
+RENDERED RF_Cam_Story_03_dutch in 103s
+10:17.726  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+11:58.544  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 104s
+12:02.104  render           | Saved: '/tmp/cat_probe_38hppyqr/probe.jpg'
+13:37.298  render           | Saved: '/workspace/job/out/esc/stuffed-ones/car-interior/stills_final/a1_car.jpg'
+RENDERED a1_car in 99s
+CAT DONE /workspace/job/out/esc/stuffed-ones/car-interior/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

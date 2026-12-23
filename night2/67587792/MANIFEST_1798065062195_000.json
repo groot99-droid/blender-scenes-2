@@ -1,0 +1,74 @@
+[
+{
+"path": "out/esc/stuffed-ones/car-interior/car-interior.final.ok",
+"size": 69,
+"sha256": "62eff0eb6a342750ff60245aa353ccc37f42a3dd6eb06d4ca2429ef3b15632cc",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/logs/sheet.log",
+"size": 183,
+"sha256": "862e235e445c529619c23b92ea4c8ffe4a8143b5630e87f6b734de427f3f8232",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/logs/stills_final.log",
+"size": 1986,
+"sha256": "944b0e17c33ca3d26277c1160d23dcd2ac5bd396b1138e3ad971c81b52b9e1f4",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/sheet.jpg",
+"size": 702663,
+"sha256": "cfc09fe3f5ee2645959f14dbc672772e1943b28c736bd9a5e149414035a7c7a0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Entrance.jpg",
+"size": 445893,
+"sha256": "eafae395401907587c2a617b5256d6545017a8c5fd97455569f7eea55e52558d",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Fix_Map.jpg",
+"size": 273674,
+"sha256": "768dca8938dd9419028cddd19a744914b8ccac8c73737aa02393a8bec987b3d2",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Fix_Wheel.jpg",
+"size": 443670,
+"sha256": "4fc6d7f24cec88d273de2624443725917cadbba7a080d2adb16c6a5906d01f73",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 237687,
+"sha256": "65e34c92f1b9ccdb8aa20dd675225d9c5d62dc33b46f1a7ed27f7c4ceb6193c6",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Story_03_dutch.jpg",
+"size": 282785,
+"sha256": "a0c4cf8dc3496058f89fada40a155027fe0228982c4b2d7943d302c5aa7b88c7",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/RF_Cam_Wide.jpg",
+"size": 373376,
+"sha256": "683acec5360959832e1be81dd9ddf792f8d5098a7c03c54f69ca332b3b02ad2e",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/a1_car.jpg",
+"size": 319953,
+"sha256": "33126607ab710d830051e0a87d1d63bb9dde0328c416c8b60290f515b1e34bfa",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/car-interior/stills_final/stills.json",
+"size": 994,
+"sha256": "7f5de5e62db42b5cb15faf4afed6ffb86f4d8a3dab85d912a08f08df602245bc",
+"parts": 0
+}
+]
