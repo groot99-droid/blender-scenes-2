@@ -1,0 +1,122 @@
+[
+{
+"path": "out/lot/rdwe_laundromat/logs/sheet.log",
+"size": 174,
+"sha256": "ba976eaa1ee32755ffb8178edea03c746400a8011dabf10a295bbc6fa9c0fafe",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/logs/stills_final.log",
+"size": 3697,
+"sha256": "a2d7a986ce9fe3400037cc62681de6d43550ee4aa7e89d06a5af4340f55e7681",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/rdwe_laundromat.final.ok",
+"size": 70,
+"sha256": "243e96e5fefceb2b5cafd1d45c40be24158cc4559d4207564d29e1022732729f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/sheet.jpg",
+"size": 1466099,
+"sha256": "439b37982a2bf3cf3e96475ed730e93aa8298c5c2acb3bc1a52b0f0695943460",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/1_arrival.jpg",
+"size": 411884,
+"sha256": "74cc22a0e63b500535c82df2721ff6c16392890ad30dcb5a7d19e427cad736bb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/2_wide.jpg",
+"size": 405404,
+"sha256": "7b8262faf5999251344d48d611457d5cb95e28a2bafe4d4c041db9e1c0811224",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/3_detail.jpg",
+"size": 293030,
+"sha256": "4394296eee559b0cac33dccdca980f757d4783d487e09177d52795c391ea7b30",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Detail.jpg",
+"size": 400702,
+"sha256": "9cf5ce2a0e6877777e449bda935cc1951a1bdfe5349fe763ef0699a1a9c2b7d4",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Entrance.jpg",
+"size": 353610,
+"sha256": "8f1467aa023ccb5db581077a8879c9b81a343a693d124ab34ef7eb75474ad121",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Group.jpg",
+"size": 332244,
+"sha256": "754609ceb28315895013a051b93f31c9f8d310c15dbe0f3fcabc47332b143abe",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 445206,
+"sha256": "979c8fbbd3ee42595de1a868fd749be7142f322af93683bdfabae2aec2a08130",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 267861,
+"sha256": "cde260aebdc0939a157c31beab5a51ac5c2f606d6dde0a63d98362f7e62b3cfa",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 224395,
+"sha256": "6c92bfb52c3828700a8e23407ea9d22b3cee08067b3744aeca715b0bc28a1034",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 129565,
+"sha256": "90fdc84ad24e258a2bfcaf41433ebc0b57ca317514b21df4fc58b86f314d814a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_05_leading.jpg",
+"size": 338558,
+"sha256": "a85470c8defe15023c0cc7b2078f505e287a33e1d5a325d041ed8151001100cb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 96426,
+"sha256": "fcf0999bd31cd5767d01ec316b474001927ac61920b693ea038b2ca0656e512d",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 150559,
+"sha256": "e2f563378eb4d00d1f74e330a4fcded463b6443eed712061b0d1365e509bce04",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/RF_Cam_Wide.jpg",
+"size": 415436,
+"sha256": "07b5c306680b7191a04ea80f5c0f90997f670fbb3b5446c477b4eed8eaf9a893",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/plan.jpg",
+"size": 489621,
+"sha256": "e2a12b0e21eb1601da294474711f31657e38bb10199afb218ff2ca3cae379b55",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_laundromat/stills_final/stills.json",
+"size": 2088,
+"sha256": "0563a936a9c7c9b2a7948f4c4ede212f34448a06629faf49bab6fad7c23bff04",
+"parts": 0
+}
+]
