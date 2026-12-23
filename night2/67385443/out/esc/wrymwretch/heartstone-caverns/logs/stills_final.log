@@ -1,0 +1,37 @@
+00:01.409  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/heartstone-caverns/refined.blend"
+00:03.889  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.573  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+03:54.878  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 231s
+04:03.300  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+07:37.779  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 223s
+07:47.327  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+11:54.835  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 257s
+12:06.581  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+16:05.409  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 250s
+16:17.564  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+20:42.993  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 278s
+20:54.973  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+24:48.365  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 245s
+24:59.399  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+28:57.207  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 249s
+29:10.512  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+33:01.738  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 245s
+33:13.118  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+36:28.529  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/s_deep_core.jpg'
+RENDERED s_deep_core in 207s
+36:40.569  render           | Saved: '/tmp/cat_probe_xyiy2r3d/probe.jpg'
+40:41.542  render           | Saved: '/workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final/s_heartstone_hall.jpg'
+RENDERED s_heartstone_hall in 253s
+CAT DONE /workspace/job/out/esc/wrymwretch/heartstone-caverns/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
