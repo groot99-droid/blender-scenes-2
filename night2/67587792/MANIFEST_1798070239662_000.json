@@ -1,0 +1,416 @@
+[
+{
+"path": "out/esc/behind-the-peephole/office/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/build.json",
+"size": 310,
+"sha256": "945728a5ae5f40d23274757f0ab0920a8f35457b017179d742aabe52fc0e8acc",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/build.log",
+"size": 971,
+"sha256": "1273bd19ce10f1698368dacabed779c4e0195d0fe4cc9e65b8ec68d239aa4db4",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compile.log",
+"size": 80,
+"sha256": "3cefd7161fd13c935e4edbbbb6ca68bf9c04828dfe7c7789c44f188b1eeac251",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n1_morning/assembly.json",
+"size": 4413,
+"sha256": "589c3c252d4d7a1f70984a5ab458cc8a2db586624db951b125c9ffd26479e789",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n1_morning/blockout.json",
+"size": 6900,
+"sha256": "e2ea60eed6d31c31db400ee46bd38e5ebf9067fadf4425ef94fe419451e2d1a8",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n1_office/assembly.json",
+"size": 3886,
+"sha256": "273601006b7587217d4a119c715c0d04de93a0a9a4564f2ce0e4222df2f75020",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n1_office/blockout.json",
+"size": 7044,
+"sha256": "05ba0f4e8bc6ca6fa7201388f51b71294ea31e5502b7a829c5b6bea2b6d00772",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_morning/assembly.json",
+"size": 4413,
+"sha256": "349496fd88d3caeafd90f945754b72a4c640261b42e1d6ed49cdd4139c5fea98",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_morning/blockout.json",
+"size": 6900,
+"sha256": "90c73a4add331344d39223c267db5a17af71e3a48f92fcd580a324bed8e7a189",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_office/assembly.json",
+"size": 4409,
+"sha256": "0de1e9da02a277c7b99856898a44cebd603cdcd3d2605b12e3ad2e023485d8dc",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_office/blockout.json",
+"size": 7253,
+"sha256": "9a525146686b6db64cc81c467da1935c2118328a270f7196fdfc307a0a44fcc2",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_seventh_bell/assembly.json",
+"size": 4671,
+"sha256": "5d7c2df71ac92b1258eb446c090012083695174d5f9c16229429a4073576c06c",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n2_seventh_bell/blockout.json",
+"size": 7049,
+"sha256": "9fed470f2586bd068ac269f3e103b9bede62de99ba7edd1fd16f9c754e2e93e4",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_morning/assembly.json",
+"size": 4413,
+"sha256": "0fc0104e60fcd6fe335b8d3e4624b689d22119834a6724b77d7446af5c7d8935",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_morning/blockout.json",
+"size": 6900,
+"sha256": "e7eb2655c1d7c5feb1e7c5b53be8db058d55acd7b98bceaccca789465d83caf2",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_office/assembly.json",
+"size": 4409,
+"sha256": "4d2faf6da2ce39aca755a6fba064caf65e0826be04a040c71a6d993c905b6bab",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_office/blockout.json",
+"size": 7253,
+"sha256": "0fb24895cfd20f013573a3b1c51afb3f10b54bac86bc396994c14ad654e48c35",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_tea/assembly.json",
+"size": 4399,
+"sha256": "5c5482700c393a8c526a7a494faf8b396ec498852830dcb683f86566a1eead20",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n3_tea/blockout.json",
+"size": 7065,
+"sha256": "aeee7599e75ad8a1e5fa20df2f50f87c184b7bf54583c2bde4f8b8bf74da78cd",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n4_morning/assembly.json",
+"size": 4413,
+"sha256": "4991332cabaa1996c80813fc3824a5019bd1e12f96185a36245c364ad7389761",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n4_morning/blockout.json",
+"size": 6900,
+"sha256": "feb4094f160dcdcee774aeb1f7d8b27de3462989bde933fda7ded9df7f144db6",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n4_office/assembly.json",
+"size": 4409,
+"sha256": "28e934b8c807940041ca95b6787fd7b78f17e9e08fc20f998c7e3888ef48e030",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n4_office/blockout.json",
+"size": 7253,
+"sha256": "a5e8cc9b77841786abbb5404060baa57a0f8694faa4fae0aedefbccbafd4f795",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n5_morning/assembly.json",
+"size": 4413,
+"sha256": "a861935e1d57029fdb14068f01c0b407ba4a537594a326643900d195c9e4dde1",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n5_morning/blockout.json",
+"size": 6900,
+"sha256": "03a9ccfc5acef4fdb6c6b84c1dd37035a6aa8f4033795ace15ae3967199d7f50",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n5_office/assembly.json",
+"size": 4409,
+"sha256": "f20353a141c389e70ad6fb8a2e8f263129039e4f4397283c4d8c50672ca9f706",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n5_office/blockout.json",
+"size": 7253,
+"sha256": "6eacd1a2870d1482adbc04f96332e2c729f3feb280a21a970c0bb8919e0d3e17",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n6_morning/assembly.json",
+"size": 4413,
+"sha256": "08301de3409ccc508532dee76476ffe0a572f90e33cddc5b6d98a711268aae34",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n6_morning/blockout.json",
+"size": 6900,
+"sha256": "85b77a1c6ff24d1057a4f74664a41e146046e4161d4b567791409cd14f3a5adf",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n6_office/assembly.json",
+"size": 4409,
+"sha256": "f9af76698c662b97ee00a0618c3383d40dc86835867c11f051a6b2ef1f6d37fa",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n6_office/blockout.json",
+"size": 7253,
+"sha256": "2ab8cb25942aef684857e4c342a30e8014c94f593050d0c9bb972172ea577b0c",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n7_office/assembly.json",
+"size": 4409,
+"sha256": "2b246abce454f5f6faa93662041fd8dd7b254242b0bbaf27bff821bfc08eb7da",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n7_office/blockout.json",
+"size": 7051,
+"sha256": "af30b4c956a6155140d0d4f52df9297ed4cbf74eefb454eece8aca2abf00dfa1",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n7_your_door/assembly.json",
+"size": 4867,
+"sha256": "0e1aaa59708d33f8353074c3fe008dc873599c7fc7979502880f5f8238d24b4e",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/compiled/n7_your_door/blockout.json",
+"size": 7188,
+"sha256": "5ef9f7fea6d264d78cf2d7d30419aa712bfcf572395f13378adb3dcbb85d4dbd",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/logs/build.log",
+"size": 904,
+"sha256": "d5aa55978a62eb5001c760e10c9869259870ecf31cf151a6eaa03007f9c320f5",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/logs/refine.log",
+"size": 9690,
+"sha256": "7e74d5df7ea91bdcbcf40bbab809d8c3f8ab58cd3ca07c29764d89020a351ac0",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/logs/sheet_r1.log",
+"size": 188,
+"sha256": "5f32ac5eede5aba5d9c14bbe107c7b8f87ece91956d0321967aef0d55095e9e2",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/logs/stills_r1.log",
+"size": 5490,
+"sha256": "dfe932da6880054854497ec4ddf54263a6dac35802e7c6cd0f82b8ef4bda8af2",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/office.ok",
+"size": 142,
+"sha256": "332efbd883402aac3c51636e76a7646d4089591933cbbc189397ab5d33719700",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/refine.json",
+"size": 32399,
+"sha256": "50c355ed36d0ca02d2b320c29d45dd17239381148732f1e61f07e449584c6c64",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/refined.blend",
+"size": 181918518,
+"sha256": "b543c77d1c2ad724c7b7fa3c369fdb5728a68aa7c11438c65fe0774dcbbfa9c9",
+"parts": 2
+},
+{
+"path": "out/esc/behind-the-peephole/office/sheet_r1.jpg",
+"size": 1878601,
+"sha256": "b7d5a9fe0833ccc7fe837d2f9ed090af76dcc9f921aa215cb35986d971f4ddc6",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/shotlist.json",
+"size": 7736,
+"sha256": "b8d478e286673d2722b1051d863f7294aa7f95c45686ed243c3e2e8e19b1c719",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Detail.jpg",
+"size": 263652,
+"sha256": "87acefb559fa9f9681df947c4689ae42647901202ba334da8a55eacb937e9fb6",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Entrance.jpg",
+"size": 338233,
+"sha256": "2f4120177fe98624783d32c0964e030a0932851b77002dfd2460e8e8cfd90ce3",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Fix_FromDesk.jpg",
+"size": 328698,
+"sha256": "0085103dd55259e944a96e5765cc95790c8ff2acb153b6bf55b72c2e334685ff",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Group.jpg",
+"size": 291981,
+"sha256": "55389a0ff66f7a41695627ec2a4123f739482a2ab0a60ddb02091edad7b02f69",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 390906,
+"sha256": "1b4187580f1740ee5ad09b2e76e3f8c5ddf8f585b452b0c42e7b5528d514bf90",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 271377,
+"sha256": "a1bd99a8f7cb315d57b41b3ab390a6b6d5237cab787aac268a32b161d6c8fd4c",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 291858,
+"sha256": "4116fb22eb201243be54e575c208926b9b853108bf686e754f982fd7ca5dc5c0",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 257567,
+"sha256": "6c3fd0a4ffdbc7a2ec91ff44d03a5ac5669cd954784707d5425ef8f3f26d68cc",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 409983,
+"sha256": "c72d9f8bea121c3bdba8d5f1359a3796d3f304e5bf69f3002064ea298eb0ea30",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Story_06_ots.jpg",
+"size": 229364,
+"sha256": "f3e474e4819b39e21abda5eefe987e7d15055616453f515ba677b7c2326480b1",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/RF_Cam_Wide.jpg",
+"size": 351408,
+"sha256": "e3180303bedb9ad73760adb0d19cd62bb9d69c09b054f7b9bcac7479e0ac1f0e",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n1_morning.jpg",
+"size": 389295,
+"sha256": "10eeb83bda1dc313bdbafffc9c8d092e54e4ae78e797923e566d6a4317ca5b27",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n1_office.jpg",
+"size": 288667,
+"sha256": "afbfe7ec8a5e91d620197fb08a6306abe286cc4bcf2886cbae6bc6053cf8afd9",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n2_morning.jpg",
+"size": 312379,
+"sha256": "49301156d5acf17ed0aaa2a65823f1a928b4fb76ea3b13cdbe65a79c6b1f87f5",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n2_seventh_bell.jpg",
+"size": 234512,
+"sha256": "f7dd2556a288018502b6d7e2e9eb0381eb9c552d00c50d7b7ed972314d10d520",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n3_morning.jpg",
+"size": 354759,
+"sha256": "3bf563fdfe3b11fdea266ede6ad1291b66309fdf4db64725d63a91d66ab56248",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n3_office.jpg",
+"size": 294503,
+"sha256": "36cc4b5eefda16740be2ed6e2d59ff222da2a74df86738454f29c01eaacf7961",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n3_tea.jpg",
+"size": 215048,
+"sha256": "6808909b9bb3ae099b9afd1aae4bd8e3099d52f37824976ae2a93f9f54dccec3",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n4_office.jpg",
+"size": 294680,
+"sha256": "da9956158e0a185490c36d9007c7fc501fae61ae41fe0d7802e13d896739353d",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n7_office.jpg",
+"size": 298789,
+"sha256": "549016e1001c741c41c58759167b37426b526607dadfa82c7f2f0b99c15496aa",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/n7_your_door.jpg",
+"size": 240641,
+"sha256": "2442af810b02c227aed5cbc33817612c44609ddab94ed7d42d91fce01b984527",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/stills_r1/stills.json",
+"size": 3942,
+"sha256": "82c6bd1c6ee316c07e23bbd3687e43a0b4c7fe9d236dc71199186249ed1cf77d",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/story.json",
+"size": 6743,
+"sha256": "1aa1932464a2a84749d3fba36a3b4a6dff02737946692182b5e272305ad4e193",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/office/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

@@ -1,0 +1,194 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3265,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3042,
+   "dark_share": 0.0203,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_FromDesk": {
+   "mean_luma": 0.1857,
+   "dark_share": 0.0772,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3561,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3109,
+   "dark_share": 0.0183,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3582,
+   "dark_share": 0.0001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.2656,
+   "dark_share": 0.0157,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.2314,
+   "dark_share": 0.0438,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": 0.2737,
+   "dark_share": 0.0133,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_ots": {
+   "mean_luma": 0.2179,
+   "dark_share": 0.0299,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.26,
+   "dark_share": 0.0053,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n1_morning": {
+   "mean_luma": 0.2402,
+   "dark_share": 0.0095,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n1_office": {
+   "mean_luma": 0.294,
+   "dark_share": 0.0215,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_morning": {
+   "mean_luma": 0.2908,
+   "dark_share": 0.0138,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_seventh_bell": {
+   "mean_luma": 0.238,
+   "dark_share": 0.0065,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_morning": {
+   "mean_luma": 0.2963,
+   "dark_share": 0.019,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_office": {
+   "mean_luma": 0.2941,
+   "dark_share": 0.0216,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_tea": {
+   "mean_luma": 0.2186,
+   "dark_share": 0.0083,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n4_office": {
+   "mean_luma": 0.2941,
+   "dark_share": 0.0216,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n7_office": {
+   "mean_luma": 0.3006,
+   "dark_share": 0.0216,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n7_your_door": {
+   "mean_luma": 0.2253,
+   "dark_share": 0.0037,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_office": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1, n3, n4 and n7 office"
+  },
+  "n4_morning": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1 to n3 morning, a dim floor corner"
+  },
+  "n5_morning": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1 to n3 morning, a dim floor corner"
+  },
+  "n5_office": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1, n3, n4 and n7 office"
+  },
+  "n6_morning": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1 to n3 morning, a dim floor corner"
+  },
+  "n6_office": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as n1, n3, n4 and n7 office"
+  }
+ },
+ "warnings": []
+}
