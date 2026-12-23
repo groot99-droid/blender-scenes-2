@@ -1,0 +1,104 @@
+[
+{
+"path": "out/wdi/under_ice/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/logs/refine.log",
+"size": 9206,
+"sha256": "9bcc2a4ebd08bef968268a962f2f0bf8a491f7a5395d6d76b2531706e0e62d24",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/logs/stills_r1.log",
+"size": 2236,
+"sha256": "e95eb755a8cb8c12ac00e0222326615fffa71a3798b519028ace82d7bb0f6b09",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/refine.json",
+"size": 20390,
+"sha256": "15f7dae4e8c9423a756c76c9d53858e9767c41aa71900a8b1ad12340f412849b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/refined.blend",
+"size": 91258530,
+"sha256": "0248b7dc4a67b86d1e4c55a54d8cd58541f71e9c470307302365bbb540288b5d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/sheet_r1.jpg",
+"size": 1166284,
+"sha256": "3fe463e29e5019cc0629f11d47592df26535190298d4c6579ac6b5d462afc34a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Detail.jpg",
+"size": 570262,
+"sha256": "4c432c9fac27553ea7946aa6c69ed9ca2d0e3273247f206133420ec84e30934a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Entrance.jpg",
+"size": 647939,
+"sha256": "c15ad79378dd7518ad3ea889a7b0be2b9620229783ad9a7764758f28c49e7da0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Fix_Ledge.jpg",
+"size": 560407,
+"sha256": "103fff987142c930467ad3ab44746f647eca8402010c3832d2d258dc76f102f8",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Fix_Rift.jpg",
+"size": 567682,
+"sha256": "a7b3d72fbd5e42f3779b2363b80171d17b20cda6fa5cca4b3a95a72f91c600e3",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Fix_Stores.jpg",
+"size": 534389,
+"sha256": "f4ccf27f41d9549fe17a7a8ac1edc8e71c29193a17224144a6162eb53182af66",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Group.jpg",
+"size": 658864,
+"sha256": "19e8a26f737b45c7f9acb73032dd95b884415ea61112e4b69b9538fd32c0fd1b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Story_02_ots.jpg",
+"size": 487422,
+"sha256": "f85a0bffe997d25e5d11e3691f9b9e3c63a9217cc928c5b6b62d33f4528d6dbc",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/RF_Cam_Wide.jpg",
+"size": 534147,
+"sha256": "ec5d330fa3de6b6ed8cb16d226da622ccb8a8154662e9b3734e20629731ee395",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_r1/stills.json",
+"size": 1549,
+"sha256": "03fc4167dbaa847339260a10f80b1cc7b7adb9d88338f0e9903bf65dc282e243",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/under_ice.ok",
+"size": 141,
+"sha256": "6a7ef2c968ae6ecca047c131df49e3bc6603fbcab3ead3e36aaa85862f423f0c",
+"parts": 0
+}
+]
