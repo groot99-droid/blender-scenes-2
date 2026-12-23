@@ -1,0 +1,46 @@
+00:02.258  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/spore-weaver-valley/refined.blend"
+00:05.660  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:17.639  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+01:39.338  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 94s
+01:43.755  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+03:37.315  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 118s
+03:42.386  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+06:42.129  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Fix_Relay.jpg'
+RENDERED RF_Cam_Fix_Relay in 185s
+06:48.549  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+08:43.931  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Fix_River.jpg'
+RENDERED RF_Cam_Fix_River in 121s
+08:49.471  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+11:44.118  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Fix_Web.jpg'
+RENDERED RF_Cam_Fix_Web in 180s
+11:49.474  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+13:38.454  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 114s
+13:43.541  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+16:11.098  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 152s
+16:15.998  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+17:45.422  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 94s
+17:50.389  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+20:05.436  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 140s
+20:10.680  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+21:55.718  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 110s
+22:00.949  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+25:10.262  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 194s
+25:16.854  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+27:49.404  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 159s
+27:55.703  render           | Saved: '/tmp/cat_probe_q_u6_axi/probe.jpg'
+31:19.567  render           | Saved: '/workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final/b1-valley.jpg'
+RENDERED b1-valley in 210s
+CAT DONE /workspace/job/out/esc/lira-calyx/spore-weaver-valley/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
