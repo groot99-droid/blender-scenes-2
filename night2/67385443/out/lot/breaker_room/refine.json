@@ -1,0 +1,738 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "secret_ops",
+ "scene": "breaker_room",
+ "tag": "breaker_room",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/breaker_room/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:27:44",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 17.2,
+  "measure_after": 0.1,
+  "checks": 8.0,
+  "patch": 40.9,
+  "pack": 0.1,
+  "save": 1.4,
+  "total": 67.9
+ },
+ "tris_before": {
+  "objects": 20,
+  "tris": 5922,
+  "tris_with_instances": 5922
+ },
+ "script": "/workspace/job/refine/lot/secret_ops/refine_secret_ops.py",
+ "refine": {
+  "changed": [
+   "walls rebuilt in geometry: 13 finish objects (about 102 coursed units: blocks, tiles or panels with real joints), stopping at every door, window, sign and fitting",
+   "suspended ceiling rebuilt: 15 lay-in tiles on real main and cross tees, 0 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced",
+   "Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, white_plaster_02",
+   "15 runs of surface conduit on the walls above head height (tube, saddles, couplings, junction boxes)",
+   "3 crumpled scraps of paper and card along the foot of the walls (real folded sheets, under 2 cm tall)",
+   "1163 grains of grit along the foot of the walls, bunched in the corners, none on a panel the page moves",
+   "4 clusters of cartons, bin bags, crates and pallets against the walls",
+   "6 cans, cups, wrappers and newspaper pages dropped on the open floor",
+   "7 printed notices pinned to the walls (real typefaces)",
+   "film light: the scene's 35 lights x0.45 (every other one x0.15: half the bank off), 1 glows, the world x0.3: motivated contrast, not the game's flat fill",
+   "ceiling services: 8 sprinkler heads, 4 smoke detectors, 1 air diffusers",
+   "12 switch and socket plates on the walls",
+   "surface life spliced into 19 of the scene's 22 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)",
+   "water stains with tide-lines on 2 ceiling material(s): Ceiling_Concrete, MAT_rf_secret_ops_ceiling_tile, Steel",
+   "a film of dust on the upward faces of 19 materials",
+   "story: label tag: a lockout tag on circuit B",
+   "story: poster diagram: the wiring diagram",
+   "story: torch torch: a torch on the floor"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera 4_alarm",
+   "camera plan",
+   "skirting: the scene has its own",
+   "door casings: the scene has its own",
+   "27 lights of the scene (its own light set, as saved)",
+   "no bevel on 1 object(s) the page moves or swaps (Rack_, FloorPanel_, SecCam_, DoorLeaf_, Mirror_, Hazard_)",
+   "the Emergency_Emit material and the scene's second light set: untouched (the page switches them)"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Detail",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_01_silhouette",
+   "RF_Cam_Story_01_ots"
+  ],
+  "lights": [
+   {
+    "name": "L001",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 31.5
+   }
+  ],
+  "notes": [
+   "scene read: 15 Art meshes, 22 materials, 25 colliders from COL_ objects (15 wall, 4 floor, 3 ceiling, 0 step, 3 furniture boxes), 12 layout points, 27 lights that render, 5 cameras",
+   "floor finishes seen by rays: Floor_Concrete 100%; ceiling: Ceiling_Concrete 80%, Steel 16%",
+   "Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster",
+   "FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 44% of the frame x4, foreground covers 33% of the frame x2, foreground covers 47% of the frame x1",
+   "storycam: shot 3 (insert, breakers) not placed: outside the set x123, subject blocked x83, subject cut by the frame edge x13",
+   "storycam: shot 5 (insert, tag) not placed: against or inside geometry x61, subject not met by the centre ray x37, in the floor x7",
+   "storycam: shot 7 (reveal, trafo) not placed: outside the set x15, subject share 1.00 off x12, against or inside geometry x9"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 77,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "4_alarm",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 82,
+  "tris": 81634,
+  "tris_with_instances": 105470
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.09,
+     "objects": 6,
+     "top_object": "Trafo_02",
+     "top_share": 0.618,
+     "plane_share": 0.41,
+     "thing_share": 0.618,
+     "one_plane": false,
+     "median_m": 2.84
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.181,
+     "objects": 12,
+     "top_object": "RF_BreakerRoom_Skin_upper_009",
+     "top_share": 0.312,
+     "plane_share": 0.34,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 2.64
+    },
+    "RF_Cam_Group": {
+     "miss": 0.319,
+     "objects": 9,
+     "top_object": "Trafo_01",
+     "top_share": 0.215,
+     "plane_share": 0.208,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 8.56
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.208,
+     "objects": 13,
+     "top_object": "RF_BreakerRoom_Skin_upper_009",
+     "top_share": 0.333,
+     "plane_share": 0.347,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 2.39
+    },
+    "1_arrival": {
+     "miss": 0.139,
+     "objects": 15,
+     "top_object": "RF_BreakerRoom_Skin_upper_009",
+     "top_share": 0.333,
+     "plane_share": 0.375,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 2.2
+    },
+    "2_wide": {
+     "miss": 0.326,
+     "objects": 12,
+     "top_object": "Shell_Ceiling_Concrete",
+     "top_share": 0.194,
+     "plane_share": 0.257,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 3.9
+    },
+    "3_detail": {
+     "miss": 0.125,
+     "objects": 10,
+     "top_object": "RF_BreakerRoom_Skin_upper_012",
+     "top_share": 0.389,
+     "plane_share": 0.403,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 3.44
+    },
+    "4_alarm": {
+     "miss": 0.326,
+     "objects": 12,
+     "top_object": "Shell_Ceiling_Concrete",
+     "top_share": 0.194,
+     "plane_share": 0.257,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 3.9
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.396,
+     "objects": 13,
+     "top_object": "RF_BreakerRoom_Skin_upper_008",
+     "top_share": 0.125,
+     "plane_share": 0.153,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 8.6
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.069,
+     "objects": 7,
+     "top_object": "RF_BreakerRoom_Skin_upper_012",
+     "top_share": 0.472,
+     "plane_share": 0.493,
+     "thing_share": 0.472,
+     "one_plane": false,
+     "median_m": 5.08
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.285,
+     "objects": 14,
+     "top_object": "Trafo_01",
+     "top_share": 0.194,
+     "plane_share": 0.188,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 7.99
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_BreakerRoom_Skin_upper_011",
+     "top_share": 0.549,
+     "plane_share": 1.0,
+     "thing_share": 0.549,
+     "one_plane": true,
+     "median_m": 1.16
+    },
+    "RF_Cam_Story_05_ots": {
+     "miss": 0.153,
+     "objects": 7,
+     "top_object": "RF_BreakerRoom_Skin_upper_010",
+     "top_share": 0.389,
+     "plane_share": 0.451,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 4.51
+    },
+    "plan": {
+     "miss": 0.792,
+     "objects": 4,
+     "top_object": "Shell_Floor_Concrete",
+     "top_share": 0.181,
+     "plane_share": 0.194,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 39.97
+    }
+   }
+  },
+  "materials": {
+   "objects": 86,
+   "materials": 61,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_BreakerRoom_Flakes_flyer",
+      "kind": "default"
+     },
+     {
+      "object": "RF_BreakerRoom_Flakes_kraft",
+      "kind": "default"
+     },
+     {
+      "object": "RF_BreakerRoom_Flakes_receipt",
+      "kind": "default"
+     },
+     {
+      "object": "RF_BreakerRoom_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 1,
+    "list": [
+     {
+      "material": "Emergency_Emit",
+      "why": "base colour is black, no texture, no emission",
+      "objects": 2,
+      "for_example": [
+       "RF_breaker_room_UI_Rest_decor_signs",
+       "decor_fittings"
+      ]
+     }
+    ]
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "1 materials can only render black, first: Emergency_Emit"
+  ],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 7.9
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/breaker_room.json",
+  "ops": 40,
+  "done": 40,
+  "failed": [],
+  "notes": [
+   "op 11: RF_Fix_Switch_2: nothing below it within 20 m, not moved",
+   "op 11: RF_Fix_Switch_9: nothing below it within 20 m, not moved",
+   "op 17: RF_Fix_Rack_1: nothing below it within 20 m, not moved",
+   "op 21: RF_Fix_Chair_1: nothing below it within 20 m, not moved",
+   "op 26: RF_Fix_Crate_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "2_wide",
+   "3_detail",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 40.9
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 240473875,
+ "polyhaven": [
+  {
+   "id": "brushed_concrete",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brushed_concrete",
+   "in_catalogue": false,
+   "files": [
+    "brushed_concrete_ao_2k.jpg",
+    "brushed_concrete_arm_2k.jpg",
+    "brushed_concrete_diff_2k.jpg",
+    "brushed_concrete_disp_2k.jpg",
+    "brushed_concrete_nor_gl_2k.jpg",
+    "brushed_concrete_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "ceiling_tile",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ceiling_tile",
+   "in_catalogue": false,
+   "files": [
+    "ceiling_tile_diff.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_008",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_008",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_008_ao_2k.jpg",
+    "concrete_wall_008_arm_2k.jpg",
+    "concrete_wall_008_diff_2k.jpg",
+    "concrete_wall_008_disp_2k.jpg",
+    "concrete_wall_008_nor_gl_2k.jpg",
+    "concrete_wall_008_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hangar_concrete_floor",
+   "in_catalogue": true,
+   "files": [
+    "hangar_concrete_floor_ao_2k.jpg",
+    "hangar_concrete_floor_arm_2k.jpg",
+    "hangar_concrete_floor_diff_2k.jpg",
+    "hangar_concrete_floor_disp_2k.jpg",
+    "hangar_concrete_floor_nor_gl_2k.jpg",
+    "hangar_concrete_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "metal_grate_rusty",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/metal_grate_rusty",
+   "in_catalogue": false,
+   "files": [
+    "metal_grate_rusty_ao_2k.jpg",
+    "metal_grate_rusty_arm_2k.jpg",
+    "metal_grate_rusty_diff_2k.jpg",
+    "metal_grate_rusty_disp_2k.jpg",
+    "metal_grate_rusty_nor_gl_2k.jpg",
+    "metal_grate_rusty_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_02",
+   "in_catalogue": true,
+   "files": [
+    "white_plaster_02_ao_2k.jpg",
+    "white_plaster_02_arm_2k.jpg",
+    "white_plaster_02_diff_2k.jpg",
+    "white_plaster_02_disp_2k.jpg",
+    "white_plaster_02_nor_gl_2k.jpg",
+    "white_plaster_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-finale/air-handler",
+   "section": "esc_comfy",
+   "file": "air-handler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/shielded-locker",
+   "section": "esc_comfy",
+   "file": "shielded-locker.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "dr-tox-finale/switchboard-console",
+   "section": "esc_comfy",
+   "file": "switchboard-console.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "dr-tox-rise/archive-cabinet",
+   "section": "esc_comfy",
+   "file": "archive-cabinet.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "esc_oil_drums",
+   "section": "scp_sets",
+   "file": "esc_oil_drums.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/log-cabinet",
+   "section": "esc_comfy",
+   "file": "log-cabinet.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lot_pallet_jack",
+   "section": "scp_sets",
+   "file": "lot_pallet_jack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/boiler",
+   "section": "esc_comfy",
+   "file": "boiler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/office-chair",
+   "section": "esc_comfy",
+   "file": "office-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/work-lamp",
+   "section": "esc_comfy",
+   "file": "work-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/metal_office_desk",
+   "section": "library",
+   "file": "metal_office_desk.glb",
+   "source": "Khronos glTF Blender I/O v5.1.18",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/metal_toolbox",
+   "section": "library",
+   "file": "metal_toolbox.glb",
+   "source": "Khronos glTF Blender I/O v5.1.19",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/power_box_01",
+   "section": "library",
+   "file": "power_box_01.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: 1 materials can only render black, first: Emergency_Emit"
+ ],
+ "log": [
+  "0s built scene: 142 objects, 5922 triangles, 5 cameras",
+  "0s note: scene read: 15 Art meshes, 22 materials, 25 colliders from COL_ objects (15 wall, 4 floor, 3 ceiling, 0 step, 3 furniture boxes), 12 layout points, 27 lights that render, 5 cameras",
+  "0s note: floor finishes seen by rays: Floor_Concrete 100%; ceiling: Ceiling_Concrete 80%, Steel 16%",
+  "1s note: Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster",
+  "1s ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: walls rebuilt in geometry: 13 finish objects (about 102 coursed units: blocks, tiles or panels with real joints), stopping at every door, window, sign and fitting",
+  "2s ph_texture ceiling_tile: diff",
+  "2s changed: suspended ceiling rebuilt: 15 lay-in tiles on real main and cross tees, 0 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced",
+  "2s changed: Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, white_plaster_02",
+  "3s changed: 15 runs of surface conduit on the walls above head height (tube, saddles, couplings, junction boxes)",
+  "3s changed: 3 crumpled scraps of paper and card along the foot of the walls (real folded sheets, under 2 cm tall)",
+  "3s changed: 1163 grains of grit along the foot of the walls, bunched in the corners, none on a panel the page moves",
+  "3s changed: 4 clusters of cartons, bin bags, crates and pallets against the walls",
+  "3s changed: 6 cans, cups, wrappers and newspaper pages dropped on the open floor",
+  "3s changed: 7 printed notices pinned to the walls (real typefaces)",
+  "3s changed: film light: the scene's 35 lights x0.45 (every other one x0.15: half the bank off), 1 glows, the world x0.3: motivated contrast, not the game's flat fill",
+  "3s changed: ceiling services: 8 sprinkler heads, 4 smoke detectors, 1 air diffusers",
+  "3s changed: 12 switch and socket plates on the walls",
+  "4s changed: surface life spliced into 19 of the scene's 22 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "4s changed: arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)",
+  "4s changed: water stains with tide-lines on 2 ceiling material(s): Ceiling_Concrete, MAT_rf_secret_ops_ceiling_tile, Steel",
+  "4s changed: a film of dust on the upward faces of 19 materials",
+  "4s note: FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run",
+  "4s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "4s interface: found 1 devices: screen/readout",
+  "4s interface: 0 screens rebuilt (0 live feeds)",
+  "4s interface: 0 controls rebuilt",
+  "6s storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "6s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "6s storycam: placed 1 of 1 shots (3829 rays)",
+  "6s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "6s storycam: placed 0 of 1 shots (1023 rays)",
+  "9s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "9s storycam: placed 0 of 1 shots (3151 rays)",
+  "9s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "9s storycam: placed 1 of 1 shots (2091 rays)",
+  "11s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "11s storycam: placed 0 of 1 shots (1124 rays)",
+  "11s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "11s storycam: placed 1 of 1 shots (3700 rays)",
+  "11s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "12s storycam: placed 0 of 1 shots (3585 rays)",
+  "13s storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors",
+  "13s storycam: placed 1 of 1 shots (2698 rays)",
+  "17s lotstory: story round 13s: 3 props, 1 devices, 5 cameras",
+  "26s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "26s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 1 black materials",
+  "26s WARNING checks: 1 materials can only render black, first: Emergency_Emit",
+  "26s patch 0 hide 2 objects with what hangs on them (2): Trafo_01, Trafo_02",
+  "26s patch 1 hide 1 objects with what hangs on them (1): RF_breaker_room_Story_tag",
+  "26s patch 2 hide 1 objects with what hangs on them (1): RF_BreakerRoom_Skin_upper_011",
+  "26s patch 3 hide 1 objects with what hangs on them (1): RF_BreakerRoom_Clutter_cartons_00",
+  "26s ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough",
+  "26s patch 4 texture hangar_concrete_floor, 3 m, on Shell_Floor_Concrete",
+  "26s ph_texture brushed_concrete: ao, arm, diff, disp, nor_gl, rough",
+  "26s patch 5 texture brushed_concrete, 3 m, on Shell_Ceiling_Concrete",
+  "26s ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough",
+  "26s patch 6 texture concrete_wall_008, 2 m, on Barrier_01",
+  "26s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "26s patch 7 texture green_metal_rust, 2 m, on Breaker_01, Breaker_02, Breaker_03",
+  "26s ph_texture metal_grate_rusty: ao, arm, diff, disp, nor_gl, rough",
+  "26s patch 8 texture metal_grate_rusty, 1 m, on RF_BreakerRoom_Ceiling_00",
+  "26s patch 9 duplicate 3 copies of RF_BreakerRoom_Ceiling_00: RF_Fix_Tray_1, RF_Fix_Tray_2, RF_Fix_Tray_3",
+  "26s patch 10 light_set L000, L001, L002, L003 and 23 more",
+  "27s prop RF_Fix_Switch_1: 1 objects from switchboard-console.glb",
+  "27s patch 11 add_model 10 copies of prop dr-tox-finale/switchboard-console, 1.15 x 0.82 x 2.00 m: RF_Fix_Switch_1, RF_Fix_Switch_2, RF_Fix_Switch_3, RF_Fix_Switch_4 and 6 more",
+  "28s prop RF_Fix_AirHandler_1: 1 objects from air-handler.glb",
+  "28s patch 12 add_model 2 copies of prop dr-tox-finale/air-handler, 2.67 x 1.86 x 2.50 m: RF_Fix_AirHandler_1, RF_Fix_AirHandler_2",
+  "29s prop RF_Fix_Boiler_1: 1 objects from boiler.glb",
+  "29s patch 13 add_model 1 copies of prop man-eater/boiler, 3.20 x 1.95 x 2.68 m: RF_Fix_Boiler_1",
+  "31s prop RF_Fix_GenCart_1: 1 objects from generator-cart.glb",
+  "31s patch 14 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.32 x 1.32 x 1.25 m: RF_Fix_GenCart_1",
+  "32s prop RF_Fix_WorkLamp_1: 1 objects from work-lamp.glb",
+  "33s patch 15 add_model 1 copies of prop man-eater/work-lamp, 1.35 x 1.34 x 1.60 m: RF_Fix_WorkLamp_1",
+  "47s prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb",
+  "49s patch 16 add_model 1 copies of prop esc_oil_drums, 1.60 x 1.49 x 1.60 m: RF_Fix_Drums_1",
+  "50s prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb",
+  "50s patch 17 add_model 4 copies of prop dr-tox-fall/steel-shelving-rack, 1.02 x 1.26 x 2.00 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4",
+  "53s prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb",
+  "53s patch 18 add_model 4 copies of prop dr-tox-finale/shielded-locker, 0.73 x 0.84 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4",
+  "53s prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb",
+  "53s patch 19 add_model 1 copies of library ph/metal_office_desk, 1.90 x 0.90 x 0.75 m: RF_Fix_Desk_1",
+  "54s prop RF_Fix_Toolbox_1: 6 objects from metal_toolbox.glb",
+  "54s patch 20 add_model 2 copies of library ph/metal_toolbox, 0.50 x 0.45 x 0.36 m: RF_Fix_Toolbox_1, RF_Fix_Toolbox_2",
+  "55s prop RF_Fix_Chair_1: 1 objects from office-chair.glb",
+  "55s patch 21 add_model 1 copies of prop man-eater/office-chair, 0.70 x 0.76 x 0.95 m: RF_Fix_Chair_1",
+  "57s prop RF_Fix_LogCab_1: 1 objects from log-cabinet.glb",
+  "57s patch 22 add_model 1 copies of prop lira-calyx/log-cabinet, 0.71 x 0.76 x 1.35 m: RF_Fix_LogCab_1",
+  "59s prop RF_Fix_Archive_1: 1 objects from archive-cabinet.glb",
+  "59s patch 23 add_model 1 copies of prop dr-tox-rise/archive-cabinet, 0.80 x 0.66 x 1.70 m: RF_Fix_Archive_1",
+  "59s prop RF_Fix_PowerBox_1: 2 objects from power_box_01.glb",
+  "59s patch 24 add_model 1 copies of library ph/power_box_01, 0.55 x 0.48 x 0.60 m: RF_Fix_PowerBox_1",
+  "61s prop RF_Fix_PalletJack_1: 1 objects from lot_pallet_jack.glb",
+  "61s patch 25 add_model 1 copies of prop lot_pallet_jack, 1.74 x 1.20 x 0.98 m: RF_Fix_PalletJack_1",
+  "62s prop RF_Fix_Crate_1: 1 objects from supply-crate.glb",
+  "62s patch 26 add_model 2 copies of prop dr-tox-rise/supply-crate, 1.10 x 0.71 x 0.71 m: RF_Fix_Crate_1, RF_Fix_Crate_2",
+  "62s patch 27 light_add RF_Fix_Light_WorkLamp SPOT 90",
+  "63s patch 28 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "63s patch 29 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "63s patch 30 camera_pose 2_wide: position 1 of 3 accepted",
+  "64s patch 31 camera_pose 3_detail: position 1 of 3 accepted",
+  "65s patch 32 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "65s patch 33 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "66s patch 34 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "66s patch 35 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted",
+  "66s patch 36 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted",
+  "66s patch 37 camera_skip 1_arrival: same axis as Entrance, two thirds blank corridor wall",
+  "66s patch 38 camera_skip 4_alarm: same frame as 2_wide",
+  "66s patch 39 camera_skip plan: map view from outside the set",
+  "66s patch breaker_room.json: 40 of 40 ops done, 0 failed",
+  "68s saved refined.blend: 5922 -> 81634 triangles, 77 objects added"
+ ]
+}
