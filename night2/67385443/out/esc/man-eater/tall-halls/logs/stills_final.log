@@ -1,0 +1,46 @@
+00:01.819  blend            | Read blend: "/workspace/job/out/esc/man-eater/tall-halls/refined.blend"
+00:03.444  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.610  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+05:41.082  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 338s
+05:47.188  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+11:10.119  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 329s
+11:16.429  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+16:40.451  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Fix_Painter.jpg'
+RENDERED RF_Cam_Fix_Painter in 330s
+16:46.782  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+22:32.733  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 352s
+22:41.177  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+31:37.107  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 544s
+31:43.885  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+37:28.427  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 351s
+37:34.772  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+42:58.959  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Story_03_dutch.jpg'
+RENDERED RF_Cam_Story_03_dutch in 330s
+43:06.228  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+48:09.316  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 310s
+48:14.900  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+53:52.304  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 343s
+53:58.276  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+59:34.609  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/c1_halls.jpg'
+RENDERED c1_halls in 342s
+59:41.524  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+01:05:47.928  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/d2_duty_paint.jpg'
+RENDERED d2_duty_paint in 373s
+01:05:53.094  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+01:14:28.605  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/d7_duty_walk.jpg'
+RENDERED d7_duty_walk in 521s
+01:14:36.072  render           | Saved: '/tmp/cat_probe_plt0ijbt/probe.jpg'
+01:22:56.193  render           | Saved: '/workspace/job/out/esc/man-eater/tall-halls/stills_final/n7_windigo.jpg'
+RENDERED n7_windigo in 508s
+CAT DONE /workspace/job/out/esc/man-eater/tall-halls/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
