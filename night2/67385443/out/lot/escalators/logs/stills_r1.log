@@ -1,0 +1,51 @@
+00:01.049  blend            | Read blend: "/workspace/job/out/lot/escalators/refined.blend"
+00:02.270  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.984  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+02:00.167  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 118s
+02:14.528  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+04:23.076  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/2_wide.jpg'
+RENDERED 2_wide in 143s
+04:39.379  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+06:52.947  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 150s
+07:06.245  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+09:04.860  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 132s
+09:20.110  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+11:25.321  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 140s
+11:40.962  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+13:29.345  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Fix_Casing.jpg'
+RENDERED RF_Cam_Fix_Casing in 124s
+13:42.580  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+15:32.571  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Fix_Landing.jpg'
+RENDERED RF_Cam_Fix_Landing in 123s
+15:45.890  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+17:22.650  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 110s
+17:34.674  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+19:16.591  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 114s
+19:30.813  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+21:16.420  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 120s
+21:28.085  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+23:07.484  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Story_03_leading.jpg'
+RENDERED RF_Cam_Story_03_leading in 111s
+23:20.848  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+25:19.525  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 132s
+SKIPPED RF_Cam_Story_05_insert: fix: close-up of a blank casing panel
+25:32.569  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+27:30.002  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 130s
+27:43.035  render           | Saved: '/tmp/cat_probe_17u_58y6/probe.jpg'
+29:39.518  render           | Saved: '/workspace/job/out/lot/escalators/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 130s
+SKIPPED plan: fix: map view with void at both sides
+CAT DONE /workspace/job/out/lot/escalators/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
