@@ -1,0 +1,21 @@
+{
+ "cameras": {},
+ "warnings": [
+  "RF_Cam_Story_01_last_of_the_light: exposure check failed: Error: Out of memory in CUDA queue enqueue (integrator_shade_volume)\nError: Out of memory in CUDA queue enqueue (integrator_shade_volume)\n",
+  "RF_Cam_Story_01_last_of_the_light: black frame, try 1 of 3",
+  "RF_Cam_Story_02_her_husband_s_rake: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_02_her_husband_s_rake: black frame, try 1 of 3",
+  "RF_Cam_Story_03_brine: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_03_brine: black frame, try 1 of 3",
+  "RF_Cam_Story_04_the_tide_pools: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_04_the_tide_pools: black frame, try 1 of 3",
+  "RF_Cam_Story_05_kelp_trails: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_05_kelp_trails: black frame, try 1 of 3",
+  "RF_Cam_Story_06_two_sets_or_one: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_06_two_sets_or_one: black frame, try 1 of 3",
+  "RF_Cam_Story_07_the_shuttered_lantern: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_07_the_shuttered_lantern: black frame, try 1 of 3",
+  "RF_Cam_Story_08_edge_of_the_beam: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_08_edge_of_the_beam: black frame, try 1 of 3"
+ ]
+}

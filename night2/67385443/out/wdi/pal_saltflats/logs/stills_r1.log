@@ -1,0 +1,51 @@
+00:04.358  blend            | Read blend: "/workspace/job/out/wdi/pal_saltflats/refined.blend"
+00:06.987  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:22.609  cycles           | ERROR Out of memory in CUDA queue enqueue (integrator_shade_volume)
+00:22.609  cycles           | ERROR Refer to the Cycles GPU rendering documentation for possible solutions:
+                            | https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html
+                            | 
+DEVICE CUDA ['NVIDIA GeForce RTX 3090']
+Error: Out of memory in CUDA queue enqueue (integrator_shade_volume)
+Error: Out of memory in CUDA queue enqueue (integrator_shade_volume)
+WARNING RF_Cam_Story_01_last_of_the_light: exposure check failed: Error: Out of memory in CUDA queue enqueue (integrator_shade_volume)
+Error: Out of memory in CUDA queue enqueue (integrator_shade_volume)
+
+00:23.389  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_01_last_of_the_light.jpg'
+WARNING RF_Cam_Story_01_last_of_the_light: black frame, try 1 of 3
+00:23.918  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:24.120  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_02_her_husband_s_rake: still dark (mean 0.000) with +0.00 EV, limit 3
+00:24.513  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_02_her_husband_s_rake.jpg'
+WARNING RF_Cam_Story_02_her_husband_s_rake: black frame, try 1 of 3
+00:24.785  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:24.973  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_03_brine: still dark (mean 0.000) with +0.00 EV, limit 3
+00:25.345  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_03_brine.jpg'
+WARNING RF_Cam_Story_03_brine: black frame, try 1 of 3
+00:25.610  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:25.806  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_04_the_tide_pools: still dark (mean 0.000) with +0.00 EV, limit 3
+00:26.201  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_04_the_tide_pools.jpg'
+WARNING RF_Cam_Story_04_the_tide_pools: black frame, try 1 of 3
+00:26.472  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:26.665  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_05_kelp_trails: still dark (mean 0.000) with +0.00 EV, limit 3
+00:27.042  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_05_kelp_trails.jpg'
+WARNING RF_Cam_Story_05_kelp_trails: black frame, try 1 of 3
+00:27.299  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:27.481  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_06_two_sets_or_one: still dark (mean 0.000) with +0.00 EV, limit 3
+00:27.843  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_06_two_sets_or_one.jpg'
+WARNING RF_Cam_Story_06_two_sets_or_one: black frame, try 1 of 3
+00:28.097  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:28.277  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_07_the_shuttered_lantern: still dark (mean 0.000) with +0.00 EV, limit 3
+00:28.630  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_07_the_shuttered_lantern.jpg'
+WARNING RF_Cam_Story_07_the_shuttered_lantern: black frame, try 1 of 3
+00:28.884  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+00:29.068  render           | Saved: '/tmp/cat_probe_7o81ptkr/probe.jpg'
+WARNING RF_Cam_Story_08_edge_of_the_beam: still dark (mean 0.000) with +0.00 EV, limit 3
+00:29.449  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_08_edge_of_the_beam.jpg'
+WARNING RF_Cam_Story_08_edge_of_the_beam: black frame, try 1 of 3
+CAT error: black frame, to be rendered again: RF_Cam_Story_01_last_of_the_light, RF_Cam_Story_02_her_husband_s_rake, RF_Cam_Story_03_brine, RF_Cam_Story_04_the_tide_pools, RF_Cam_Story_05_kelp_trails, RF_Cam_Story_06_two_sets_or_one, RF_Cam_Story_07_the_shuttered_lantern, RF_Cam_Story_08_edge_of_the_beam
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)

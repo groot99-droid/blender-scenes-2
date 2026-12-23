@@ -1,0 +1,11 @@
+00:02.507  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+PAL [    0.4s] start pal_saltflats
+PAL [   37.4s] ground
+PAL [  202.0s] props
+PAL [  203.3s] built 213 objects, 1,329,988 tris in 203s
+Info: Saved as "refined.blend"
+PAL [  203.8s] saved /workspace/job/out/wdi/pal_saltflats/refined.blend
+PAL [  203.8s] done
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

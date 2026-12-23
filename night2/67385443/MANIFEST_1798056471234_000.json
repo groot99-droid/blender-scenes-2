@@ -1,0 +1,212 @@
+[
+{
+"path": "out/wdi/pal_saltflats/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/build.log",
+"size": 437,
+"sha256": "0962165629ce77ebdb7f0f3b03023dff42cfa9c554d6c4ff6b9baf85424d28b8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/stills_r1.log",
+"size": 4414,
+"sha256": "6275b2b77800c1d217e4e50bf02be37c0821f7be413276b8a7c4aa55982c2c4d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/support.log",
+"size": 4927,
+"sha256": "fecd1f2c3fe953a4b2f136ee42d9c6a32897e8add227923a0f7314eda8d8b226",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/pal_report.json",
+"size": 97,
+"sha256": "e98eb9547058245a1b24b6f87f6463f0dc1cb68b3ceb2db066c4c30d267a283f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/pal_saltflats.fail",
+"size": 30,
+"sha256": "59ec3ed5daddba7491303b8fe88660586c15017c622ec476c29739b07181d4c8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/refine.json",
+"size": 163,
+"sha256": "d14dab184354f8f40b4c8c0a78b8d5ccd362cbfa4b5a68209720a4b38221d27a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/refined.blend",
+"size": 19450948,
+"sha256": "fdc8be352ac9d82ae34bdca1f5a8553139dc65af9251df90504c7592efe05bd2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/stills.json",
+"size": 1324,
+"sha256": "4d7025a602939ce5ea66a531901ddfbf678cb76ce69a44d12e377f18e0c626fc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support.json",
+"size": 151763,
+"sha256": "878876491482b675ce3f6a880832b08b374dbd49ac33a88e1def1ca1447d1103",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_sheet.png",
+"size": 2802956,
+"sha256": "9a510949ff2d4adce1983d55b656cb84532d29b7f74c4b3fb29441e0580baa15",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s00.png",
+"size": 142944,
+"sha256": "2f68b8b552b813baf398efd5500647ce4658f11301fc05279d674a4c921f7c0a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s01.png",
+"size": 147806,
+"sha256": "5037873741d8c06ee2354ef96ad9255367669d284eb54aa3fc3b1a4db3b7f2e6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s02.png",
+"size": 51297,
+"sha256": "4fc109e4fca58bd98147380bbab8c8b0870d58b930747ed32daa8be3c5b8446a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s03.png",
+"size": 50938,
+"sha256": "1f1d3c6683cec5b663f0b8923f06e7ccf625cf550a1c79f2aa4d01197dc42fcd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s04.png",
+"size": 133803,
+"sha256": "823ed11e9b940956c33f3804aa1aabac777d9e2b187f1ab0655d437c4eaf15cb",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s05.png",
+"size": 133489,
+"sha256": "ee2a15fe7cbd17948176610cd3344e8ae2447a8eb0a5b7003b0adb6b31660099",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s06.png",
+"size": 56935,
+"sha256": "9fb30e23544c087b4d795411fc6c8fcf6bf8030eedc8ea6e98b7a40994b27e22",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s07.png",
+"size": 140272,
+"sha256": "7182125086e333878cc5c5c2d66164b39381e11d5b10d6547551e13c973e5b0f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s08.png",
+"size": 155919,
+"sha256": "a95b86eb9d82d9cb9c281cb63ad80d0f8963a5e30d7a16230cd52b5cd4181210",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s09.png",
+"size": 144995,
+"sha256": "312b3ac522b48ad8179bcde9f75838561a51763ebf8e283f280fc4970fd38193",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s10.png",
+"size": 51642,
+"sha256": "db019b21402a79e8613307cbe2edb1a34042699a01e544ac9a57f7bd461205e8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s11.png",
+"size": 134362,
+"sha256": "507603e40f16f549e662cddc659b6bc574196775af5d69144415efab1b8c17d5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s12.png",
+"size": 48520,
+"sha256": "08a722a27f42adf0015dd28b8f510ecbd223977206b299a7e5088d1371a1bc49",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s13.png",
+"size": 35545,
+"sha256": "9407d4d3b57acd844fc5a30fe94f11dd98457488ae4bdc984d6a524dce88f442",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s14.png",
+"size": 130468,
+"sha256": "57ba253a450efc7b37cc391309468b71f8fa1d81e9255107d960b1268e65549f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s15.png",
+"size": 147501,
+"sha256": "f1c6f8a9bd076b2c0be628d743b9724d585eef7efcc3cb38ed47a687c01e284b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s16.png",
+"size": 152551,
+"sha256": "dea48cc2e3bd2da34babc81e6e38282c445b12f8efa9c8884d50fb2d1db99ec6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s17.png",
+"size": 142282,
+"sha256": "3e8c1798c7bea0f89e1d5bf260f1a44ecaa7de348a914d63499d3ea6ea331bec",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s18.png",
+"size": 121399,
+"sha256": "ad700712240af5a02969c79e1ee05b94fb15654a34b9b51a72e6a81fcd69eb4f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s19.png",
+"size": 118653,
+"sha256": "205e9a04c630e564b69f7caed3b5e4a85d35ad7492674fb83e16d80b917b9d53",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s20.png",
+"size": 90426,
+"sha256": "06dcb8ab0e2f5b3db508da72d845dce380c6a54d9d1cd58798f4f81d271fcb5a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s21.png",
+"size": 136010,
+"sha256": "27e0a159338722e3f225e2406720c908a40c1020f6e0db76dcd48bb205fd7b28",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s22.png",
+"size": 149010,
+"sha256": "cfd462830a6389e0ff7f353571183c240e1ef274c630f71a470f722a02d4bc69",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s23.png",
+"size": 145977,
+"sha256": "14b3533b03a3502146a22a4ee8c8dee29e97f09ce3d12a857bcb8f9b5484a2d7",
+"parts": 0
+}
+]
