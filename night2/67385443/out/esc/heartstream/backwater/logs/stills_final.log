@@ -1,0 +1,37 @@
+00:01.563  blend            | Read blend: "/workspace/job/out/esc/heartstream/backwater/refined.blend"
+00:02.435  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.170  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+04:10.546  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 248s
+04:13.999  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+09:54.092  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 344s
+09:57.232  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+15:36.162  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Fix_Reef.jpg'
+RENDERED RF_Cam_Fix_Reef in 342s
+15:39.287  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+22:05.063  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 389s
+22:07.536  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+27:09.396  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 304s
+27:12.450  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+32:28.424  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Story_02_establishing.jpg'
+RENDERED RF_Cam_Story_02_establishing in 319s
+32:31.977  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+37:19.774  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 291s
+37:22.721  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+41:47.248  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 268s
+41:49.930  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+47:04.651  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 317s
+47:07.855  render           | Saved: '/tmp/cat_probe_qsbg9oaw/probe.jpg'
+53:04.279  render           | Saved: '/workspace/job/out/esc/heartstream/backwater/stills_final/s3_backwater.jpg'
+RENDERED s3_backwater in 360s
+CAT DONE /workspace/job/out/esc/heartstream/backwater/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

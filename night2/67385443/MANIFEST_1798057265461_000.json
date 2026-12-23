@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/heartstream/backwater/backwater.final.ok",
+"size": 70,
+"sha256": "c5c37da8fb265709852200acf7c9545c013ffbb29efa416c1a4a1050610d467e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/logs/sheet.log",
+"size": 180,
+"sha256": "27cefb2a7674302d47f3e95e1edab8350b651d52b221537d26e930ad1b5dfdc3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/logs/stills_final.log",
+"size": 2660,
+"sha256": "dd5de13ee579eda62960e6cf8974811add069819b36b7cbe7947186540c610aa",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/sheet.jpg",
+"size": 1042685,
+"sha256": "93b4aa42fd4199ad9051e6f6f444d88b695ec023e066804cf409b9cbcae2bdde",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Detail.jpg",
+"size": 362696,
+"sha256": "043cc305c11e9e9cad40370138b2ff37f7452dba2a59e2a407fc6de21ef56f4e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Entrance.jpg",
+"size": 350020,
+"sha256": "aaeb6c1d0784466de2a852f9e7543c14acadd79f0eb8c7fc0d17eb6c3ed90e25",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Fix_Reef.jpg",
+"size": 357158,
+"sha256": "33b243e84ae4faf27f18589deb4ed1fada1d482c081a0f7ea10555ab542511f4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Group.jpg",
+"size": 360144,
+"sha256": "c6b290a302d984a18b1e67d192509cb689934327f9efd776ee0a1aca013bb555",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 358037,
+"sha256": "b0c45309767886b41ad5ced94c60daa4b629963213ccf50f64fccd82b30f2935",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Story_02_establishing.jpg",
+"size": 385427,
+"sha256": "f5e5d45b74f5d2fbb12c9fbd49c0e66d12766550c041afe160fa0373dfbadb53",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 365290,
+"sha256": "3c0a0c4f4dcaaef68af4aba360873bf1d819d1514d6f80ef4ce07401826cdbbe",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Story_04_dutch.jpg",
+"size": 223490,
+"sha256": "1018cae1ed0ac4c8f6266fc49467d187fed88e12dba45ebb196f3d674cc98bd8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/RF_Cam_Wide.jpg",
+"size": 380452,
+"sha256": "e70254faddae4472961b8190ddbc85c6e658878eb9242b343d0335e483b79e1f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/s3_backwater.jpg",
+"size": 341818,
+"sha256": "db5e7a96ea54b4d2c6b20d25845d697becb2f4d774d5b7ea9cdfb366eb9bf9e5",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/backwater/stills_final/stills.json",
+"size": 1424,
+"sha256": "337c8878519158923072fdb0ae1f5ec29edb994f46bf627619892654075e4250",
+"parts": 0
+}
+]
