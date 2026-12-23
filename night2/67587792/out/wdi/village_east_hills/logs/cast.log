@@ -1,0 +1,15 @@
+00:00.915  blend            | Read blend: "/workspace/job/out/wdi/village_east_hills/refined.blend"
+/workspace/job/refine/cast.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m.use_nodes or m.node_tree is None:
+[cast] set: 1775 objects, 1518 render-visible, 259 hidden from rays
+23:19:53 | INFO: Data are loaded, start creating Blender stuff
+23:19:53 | INFO: Blender create Mesh node geometry_0
+23:19:53 | INFO: glTF import finished in 0.69s
+[rf    2s] prop RF_Cast_01_bandit: 3 objects from bandit.glb
+[cast]   target not found: {'model': 'Frostbound_Outpost'}
+[cast]   pose stand failed: nowhere to stand: the target {'model': 'Frostbound_Outpost'} was not found
+[cast] member 1 bandit: dropped nowhere to stand: the target {'model': 'Frostbound_Outpost'} was not found
+Info: No new files have been packed
+Info: Saved copy as "cast.blend"
+[cast] saved /workspace/job/out/wdi/village_east_hills/cast.blend
+CAST DONE 0 placed, 1 dropped, 0 stills

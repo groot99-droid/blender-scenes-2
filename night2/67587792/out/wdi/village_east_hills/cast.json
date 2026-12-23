@@ -1,0 +1,62 @@
+{
+ "project": "wdi",
+ "family": "village",
+ "scene": "village_east_hills",
+ "status": "ok",
+ "blend": "/workspace/job/out/wdi/village_east_hills/refined.blend",
+ "table": "/workspace/job/refine/cast/wdi.json",
+ "started": "2026-12-23 23:19:52",
+ "members": [
+  {
+   "n": 1,
+   "id": "bandit",
+   "who": "the Bandit",
+   "model": "wdi_char/bandit",
+   "beat": "outpost",
+   "lore": "village/story/village_east_hills.json: 'the Outpost where the outlaws hole up ... The Bandit's road out with the Vane strongbox ran this way to the sea'",
+   "doing": "at the outlaws' Outpost, watching the road",
+   "stray_bones": {},
+   "hem_verts_to_shins": 0,
+   "rig": {
+    "bones": 44,
+    "roles": 14,
+    "missing": [],
+    "capes": [],
+    "forward_from": "foot mesh",
+    "followers": 1,
+    "skirt": [],
+    "head": "spine.005",
+    "spine": "spine.001",
+    "clips": [
+     "Running",
+     "Walking"
+    ]
+   },
+   "target": null,
+   "beat_focus": [
+    165.97,
+    32.02,
+    22.14
+   ],
+   "status": "dropped",
+   "reason": "nowhere to stand: the target {'model': 'Frostbound_Outpost'} was not found"
+  }
+ ],
+ "placed": 0,
+ "dropped": 1,
+ "cameras": {
+  "cast": [],
+  "existing_seeing_cast": [],
+  "test": []
+ },
+ "cast_blend": "/workspace/job/out/wdi/village_east_hills/cast.blend",
+ "stills": [],
+ "seconds": 3.7,
+ "log": [
+  "1s set: 1775 objects, 1518 render-visible, 259 hidden from rays",
+  "2s   target not found: {'model': 'Frostbound_Outpost'}",
+  "2s   pose stand failed: nowhere to stand: the target {'model': 'Frostbound_Outpost'} was not found",
+  "2s member 1 bandit: dropped nowhere to stand: the target {'model': 'Frostbound_Outpost'} was not found",
+  "4s saved /workspace/job/out/wdi/village_east_hills/cast.blend"
+ ]
+}

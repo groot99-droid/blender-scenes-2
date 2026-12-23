@@ -1,0 +1,26 @@
+[
+{
+"path": "out/wdi/village_east_hills/cast.blend",
+"size": 662175438,
+"sha256": "80975a73c4799b7af24a887c9274305f057525ed65d1e97552684208ccad8055",
+"parts": 8
+},
+{
+"path": "out/wdi/village_east_hills/cast.json",
+"size": 1733,
+"sha256": "b068395d147fea436ae9b8f8363807a551d402dc9cae6499357b4eaf2bf37045",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/cast.log",
+"size": 998,
+"sha256": "a8b684ea5f29297375b567b729aaa3b83f5f582de2ddadcf152a08ba5d4eeb9f",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/village_east_hills.cast.ok",
+"size": 89,
+"sha256": "8d7f0462140b575549d8b6f32221939d96839e743443e245b50064af82776524",
+"parts": 0
+}
+]
