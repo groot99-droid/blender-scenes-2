@@ -1,0 +1,134 @@
+[
+{
+"path": "out/esc/heartstream/elders-cavern/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/elders-cavern.ok",
+"size": 142,
+"sha256": "ab77f1b232ece0a78ae690677e5bd81aacc76d69593f510bfd4e49e6167b4fd4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/logs/refine.log",
+"size": 10551,
+"sha256": "b3bdeb25816f7ba21c3c6ea56ae4f2180cdc515ff65c3fee74a830a1e2720d1d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/logs/stills_r1.log",
+"size": 3440,
+"sha256": "44e64cfabf74cbbaa8ba3e01ed4a603beb4188ef25c75919f816a6ba3d5133d2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/refine.json",
+"size": 23738,
+"sha256": "37639af5206e32a5bc9a52da549fe4dd4c13cb26ee706342d35c435b88b1b7d8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/refined.blend",
+"size": 73846036,
+"sha256": "673a9a62c87d41dc6b211308b1ccbd70881b68816ce60aa88c8139559776acc2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/sheet_r1.jpg",
+"size": 1328665,
+"sha256": "0c13f4341b1396524c96149d25ae36f00bf020283ae5a16636e972ce9e7710b4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Detail.jpg",
+"size": 341343,
+"sha256": "c09495de9bf06ebb3372ab23641ce50e0768dc196c16ce94e0c9f3345ffa6ee5",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Entrance.jpg",
+"size": 406073,
+"sha256": "16d298b47bf3b6f614179b5a6cc39ddd6ad7ee049b98340244c39d5ea3b6ba8e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 382197,
+"sha256": "0e2d5d824646c635f8e3ddc17f246197518716fa730160121d32085f46300243",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 284933,
+"sha256": "fa1b61c1115016a23444632d890be9f634f2e57a077dcbfa9a28096c69415aea",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 226547,
+"sha256": "d425a8c7ad2efdedd96af7332da6248f66d597fd31ff479e934f1beb19783ba1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_04_reveal.jpg",
+"size": 258706,
+"sha256": "647d339c2b40a29f80432b7e59acab3168f9a1d36d67f7638c81dd9c9523971e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 307516,
+"sha256": "1f1e01dcdc4fe709f124962915ab921f81d45c18015e2adab02c5affa19043ab",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_06_silhouette.jpg",
+"size": 306770,
+"sha256": "b62004296596cb6ac90b960fc774ab2976e7090e2bb65ab4ae4985ea291abb9a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_07_insert.jpg",
+"size": 383117,
+"sha256": "cb2364e539da11871ac52081a6ff92fcc13892f6150a1c3d68d9bb9319db1f49",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_08_dutch.jpg",
+"size": 285075,
+"sha256": "683fa1702bee3b31a53ea39bb4498c832ffd81309d2efa314f924a490df185ba",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_09_leading.jpg",
+"size": 382419,
+"sha256": "52d488fd96869e4b4f3c8109e42fac491a943c69417cc9a5890e0f47bee925f0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Wide.jpg",
+"size": 375985,
+"sha256": "5d5035cddd26fc51994847e36bc8ecb6faf03ccea59ef178833117c442e50c51",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/s3_recognition.jpg",
+"size": 402397,
+"sha256": "2b2bac4eef6f0dd80c38f59bec8b6cbbef6aa5f5f5f1edd5a0ca8e6434ba0805",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/stills_r1/stills.json",
+"size": 1880,
+"sha256": "32a6d5148193f79714b23590b3cfe88d74c03c1a4f45ce21952e3081f642e30f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/elders-cavern/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]

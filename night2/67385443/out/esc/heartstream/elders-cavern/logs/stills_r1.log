@@ -1,0 +1,46 @@
+00:01.731  blend            | Read blend: "/workspace/job/out/esc/heartstream/elders-cavern/refined.blend"
+00:03.372  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:14.279  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+04:23.507  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 260s
+04:27.486  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+08:44.586  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 261s
+08:48.238  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+13:22.414  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 278s
+13:26.343  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+17:43.785  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 261s
+17:46.802  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+21:38.212  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 234s
+21:41.202  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+26:01.726  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 263s
+26:05.074  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+31:10.713  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 309s
+31:14.891  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+35:59.331  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_06_silhouette.jpg'
+RENDERED RF_Cam_Story_06_silhouette in 289s
+36:03.659  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+41:01.872  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 303s
+41:06.385  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+46:36.356  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_08_dutch.jpg'
+RENDERED RF_Cam_Story_08_dutch in 334s
+46:40.893  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+51:33.474  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Story_09_leading.jpg'
+RENDERED RF_Cam_Story_09_leading in 297s
+51:37.840  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+56:36.364  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 303s
+56:40.656  render           | Saved: '/tmp/cat_probe_0bgtejt1/probe.jpg'
+01:01:34.351  render           | Saved: '/workspace/job/out/esc/heartstream/elders-cavern/stills_r1/s3_recognition.jpg'
+RENDERED s3_recognition in 298s
+CAT DONE /workspace/job/out/esc/heartstream/elders-cavern/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
