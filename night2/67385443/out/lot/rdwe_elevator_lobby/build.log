@@ -1,0 +1,7 @@
+00:00.988  blend            | Read blend: "/workspace/job/src/lot/Farway-city-street/blender/scenes/rdwe_elevator_lobby.blend"
+LOT_BUILD rdwe_elevator_lobby: 157 objects, 67 Art meshes, 29 COL_, 17 lights, 4 cameras, greybox False, relinked 7, packed 7, missing 0
+Info: Saved copy as "built.blend"
+LOT_BUILD saved /workspace/job/out/lot/rdwe_elevator_lobby/built.blend
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
