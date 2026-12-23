@@ -1,0 +1,31 @@
+00:00.633  blend            | Read blend: "/workspace/job/out/esc/endless-temple/unlit-gallery/refined.blend"
+00:02.221  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.150  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+00:13.244  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+EXPOSURE RF_Cam_Detail: mean 0.012, +3.00 EV gives 0.078
+WARNING RF_Cam_Detail: still dark (mean 0.078) with +3.00 EV, limit 3
+01:16.797  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 75s
+01:19.840  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+02:03.859  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 47s
+02:07.933  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+03:15.969  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 73s
+03:21.029  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+04:28.716  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 72s
+04:32.867  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+05:13.943  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 45s
+05:17.028  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+05:57.352  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 43s
+06:00.789  render           | Saved: '/tmp/cat_probe_bwhhiumc/probe.jpg'
+07:06.259  render           | Saved: '/workspace/job/out/esc/endless-temple/unlit-gallery/stills_final/s3_unlit_gallery.jpg'
+RENDERED s3_unlit_gallery in 69s
+CAT DONE /workspace/job/out/esc/endless-temple/unlit-gallery/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
