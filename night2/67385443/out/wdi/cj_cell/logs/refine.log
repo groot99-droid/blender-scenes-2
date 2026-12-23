@@ -1,0 +1,49 @@
+00:01.032  blend            | Read blend: "/workspace/job/out/wdi/cj_cell/built.blend"
+[rf    1s] built scene: 31 objects, 123054 triangles, 0 cameras
+[rf    5s] step ok: shell: walls
+[rf    6s] step ok: shell: ceiling
+[rf   10s] step ok: shell: floor
+[rf   10s] step ok: grey box cj.barbell
+[rf   10s] step ok: grey box cj.sparring_post
+[rf   10s] note: no model (grey boxes left as built): cj.barbell (Barbell: an iron bar with two cast plates, resting on a low wooden stand); cj.sparring_post (Sparring post: a leather-padded timber post on a cross foot)
+[rf   10s] step ok: candle cj_lt_lamp
+[rf   10s] step ok: bar cloth
+[rf   10s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf   10s] step ok: grit
+[rf   10s] step ok: straw
+[rf   11s] step ok: print 0
+[rf   11s] step ok: print 1
+[rf   11s] step ok: wall clock
+[rf   11s] step ok: print 3
+[rf   11s] step ok: print 4
+[rf   11s] step ok: bill 0
+[rf   11s] step ok: bill 1
+20:13:44 | INFO: Data are loaded, start creating Blender stuff
+20:13:44 | INFO: Blender create Mesh node 0
+20:13:45 | INFO: glTF import finished in 0.29s
+[rf   11s] prop RF_cj_cell_crates_sacks: 1 objects from crates_sacks.glb
+[rf   11s] step ok: clutter crates_sacks
+[rf   12s] step ok: dado
+[rf   12s] step ok: wall posts
+20:13:47 | INFO: Data are loaded, start creating Blender stuff
+20:13:47 | INFO: Blender create Mesh node 0
+20:13:50 | INFO: glTF import finished in 3.42s
+[rf   17s] prop RF_cj_cell_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   17s] step ok: wdi_tankard_rack
+[rf   17s] step ok: cobwebs
+[rf   17s] step ok: dress
+[rf   74s] interface: found 0 devices: 
+[rf   94s] storycam: plan: 2 shots (9 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_insert, RF_Cam_StoryW_05_low, RF_Cam_Wide)
+[rf   94s] storycam: set 11.6 x 7.6 x 2.8 m, interior, floor -0.02; 0 doors, 10 entries, 4 lights, 9 lamps, 0 mirrors
+[rf   99s] storycam: placed 1 of 1 shots (2254 rays)
+[rf   99s] step ok: story
+[rf   99s] step ok: relight
+[rf  103s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf  103s] checks: 0 images relinked, 0 missing, 31 objects given a fallback material, 0 black materials
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  104s] saved refined.blend: 123054 -> 1326610 triangles, 136 objects added
+[rf  104s] REFINE OK cj_cell in 104s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

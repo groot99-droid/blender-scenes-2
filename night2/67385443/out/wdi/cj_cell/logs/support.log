@@ -1,0 +1,14 @@
+00:01.682  blend            | Read blend: "/workspace/job/out/wdi/cj_cell/refined.blend"
+[sc 0s] instancers: 35 instances: 2798
+[sc 5s] gathered 54 objects, 549 islands, 1245959 tris; skipped hang/scatter/hidden: 4 215 0
+[sc 9s] BVH built over 1245959 tris
+[sc 24s] contacts done in 15s
+[sc 27s] rigid bodies: 31 from 415 islands
+[sc 27s] support resolved in 3 rounds; 1 unsupported bodies of 31
+[sc 31s] supported-only BVH built
+[sc 31s] findings: 1 {'floating': 1, 'leaning on air': 0, 'overlapping': 0}
+[sc 31s] wrote /workspace/job/out/wdi/cj_cell/support.json
+[sc 31s] wrote /workspace/job/out/wdi/cj_cell/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

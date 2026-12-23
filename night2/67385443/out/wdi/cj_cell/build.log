@@ -1,0 +1,68 @@
+wdi.sh: cj_cell (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene cj_cell --out /workspace/job/out/wdi/cj_cell/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/cj_cell.json", "roomMd5": "15df15066aa733dfb848c042efcad2e0", "roomBakeMd5": "b9419652452aeb135a32c91d9e130102", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "3acc7a8b6eb250f8d62d5970117abec3", "lookRoomMd5": "29ce1982f004cbe5aeeb42f230d3f45d", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "cj_cell", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM cj_cell: room 10 x 6 x 2.7 m, openings window cj.window N -0.85..-0.15
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+20:13:07 | INFO: Data are loaded, start creating Blender stuff
+20:13:07 | INFO: Blender create Mesh node bench.002
+20:13:07 | INFO: glTF import finished in 0.01s
+PH painted_wooden_bench: 1 pieces, longest 1.16
+ROOM scan T_painted_wooden_bench: contrast gamma 0.56
+ROOM piece cj.bench: painted_wooden_bench box [4.48, -0.08, 0.00, 4.98, 1.08, 0.89] size 0.50 x 1.17 x 0.89
+20:13:08 | INFO: Data are loaded, start creating Blender stuff
+20:13:08 | INFO: Blender create Mesh node Cube.001
+20:13:08 | INFO: glTF import finished in 0.05s
+PH side_table_tall_01: 1 pieces, longest 0.76
+20:13:08 | INFO: Data are loaded, start creating Blender stuff
+20:13:08 | INFO: Blender create Mesh node Mesh
+20:13:09 | INFO: glTF import finished in 1.71s
+PH wooden_candlestick: 1 pieces, longest 0.22
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece cj.lamp: side_table_tall_01 box [4.60, 2.31, 0.00, 4.98, 2.69, 1.01] size 0.38 x 0.38 x 1.01
+20:13:21 | INFO: Data are loaded, start creating Blender stuff
+20:13:21 | INFO: Blender create Mesh node Slice.003
+20:13:21 | INFO: glTF import finished in 0.06s
+PH wooden_stool_01: 1 pieces, longest 0.44
+ROOM piece cj.stool: wooden_stool_01 box [-4.98, -0.71, 0.00, -4.54, -0.29, 0.44] size 0.44 x 0.43 x 0.44
+ROOM piece cj.barbell stands 0.54 m from its reference point (4.5, -0.5): moved, D4: from its tile (10,4), (4.5, -0.5), to the east wall's foot, north to south from y -1.6 to -0.3 (0.6 m from the tile's centre): laid east to west across the tile it left tiles (9,4) and (10,4) with no standing room between it and the bench's south end (the first no-bake build's walk)
+ROOM piece cj.barbell: box box [4.63, -1.60, 0.00, 4.98, -0.30, 0.65] size 0.35 x 1.30 x 0.65
+ROOM piece cj.sparring_post stands 0.21 m from its reference point (4.5, -2.5): moved, D4: 0.21 m from its tile's centre (4.5, -2.5) into the south-east corner, so the tile (10,6) keeps standing room beside it (the first no-bake build's walk)
+ROOM piece cj.sparring_post: box box [4.50, -2.80, 0.00, 4.80, -2.50, 1.70] size 0.30 x 0.30 x 1.70
+20:13:22 | INFO: Data are loaded, start creating Blender stuff
+20:13:22 | INFO: Blender create Mesh node Cylinder
+20:13:22 | INFO: Blender create Mesh node Plane
+20:13:22 | INFO: glTF import finished in 0.08s
+PH wooden_bucket_01: 2046 faces, 0.367, 0.341, 0.551 m
+ROOM scan T_wooden_bucket_01: contrast gamma 0.64
+ROOM piece cj.scrub_pail: wooden_bucket_01 box [-4.67, -2.68, 0.00, -4.33, -2.32, 0.55] size 0.34 x 0.37 x 0.55
+ROOM lights [('cj.lt_lamp', 'candle', (4.788008689880371, 2.5, 1.0260000228881836)), ('cj.lt_moon', 'moon', None)], pools at [(4.788008689880371, 2.5, 1.0260000228881836)], groups ['candle', 'moon', 'fill'], moon toward (0.219, 0.819, 0.53)
+PH masters removed: 9
+ROOM material seams split: +0 vertices
+ROOM bake targets 14, edges split adding 5439 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 0.50119, "E_pool": 0.50119, "E_cap": 7.01522, "pool_p90": 0.15621, "hot_p99": 1.09336, "hot_p99_display": 0.69905, "far_p2": 0.00032, "far_p10": 0.00034, "ink_D": 0.01102, "far_p2_over_ink": 0.01436, "far_p10_over_ink": 0.01528, "far_p10_display": 0.0, "ink_display": 0.07903, "k": 0.07955, "wdi_exposure": 6.3, "ink_target_luma": 22.65, "below_ink_vertices": 63458, "total_vertices": 66663, "below_ink_share": 0.9519, "lilac_fixed_vertices": 0, "purple_guard_vertices": 330, "step_ratio": 2.5, "step_raised_vertices": 225, "hot_eased_vertices": 1143, "share_at_floor": {"cj_cell_Wall_S": 1.0, "cj_cell_Wall_W": 1.0, "cj_cell_cj_bench": 1.0, "cj_cell_cj_stool": 1.0, "cj_cell_cj_sparring_post": 1.0, "cj_cell_cj_scrub_pail": 1.0, "cj_cell_Outside_Ground_N": 0.996, "cj_cell_Floor": 0.967, "cj_cell_cj_barbell": 0.947, "cj_cell_Ceiling": 0.786, "cj_cell_Wall_N": 0.75, "cj_cell_Wall_E": 0.648}, "corners": {"SW": {"vertices": 963, "raw_median_ink": 0.08, "raw_p5_ink": 0.01, "lifted_median_ink": 1.14, "lifted_p5_ink": 1.13, "display_median": 0.091}, "SE": {"vertices": 995, "raw_median_ink": 0.06, "raw_p5_ink": 0.02, "lifted_median_ink": 1.16, "lifted_p5_ink": 1.13, "display_median": 0.094}, "NW": {"vertices": 1062, "raw_median_ink": 0.05, "raw_p5_ink": 0.01, "lifted_median_ink": 1.14, "lifted_p5_ink": 1.13, "display_median": 0.092}, "NE": {"vertices": 873, "raw_median_ink": 3.52, "raw_p5_ink": 1.01, "lifted_median_ink": 3.73, "lifted_p5_ink": 2.16, "display_median": 0.244}}, "bakeSeconds": 0.0, "samples": 0, "light": "cell", "weights": {"candle": 1.0, "moon": 40.0, "fill": 4.0}, "lightNumbers": {"candle_wall": 36.5, "far_wall": 22.9, "far_wall_is": "Wall_W", "far_over_candle": 0.627, "moon_patch": 42.7, "floor_round": 42.7, "moon_over_floor": 1.0, "dim_floor": 42.7}}
+ROOM collision cj.bench: 1 boxes
+ROOM collision cj.lamp: 11 boxes
+ROOM collision cj.stool: 11 boxes
+ROOM collision cj.barbell: 1 boxes
+ROOM collision cj.sparring_post: 1 boxes
+ROOM collision cj.scrub_pail: 3 boxes
+ROOM spawn cell_9: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM spawn cell_10: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.806, "tilesReached": 60, "tilesNotReached": [], "portalNearestReachM": null, "portalFires": null, "pieceNearestM": {"cj.bench": 0.309, "cj.lamp": 0.204, "cj.stool": 0.114, "cj.barbell": 0.307, "cj.sparring_post": 0.309, "cj.scrub_pail": 0.117}}, "r0.35": {"spawnFree": true, "reachableShare": 0.781, "tilesReached": 57, "tilesNotReached": [[10, 3], [1, 6], [10, 6]], "portalNearestReachM": null, "portalFires": null, "pieceNearestM": {"cj.bench": 0.358, "cj.lamp": 0.257, "cj.stool": 0.131, "cj.barbell": 0.352, "cj.sparring_post": 0.357, "cj.scrub_pail": 0.147}}, "r0.40": {"spawnFree": true, "reachableShare": 0.759, "tilesReached": 57, "tilesNotReached": [[10, 3], [1, 6], [10, 6]], "portalNearestReachM": null, "portalFires": null, "pieceNearestM": {"cj.bench": 0.407, "cj.lamp": 0.307, "cj.stool": 0.145, "cj.barbell": 0.395, "cj.sparring_post": 0.407, "cj.scrub_pail": 0.175}}}
+ROOM spots []
+Info: Saved as "cj_cell.blend"
+ROOM saved /workspace/job/out/wdi/cj_cell/build/cj_cell.blend 13120380
+ROOM manifest /workspace/job/out/wdi/cj_cell/build/cj_cell.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/cj_cell/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/cj_cell/contract_built.json
+00:00.855  blend            | Read blend: "/workspace/job/out/wdi/cj_cell/built.blend"
+CONTRACT /workspace/job/out/wdi/cj_cell/contract_built.json {'nodes': 12, 'openings': 2, 'models': 0, 'meshy_tris': 0}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
