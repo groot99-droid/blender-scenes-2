@@ -1,0 +1,52 @@
+00:00.615  blend            | Read blend: "/workspace/job/out/esc/endless-temple/procession-road/refined.blend"
+00:01.089  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.832  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+01:01.010  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 60s
+01:03.264  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+01:23.044  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 22s
+01:25.112  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+02:31.655  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 69s
+02:34.100  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+02:53.284  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 22s
+02:55.498  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+03:29.808  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 37s
+03:32.924  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+04:36.015  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 66s
+04:39.187  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+05:53.060  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 77s
+05:56.009  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+06:33.017  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 40s
+06:36.428  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+07:25.386  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_06_silhouette.jpg'
+RENDERED RF_Cam_Story_06_silhouette in 52s
+07:28.386  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+08:14.051  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 49s
+08:17.627  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+09:17.785  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Story_08_dutch.jpg'
+RENDERED RF_Cam_Story_08_dutch in 64s
+09:20.706  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+10:07.324  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 50s
+10:10.207  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+10:48.821  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/s3_procession_choice.jpg'
+RENDERED s3_procession_choice in 41s
+10:51.626  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+11:25.897  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/s3_procession_road.jpg'
+RENDERED s3_procession_road in 37s
+11:28.981  render           | Saved: '/tmp/cat_probe_t4ld_hxt/probe.jpg'
+12:16.128  render           | Saved: '/workspace/job/out/esc/endless-temple/procession-road/stills_final/s3_scribe_wagon.jpg'
+RENDERED s3_scribe_wagon in 50s
+CAT DONE /workspace/job/out/esc/endless-temple/procession-road/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
