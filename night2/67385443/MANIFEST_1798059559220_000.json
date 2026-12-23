@@ -1,0 +1,128 @@
+[
+{
+"path": "out/esc/endless-temple/clerk-office/clerk-office.final.ok",
+"size": 70,
+"sha256": "a4d255f920c0f4817a9abe690f896aaba95ac1616d1d2e9dfddc0324388215a5",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/logs/sheet.log",
+"size": 186,
+"sha256": "22e8f20f4aeced78cce76de7fcefe878bad45d60a80198f89a5287a9177a2830",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/logs/stills_final.log",
+"size": 4221,
+"sha256": "31e55f95afcfe5ac46b102a23dd60015e952816bb9b678df57bf1df33b72c9bf",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/sheet.jpg",
+"size": 1684684,
+"sha256": "e74b3118cf20db5c25455f4ce8b817880b264cfca9328871e154c7f58b8cd37d",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Detail.jpg",
+"size": 418394,
+"sha256": "8411519beb9e10607fd4bd05ae2e4e02172bdf3d95d8bd014b4038c76fb165d1",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Entrance.jpg",
+"size": 408219,
+"sha256": "44c073ab556d1bb65cc07b0271fab19cc8303f20c629e626a6436a9a1c765ac3",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Fix_Desk.jpg",
+"size": 406541,
+"sha256": "1cf6a4143ee3421b455ad6e376309d48effd98a7c6d2d2c900ffa0e8481f6420",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Fix_RainWindow.jpg",
+"size": 318745,
+"sha256": "db25e037869644d5a17a9ceb05a163b7d9b3e2e7aaa3640da6bd5d8fd36c9cde",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Group.jpg",
+"size": 354974,
+"sha256": "13ba4262560ea07dab02c8a7c5978066ddca78aa3e58b373ecec7bc6cc42e15e",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 447872,
+"sha256": "1bfab9f74ce907f4b465fe4c91de904182ad1f7be3252c72e57081afdc0646fe",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 360305,
+"sha256": "bfd0626c072dcef05527a1ea977b1087aec70b18d2bcc72938f4009ec82678ef",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 320789,
+"sha256": "e4acbb2f3203941a357f31c4944994d522c2600866d01abb47bc41cc65493b59",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 405015,
+"sha256": "ff0f70add43ad0aa312e311e99466c5416963652b345f98934f789ab9aff7513",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 402242,
+"sha256": "65a5038c71ca38eee2ea930bd3e88f90f0f2c2eb227a1b8a67dbd2bd70bbc664",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 306849,
+"sha256": "e23490e91eb469f3d76cf4479e14d24c4b597670ba2ad0769b7e49624b307caa",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_07_silhouette.jpg",
+"size": 236197,
+"sha256": "ee7f9335fc5bbaf1a73909ea504f417f2a3ea14a1f8ef5af1ba2aee9e989feac",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_08_leading.jpg",
+"size": 363751,
+"sha256": "fba7eb28d36a1a73d5083dfabe6be5d72eefd6b2e05750746d6c002acfce9615",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Wide.jpg",
+"size": 454757,
+"sha256": "3033f9f9942c0480cdcb1fcd97584be252334d7bc56fc8a7493127e9167e9691",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/s3_clerk_office.jpg",
+"size": 392118,
+"sha256": "4d0215b2a7edb065b8dbee0c47fdcf6b232ee341c65c5abbd6a2ca3c70e86aeb",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/s3_hollin_choice.jpg",
+"size": 331489,
+"sha256": "028e4565859b473833a500972e344616b1e5939253fa92638e9b48548bf7d602",
+"parts": 0
+},
+{
+"path": "out/esc/endless-temple/clerk-office/stills_final/stills.json",
+"size": 2254,
+"sha256": "b03cefd091c2246aada739b27612de1ba8fd31affddb82d1915c0ec3c4e3d252",
+"parts": 0
+}
+]

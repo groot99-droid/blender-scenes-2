@@ -1,0 +1,55 @@
+00:02.051  blend            | Read blend: "/workspace/job/out/esc/endless-temple/clerk-office/refined.blend"
+00:06.621  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:34.721  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+08:12.457  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 486s
+08:34.651  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+14:21.274  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 369s
+14:38.974  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+19:04.657  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Fix_Desk.jpg'
+RENDERED RF_Cam_Fix_Desk in 283s
+19:20.117  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+24:44.029  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Fix_RainWindow.jpg'
+RENDERED RF_Cam_Fix_RainWindow in 339s
+25:03.202  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+30:52.479  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 368s
+31:08.814  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+35:33.998  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 281s
+35:50.315  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+40:04.146  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 270s
+40:20.181  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+45:35.391  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 331s
+45:49.102  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+49:59.900  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 264s
+50:12.800  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+54:58.553  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 299s
+55:18.420  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:02:06.680  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 428s
+01:02:22.794  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:09:42.781  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_07_silhouette.jpg'
+RENDERED RF_Cam_Story_07_silhouette in 456s
+01:10:04.327  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:15:34.308  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Story_08_leading.jpg'
+RENDERED RF_Cam_Story_08_leading in 351s
+01:15:55.404  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:23:16.165  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 462s
+01:23:38.258  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:29:51.818  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/s3_clerk_office.jpg'
+RENDERED s3_clerk_office in 396s
+01:30:08.454  render           | Saved: '/tmp/cat_probe_3efeebx7/probe.jpg'
+01:35:44.643  render           | Saved: '/workspace/job/out/esc/endless-temple/clerk-office/stills_final/s3_hollin_choice.jpg'
+RENDERED s3_hollin_choice in 353s
+CAT DONE /workspace/job/out/esc/endless-temple/clerk-office/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
