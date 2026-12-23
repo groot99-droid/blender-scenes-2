@@ -1,0 +1,4 @@
+lot.sh: gbi_L2_2 from /workspace/job/src/lot/Farway-overworld-sets/blender/scenes/gbi_L2_2.blend (worktree Farway-overworld-sets), 16 threads
+LOT_BUILD gbi_L2_2: 628 objects, 131 Art meshes, 124 COL_, 227 lights, 5 cameras, greybox False, relinked 13, packed 13, missing 0
+LOT_BUILD saved /workspace/job/out/lot/gbi_L2_2/built.blend
+lot.sh: wrote /workspace/job/out/lot/gbi_L2_2/built.blend (4829455 bytes), /workspace/job/out/lot/gbi_L2_2/built_layout.json, /workspace/job/out/lot/gbi_L2_2/build.json
