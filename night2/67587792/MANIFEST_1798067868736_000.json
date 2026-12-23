@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/dr-tox-finale/final-arcology/final-arcology.final.ok",
+"size": 70,
+"sha256": "c310297ea1d4c427b74113506737e7386aa193daecfbaa28a4f74e98f63a1a35",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/logs/sheet.log",
+"size": 187,
+"sha256": "3ebf89f17cd17449efe95aaeafe93cb700800b7af471afb8f19ed21ebf0c1731",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/logs/stills_final.log",
+"size": 4091,
+"sha256": "3e764035fcaab86d52210c24bd1f2c418056651c2a597b53706397e5a0f4301a",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/sheet.jpg",
+"size": 1389407,
+"sha256": "57bf11af635a328eb24960db6096a2bc9c4d89cd7ffa0c3d5c682e882037f209",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Detail.jpg",
+"size": 282127,
+"sha256": "dce049649cbd6183e481a1eafffd14673642784343d0cdc1ae29e648f8a7f221",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Entrance.jpg",
+"size": 335095,
+"sha256": "f187efd97fe43d5a574bf820317161e5109cbb776dacc5becc6286fb44dce68f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Fix_Camp.jpg",
+"size": 325019,
+"sha256": "ddbedc6427105a8f80e394b395dece9e085c939cefca79a7a2b4ac3864693462",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Fix_Lobby.jpg",
+"size": 292912,
+"sha256": "72b70b670ba2021de7cec8336d1d4a80455a39057d3659486b0802a049464ed6",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 354823,
+"sha256": "0db5004141b834396e7f9fa49347a568ee7a71b478e711f10a9acf673db8ac79",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 373076,
+"sha256": "4495d500779917136f60c5c5cbf6c55b3ea4645308b2a3910483046d08278e74",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 258407,
+"sha256": "ba355031eb253043d0a1a92ba98af91884afd2db521e0098e32dcf106a6b6b56",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 200595,
+"sha256": "7b1cd5d882433e15125e9ba27af86a5e698ed27d8255039aaf88ec150daf8dc5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_06_establishing.jpg",
+"size": 307080,
+"sha256": "3ff00d19c10a9990cc1107fceec35eab6b8d91ccc2b3b1ef1c4ad717b6863fbd",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_07_low.jpg",
+"size": 274655,
+"sha256": "e3d73d9545291e577b362afac2074672297b6b5ce376f450e6465d0304d9a6f3",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_08_insert.jpg",
+"size": 294728,
+"sha256": "46120a7aac20d3fcadae5359beffaac344e52eb3328917f090e0734472546b16",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Wide.jpg",
+"size": 365978,
+"sha256": "96dde79998ca48654965d9e60ff12578c8b15de5a9afa5da14a57c555f3b7330",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/s3_arcology_plinth.jpg",
+"size": 295346,
+"sha256": "128a4903d4bb1adf8d7e83384316fa07bf5176ca2f5bd73d725d66a54371212b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/s3_atrium_after.jpg",
+"size": 345543,
+"sha256": "6c8dc40178c801970d55e9406fbe0eeab4eef83121c34c4df9eaf0e0949f71d5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/s3_atrium_inside.jpg",
+"size": 346440,
+"sha256": "d74d562c698ebce333681badce9c3062adb4dd98905922def0e6164b6c0e3031",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-finale/final-arcology/stills_final/stills.json",
+"size": 2486,
+"sha256": "cbe9330483a968acc84ba2db2d0bfe2c7c103d2f1f5cdf4311f92c3299a3f133",
+"parts": 0
+}
+]

@@ -1,0 +1,54 @@
+00:00.837  blend            | Read blend: "/workspace/job/out/esc/dr-tox-finale/final-arcology/refined.blend"
+00:02.286  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.682  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+02:07.531  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 125s
+02:12.436  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+05:59.003  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 232s
+06:04.888  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+08:01.936  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Fix_Camp.jpg'
+RENDERED RF_Cam_Fix_Camp in 123s
+08:08.758  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+11:29.124  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Fix_Lobby.jpg'
+RENDERED RF_Cam_Fix_Lobby in 207s
+11:35.053  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+15:17.259  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 228s
+15:23.468  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+19:11.594  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 234s
+19:16.665  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+22:55.597  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 224s
+SKIPPED RF_Cam_Story_04_insert: fix: bare floor and nothing else
+23:00.309  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+26:30.237  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 215s
+26:35.783  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+28:39.290  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_06_establishing.jpg'
+RENDERED RF_Cam_Story_06_establishing in 129s
+28:44.995  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+31:29.411  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 170s
+31:33.533  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+33:54.118  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 145s
+SKIPPED RF_Cam_Story_09_dutch: fix: bare floor and nothing else
+34:00.719  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+37:11.650  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 198s
+37:17.379  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+39:49.827  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/s3_arcology_plinth.jpg'
+RENDERED s3_arcology_plinth in 158s
+39:55.120  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+43:34.128  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/s3_atrium_after.jpg'
+RENDERED s3_atrium_after in 224s
+43:40.684  render           | Saved: '/tmp/cat_probe_bv7bmxve/probe.jpg'
+47:04.164  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final/s3_atrium_inside.jpg'
+RENDERED s3_atrium_inside in 210s
+CAT DONE /workspace/job/out/esc/dr-tox-finale/final-arcology/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
