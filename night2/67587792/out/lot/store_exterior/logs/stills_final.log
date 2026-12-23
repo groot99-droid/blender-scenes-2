@@ -1,0 +1,36 @@
+00:00.787  blend            | Read blend: "/workspace/job/out/lot/store_exterior/refined.blend"
+00:02.364  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.905  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+01:06.243  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Beat_corral.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Beat_corral in 64s
+SKIPPED RF_Cam_Beat_stop: fix: empty grass, and empty tarmac with a bare hedge slab
+01:15.980  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+03:04.616  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Fix_Entrance.jpg'
+RENDERED RF_Cam_Fix_Entrance in 118s
+03:11.484  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+04:23.572  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Fix_Storefront.jpg'
+RENDERED RF_Cam_Fix_Storefront in 79s
+04:31.845  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+05:23.318  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Set_00.jpg'
+RENDERED RF_Cam_Set_00 in 60s
+05:29.330  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+06:07.099  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Set_01.jpg'
+RENDERED RF_Cam_Set_01 in 44s
+SKIPPED RF_Cam_Set_02: fix: empty grass, and empty tarmac with a bare hedge slab
+06:13.604  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+06:57.334  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Set_03.jpg'
+RENDERED RF_Cam_Set_03 in 50s
+07:03.571  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+07:52.500  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 55s
+07:58.850  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+08:43.317  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 51s
+08:48.916  render           | Saved: '/tmp/cat_probe_pxpvt5r8/probe.jpg'
+09:30.636  render           | Saved: '/workspace/job/out/lot/store_exterior/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 47s
+CAT DONE /workspace/job/out/lot/store_exterior/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

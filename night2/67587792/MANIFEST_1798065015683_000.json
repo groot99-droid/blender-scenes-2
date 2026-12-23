@@ -1,0 +1,86 @@
+[
+{
+"path": "out/lot/store_exterior/logs/sheet.log",
+"size": 172,
+"sha256": "6c6aad746fb49bb523ac78848aa9fae81085c5077516e7e25e4779b1c5f8fc55",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/logs/stills_final.log",
+"size": 2541,
+"sha256": "1679c5362f094f276772447f6d528b9dde006bb34784c13dadd956480ce3a2be",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/sheet.jpg",
+"size": 866157,
+"sha256": "b72e4393875baf48d03796ce8940308fd783311f60243ea840d702d3f7beee50",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Beat_corral.jpg",
+"size": 317439,
+"sha256": "8cf0b70da4dda457b61b8f91d30e318cdb2f8a50dc03011deee549853cb3fe26",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Fix_Entrance.jpg",
+"size": 314539,
+"sha256": "f428b02f0739f7a09b243e11439357b8f767760bac6d0f65016684990f903f9c",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Fix_Storefront.jpg",
+"size": 309757,
+"sha256": "5c4b71fff44259959127fdee921b0d0b72a2753da9321a82640eae455be587a5",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Set_00.jpg",
+"size": 377787,
+"sha256": "2cf84e6911f5fface05f339a27d7f1bd45967550f8d9dc70bf7e99ae381d7bf5",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Set_01.jpg",
+"size": 294206,
+"sha256": "00043377b88babf4667878f151582d82314d5315ad2ab8583adef5ee755beedb",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Set_03.jpg",
+"size": 332695,
+"sha256": "27d3c677e41f446a5d2947e75258f727e149dc4e49809934f5ea314cb5780b46",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 339057,
+"sha256": "a36a9ef5bddb73fdec779080f4729dfbb2054cb7b44545940da02adcb3fded7e",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 342580,
+"sha256": "9e1946fe08c4004847f608024b6415d7b28f77b0e0c0b3fe5367a7c4d5c839af",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 355838,
+"sha256": "d9e485309114f0b89777264054d8cd31ab5c98c13263b673259e54c1791354d8",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/stills_final/stills.json",
+"size": 1678,
+"sha256": "bf81ce7a6e1fa7134bf5f9919f3bb6aaf698bbf34e55611cf2fac4cb5cebf53e",
+"parts": 0
+},
+{
+"path": "out/lot/store_exterior/store_exterior.final.ok",
+"size": 69,
+"sha256": "0eb7b6ace5f24f988e65a65fcb28ea21269ce56ed2956cca9d8fb799e5778b2b",
+"parts": 0
+}
+]
