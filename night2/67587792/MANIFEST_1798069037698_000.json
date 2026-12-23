@@ -1,0 +1,152 @@
+[
+{
+"path": "out/wdi/forest_deep/forest_deep.final.ok",
+"size": 70,
+"sha256": "6263fe316fcb463b2983a691fded14bea0e717cb97786cda95a6de8e95d53237",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/sheet.log",
+"size": 170,
+"sha256": "7d0e5916eda79af069780db2474c1e1f7f370ccb4d8282d28fdc3dbaeb6e882f",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/stills_final.log",
+"size": 4763,
+"sha256": "e566883e685bfde67ffa8d518503339ef14298e47cb2ecdd8154ace166b65e5b",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/sheet.jpg",
+"size": 2219697,
+"sha256": "321ae39d81f54b344c44b3d0568c07cbda03f06635283c337daa21845cbd9b36",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/HM_StillCam.jpg",
+"size": 276962,
+"sha256": "f058c267cdbba3d4cfcda5aed1e10411a43c0a1abce65579a6cb472c78460862",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Detail.jpg",
+"size": 319410,
+"sha256": "4bfe2eccc6d8d31e2f8f1928432579846818d8dbe51a45ec60121bdaf8a0b374",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Entrance.jpg",
+"size": 351244,
+"sha256": "6856ec92c1f876b4580c59e82157a22beaa4368efa819a16ed04433199b9cd8d",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Group.jpg",
+"size": 391970,
+"sha256": "842423277676f5df90b6f1d5b0726ebb50a841490eca977b60f4a5257b5b9a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 479714,
+"sha256": "5a117eb43c4b5f488a396ec4d284ddb5bef7700ebdfd2ff5d9d29d85f0aa7ab8",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 442653,
+"sha256": "50c2f0744c9de8d289ec496b24b3820f7b9811dba1f56ca6e81fb5343d3c22d7",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_03_reveal.jpg",
+"size": 382632,
+"sha256": "065421476463d272eca19995dc7367f06e923d8369b0736f1aa1884e9337914f",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_04_silhouette.jpg",
+"size": 328631,
+"sha256": "88232347ce4a9c7630e68ac3b3df10a3dc8345f5bef76f1d0ebdec1750c5260d",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 293203,
+"sha256": "b07ff3aa3d7ed00f05a81164ae5edba61e8128757866b73048898e37663df1f1",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 207982,
+"sha256": "63b826ede58b4d75561551fed7190ea2844a53d5293ed859ed78149c62f199a3",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_07_silhouette.jpg",
+"size": 354032,
+"sha256": "5b85ba0d1a5fcbab3e365afab4407e3941ed84f816f2b7ff8634819a3a62d74c",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Story_08_dutch.jpg",
+"size": 316150,
+"sha256": "15891d17871606cebedfe156f5dda6c15798563653914df956ae258bca75a259",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/RF_Cam_Wide.jpg",
+"size": 312648,
+"sha256": "c12c932f47d53d37a548f4599dc8c809571e36266f462cea0f0da42631df060a",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_den.jpg",
+"size": 403269,
+"sha256": "84a50483c5f8b9aefda17f1222c7f2839f34bf9efd991cf8ae622bb2f3d4ed46",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_fen.jpg",
+"size": 413243,
+"sha256": "a16398b1d4b40da4ac0881c8b215ad3819e8e9d2186821b85c076cf933a4fc24",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_glade.jpg",
+"size": 322701,
+"sha256": "e2a0cd2a21db4b939d089010c7f037b78f314bdc254be99294dffc237a0925f6",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_grotto.jpg",
+"size": 409726,
+"sha256": "7a3f016b14a913063e9a29dd6df4b27d1f7d77014f0b617c5afe00ef55bc9df1",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_moll.jpg",
+"size": 375024,
+"sha256": "13c33a7ac036e23e83473e80961fd37838d9384a72d3fc28483ea1128df75bec",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_oak.jpg",
+"size": 765137,
+"sha256": "2db0b98f4694427a0f5d6c73f1b3695cb53a77a23fc0aa45e62ebb6e4f9e1ff8",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/WDI_Cam_overview.jpg",
+"size": 762932,
+"sha256": "fc8c0567dc255b89d6b8f2f1237ab6c98c6c42fc8db7fb31476d341c9280a74b",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_final/stills.json",
+"size": 2751,
+"sha256": "413fb5ee8b61876d39a991ed032a330dce39b6b4e1e7fb8e4efe6f6c7245c55b",
+"parts": 0
+}
+]
