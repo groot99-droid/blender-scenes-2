@@ -1,0 +1,169 @@
+00:00.697  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/storm-singing-ledge/built.blend"
+[rf    0s] built scene: 37 objects, 4012 triangles, 1 cameras
+[rf    0s] esc lira-calyx/storm-singing-ledge: exterior, 25 pieces, 5 props, 1 scenes, tier 2
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough
+[rf    1s] ph_texture gravel: diff, disp, nor_gl, rough
+[rf    1s] ground: 346 x 181 lines, 61576 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+23:35:13 | INFO: Data are loaded, start creating Blender stuff
+23:35:13 | INFO: Blender create Mesh node crystal-cluster
+23:35:13 | INFO: glTF import finished in 0.50s
+[rf    2s] prop RF_storm_singing_ledge_Prop_crystals-1: 1 objects from crystal-cluster.glb
+23:35:14 | INFO: Data are loaded, start creating Blender stuff
+23:35:14 | INFO: Blender create Mesh node field-recorder
+23:35:14 | INFO: glTF import finished in 0.56s
+[rf    3s] prop RF_storm_singing_ledge_Prop_recorder: 1 objects from field-recorder.glb
+23:35:14 | INFO: Data are loaded, start creating Blender stuff
+23:35:14 | INFO: Blender create Mesh node afu-meter
+23:35:15 | INFO: glTF import finished in 0.34s
+[rf    4s] prop RF_storm_singing_ledge_Prop_afu-meter: 1 objects from afu-meter.glb
+[rf    4s] props: 5 swapped, 0 without a usable model
+[rf   34s] interface: found 0 devices: 
+[rf   34s] storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   34s] storycam: set 60.6 x 30.6 x 20.6 m, exterior, floor -0.00; 0 doors, 1 entries, 3 lights, 0 lamps, 0 mirrors
+[rf  147s] storycam: placed 6 of 14 shots (23537 rays)
+[rf  164s] checks: 11 cameras looked through, 2 re-aimed, 0 left out
+[rf  164s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  164s] patch 0 hide 12 objects with what hangs on them (12): RF_storm_singing_ledge_Stone_circle-stone-1, RF_storm_singing_ledge_Stone_circle-stone-10, RF_storm_singing_ledge_Stone_circle-stone-11, RF_storm_singing_ledge_Stone_circle-stone-12 and 8 more
+[rf  164s] patch 1 hide 6 objects with what hangs on them (6): RF_storm_singing_ledge_Solid_banner-1, RF_storm_singing_ledge_Solid_banner-2, RF_storm_singing_ledge_Solid_banner-3, RF_storm_singing_ledge_Timber_banner-pole-1 and 2 more
+[rf  164s] ph_texture mossy_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  164s] patch 2 texture mossy_rock, 2.5 m, on RF_storm_singing_ledge_Solid_moss-ring
+23:37:55 | INFO: Data are loaded, start creating Blender stuff
+23:37:55 | INFO: Blender create Mesh node way-stone
+23:37:56 | INFO: glTF import finished in 0.35s
+[rf  165s] prop RF_Fix_StoneA_1: 1 objects from way-stone.glb
+[rf  165s] patch 3 add_model 3 copies of prop dr-tox-altrulan/way-stone, 1.39 x 1.33 x 2.35 m: RF_Fix_StoneA_1, RF_Fix_StoneA_2, RF_Fix_StoneA_3
+23:37:56 | INFO: Data are loaded, start creating Blender stuff
+23:37:56 | INFO: Blender create Mesh node tideline-stone
+23:37:56 | INFO: glTF import finished in 0.43s
+[rf  165s] prop RF_Fix_StoneB_1: 1 objects from tideline-stone.glb
+[rf  165s] patch 4 add_model 3 copies of prop lord-of-the-sea/tideline-stone, 1.70 x 1.66 x 2.10 m: RF_Fix_StoneB_1, RF_Fix_StoneB_2, RF_Fix_StoneB_3
+[rf  165s] patch 5 add_model 3 copies of prop dr-tox-altrulan/way-stone, 1.47 x 1.50 x 2.00 m: RF_Fix_StoneC_1, RF_Fix_StoneC_2, RF_Fix_StoneC_3
+[rf  165s] patch 6 add_model 3 copies of prop lord-of-the-sea/tideline-stone, 1.56 x 1.63 x 2.50 m: RF_Fix_StoneD_1, RF_Fix_StoneD_2, RF_Fix_StoneD_3
+[rf  165s] patch 7 add_model 4 copies of prop lira-calyx/crystal-cluster, 0.56 x 0.46 x 0.55 m: RF_Fix_GlowBig_1, RF_Fix_GlowBig_2, RF_Fix_GlowBig_3, RF_Fix_GlowBig_4
+[rf  166s] patch 8 add_model 6 copies of prop lira-calyx/crystal-cluster, 0.32 x 0.27 x 0.32 m: RF_Fix_GlowSmall_1, RF_Fix_GlowSmall_2, RF_Fix_GlowSmall_3, RF_Fix_GlowSmall_4 and 2 more
+[rf  166s] patch 9 material_new RF_Fix_GlowCrystal on RF_storm_singing_ledge_Prop_crystals-1_crystal-cluster, RF_storm_singing_ledge_Prop_crystals-1_crystal-cluster.001, RF_storm_singing_ledge_Prop_crystals-1_crystal-cluster.002, RF_Fix_GlowBig_1_RF_storm_singing_ledge_Prop_crystals-1_crystal-cluster and 9 more
+23:37:57 | INFO: Data are loaded, start creating Blender stuff
+23:37:57 | INFO: Blender create Mesh node realCap_Model_3
+23:37:57 | INFO: glTF import finished in 0.06s
+[rf  166s] prop RF_Fix_RimStone_1: 1 objects from rock_07_1k.gltf
+[rf  166s] patch 10 add_model 12 copies of prop rock_07, 0.40 x 0.75 x 0.34 m: RF_Fix_RimStone_1, RF_Fix_RimStone_2, RF_Fix_RimStone_3, RF_Fix_RimStone_4 and 8 more
+[rf  166s] prop RF_Fix_Tuft_1: 11 objects from grass_medium_02_1k.blend
+[rf  167s] patch 11 add_model 12 copies of prop grass_medium_02, 2.99 x 0.67 x 0.71 m: RF_Fix_Tuft_1, RF_Fix_Tuft_2, RF_Fix_Tuft_3, RF_Fix_Tuft_4 and 8 more
+[rf  167s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf  167s] patch 12 add_model 5 copies of prop fern_02, 2.39 x 2.33 x 0.45 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 1 more
+23:37:58 | INFO: Data are loaded, start creating Blender stuff
+23:37:58 | INFO: Blender create Mesh node tribe-banner
+23:37:59 | INFO: glTF import finished in 0.41s
+[rf  168s] prop RF_Fix_Banner_1: 1 objects from tribe-banner.glb
+[rf  168s] patch 13 add_model 4 copies of prop wrymwretch/tribe-banner, 2.01 x 1.06 x 3.90 m: RF_Fix_Banner_1, RF_Fix_Banner_2, RF_Fix_Banner_3, RF_Fix_Banner_4
+[rf  168s] patch 14 add_model 12 copies of prop rock_07, 0.26 x 0.50 x 0.22 m: RF_Fix_BannerFoot_1, RF_Fix_BannerFoot_2, RF_Fix_BannerFoot_3, RF_Fix_BannerFoot_4 and 8 more
+[rf  169s] patch 15 add_model 36 copies of prop rock_07, 0.68 x 0.66 x 0.28 m: RF_Fix_RimFill_1, RF_Fix_RimFill_2, RF_Fix_RimFill_3, RF_Fix_RimFill_4 and 32 more
+23:38:00 | INFO: Data are loaded, start creating Blender stuff
+23:38:00 | INFO: Blender create Mesh node 0
+23:38:00 | INFO: glTF import finished in 0.13s
+[rf  169s] prop RF_Fix_Talus_1: 1 objects from boulder_set.glb
+[rf  169s] patch 16 add_model 3 copies of prop boulder_set, 12.55 x 12.07 x 4.82 m: RF_Fix_Talus_1, RF_Fix_Talus_2, RF_Fix_Talus_3
+[rf  169s] patch 17 add_model 1 copies of prop boulder_set, 9.28 x 8.93 x 3.57 m: RF_Fix_CoverWest_1
+[rf  169s] patch 18 add_model 1 copies of prop boulder_set, 9.82 x 9.60 x 3.57 m: RF_Fix_CoverEast_1
+23:38:00 | INFO: Data are loaded, start creating Blender stuff
+23:38:00 | INFO: Blender create Mesh node rock_face_section_1_proxy
+23:38:01 | INFO: glTF import finished in 0.07s
+[rf  170s] prop RF_Fix_CliffA_1: 1 objects from rock_face_01_1k.gltf
+[rf  170s] patch 19 add_model 4 copies of prop rock_face_01, 23.72 x 20.33 x 14.75 m: RF_Fix_CliffA_1, RF_Fix_CliffA_2, RF_Fix_CliffA_3, RF_Fix_CliffA_4
+23:38:01 | INFO: Data are loaded, start creating Blender stuff
+23:38:01 | INFO: Blender create Mesh node rock_face_section_2_proxy
+23:38:01 | INFO: glTF import finished in 0.09s
+[rf  170s] prop RF_Fix_CliffB_1: 1 objects from rock_face_02_1k.gltf
+[rf  170s] patch 20 add_model 4 copies of prop rock_face_02, 20.67 x 17.11 x 17.32 m: RF_Fix_CliffB_1, RF_Fix_CliffB_2, RF_Fix_CliffB_3, RF_Fix_CliffB_4
+[rf  170s] patch 21 add_model 8 copies of prop boulder_set, 41.24 x 40.34 x 15.00 m: RF_Fix_Tor_1, RF_Fix_Tor_2, RF_Fix_Tor_3, RF_Fix_Tor_4 and 4 more
+[rf  170s] patch 22 add_model 6 copies of prop boulder_set, 5.28 x 5.54 x 2.22 m: RF_Fix_Crop_1, RF_Fix_Crop_2, RF_Fix_Crop_3, RF_Fix_Crop_4 and 2 more
+23:38:01 | INFO: Data are loaded, start creating Blender stuff
+23:38:01 | INFO: Blender create Mesh node split-boulder
+23:38:02 | INFO: glTF import finished in 0.31s
+[rf  171s] prop RF_Fix_Rock_1: 1 objects from split-boulder.glb
+[rf  171s] patch 23 add_model 8 copies of prop missing-campsites/split-boulder, 3.28 x 3.21 x 0.93 m: RF_Fix_Rock_1, RF_Fix_Rock_2, RF_Fix_Rock_3, RF_Fix_Rock_4 and 4 more
+[rf  171s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf  171s] patch 24 texture rock_face_03, 5 m, on RF_Fix_BannerFoot_10_rock_07, RF_Fix_BannerFoot_11_rock_07, RF_Fix_BannerFoot_12_rock_07, RF_Fix_BannerFoot_1_rock_07 and 99 more
+23:38:02 | INFO: Data are loaded, start creating Blender stuff
+23:38:02 | INFO: Blender create Mesh node tarp-tent
+23:38:03 | INFO: glTF import finished in 0.50s
+[rf  172s] prop RF_Fix_Tent_1: 1 objects from tarp-tent.glb
+[rf  172s] patch 25 add_model 1 copies of prop dr-tox-finale/tarp-tent, 4.57 x 4.62 x 2.77 m: RF_Fix_Tent_1
+23:38:03 | INFO: Data are loaded, start creating Blender stuff
+23:38:03 | INFO: Blender create Mesh node folding-cot
+23:38:03 | INFO: glTF import finished in 0.35s
+[rf  172s] prop RF_Fix_Cot_1: 1 objects from folding-cot.glb
+[rf  172s] patch 26 add_model 1 copies of prop dr-tox-finale/folding-cot, 1.75 x 2.02 x 0.70 m: RF_Fix_Cot_1
+23:38:03 | INFO: Data are loaded, start creating Blender stuff
+23:38:03 | INFO: Blender create Mesh node rucksack
+23:38:04 | INFO: glTF import finished in 0.32s
+[rf  173s] prop RF_Fix_Rucksack_1: 1 objects from rucksack.glb
+[rf  173s] patch 27 add_model 1 copies of prop stuffed-ones/rucksack, 0.62 x 0.63 x 0.50 m: RF_Fix_Rucksack_1
+23:38:04 | INFO: Data are loaded, start creating Blender stuff
+23:38:04 | INFO: Blender create Mesh node folding-field-table
+23:38:04 | INFO: glTF import finished in 0.30s
+[rf  173s] prop RF_Fix_FieldTable_1: 1 objects from folding-field-table.glb
+[rf  173s] patch 28 add_model 1 copies of prop lira-calyx/folding-field-table, 0.97 x 1.07 x 0.78 m: RF_Fix_FieldTable_1
+23:38:04 | INFO: Data are loaded, start creating Blender stuff
+23:38:04 | INFO: Blender create Mesh node gravimeter
+23:38:05 | INFO: glTF import finished in 0.32s
+[rf  174s] prop RF_Fix_Gravimeter_1: 1 objects from gravimeter.glb
+[rf  174s] patch 29 add_model 1 copies of prop lira-calyx/gravimeter, 1.05 x 1.05 x 1.30 m: RF_Fix_Gravimeter_1
+23:38:05 | INFO: Data are loaded, start creating Blender stuff
+23:38:05 | INFO: Blender create Mesh node relay-beacon
+23:38:05 | INFO: glTF import finished in 0.38s
+[rf  174s] prop RF_Fix_Relay_1: 1 objects from relay-beacon.glb
+[rf  174s] patch 30 add_model 1 copies of prop lira-calyx/relay-beacon, 1.17 x 1.16 x 1.80 m: RF_Fix_Relay_1
+23:38:05 | INFO: Data are loaded, start creating Blender stuff
+23:38:05 | INFO: Blender create Mesh node emitter-crate
+23:38:06 | INFO: glTF import finished in 0.73s
+[rf  175s] prop RF_Fix_Case_1: 1 objects from emitter-crate.glb
+[rf  176s] patch 31 add_model 2 copies of prop lira-calyx/emitter-crate, 1.05 x 0.86 x 0.39 m: RF_Fix_Case_1, RF_Fix_Case_2
+23:38:07 | INFO: Data are loaded, start creating Blender stuff
+23:38:07 | INFO: Blender create Mesh node supply-crate
+23:38:07 | INFO: glTF import finished in 0.46s
+[rf  176s] prop RF_Fix_Chest_1: 1 objects from supply-crate.glb
+[rf  176s] patch 32 add_model 1 copies of prop man-eater/supply-crate, 0.63 x 0.98 x 0.38 m: RF_Fix_Chest_1
+[rf  177s] patch 33 drop 4 of 4 objects stand: RF_Fix_FieldTable_1, RF_Fix_Gravimeter_1, RF_Fix_Relay_1, RF_Fix_Cot_1
+[rf  177s] patch 34 drop 4 of 4 objects stand: RF_Fix_Case_1, RF_Fix_Case_2, RF_Fix_Chest_1, RF_Fix_Rucksack_1
+23:38:08 | INFO: Data are loaded, start creating Blender stuff
+23:38:08 | INFO: Blender create Mesh node hand-lamp
+23:38:08 | INFO: glTF import finished in 0.32s
+[rf  177s] prop RF_Fix_LampTable_1: 1 objects from hand-lamp.glb
+[rf  178s] patch 35 add_model 1 copies of prop lira-calyx/hand-lamp, 0.17 x 0.14 x 0.32 m: RF_Fix_LampTable_1
+[rf  178s] patch 36 add_model 1 copies of prop lira-calyx/hand-lamp, 0.20 x 0.19 x 0.30 m: RF_Fix_LampGround_1
+[rf  178s] patch 37 rotate RF_storm_singing_ledge_PropFit_afu-meter euler [90, 0, 0]
+[rf  178s] patch 38 drop 1 of 1 objects stand: RF_storm_singing_ledge_PropFit_afu-meter
+[rf  178s] patch 39 light_add RF_Fix_Light_LampTable POINT 55
+[rf  178s] patch 40 light_add RF_Fix_Light_LampGround POINT 22
+[rf  178s] patch 41 light_add RF_Fix_Light_Tent POINT 20
+[rf  178s] patch 42 light_set lt-b3-peakborn-moss-glow
+[rf  178s] patch 43 light_add RF_Fix_Light_MossA POINT 85
+[rf  178s] patch 44 light_add RF_Fix_Light_MossB POINT 85
+[rf  178s] patch 45 light_add RF_Fix_Light_MossC POINT 85
+[rf  178s] patch 46 light_add RF_Fix_Light_MossD POINT 85
+[rf  178s] patch 47 light_add RF_Fix_Light_StormWest POINT 3000
+[rf  178s] patch 48 light_add RF_Fix_Light_StormEast POINT 3000
+[rf  178s] patch 49 light_add RF_Fix_Light_SkyFill SUN 0.7
+[rf  178s] patch 50 exposure -0.70 -> -0.30
+[rf  179s] patch 51 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  181s] patch 52 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  182s] patch 53 camera_pose b3-peakborn: position 1 of 3 accepted
+[rf  183s] patch 54 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  184s] patch 55 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  185s] patch 56 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  186s] patch 57 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted
+[rf  187s] patch 58 camera_pose RF_Cam_Story_06_silhouette: position 1 of 3 accepted
+[rf  190s] patch 59 camera_pose RF_Cam_Story_03_insert: position 3 of 3 accepted
+[rf  190s] patch 60 hide 3 objects with what hangs on them (6): RF_storm_singing_ledge_Prop_crystals-1, RF_storm_singing_ledge_Prop_crystals-2, RF_storm_singing_ledge_Prop_crystals-3
+[rf  190s] patch storm-singing-ledge.json: 61 of 61 ops done, 0 failed
+Info: Packed 25 file(s)
+[rf  190s] WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  190s] saved refined.blend: 4012 -> 715605 triangles, 63 objects added
+[rf  190s] REFINE OK lira-calyx/storm-singing-ledge in 190s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

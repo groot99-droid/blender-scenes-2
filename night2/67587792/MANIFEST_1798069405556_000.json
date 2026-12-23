@@ -1,0 +1,176 @@
+[
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/build.json",
+"size": 311,
+"sha256": "50b470358149b5880c867008863469729d2a5b5e9c2d16668f1ebf379cf240be",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/build.log",
+"size": 981,
+"sha256": "5d110556409c4a2bac541ba6d60df605f5b9d6f1f954d24f11547c4964833635",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/compile.log",
+"size": 71,
+"sha256": "d5ab06aa96c1640fc6e79ea296937f0cc3688b6a6724c478cb06ae1b4c26e7ff",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/compiled/b3-peakborn/assembly.json",
+"size": 2506,
+"sha256": "1c4a3b1ec0b997405e6de941340ad699038a2629d59673f2ca5ae897bd2d49d0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/compiled/b3-peakborn/blockout.json",
+"size": 7973,
+"sha256": "f75137d0f010e2d1f3d712815663cccb365f7dfa46e23d0943c68594bcf0eb99",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/logs/build.log",
+"size": 934,
+"sha256": "9ee3cc941610a145a0103d8471a7b121b93d860b2403efabcfef898abe74b3a3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/logs/refine.log",
+"size": 14050,
+"sha256": "e5d2a0a41e0732c9ee9cdd2f06bf608054400aaf90f06cd64b5e9236a14b2d24",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/logs/sheet_r1.log",
+"size": 192,
+"sha256": "52145cc4638e08ee3be22b362666fa043d598624788a6e227c3a83c8fd8a0e1c",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/logs/stills_r1.log",
+"size": 2989,
+"sha256": "cbd24d05458c583b73044ae2ed8643918d4a49709f9fb987946240281030220d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/refine.json",
+"size": 31293,
+"sha256": "c2bcde6f1a345fefcdec33cdab9e841c374a8f673ad250c66c60da49ef36df79",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/refined.blend",
+"size": 168386324,
+"sha256": "a10c1c680f73071edb66a5384c8dd973be7a5e6214b3a2bc7f36b02d73adf2f5",
+"parts": 2
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/sheet_r1.jpg",
+"size": 1507275,
+"sha256": "8e36b87561aab56fcd35cd02d65a172d5566cb5d4c4f8185124452d57bcf3978",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/shotlist.json",
+"size": 5132,
+"sha256": "cdc473fc69909ed38360906a51d8a75cff549c2c10afe73958669d75a615fcbb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Detail.jpg",
+"size": 559175,
+"sha256": "2bf48878103946cdc05546eeccf90a2c38c2ff43e91a80061058881526ba63e4",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Entrance.jpg",
+"size": 485207,
+"sha256": "3cdd825515b33916219d59c37184c88b6687dee47f3f29c323f4d99d7db10d81",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Group.jpg",
+"size": 588695,
+"sha256": "ca0a4a6c80e772bcc2064a59118ea54a0a44eb4afff4c37dc9209281daff8614",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 561124,
+"sha256": "739ffb0f8d1a56c2ee8a3ae90e040f11c09ae8988a1d840cdbcae30c0b78b49d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 474195,
+"sha256": "370eb24024c7fd67b2fb86bac777f7de5976f3a3e6505c084bf9a6f488fc7f54",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 345256,
+"sha256": "7463bb58a4c58e421f8f789dfb44c868e658cecd0cd0bbf3545afb76b176f021",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 512221,
+"sha256": "5a87669ef63c6f3b84b137f5ce4eea2dde3d7575aa89c91fdff7d5d07b63c20f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 717201,
+"sha256": "0a5e5f0e6c48034f247d1c386b1945eb2fbc873bff7334c6856e744b2a503344",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Story_06_silhouette.jpg",
+"size": 453755,
+"sha256": "36c54fb4101c6d4d4db38070e8123e482fe87456113287115548245b534925ff",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/RF_Cam_Wide.jpg",
+"size": 536653,
+"sha256": "a9a37f9630944c6092d87516d608162b197f5dbaec47c409f123f0eab101ae86",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/b3-peakborn.jpg",
+"size": 592352,
+"sha256": "d3e59d39e3fc0db74188532646b297474277a3ee4bbe5161be9fb700b62c4b5f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/stills_r1/stills.json",
+"size": 1578,
+"sha256": "74eb5aac8f668061789eb63db210f06543fc80481094c99e757f84368f4e4190",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/storm-singing-ledge.ok",
+"size": 142,
+"sha256": "d7dde3d7ee5edd66dccdddb91f8975b0a4bedef68315f8c44e00d17bf45b9325",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/story.json",
+"size": 2257,
+"sha256": "bb0b2016bf8942e3709742a3eb371c2f7cdad71c7f7d27eb7afb520846f79bcf",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-singing-ledge/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
