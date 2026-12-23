@@ -1,0 +1,41 @@
+00:00.890  blend            | Read blend: "/workspace/job/out/wdi/cj_cell/refined.blend"
+00:03.332  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.536  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+03:05.119  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 182s
+03:12.063  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+05:38.603  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 153s
+05:45.596  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+08:11.460  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Fix_Cots.jpg'
+RENDERED RF_Cam_Fix_Cots in 153s
+08:18.516  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+10:49.060  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Fix_Table.jpg'
+RENDERED RF_Cam_Fix_Table in 158s
+10:56.922  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+13:24.206  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 155s
+13:32.134  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+16:02.063  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 158s
+16:08.873  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+18:26.462  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Story_02_silhouette.jpg'
+RENDERED RF_Cam_Story_02_silhouette in 144s
+18:33.489  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+20:58.282  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 152s
+21:06.094  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+23:22.411  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 144s
+SKIPPED RF_Cam_Story_05_insert: fix: the same plate and note as insert 04, upside down
+23:29.005  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+25:41.715  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 139s
+25:47.959  render           | Saved: '/tmp/cat_probe_reo806p1/probe.jpg'
+28:14.488  render           | Saved: '/workspace/job/out/wdi/cj_cell/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 153s
+CAT DONE /workspace/job/out/wdi/cj_cell/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
