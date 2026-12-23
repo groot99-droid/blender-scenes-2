@@ -1,0 +1,37 @@
+00:00.688  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/first-ring-temple/refined.blend"
+00:01.510  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.810  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+01:19.784  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 78s
+01:21.286  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+03:10.527  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 111s
+03:12.719  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+05:08.264  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 118s
+05:10.496  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+07:06.696  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 118s
+07:08.962  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+09:10.064  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 123s
+09:12.238  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+11:36.491  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 146s
+11:38.708  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+13:26.984  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 110s
+13:29.229  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+15:21.519  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 115s
+15:23.414  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+17:12.153  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 111s
+17:14.176  render           | Saved: '/tmp/cat_probe_66qprici/probe.jpg'
+18:58.614  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final/c2_temple.jpg'
+RENDERED c2_temple in 106s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/first-ring-temple/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
