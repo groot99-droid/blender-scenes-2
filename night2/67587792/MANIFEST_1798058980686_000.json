@@ -1,0 +1,152 @@
+[
+{
+"path": "out/wdi/outskirts_chapel/build.json",
+"size": 179,
+"sha256": "ff700c8a15ef2d277218e3673ce010ef6eea9f24110f99839d17b103e7a9f1c3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/build.log",
+"size": 1876,
+"sha256": "cd284b249f9ec6f84e7299caf6dcb3b266db9078c89e6c2b3eaa623b93dbc6ab",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/build.log",
+"size": 219,
+"sha256": "4caa967d56ce4cf35ef28e6c6bbd77ff7c55de2035c7ad207d75d8dbacf6b0b1",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/refine.log",
+"size": 1442,
+"sha256": "80edf38519d69603678b5ecc1333194579e0411600c7847b601a0119b2cda89b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/sheet_r1.log",
+"size": 178,
+"sha256": "fcc8bf265e18dda42fb23c3f8467aa56f4b8c44caf298c1b8f891b3d1d373501",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/stills_r1.log",
+"size": 3840,
+"sha256": "efba4cc58cfd6fad67ab2ab1116160948c85246fc04defc3398b8c623eb80c22",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/support.log",
+"size": 1488,
+"sha256": "0c55b2a09e8d451f70c1ca8eeb8427bc8fb2815acd793430b0ca5e18db6d05c5",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/outskirts_chapel.ok",
+"size": 160,
+"sha256": "4b7565e004289315dda11f076cb9a8c285728b182c65c7c7fde2f3c934d157ca",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/refine.json",
+"size": 46016,
+"sha256": "72a6b12162871bd9cb39ee780ad83caf9d72850e00e772aa0b3e72353b7909ef",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/refined.blend",
+"size": 557681166,
+"sha256": "90688ab5382f472da914ce1dcac906f305676e6f97c0610fa86ec40744f38ace",
+"parts": 6
+},
+{
+"path": "out/wdi/outskirts_chapel/sheet_r1.jpg",
+"size": 1071934,
+"sha256": "db3d7ead1284a3a642f0aac4f5c26f121cc3a73c889ec91774fdc5b73f71f19b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/shotlist.json",
+"size": 5294,
+"sha256": "e06b7b06d28e8ebc68cc0a41c68dc63c2dc9728080165814dfdd9ed8b89478b7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Approach.jpg",
+"size": 416916,
+"sha256": "b93950145718193549a82194d639ac75f1df34dc3b151c92ee3379d13c3b0cff",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Door.jpg",
+"size": 223279,
+"sha256": "48312531f02e5c00f75bde2be0441857b7451d42f50ed9734c6d8db17c60889f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Hero.jpg",
+"size": 447845,
+"sha256": "174bff26709fcef3d3fc105980258f1b86572fa9d5afa98eb634c86c713a62d9",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Reverse.jpg",
+"size": 416783,
+"sha256": "651d315c6c8649d1c2c30e79f8732104370b144b8cd6a4dea2c9657e6a050470",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Story_01_entrance.jpg",
+"size": 525404,
+"sha256": "2b200e423d0f9d782750be10114b152cfa1dcd9abbbcafebb79d1530ca7767ce",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 163889,
+"sha256": "418c84d0016e5cecaee07cac9b4805d3981ae420ed4493d238b562710a8868dd",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Story_03_leading.jpg",
+"size": 421923,
+"sha256": "0aa36c3ec75c3a82a2e5ce7047558a77f8da175e6a34e5f7337426482aee60bc",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 235115,
+"sha256": "78e07035a1d106fef585b154fb046aeed2e9b23b847e661875576686465d50c1",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Story_05_leading.jpg",
+"size": 421938,
+"sha256": "4567234ee0507fe7768334b6d3db878deea198ac6901ebf5d993bb35b61ffcb3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/RF_Cam_Wide.jpg",
+"size": 515651,
+"sha256": "dc5c8dc97d86daf4c47fb2c85de3eaa66b57c1ca22cc4de1b6f661edc0bf433f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/stills_r1/stills.json",
+"size": 4387,
+"sha256": "91dc38bec6330a80ebd246c730a7106a26ca42bb6afe97f727fef7e26b0c0fd6",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/support.json",
+"size": 2994303,
+"sha256": "99baa90cc4d2f8e1e2dac59313bbca335ad6c61c95d68c4cfb3287e2126e9094",
+"parts": 0
+}
+]

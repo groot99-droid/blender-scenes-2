@@ -1,0 +1,26 @@
+00:01.347  blend            | Read blend: "/workspace/job/out/wdi/outskirts_chapel/built.blend"
+[rf    0s] built scene: 1475 objects, 6673642 triangles, 16 cameras
+[rf    2s] site outskirts_chapel: the Dark Mass chapel, centre (np.float64(-99.0), np.float64(31.0)), radius 36.0, 1 hero objects, front (np.float64(0.78), np.float64(-0.62))
+[rf    3s] step ok: isolate
+[rf    3s] step ok: trees
+[rf    3s] step ok: night sky
+[rf    3s] step ok: still cam
+[rf    4s] step ok: detail bump
+[rf    8s] step ok: dress
+[rf    8s] step ok: film light
+[rf    8s] step ok: mist
+[rf    9s] storycam: plan: 13 shots (5 cameras kept: RF_Cam_Approach, RF_Cam_Door, RF_Cam_Hero, RF_Cam_Reverse, RF_Cam_Wide)
+[rf    9s] storycam: set 201.6 x 160.2 x 41.7 m, exterior, floor 5.27; 1 doors, 0 entries, 4 lights, 28 lamps, 0 mirrors
+[rf   19s] storycam: placed 5 of 13 shots (25286 rays)
+[rf   21s] note: storycam placed 5 story cameras (10 RF_Cam_* in all)
+[rf   21s] step ok: cameras
+[rf   21s] step ok: depth of field
+[rf   22s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf   22s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   24s] saved refined.blend: 6673642 -> 3309107 triangles, 181 objects added
+[rf   24s] REFINE OK outskirts_chapel in 24s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

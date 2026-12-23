@@ -1,0 +1,37 @@
+00:01.368  blend            | Read blend: "/workspace/job/out/wdi/outskirts_chapel/refined.blend"
+[sc 0s] instancers: 0 instances: 0
+[sc 13s] gathered 293 objects, 95589 islands, 3308954 tris; skipped hang/scatter/hidden: 2 0 0
+[sc 19s] BVH built over 3308954 tris
+[sc 26s] contacts 2000 / 46233
+[sc 30s] contacts 4000 / 46233
+[sc 34s] contacts 6000 / 46233
+[sc 37s] contacts 8000 / 46233
+[sc 39s] contacts 10000 / 46233
+[sc 42s] contacts 12000 / 46233
+[sc 46s] contacts 14000 / 46233
+[sc 48s] contacts 16000 / 46233
+[sc 51s] contacts 18000 / 46233
+[sc 54s] contacts 20000 / 46233
+[sc 56s] contacts 22000 / 46233
+[sc 59s] contacts 24000 / 46233
+[sc 61s] contacts 26000 / 46233
+[sc 63s] contacts 28000 / 46233
+[sc 64s] contacts 30000 / 46233
+[sc 65s] contacts 32000 / 46233
+[sc 68s] contacts 34000 / 46233
+[sc 69s] contacts 36000 / 46233
+[sc 71s] contacts 38000 / 46233
+[sc 72s] contacts 40000 / 46233
+[sc 74s] contacts 42000 / 46233
+[sc 76s] contacts 44000 / 46233
+[sc 93s] contacts 46000 / 46233
+[sc 115s] contacts done in 96s
+[sc 132s] rigid bodies: 25179 from 46233 islands
+[sc 132s] support resolved in 10 rounds; 24753 unsupported bodies of 25179
+[sc 134s] supported-only BVH built
+[sc 137s] findings: 5704 {'floating': 5573, 'leaning on air': 131, 'overlapping': 0}
+[sc 137s] wrote /workspace/job/out/wdi/outskirts_chapel/support.json
+[sc 138s] wrote /workspace/job/out/wdi/outskirts_chapel/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
