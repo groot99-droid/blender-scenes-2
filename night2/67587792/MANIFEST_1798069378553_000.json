@@ -1,0 +1,86 @@
+[
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/cinder-reach-archive.final.ok",
+"size": 69,
+"sha256": "b367c896f7207acca4c8c61ff17d6e86ad0b9e8cbc05a8f6c6ede47eab1983e0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/logs/sheet.log",
+"size": 189,
+"sha256": "ccbf7e4f157f2eaf0535ba555ec0e84a5d88eade4bdec9f3a3123f7bb35ed8e9",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/logs/stills_final.log",
+"size": 2544,
+"sha256": "de8057f0248d0b21b4777e452c3352a315b95093de17445433e3e93119b79928",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/sheet.jpg",
+"size": 1333283,
+"sha256": "9c4841b90e85af5037273037be947576c7b0d9bf0f64ea9f7b51b9c5020abf2d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Detail.jpg",
+"size": 618582,
+"sha256": "8907dbf65e8f15a244d2f40cf8dcb4e9302a1759adcacf124c3c2fefefd945f2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Entrance.jpg",
+"size": 595596,
+"sha256": "7c0a2aecca59b717db7f58fa09ad798239efd1cc1245b70994d5a373af8f6398",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Group.jpg",
+"size": 489439,
+"sha256": "f7571b79434837046e40dbd2e2522a8e7841c2cfbbadf1488eee192febb0f754",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 576211,
+"sha256": "7db813613b17734330123c3ee711194ef6b86dcdbb31caa97266646eb8a3b87d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 581671,
+"sha256": "bd9ba1c1875d08786ce350f432df43376dad63e3fd45f821a607c49cd76092fb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 279398,
+"sha256": "7c0c04504a10b644ce3b5fb320578d8f3e65f2e386c3dabfba98e72e29ff3327",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 594302,
+"sha256": "29894202f2d51d25dede17d3a04d1106c22ea46c433d47665d991b1b33d4ec81",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/RF_Cam_Wide.jpg",
+"size": 565031,
+"sha256": "026430b24cfd808faf2a6081bfd9f4ad4025255fe11cd9a8329a69947cf08e94",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/b2-archive.jpg",
+"size": 597907,
+"sha256": "84eeb851ff2d0f92f97db3314e3f767598ee13ef6a692bceffe8ff345225541e",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/cinder-reach-archive/stills_final/stills.json",
+"size": 1288,
+"sha256": "58f335cf6108b34df326dc2921c6a9602c051fb9127a3ef421f8ad165909ef2d",
+"parts": 0
+}
+]
