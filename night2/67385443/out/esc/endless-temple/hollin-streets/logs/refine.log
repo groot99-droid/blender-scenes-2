@@ -1,0 +1,147 @@
+00:01.277  blend            | Read blend: "/workspace/job/out/esc/endless-temple/hollin-streets/built.blend"
+[rf    0s] built scene: 33 objects, 362 triangles, 1 cameras
+[rf    0s] esc endless-temple/hollin-streets: exterior, 25 pieces, 1 props, 1 scenes, tier 3
+[rf    1s] ground: 467 x 289 lines, 133455 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+18:31:43 | INFO: Data are loaded, start creating Blender stuff
+18:31:43 | INFO: Blender create Mesh node clerk-umbrella
+18:31:44 | INFO: glTF import finished in 0.60s
+[rf    2s] prop RF_hollin_streets_Prop_umbrella: 1 objects from clerk-umbrella.glb
+[rf    2s] props: 1 swapped, 0 without a usable model
+18:31:44 | INFO: Data are loaded, start creating Blender stuff
+18:31:44 | INFO: Blender create Mesh node DiameterSmall.012
+18:31:44 | INFO: Blender create Mesh node Cylinder.014
+18:31:44 | INFO: Blender create Mesh node Plane.006
+18:31:45 | INFO: Blender create Mesh node DiameterSmall.004
+18:31:45 | INFO: glTF import finished in 0.25s
+[rf    3s] prop RF_hollin_streets_Dress_00_winebarrel01: 4 objects from wine_barrel_01_1k.gltf
+18:31:45 | INFO: Data are loaded, start creating Blender stuff
+18:31:45 | INFO: Blender create Mesh node Cube.005
+18:31:45 | INFO: Blender create Mesh node Cube.020
+18:31:45 | INFO: Blender create Mesh node Cube.001
+18:31:45 | INFO: glTF import finished in 0.15s
+[rf    3s] prop RF_hollin_streets_Dress_01_woodencrate01: 3 objects from wooden_crate_01_1k.gltf
+18:31:45 | INFO: Data are loaded, start creating Blender stuff
+18:31:45 | INFO: Blender create Mesh node 0
+18:31:47 | INFO: glTF import finished in 1.98s
+[rf    5s] prop RF_hollin_streets_Dress_03_costerbarrow: 1 objects from coster_barrow.glb
+18:31:47 | INFO: Data are loaded, start creating Blender stuff
+18:31:47 | INFO: Blender create Mesh node Cylinder
+18:31:47 | INFO: Blender create Mesh node Plane
+18:31:47 | INFO: glTF import finished in 0.11s
+[rf    5s] prop RF_hollin_streets_Dress_04_woodenbucket01: 2 objects from wooden_bucket_01_1k.gltf
+[rf    7s] interface: found 0 devices: 
+[rf    7s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf    7s] storycam: set 120.6 x 40.6 x 20.6 m, interior, floor 0.00; 1 doors, 1 entries, 4 lights, 5 lamps, 0 mirrors
+[rf   11s] storycam: placed 5 of 15 shots (43917 rays)
+[rf   11s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf   11s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   11s] patch 0 hide 7 objects with what hangs on them (7): bo-lamp-window-a, bo-lamp-window-b, bo-lamp-window-c, bo-lamp-window-d and 3 more
+[rf   11s] patch 1 move RF_hollin_streets_Haze by [20, 0, 0]
+[rf   11s] patch 2 move RF_hollin_streets_Water_gutter-north, RF_hollin_streets_Water_gutter-south by [0, 0, -0.06]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   11s] ph_texture cobblestone_floor_08: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 3 texture cobblestone_floor_08, 2.2 m, on RF_hollin_streets_Ground, RF_hollin_streets_Ground_Apron
+[rf   11s] ph_texture roof_slates_03: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 4 texture roof_slates_03, 2.4 m, on RF_hollin_streets_Solid_roof-north-east, RF_hollin_streets_Solid_roof-north-mid, RF_hollin_streets_Solid_roof-north-west, RF_hollin_streets_Solid_roof-south-east and 3 more
+[rf   11s] patch 5 scale RF_hollin_streets_Solid_roof-north-west by [0.9946, 1, 1]
+[rf   11s] patch 6 scale RF_hollin_streets_Solid_roof-south-west by [0.9946, 1, 1]
+[rf   11s] patch 7 scale RF_hollin_streets_Solid_roof-north-mid by [0.9941, 1, 1]
+[rf   11s] patch 8 scale RF_hollin_streets_Solid_roof-south-mid by [0.9941, 1, 1]
+[rf   11s] patch 9 scale RF_hollin_streets_Solid_roof-north-east by [0.9905, 1, 1]
+[rf   11s] patch 10 scale RF_hollin_streets_Solid_roof-south-east by [0.9905, 1, 1]
+[rf   11s] patch 11 scale RF_hollin_streets_Solid_houses-north-west by [0.33333, 1, 1]
+[rf   11s] patch 12 duplicate 2 copies of RF_hollin_streets_Solid_houses-north-west: RF_Fix_HouseA_1, RF_Fix_HouseA_2
+[rf   11s] patch 13 scale RF_hollin_streets_Solid_houses-south-west by [0.33333, 1, 1]
+[rf   11s] patch 14 duplicate 3 copies of RF_hollin_streets_Solid_houses-south-west: RF_Fix_HouseB_1, RF_Fix_HouseB_2, RF_Fix_HouseB_3
+[rf   11s] patch 15 scale RF_hollin_streets_Solid_houses-north-mid by [0.33333, 1, 1]
+[rf   11s] patch 16 duplicate 2 copies of RF_hollin_streets_Solid_houses-north-mid: RF_Fix_HouseC_1, RF_Fix_HouseC_2
+[rf   11s] patch 17 scale RF_hollin_streets_Solid_houses-south-mid by [0.33333, 1, 1]
+[rf   11s] patch 18 duplicate 2 copies of RF_hollin_streets_Solid_houses-south-mid: RF_Fix_HouseD_1, RF_Fix_HouseD_2
+[rf   11s] ph_texture medieval_blocks_05: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 19 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-north-west, wall medieval_blocks_05
+[rf   11s] patch 20 facade RF_Fix_Facade_RF_Fix_HouseA_1
+[rf   11s] patch 21 facade RF_Fix_Facade_RF_Fix_HouseA_2
+[rf   11s] ph_texture brown_brick_02: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 22 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-south-west, wall brown_brick_02
+[rf   11s] patch 23 facade RF_Fix_Facade_RF_Fix_HouseB_1
+[rf   11s] patch 24 facade RF_Fix_Facade_RF_Fix_HouseB_2
+[rf   11s] patch 25 facade RF_Fix_Facade_RF_Fix_HouseB_3
+[rf   11s] ph_texture plastered_stone_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 26 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-north-mid, wall plastered_stone_wall
+[rf   11s] patch 27 facade RF_Fix_Facade_RF_Fix_HouseC_1
+[rf   11s] patch 28 facade RF_Fix_Facade_RF_Fix_HouseC_2
+[rf   11s] ph_texture weathered_brown_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 29 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-south-mid, wall weathered_brown_planks
+[rf   11s] patch 30 facade RF_Fix_Facade_RF_Fix_HouseD_1
+[rf   11s] patch 31 facade RF_Fix_Facade_RF_Fix_HouseD_2
+[rf   11s] ph_texture dark_brick_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 32 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-north-east, wall dark_brick_wall
+[rf   11s] ph_texture grey_plaster_03: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 33 facade RF_Fix_Facade_RF_hollin_streets_Solid_houses-south-east, wall grey_plaster_03
+[rf   11s] patch 34 duplicate 10 copies of RF_hollin_streets_Solid_bell-tower: RF_Fix_Chimney_1, RF_Fix_Chimney_2, RF_Fix_Chimney_3, RF_Fix_Chimney_4 and 6 more
+[rf   11s] patch 35 scale RF_hollin_streets_Solid_tower-spire by [1.45, 1.45, 1.0]
+[rf   11s] ph_texture medieval_blocks_03: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] patch 36 facade RF_Fix_Facade_RF_hollin_streets_Solid_office, wall medieval_blocks_03
+[rf   11s] patch 37 facade RF_Fix_Facade_RF_hollin_streets_Solid_bell-tower, wall medieval_blocks_03
+[rf   11s] patch 38 move RF_hollin_streets_Lore_office_notice to [44.952, 0.0, 1.5]
+[rf   11s] patch 39 rotate RF_hollin_streets_PropFit_umbrella euler [0, -25, 0]
+[rf   11s] patch 40 drop 1 of 1 objects stand: RF_hollin_streets_PropFit_umbrella
+18:31:53 | INFO: Data are loaded, start creating Blender stuff
+18:31:53 | INFO: Blender create Mesh node 0
+18:31:53 | INFO: glTF import finished in 0.11s
+[rf   11s] prop RF_Fix_GasLamp_1: 1 objects from gas_lamp.glb
+[rf   12s] patch 41 add_model 6 copies of prop gas_lamp, 0.47 x 0.47 x 3.60 m: RF_Fix_GasLamp_1, RF_Fix_GasLamp_2, RF_Fix_GasLamp_3, RF_Fix_GasLamp_4 and 2 more
+[rf   12s] patch 42 light_add RF_Fix_Light_Gas0 POINT 110
+[rf   12s] patch 43 light_add RF_Fix_Light_Gas1 POINT 110
+[rf   12s] patch 44 light_add RF_Fix_Light_Gas2 POINT 110
+[rf   12s] patch 45 light_add RF_Fix_Light_Gas4 POINT 110
+[rf   12s] patch 46 light_add RF_Fix_Light_Gas5 POINT 110
+[rf   12s] patch 47 light_set lt-s3_hollin_streets-window-a, lt-s3_hollin_streets-window-c, lt-s3_hollin_streets-office-lamp
+18:31:53 | INFO: Data are loaded, start creating Blender stuff
+18:31:53 | INFO: Blender create Mesh node 0
+18:31:54 | INFO: glTF import finished in 0.46s
+[rf   12s] prop RF_Fix_Stall_1: 1 objects from stall_fruit.glb
+[rf   12s] patch 48 add_model 2 copies of prop stall_fruit, 2.77 x 1.47 x 2.52 m: RF_Fix_Stall_1, RF_Fix_Stall_2
+18:31:54 | INFO: Data are loaded, start creating Blender stuff
+18:31:54 | INFO: Blender create Mesh node 0
+18:31:54 | INFO: glTF import finished in 0.44s
+[rf   13s] prop RF_Fix_HayCart_1: 1 objects from hay_cart.glb
+[rf   13s] patch 49 add_model 2 copies of prop hay_cart, 3.96 x 1.92 x 1.57 m: RF_Fix_HayCart_1, RF_Fix_HayCart_2
+18:31:55 | INFO: Data are loaded, start creating Blender stuff
+18:31:55 | INFO: Blender create Mesh node 0
+18:31:55 | INFO: glTF import finished in 0.28s
+[rf   13s] prop RF_Fix_Goods_1: 1 objects from crates_sacks.glb
+[rf   13s] patch 50 add_model 4 copies of prop crates_sacks, 1.89 x 1.71 x 1.15 m: RF_Fix_Goods_1, RF_Fix_Goods_2, RF_Fix_Goods_3, RF_Fix_Goods_4
+18:31:55 | INFO: Data are loaded, start creating Blender stuff
+18:31:55 | INFO: Blender create Mesh node 0
+18:31:55 | INFO: glTF import finished in 0.30s
+[rf   13s] prop RF_Fix_Casks_1: 1 objects from wine_barrels.glb
+[rf   14s] patch 51 add_model 2 copies of prop wine_barrels, 1.63 x 1.03 x 1.70 m: RF_Fix_Casks_1, RF_Fix_Casks_2
+18:31:55 | INFO: Data are loaded, start creating Blender stuff
+18:31:55 | INFO: Blender create Mesh node 0
+18:31:55 | INFO: glTF import finished in 0.14s
+[rf   14s] prop RF_Fix_Pump_1: 1 objects from water_pump.glb
+[rf   14s] patch 52 add_model 1 copies of prop water_pump, 0.69 x 1.31 x 1.70 m: RF_Fix_Pump_1
+18:31:56 | INFO: Data are loaded, start creating Blender stuff
+18:31:56 | INFO: Blender create Mesh node 0
+18:31:57 | INFO: glTF import finished in 1.46s
+[rf   15s] prop RF_Fix_NoticeBoard_1: 1 objects from wdi_notice_board.glb
+[rf   16s] patch 53 add_model 1 copies of prop wdi_notice_board, 0.43 x 1.40 x 2.00 m: RF_Fix_NoticeBoard_1
+[rf   16s] patch 54 add_model 1 copies of prop crates_sacks, 1.84 x 1.64 x 1.15 m: RF_Fix_GoodsEast_1
+[rf   16s] patch 55 camera_skip RF_Cam_Story_01_low, RF_Cam_Story_02_insert, RF_Cam_Story_03_dutch, RF_Cam_Story_05_reveal: bare tower box in close-up twice, a third umbrella insert, a blank lit square
+[rf   16s] patch 56 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   16s] patch 57 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   16s] patch 58 camera_add RF_Cam_Fix_High: position 1 of 3 accepted
+[rf   16s] patch 59 camera_add RF_Cam_Fix_Market: position 1 of 3 accepted
+[rf   16s] patch 60 camera_add RF_Cam_Fix_Crossing: position 1 of 3 accepted
+[rf   16s] patch 61 camera_add RF_Cam_Fix_MidStreet: position 1 of 3 accepted
+[rf   16s] patch 62 camera_add RF_Cam_Fix_OfficeDoor: position 1 of 3 accepted
+[rf   16s] patch hollin-streets.json: 63 of 63 ops done, 0 failed
+Info: Packed 37 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   17s] saved refined.blend: 362 -> 469478 triangles, 66 objects added
+[rf   17s] REFINE OK endless-temple/hollin-streets in 17s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

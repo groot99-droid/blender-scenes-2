@@ -1,0 +1,41 @@
+00:01.530  blend            | Read blend: "/workspace/job/out/esc/endless-temple/hollin-streets/refined.blend"
+00:02.815  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:15.265  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+01:51.590  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 109s
+01:59.671  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+03:37.341  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 106s
+03:45.874  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+05:26.407  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_Crossing.jpg'
+RENDERED RF_Cam_Fix_Crossing in 109s
+05:31.508  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+06:48.732  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_High.jpg'
+RENDERED RF_Cam_Fix_High in 82s
+06:57.309  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+08:48.565  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_Market.jpg'
+RENDERED RF_Cam_Fix_Market in 120s
+08:58.426  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+11:35.638  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_MidStreet.jpg'
+RENDERED RF_Cam_Fix_MidStreet in 167s
+11:44.413  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+14:04.283  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Fix_OfficeDoor.jpg'
+RENDERED RF_Cam_Fix_OfficeDoor in 149s
+SKIPPED RF_Cam_Story_01_low: fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square
+SKIPPED RF_Cam_Story_02_insert: fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square
+SKIPPED RF_Cam_Story_03_dutch: fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square
+14:11.832  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+15:58.392  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 114s
+SKIPPED RF_Cam_Story_05_reveal: fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square
+16:06.505  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+17:39.114  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 101s
+17:45.827  render           | Saved: '/tmp/cat_probe_jjfkhdpx/probe.jpg'
+19:17.758  render           | Saved: '/workspace/job/out/esc/endless-temple/hollin-streets/stills_r1/s3_hollin_streets.jpg'
+RENDERED s3_hollin_streets in 99s
+CAT DONE /workspace/job/out/esc/endless-temple/hollin-streets/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

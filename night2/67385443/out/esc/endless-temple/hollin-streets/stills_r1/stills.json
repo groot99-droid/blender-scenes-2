@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3354,
+   "dark_share": 0.005,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3502,
+   "dark_share": 0.0118,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Crossing": {
+   "mean_luma": 0.2427,
+   "dark_share": 0.0231,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_High": {
+   "mean_luma": 0.2698,
+   "dark_share": 0.0106,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Market": {
+   "mean_luma": 0.2784,
+   "dark_share": 0.012,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_MidStreet": {
+   "mean_luma": 0.2467,
+   "dark_share": 0.0265,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_OfficeDoor": {
+   "mean_luma": 0.2885,
+   "dark_share": 0.0151,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.3432,
+   "dark_share": 0.0012,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2568,
+   "dark_share": 0.0259,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_hollin_streets": {
+   "mean_luma": 0.3079,
+   "dark_share": 0.0177,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_low": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square"
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square"
+  },
+  "RF_Cam_Story_03_dutch": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square"
+  },
+  "RF_Cam_Story_05_reveal": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare tower box in close-up twice, a third umbrella insert, a blank lit square"
+  }
+ },
+ "warnings": []
+}
