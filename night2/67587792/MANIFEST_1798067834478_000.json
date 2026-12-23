@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/basement/basement.final.ok",
+"size": 69,
+"sha256": "5cc4c3a127e3baf5809e4156e410f9b93eb3606712efc34bb6bdf2699affc354",
+"parts": 0
+},
+{
+"path": "out/lot/basement/logs/sheet.log",
+"size": 166,
+"sha256": "7a47cdb936e2ecf71e2809f48190aa417344b4c34ee24b818fa37088c5c91a34",
+"parts": 0
+},
+{
+"path": "out/lot/basement/logs/stills_final.log",
+"size": 2277,
+"sha256": "1cc2f7b867020f390a63b873ddda36b8e4374517cdd66e3acdf59c36322e7dc6",
+"parts": 0
+},
+{
+"path": "out/lot/basement/sheet.jpg",
+"size": 915488,
+"sha256": "4aba05f6aa31092ffeb15978d83a056db7b35a71959800bcd79be4d10604e03a",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Entrance.jpg",
+"size": 449244,
+"sha256": "d87eb398c9c477d90436400b05d1f86c44ff31c0f930b1616d1151eb3ea25fae",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Fix_ColdDoors.jpg",
+"size": 359681,
+"sha256": "04b54d73323a39942387083b03e901adc13db700f07a487387c3e50878db271e",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Fix_Lift.jpg",
+"size": 438257,
+"sha256": "1353ed4b58be2743efaa0b0a70cf83eab0c8e1a134b26abc2cc4874bfceb8412",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Group.jpg",
+"size": 423460,
+"sha256": "4bd4abbf036aa1756d2ebc96af5b3ca998dd8cf2a54168d9e6ed158f7a5bcbc2",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 451778,
+"sha256": "f5f997d719645913aae388e869e1f1b4655fad6964734f40604842553e70e7ac",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 351553,
+"sha256": "b597f4ffeedaaea536b87758520e0cacb1fd9ca53b717abf47a612395f102bab",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 293097,
+"sha256": "e975d017846edac5b56aa1117c0a6a0562e4c1e930082d9dbe1a7566e68c9584",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/RF_Cam_Wide.jpg",
+"size": 437759,
+"sha256": "f032eebe8516e876a80a0174bcd89a39f38236eba68f860661da77bed530ebe6",
+"parts": 0
+},
+{
+"path": "out/lot/basement/stills_final/stills.json",
+"size": 1653,
+"sha256": "a2ede2a229af04a7f29a0d8c441216f88e34bcfd2507d4829a8153381fbd0f64",
+"parts": 0
+}
+]
