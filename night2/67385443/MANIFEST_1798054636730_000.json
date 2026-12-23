@@ -1,0 +1,110 @@
+[
+{
+"path": "out/lot/rdwe_painted_door/logs/sheet.log",
+"size": 176,
+"sha256": "858c3e34fba5155667c92602bdd9ae0cf511376432dfa2736572d350d87682f2",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/logs/stills_final.log",
+"size": 3507,
+"sha256": "b5fc0ff98a6b91b7392788bff538df4d36a820a1015d4728c5af66c0afd6e6ef",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/rdwe_painted_door.final.ok",
+"size": 70,
+"sha256": "31949b329b7ba7ce2f33f3392e3310a433c4fa9dde2f0a988ae347eb910228fe",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/sheet.jpg",
+"size": 1596613,
+"sha256": "72404361ac87a9d8aba14cb3379cbfbb2e80dd2bd168a163dd98346833176e40",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/1_arrival.jpg",
+"size": 457480,
+"sha256": "efac66d0e082fde9e97a8a7283810a65a5f8b3df42d8b501053e7cf22007126e",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/2_wide.jpg",
+"size": 389234,
+"sha256": "de92e77f5601667577da85762bfa1feecb94788e36433956362d9277b0fda26c",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/3_detail.jpg",
+"size": 364926,
+"sha256": "eda64ba87ac36bff78432bf38404d55a1cc8dfd32217ca3162e0aa3d39dbab35",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Detail.jpg",
+"size": 416529,
+"sha256": "86a230710ac15ba806ad2fae0dc674026ae7dd3312e66585e015691ca49d566f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Entrance.jpg",
+"size": 456064,
+"sha256": "c794ee1172645c0515dd36f309df873a04a018fafcb339aefa6c31087e810112",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Group.jpg",
+"size": 496312,
+"sha256": "e0e4473b2f834c8fcdb8c8aed4ea9accb8775e19b8e0426ce82f38d9c6b52666",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 473054,
+"sha256": "f830365ae950c99b3597217f7c89ea927ca46a27f02bda5e3bb899967d6e463f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 560617,
+"sha256": "5175d7ff0457ae9ad862a10e504e0ce50c0c7694a61e78aef56989cb94931838",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_03_leading.jpg",
+"size": 366533,
+"sha256": "9987b6dc7114a4302e8d5889ee0f7bbd6fcd60b0443e4eda00cfca51dc418a54",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 311566,
+"sha256": "ae8328ab1f43fc474ab7bac6686dbb0a10661e5501a9890033556c2f41051bb9",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 386540,
+"sha256": "dae5e44c9cb6a548d71be9e2aafc62447c248644308c0f6bee97943139ec9b9b",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Story_08_reveal.jpg",
+"size": 290148,
+"sha256": "845b6fc785842596d1f16921e2d67c003788c409523d431b558cf04f6be27c02",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/RF_Cam_Wide.jpg",
+"size": 469597,
+"sha256": "fa75ea956fe2fd180856646decb5bc45f2b3fc4459900d6d4471b880c5004e91",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_painted_door/stills_final/stills.json",
+"size": 2406,
+"sha256": "d13924e299fee0d638c67031e7cf3e953bcd3783c2b1acdcc18e6b0d4ebd65e1",
+"parts": 0
+}
+]
