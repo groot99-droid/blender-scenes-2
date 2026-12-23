@@ -1,0 +1,54 @@
+00:03.544  blend            | Read blend: "/workspace/job/out/lot/labs_b/refined.blend"
+00:07.669  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:30.793  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+07:50.306  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 463s
+08:05.914  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+15:33.793  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/2_wide.jpg'
+RENDERED 2_wide in 463s
+15:47.863  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+22:31.179  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/3_detail.jpg'
+RENDERED 3_detail in 417s
+22:44.692  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+30:59.679  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/4_alarm.jpg'
+RENDERED 4_alarm in 509s
+31:16.979  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+38:59.274  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 480s
+39:12.658  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+45:33.606  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 394s
+45:45.749  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+50:25.895  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Fix_Consoles.jpg'
+RENDERED RF_Cam_Fix_Consoles in 292s
+50:37.450  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+56:09.458  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Fix_Exam.jpg'
+RENDERED RF_Cam_Fix_Exam in 344s
+56:21.353  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:02:31.926  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Fix_Vats.jpg'
+RENDERED RF_Cam_Fix_Vats in 383s
+01:02:44.449  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:07:48.384  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 316s
+01:08:01.636  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:14:08.940  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 381s
+01:14:21.035  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:22:41.524  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 513s
+01:22:57.938  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:36:03.781  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 802s
+01:36:19.891  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:43:00.668  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 417s
+SKIPPED RF_Cam_Story_05_insert: fix: plan has the roof removed and black voids; the insert is blocked by the new trolley and shows plain boxes
+01:43:17.126  render           | Saved: '/tmp/cat_probe_8jznwbqi/probe.jpg'
+01:50:59.108  render           | Saved: '/workspace/job/out/lot/labs_b/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 478s
+SKIPPED plan: fix: plan has the roof removed and black voids; the insert is blocked by the new trolley and shows plain boxes
+CAT DONE /workspace/job/out/lot/labs_b/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
