@@ -1,0 +1,80 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/logs/sheet.log",
+"size": 187,
+"sha256": "dffb98f9241b3b07be738bffd9ee004228773c7cc794a00f038322f8e843336d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/logs/stills_final.log",
+"size": 2254,
+"sha256": "9b0855d7cd964773672639bd02636283ccc539bf28bb88283e9d5127a9fa4e02",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/sheet.jpg",
+"size": 649518,
+"sha256": "9741cacdec3d8e8a0dbe74fb6a97a9bb15664c2d5ce8a27075b18ad556197dc1",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Detail.jpg",
+"size": 269836,
+"sha256": "05591f532be39f6d9f7f5a4334f43f346cf98fb883e03b95107f6343534c9568",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Entrance.jpg",
+"size": 259181,
+"sha256": "aef838e8ef0af8e0afc5e2becfef6ba8c110d95c0fe370fc87c6bebd1a7f664a",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Fix_Deck.jpg",
+"size": 341904,
+"sha256": "160b75a922264eefe81ff1135887321d5992c7a2a22823e50be4388708705979",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Fix_Masthead.jpg",
+"size": 246274,
+"sha256": "01d8c6ca7d2af912aa0c98b911e38b97569072a967549835fe11fbdaed9c0dd2",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 224319,
+"sha256": "824de117bc6d12388fcd050754a7bf43d44f2289ab2fb3d110235e218f55976d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Story_02_dutch.jpg",
+"size": 238875,
+"sha256": "e314270df7b89f335d59c47e0af33d54cc349894fafb986fd9bed8aa610df471",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Wide.jpg",
+"size": 259738,
+"sha256": "da8dff4e760a2b020606fbac923c1b3c77253790c384f4e9834630094fde52a7",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/s-unwritten.jpg",
+"size": 293938,
+"sha256": "24857a1783ca08d972a01c4ceff7638aca92b823b40da8309af8acca74d307c2",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/stills_final/stills.json",
+"size": 1136,
+"sha256": "753354888198f74abbf94e4f073af6dd0dd8e66629864230fbab53ef63d4efc4",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/the-unwritten/the-unwritten.final.ok",
+"size": 69,
+"sha256": "8fb73938ad761a3c3850578a39c0b0f9f3163b4e93d72c6fbc614643968aa192",
+"parts": 0
+}
+]

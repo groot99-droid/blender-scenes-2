@@ -1,0 +1,31 @@
+00:00.619  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/the-unwritten/refined.blend"
+00:01.009  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.119  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+01:01.779  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 61s
+01:06.386  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+01:56.581  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 55s
+02:00.795  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+02:49.625  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Fix_Deck.jpg'
+RENDERED RF_Cam_Fix_Deck in 53s
+02:54.263  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+03:59.187  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Fix_Masthead.jpg'
+RENDERED RF_Cam_Fix_Masthead in 70s
+04:03.322  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+04:44.402  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 45s
+04:48.534  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+05:30.321  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Story_02_dutch.jpg'
+RENDERED RF_Cam_Story_02_dutch in 46s
+05:36.431  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+06:21.704  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 51s
+06:25.960  render           | Saved: '/tmp/cat_probe_ib4qyvm1/probe.jpg'
+07:19.862  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final/s-unwritten.jpg'
+RENDERED s-unwritten in 58s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/the-unwritten/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
