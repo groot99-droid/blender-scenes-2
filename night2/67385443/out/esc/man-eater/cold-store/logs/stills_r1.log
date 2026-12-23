@@ -1,0 +1,46 @@
+00:01.860  blend            | Read blend: "/workspace/job/out/esc/man-eater/cold-store/refined.blend"
+00:04.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:32.654  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+04:42.647  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 279s
+05:00.636  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+07:36.438  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 174s
+07:55.510  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+10:39.256  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Fix_Forklift.jpg'
+RENDERED RF_Cam_Fix_Forklift in 183s
+10:55.142  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+13:32.206  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Fix_Stores.jpg'
+RENDERED RF_Cam_Fix_Stores in 173s
+13:52.816  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+16:59.301  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 207s
+17:17.160  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+19:57.583  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 178s
+20:16.275  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+22:56.408  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 179s
+23:13.670  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+25:26.741  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 150s
+25:40.794  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+27:57.724  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 151s
+28:11.990  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+30:03.284  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 126s
+30:19.170  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+32:26.502  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 143s
+32:42.841  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+34:41.666  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 135s
+34:57.339  render           | Saved: '/tmp/cat_probe_w6t3ncek/probe.jpg'
+37:39.034  render           | Saved: '/workspace/job/out/esc/man-eater/cold-store/stills_r1/d1_duty_coldstore.jpg'
+RENDERED d1_duty_coldstore in 177s
+CAT DONE /workspace/job/out/esc/man-eater/cold-store/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

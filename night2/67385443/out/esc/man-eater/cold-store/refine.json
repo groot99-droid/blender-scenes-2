@@ -1,0 +1,891 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "man-eater",
+ "scene": "man-eater/cold-store",
+ "tag": "cold_store",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/man-eater/cold-store/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:56:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 559.9,
+  "measure_after": 0.4,
+  "checks": 34.9,
+  "patch": 47.4,
+  "pack": 0.1,
+  "save": 2.2,
+  "total": 645.3
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 484,
+  "tris_with_instances": 484
+ },
+ "script": "/workspace/job/refine/esc/man_eater/refine_man_eater.py",
+ "refine": {
+  "fits": {
+   "cold-store-door": {
+    "model_dims_m": [
+     2.4,
+     2.228,
+     3.199
+    ],
+    "box_m": [
+     0.2,
+     3.0,
+     3.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     90
+    ],
+    "scale": 1.0003,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   },
+   "forklift-body": {
+    "model_dims_m": [
+     0.784,
+     2.2,
+     1.362
+    ],
+    "box_m": [
+     1.2,
+     2.375,
+     2.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4277,
+    "worst_side_ratio": 1.32,
+    "fit_mode": "mean"
+   },
+   "crate-1": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-3": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-delivered": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-stack-a": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-2": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-4": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-stack-b": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   },
+   "crate-stack-c": {
+    "model_dims_m": [
+     0.6,
+     0.277,
+     0.256
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3116,
+    "worst_side_ratio": 1.31
+   }
+  },
+  "changed": [
+   "cold-store-door -> catalogue model cold-store-door (x1.00)",
+   "forklift-body -> catalogue model dead-forklift (x1.43)",
+   "forklift-mast -> catalogue model dead-forklift (x1.43)",
+   "wall-west-lower -> wall core under plaster",
+   "wall-west-upper -> wall core under plaster",
+   "wall-east-south -> bevelled solid, plaster",
+   "wall-east-lintel -> bevelled solid, plaster",
+   "wall-east-north -> bevelled solid, plaster",
+   "wall-south-lower -> wall core under plaster",
+   "wall-south-upper -> wall core under plaster",
+   "wall-north-bay-west -> wall core under plaster",
+   "wall-north-bay-lintel -> wall core under plaster",
+   "wall-north-lower -> wall core under plaster",
+   "wall-north-upper -> wall core under plaster",
+   "floor -> floor as a dressed solid, concrete",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "bay-snow -> bevelled solid, snow",
+   "frost-line -> bevelled solid, snow",
+   "roller-shutter -> bevelled solid, metal",
+   "bay-opening -> bevelled solid, snow",
+   "pipes -> family construction",
+   "pillar-1 -> bevelled solid, plaster",
+   "pillar-2 -> bevelled solid, plaster",
+   "3 shell solids roughened as rock/snow (83334 points)",
+   "prop crate-1 -> model supply-crate",
+   "prop crate-3 -> model supply-crate",
+   "prop crate-delivered -> model supply-crate",
+   "prop crate-stack-a -> model supply-crate",
+   "prop crate-2 -> model supply-crate",
+   "prop crate-4 -> model supply-crate",
+   "prop crate-stack-b -> model supply-crate",
+   "prop crate-stack-c -> model supply-crate",
+   "film dressing: grit on 2 floor patch(es)",
+   "film dressing: scraps on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 6 of 6 things the story leaves behind built and seated",
+   "story: black flecks lifted in 7 baked textures: Material_0 (metal flecks 0.2%), Material_0 (unwelded bake: inside shown in its own colour), Material_0.001 (metal flecks 4.3%), Material_0.001 (normal map 1.3% steep: strength 1.0 -> 0.3), Material_0.001 (8.5% black), Material_0.002 (metal flecks 3.0%)",
+   "story cameras: 6 placed from 7 beats"
+  ],
+  "kept": [
+   "wall run Run_x-2008_-400: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-408_-2000: 2 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y408_-2000: 4 boxes kept as dressed cores behind the new faces",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     0.0,
+     -2.9,
+     1.5
+    ],
+    "look_at": [
+     -6.375,
+     1.275,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "d1_duty_coldstore",
+    "why": "the whole room from its far corner",
+    "openness": 7.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -18.52,
+     2.672,
+     1.059
+    ],
+    "look_at": [
+     -16.5,
+     3.2,
+     0.22
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "d1_duty_coldstore",
+    "why": "close on 'crate-1' (1 interactions)",
+    "openness": 2.68
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -14.993,
+     3.278,
+     1.587
+    ],
+    "look_at": [
+     -12.75,
+     2.55,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "d1_duty_coldstore",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 6.81
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -14.248,
+     1.583,
+     1.65
+    ],
+    "look_at": [
+     -16.1,
+     3.2,
+     0.7
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "d1_duty_coldstore",
+    "why": "the largest group of props (4: crate-1, crate-2, crate-3, crate-4)",
+    "openness": 4.04
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert"
+  ],
+  "lights": [
+   {
+    "scene": "d1_duty_coldstore",
+    "key": "bay-daylight",
+    "type": "AREA",
+    "energy": 900,
+    "world_strength": 0.4,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "cold-store-blue"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'crate-1' moved +0.069 m to stand on what is under it",
+   "prop 'crate-3' moved +0.072 m to stand on what is under it",
+   "prop 'crate-stack-a' moved +0.061 m to stand on what is under it",
+   "prop 'crate-stack-b' moved -0.023 m to stand on what is under it",
+   "prop 'crate-stack-c' moved -0.106 m to stand on what is under it",
+   "exposure: every scene +0.6 stops on the project's rig value (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 1 (establishing, place) not placed: against or inside geometry x40, foreground covers 40% of the frame x2, foreground covers 18% of the frame x1",
+   "storycam: shot 7 (ots, bay) not placed: outside the set x113, subject share 1.00 off x53, against or inside geometry x27",
+   "story contact: slush-2 seated at (slid attempt 30); STILL CROSSES RF_cold_store_Solid_bay-snow; draped 121 vertices (sunk None mm, gap None mm)",
+   "contact audit: RF_cold_store_PropFit_crate-1 sunk 0.0 mm, gap 0.0 mm crosses RF_cold_store_Prop_crate-1_supply-crate.004",
+   "contact audit: RF_cold_store_PropFit_crate-3 sunk 0.0 mm, gap 0.0 mm crosses RF_cold_store_Prop_crate-1_supply-crate.005",
+   "contact audit: RF_cold_store_PropFit_crate-delivered sunk 0.0 mm, gap 0.0 mm crosses RF_cold_store_Story_crate-line",
+   "contact audit: RF_cold_store_PropFit_crate-stack-a sunk 0.0 mm, gap 0.0 mm crosses RF_cold_store_Prop_crate-1_supply-crate.006",
+   "contact audit: RF_cold_store_PropFit_crate-stack-b sunk 0.0 mm, gap 0.0 mm crosses RF_cold_store_Prop_crate-1_supply-crate.007"
+  ]
+ },
+ "added_objects": 118,
+ "cameras": {
+  "kept": [
+   "d1_duty_coldstore"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 80,
+  "tris": 1362820,
+  "tris_with_instances": 1941620
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_cold_store_Solid_bay-snow",
+     "top_share": 0.514,
+     "plane_share": 0.632,
+     "thing_share": 0.514,
+     "one_plane": false,
+     "median_m": 2.21
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_cold_store_Solid_bay-snow",
+     "top_share": 0.271,
+     "plane_share": 0.562,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 5.65
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_cold_store_Solid_bay-opening",
+     "top_share": 0.403,
+     "plane_share": 0.479,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 3.08
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_cold_store_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.451,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 7.73
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.014,
+     "objects": 9,
+     "top_object": "RF_cold_store_Solid_floor",
+     "top_share": 0.354,
+     "plane_share": 0.417,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 8.44
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.007,
+     "objects": 6,
+     "top_object": "RF_cold_store_Solid_floor",
+     "top_share": 0.382,
+     "plane_share": 0.438,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 3.19
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_cold_store_Story_crate-line",
+     "top_share": 0.417,
+     "plane_share": 0.799,
+     "thing_share": 0.417,
+     "one_plane": false,
+     "median_m": 0.56
+    },
+    "RF_Cam_Story_04_leading": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_cold_store_Wall_y-408_-2000_p_Plaster",
+     "top_share": 0.382,
+     "plane_share": 0.403,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 7.47
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_cold_store_Model_forklift-body_dead-forklift",
+     "top_share": 0.778,
+     "plane_share": 0.576,
+     "thing_share": 0.778,
+     "one_plane": false,
+     "median_m": 0.45
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_cold_store_Prop_crate-1_supply-crate.002",
+     "top_share": 0.708,
+     "plane_share": 1.0,
+     "thing_share": 0.708,
+     "one_plane": true,
+     "median_m": 0.7
+    },
+    "d1_duty_coldstore": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_cold_store_Solid_bay-opening",
+     "top_share": 0.375,
+     "plane_share": 0.465,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 4.21
+    }
+   }
+  },
+  "materials": {
+   "objects": 88,
+   "materials": 29,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_cold_store_Grit_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Grit_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Grit_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Grit_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Scraps_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Scraps_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Scraps_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_cold_store_Scraps_floor_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 34.8
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/man-eater/cold-store.json",
+  "ops": 66,
+  "done": 66,
+  "failed": [],
+  "notes": [
+   "op 23: 1 objects that were not named share these meshes and change too: RF_Fix_ShutterBox_1",
+   "op 24: 1 objects that were not named share these meshes and change too: RF_Fix_ShutterBox_1",
+   "op 27: 1 objects that were not named share these meshes and change too: RF_cold_store_WallCore_wall-north-bay-lintel",
+   "op 34: 2 objects that were not named share these meshes and change too: RF_Fix_ShutterRail_1, RF_cold_store_WallCore_wall-north-bay-lintel",
+   "op 64: RF_Cam_Fix_Forklift films story frame 1, like d1_duty_coldstore, the nearest camera",
+   "op 65: RF_Cam_Fix_Stores films story frame 1, like RF_Cam_Wide, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Forklift",
+   "RF_Cam_Fix_Stores",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide",
+   "d1_duty_coldstore"
+  ],
+  "seconds": 47.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 228191527,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_worn_001",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "in_catalogue": false,
+   "files": [
+    "concrete_floor_worn_001_ao_2k.jpg",
+    "concrete_floor_worn_001_arm_2k.jpg",
+    "concrete_floor_worn_001_diff_2k.jpg",
+    "concrete_floor_worn_001_disp_2k.jpg",
+    "concrete_floor_worn_001_nor_gl_2k.jpg",
+    "concrete_floor_worn_001_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "corrugated_iron_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/corrugated_iron_02",
+   "in_catalogue": false,
+   "files": [
+    "corrugated_iron_02_ao_2k.jpg",
+    "corrugated_iron_02_arm_2k.jpg",
+    "corrugated_iron_02_diff_2k.jpg",
+    "corrugated_iron_02_disp_2k.jpg",
+    "corrugated_iron_02_nor_gl_2k.jpg",
+    "corrugated_iron_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hanging_industrial_lamp",
+   "type": "model",
+   "title": "Hanging Industrial Lamp",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "in_catalogue": true,
+   "files": [
+    "hanging_industrial_lamp_1k.gltf"
+   ]
+  },
+  {
+   "id": "painted_metal_shutter",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_metal_shutter",
+   "in_catalogue": true,
+   "files": [
+    "painted_metal_shutter_ao_2k.jpg",
+    "painted_metal_shutter_arm_2k.jpg",
+    "painted_metal_shutter_diff_2k.jpg",
+    "painted_metal_shutter_disp_2k.jpg",
+    "painted_metal_shutter_nor_gl_2k.jpg",
+    "painted_metal_shutter_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "esc_oil_drums",
+   "section": "scp_sets",
+   "file": "esc_oil_drums.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "hanging_industrial_lamp",
+   "section": "polyhaven",
+   "file": "hanging_industrial_lamp_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  },
+  {
+   "id": "lira-calyx/plain-crate",
+   "section": "esc_comfy",
+   "file": "plain-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "lot_pallet_jack",
+   "section": "scp_sets",
+   "file": "lot_pallet_jack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/cold-store-door",
+   "section": "esc_comfy",
+   "file": "cold-store-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "man-eater/dead-forklift",
+   "section": "esc_comfy",
+   "file": "dead-forklift.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/heavy-door-square-window",
+   "section": "esc_comfy",
+   "file": "heavy-door-square-window.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "man-eater/snow-shovel",
+   "section": "esc_comfy",
+   "file": "snow-shovel.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "man-eater/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  },
+  {
+   "id": "man-eater/work-lamp",
+   "section": "esc_comfy",
+   "file": "work-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 38 objects, 484 triangles, 1 cameras",
+  "0s esc man-eater/cold-store: interior, 23 pieces, 8 props, 1 scenes, tier 3",
+  "3s prop RF_cold_store_Model_cold-store-door: 1 objects from cold-store-door.glb",
+  "5s prop RF_cold_store_Model_forklift-body: 1 objects from dead-forklift.glb",
+  "35s prop RF_cold_store_Prop_crate-1: 1 objects from supply-crate.glb",
+  "35s props: 8 swapped, 0 without a usable model",
+  "522s interface: found 0 devices: ",
+  "522s storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "522s storycam: set 40.6 x 8.6 x 5.6 m, interior, floor 0.00; 1 doors, 1 entries, 3 lights, 9 lamps, 0 mirrors",
+  "531s storycam: placed 6 of 15 shots (27203 rays)",
+  "596s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "596s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "596s patch 0 hide 1 objects with what hangs on them (3): RF_cold_store_ModelFit_cold-store-door",
+  "596s patch 1 add_model 1 copies of prop man-eater/cold-store-door, 2.26 x 2.44 x 3.25 m: RF_Fix_ColdDoor_1",
+  "596s patch 2 scale RF_Fix_ColdDoor_1 by [1.27, 1, 1]",
+  "596s patch 3 move RF_cold_store_WallCore_wall-east-north, RF_cold_store_WallCore_wall-east-south, RF_cold_store_WallCore_wall-east-lintel by [-0.03, 0, 0]",
+  "596s patch 4 material_assign MAT_vic_plaster_680_659_599_brick50 on RF_cold_store_WallCore_wall-east-north, RF_cold_store_WallCore_wall-east-south, RF_cold_store_WallCore_wall-east-lintel, RF_cold_store_Solid_pillar-1 and 1 more",
+  "596s patch 5 move RF_cold_store_WallCore_wall-south-lower by [0, 0.015, 0]",
+  "596s patch 6 move RF_cold_store_WallCore_wall-north-lower by [0, -0.015, 0]",
+  "596s patch 7 move RF_cold_store_WallCore_wall-west-lower by [0.015, 0, 0]",
+  "596s patch 8 duplicate 2 copies of RF_cold_store_WallCore_wall-south-lower: RF_Fix_DadoEast_1, RF_Fix_DadoEast_2",
+  "596s patch 9 scale RF_Fix_DadoEast_1 by [0.05, 16.4, 1]",
+  "596s patch 10 scale RF_Fix_DadoEast_1 by [0.075, 1, 1]",
+  "596s patch 11 scale RF_Fix_DadoEast_2 by [0.05, 16.4, 1]",
+  "596s patch 12 scale RF_Fix_DadoEast_2 by [0.075, 1, 1]",
+  "596s patch 13 duplicate 3 copies of RF_cold_store_WallCore_wall-south-lower: RF_Fix_Dado_1, RF_Fix_Dado_2, RF_Fix_Dado_3",
+  "596s patch 14 scale RF_Fix_Dado_1 by [0.0128, 3.41333, 1]",
+  "596s patch 15 scale RF_Fix_Dado_2 by [0.0128, 3.41333, 1]",
+  "596s patch 16 scale RF_Fix_Dado_3 by [0.05, 1, 1]",
+  "596s patch 17 material_new RF_Fix_GreenDado on RF_cold_store_WallCore_wall-south-lower, RF_cold_store_WallCore_wall-north-lower, RF_cold_store_WallCore_wall-west-lower, RF_Fix_DadoEast_1 and 4 more",
+  "596s patch 18 duplicate 1 copies of RF_cold_store_Wall_x-2008_-400_p_Skirt_Moulding: RF_Fix_SkirtEast_1",
+  "596s ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough",
+  "596s patch 19 texture concrete_floor_worn_001, 2 m, on RF_cold_store_Solid_floor",
+  "596s patch 20 duplicate 1 copies of RF_cold_store_Solid_roller-shutter: RF_Fix_ShutterBox_1",
+  "596s patch 21 scale RF_cold_store_Solid_roller-shutter by [0.985, 0.3, 3.5]",
+  "596s patch 22 move RF_cold_store_Solid_roller-shutter to [-15, 3.88, 2.95]",
+  "596s ph_texture corrugated_iron_02: ao, arm, diff, disp, nor_gl, rough",
+  "596s patch 23 texture corrugated_iron_02, 1 m, on RF_cold_store_Solid_roller-shutter",
+  "597s ph_texture painted_metal_shutter: ao, arm, diff, disp, nor_gl, rough",
+  "597s patch 24 texture painted_metal_shutter, 2 m, on RF_cold_store_Solid_roller-shutter",
+  "597s patch 25 duplicate 1 copies of RF_cold_store_WallCore_wall-north-bay-lintel: RF_Fix_ShutterRail_1",
+  "597s patch 26 scale RF_Fix_ShutterRail_1 by [0.98667, 1.13333, 0.15]",
+  "597s patch 27 material_assign MAT_sk_metal_iron on RF_Fix_ShutterRail_1",
+  "597s patch 28 move RF_cold_store_PropFit_crate-1, RF_cold_store_PropFit_crate-2, RF_cold_store_PropFit_crate-3, RF_cold_store_PropFit_crate-4 and 4 more by [0, 0, -0.06]",
+  "597s patch 29 hide 1 objects with what hangs on them (1): RF_cold_store_Story_slush-2",
+  "597s patch 30 duplicate 4 copies of RF_cold_store_Pipe_pipes: RF_Fix_Pipe_1, RF_Fix_Pipe_2, RF_Fix_Pipe_3, RF_Fix_Pipe_4",
+  "597s patch 31 duplicate 1 copies of RF_cold_store_WallCore_wall-north-bay-lintel: RF_Fix_HangBar_1",
+  "597s patch 32 scale RF_Fix_HangBar_1 by [0.05, 3.73333, 0.05]",
+  "597s patch 33 scale RF_Fix_HangBar_1 by [0.166667, 1, 1]",
+  "597s patch 34 material_assign MAT_sk_metal_iron on RF_Fix_HangBar_1",
+  "597s patch 35 duplicate 9 copies of RF_Fix_HangBar_1: RF_Fix_HangBars_1, RF_Fix_HangBars_2, RF_Fix_HangBars_3, RF_Fix_HangBars_4 and 5 more",
+  "597s patch 36 duplicate 1 copies of RF_Fix_HangBar_1: RF_Fix_HangRod_1",
+  "597s patch 37 scale RF_Fix_HangRod_1 by [0.4, 0.036, 12.5]",
+  "597s patch 38 duplicate 19 copies of RF_Fix_HangRod_1: RF_Fix_HangRods_1, RF_Fix_HangRods_2, RF_Fix_HangRods_3, RF_Fix_HangRods_4 and 15 more",
+  "600s prop RF_Fix_StoreDoor_1: 1 objects from heavy-door-square-window.glb",
+  "600s patch 39 add_model 4 copies of prop man-eater/heavy-door-square-window, 2.32 x 0.53 x 2.20 m: RF_Fix_StoreDoor_1, RF_Fix_StoreDoor_2, RF_Fix_StoreDoor_3, RF_Fix_StoreDoor_4",
+  "603s prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb",
+  "603s patch 40 add_model 8 copies of prop dr-tox-fall/steel-shelving-rack, 1.32 x 1.07 x 2.10 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 4 more",
+  "603s patch 41 duplicate 19 copies of RF_cold_store_PropFit_crate-delivered: RF_Fix_Stack_1, RF_Fix_Stack_2, RF_Fix_Stack_3, RF_Fix_Stack_4 and 15 more",
+  "603s patch 42 duplicate 7 copies of RF_cold_store_PropFit_crate-delivered: RF_Fix_BayStack_1, RF_Fix_BayStack_2, RF_Fix_BayStack_3, RF_Fix_BayStack_4 and 3 more",
+  "604s prop RF_Fix_Goods_1: 1 objects from crates_sacks.glb",
+  "604s patch 43 add_model 2 copies of prop crates_sacks, 1.86 x 1.56 x 1.34 m: RF_Fix_Goods_1, RF_Fix_Goods_2",
+  "606s prop RF_Fix_PlainCrate_1: 1 objects from plain-crate.glb",
+  "607s patch 44 add_model 4 copies of prop lira-calyx/plain-crate, 0.77 x 0.80 x 0.58 m: RF_Fix_PlainCrate_1, RF_Fix_PlainCrate_2, RF_Fix_PlainCrate_3, RF_Fix_PlainCrate_4",
+  "611s prop RF_Fix_Jack_1: 1 objects from lot_pallet_jack.glb",
+  "611s patch 45 add_model 1 copies of prop lot_pallet_jack, 1.91 x 1.08 x 1.10 m: RF_Fix_Jack_1",
+  "627s prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb",
+  "627s patch 46 add_model 1 copies of prop esc_oil_drums, 1.60 x 1.49 x 1.60 m: RF_Fix_Drums_1",
+  "628s prop RF_Fix_Shovel_1: 1 objects from snow-shovel.glb",
+  "628s patch 47 add_model 1 copies of prop man-eater/snow-shovel, 0.69 x 1.20 x 0.88 m: RF_Fix_Shovel_1",
+  "629s prop RF_Fix_WorkLamp_1: 1 objects from work-lamp.glb",
+  "629s patch 48 add_model 1 copies of prop man-eater/work-lamp, 1.55 x 1.54 x 1.90 m: RF_Fix_WorkLamp_1",
+  "630s prop RF_Fix_HangingLamp_1: 1 objects from hanging_industrial_lamp_1k.gltf",
+  "630s patch 49 add_model 4 copies of prop hanging_industrial_lamp, 0.41 x 0.41 x 1.00 m: RF_Fix_HangingLamp_1, RF_Fix_HangingLamp_2, RF_Fix_HangingLamp_3, RF_Fix_HangingLamp_4",
+  "630s patch 50 light_set lt-d1_duty_coldstore-corridor-lamp",
+  "630s patch 51 light_set lt-d1_duty_coldstore-cold-store-blue",
+  "630s patch 52 light_add RF_Fix_Light_Hall1 POINT 45",
+  "630s patch 53 light_add RF_Fix_Light_Hall2 POINT 45",
+  "630s patch 54 light_add RF_Fix_Light_Hall3 POINT 45",
+  "630s patch 55 light_add RF_Fix_Light_Hall4 POINT 45",
+  "630s patch 56 light_add RF_Fix_Light_Bay AREA 35",
+  "630s patch 57 light_add RF_Fix_Light_Work SPOT 160",
+  "630s patch 58 exposure 3.30 -> 2.90",
+  "635s patch 59 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "636s patch 60 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "638s patch 61 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "640s patch 62 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted",
+  "641s patch 63 camera_pose RF_Cam_Story_04_leading: position 1 of 3 accepted",
+  "642s patch 64 camera_add RF_Cam_Fix_Forklift: position 1 of 3 accepted",
+  "643s patch 65 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted",
+  "643s patch cold-store.json: 66 of 66 ops done, 0 failed",
+  "645s saved refined.blend: 484 -> 1362820 triangles, 118 objects added"
+ ]
+}

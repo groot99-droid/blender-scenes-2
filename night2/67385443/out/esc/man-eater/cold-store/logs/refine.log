@@ -1,0 +1,137 @@
+00:02.967  blend            | Read blend: "/workspace/job/out/esc/man-eater/cold-store/built.blend"
+[rf    0s] built scene: 38 objects, 484 triangles, 1 cameras
+[rf    0s] esc man-eater/cold-store: interior, 23 pieces, 8 props, 1 scenes, tier 3
+18:56:00 | INFO: Data are loaded, start creating Blender stuff
+18:56:00 | INFO: Blender create Mesh node cold-store-door
+18:56:03 | INFO: glTF import finished in 2.81s
+[rf    3s] prop RF_cold_store_Model_cold-store-door: 1 objects from cold-store-door.glb
+18:56:03 | INFO: Data are loaded, start creating Blender stuff
+18:56:03 | INFO: Blender create Mesh node dead-forklift
+18:56:04 | INFO: glTF import finished in 1.29s
+[rf    5s] prop RF_cold_store_Model_forklift-body: 1 objects from dead-forklift.glb
+18:56:32 | INFO: Data are loaded, start creating Blender stuff
+18:56:32 | INFO: Blender create Mesh node supply-crate
+18:56:34 | INFO: glTF import finished in 1.86s
+[rf   35s] prop RF_cold_store_Prop_crate-1: 1 objects from supply-crate.glb
+[rf   35s] props: 8 swapped, 0 without a usable model
+[rf  522s] interface: found 0 devices: 
+[rf  522s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  522s] storycam: set 40.6 x 8.6 x 5.6 m, interior, floor 0.00; 1 doors, 1 entries, 3 lights, 9 lamps, 0 mirrors
+[rf  531s] storycam: placed 6 of 15 shots (27203 rays)
+[rf  596s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  596s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  596s] patch 0 hide 1 objects with what hangs on them (3): RF_cold_store_ModelFit_cold-store-door
+[rf  596s] patch 1 add_model 1 copies of prop man-eater/cold-store-door, 2.26 x 2.44 x 3.25 m: RF_Fix_ColdDoor_1
+[rf  596s] patch 2 scale RF_Fix_ColdDoor_1 by [1.27, 1, 1]
+[rf  596s] patch 3 move RF_cold_store_WallCore_wall-east-north, RF_cold_store_WallCore_wall-east-south, RF_cold_store_WallCore_wall-east-lintel by [-0.03, 0, 0]
+[rf  596s] patch 4 material_assign MAT_vic_plaster_680_659_599_brick50 on RF_cold_store_WallCore_wall-east-north, RF_cold_store_WallCore_wall-east-south, RF_cold_store_WallCore_wall-east-lintel, RF_cold_store_Solid_pillar-1 and 1 more
+[rf  596s] patch 5 move RF_cold_store_WallCore_wall-south-lower by [0, 0.015, 0]
+[rf  596s] patch 6 move RF_cold_store_WallCore_wall-north-lower by [0, -0.015, 0]
+[rf  596s] patch 7 move RF_cold_store_WallCore_wall-west-lower by [0.015, 0, 0]
+[rf  596s] patch 8 duplicate 2 copies of RF_cold_store_WallCore_wall-south-lower: RF_Fix_DadoEast_1, RF_Fix_DadoEast_2
+[rf  596s] patch 9 scale RF_Fix_DadoEast_1 by [0.05, 16.4, 1]
+[rf  596s] patch 10 scale RF_Fix_DadoEast_1 by [0.075, 1, 1]
+[rf  596s] patch 11 scale RF_Fix_DadoEast_2 by [0.05, 16.4, 1]
+[rf  596s] patch 12 scale RF_Fix_DadoEast_2 by [0.075, 1, 1]
+[rf  596s] patch 13 duplicate 3 copies of RF_cold_store_WallCore_wall-south-lower: RF_Fix_Dado_1, RF_Fix_Dado_2, RF_Fix_Dado_3
+[rf  596s] patch 14 scale RF_Fix_Dado_1 by [0.0128, 3.41333, 1]
+[rf  596s] patch 15 scale RF_Fix_Dado_2 by [0.0128, 3.41333, 1]
+[rf  596s] patch 16 scale RF_Fix_Dado_3 by [0.05, 1, 1]
+[rf  596s] patch 17 material_new RF_Fix_GreenDado on RF_cold_store_WallCore_wall-south-lower, RF_cold_store_WallCore_wall-north-lower, RF_cold_store_WallCore_wall-west-lower, RF_Fix_DadoEast_1 and 4 more
+[rf  596s] patch 18 duplicate 1 copies of RF_cold_store_Wall_x-2008_-400_p_Skirt_Moulding: RF_Fix_SkirtEast_1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  596s] ph_texture concrete_floor_worn_001: ao, arm, diff, disp, nor_gl, rough
+[rf  596s] patch 19 texture concrete_floor_worn_001, 2 m, on RF_cold_store_Solid_floor
+[rf  596s] patch 20 duplicate 1 copies of RF_cold_store_Solid_roller-shutter: RF_Fix_ShutterBox_1
+[rf  596s] patch 21 scale RF_cold_store_Solid_roller-shutter by [0.985, 0.3, 3.5]
+[rf  596s] patch 22 move RF_cold_store_Solid_roller-shutter to [-15, 3.88, 2.95]
+[rf  596s] ph_texture corrugated_iron_02: ao, arm, diff, disp, nor_gl, rough
+[rf  596s] patch 23 texture corrugated_iron_02, 1 m, on RF_cold_store_Solid_roller-shutter
+[rf  597s] ph_texture painted_metal_shutter: ao, arm, diff, disp, nor_gl, rough
+[rf  597s] patch 24 texture painted_metal_shutter, 2 m, on RF_cold_store_Solid_roller-shutter
+[rf  597s] patch 25 duplicate 1 copies of RF_cold_store_WallCore_wall-north-bay-lintel: RF_Fix_ShutterRail_1
+[rf  597s] patch 26 scale RF_Fix_ShutterRail_1 by [0.98667, 1.13333, 0.15]
+[rf  597s] patch 27 material_assign MAT_sk_metal_iron on RF_Fix_ShutterRail_1
+[rf  597s] patch 28 move RF_cold_store_PropFit_crate-1, RF_cold_store_PropFit_crate-2, RF_cold_store_PropFit_crate-3, RF_cold_store_PropFit_crate-4 and 4 more by [0, 0, -0.06]
+[rf  597s] patch 29 hide 1 objects with what hangs on them (1): RF_cold_store_Story_slush-2
+[rf  597s] patch 30 duplicate 4 copies of RF_cold_store_Pipe_pipes: RF_Fix_Pipe_1, RF_Fix_Pipe_2, RF_Fix_Pipe_3, RF_Fix_Pipe_4
+[rf  597s] patch 31 duplicate 1 copies of RF_cold_store_WallCore_wall-north-bay-lintel: RF_Fix_HangBar_1
+[rf  597s] patch 32 scale RF_Fix_HangBar_1 by [0.05, 3.73333, 0.05]
+[rf  597s] patch 33 scale RF_Fix_HangBar_1 by [0.166667, 1, 1]
+[rf  597s] patch 34 material_assign MAT_sk_metal_iron on RF_Fix_HangBar_1
+[rf  597s] patch 35 duplicate 9 copies of RF_Fix_HangBar_1: RF_Fix_HangBars_1, RF_Fix_HangBars_2, RF_Fix_HangBars_3, RF_Fix_HangBars_4 and 5 more
+[rf  597s] patch 36 duplicate 1 copies of RF_Fix_HangBar_1: RF_Fix_HangRod_1
+[rf  597s] patch 37 scale RF_Fix_HangRod_1 by [0.4, 0.036, 12.5]
+[rf  597s] patch 38 duplicate 19 copies of RF_Fix_HangRod_1: RF_Fix_HangRods_1, RF_Fix_HangRods_2, RF_Fix_HangRods_3, RF_Fix_HangRods_4 and 15 more
+19:05:56 | INFO: Data are loaded, start creating Blender stuff
+19:05:56 | INFO: Blender create Mesh node heavy-door-square-window
+19:05:59 | INFO: glTF import finished in 2.99s
+[rf  600s] prop RF_Fix_StoreDoor_1: 1 objects from heavy-door-square-window.glb
+[rf  600s] patch 39 add_model 4 copies of prop man-eater/heavy-door-square-window, 2.32 x 0.53 x 2.20 m: RF_Fix_StoreDoor_1, RF_Fix_StoreDoor_2, RF_Fix_StoreDoor_3, RF_Fix_StoreDoor_4
+19:06:00 | INFO: Data are loaded, start creating Blender stuff
+19:06:00 | INFO: Blender create Mesh node steel-shelving-rack
+19:06:02 | INFO: glTF import finished in 2.09s
+[rf  603s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf  603s] patch 40 add_model 8 copies of prop dr-tox-fall/steel-shelving-rack, 1.32 x 1.07 x 2.10 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 4 more
+[rf  603s] patch 41 duplicate 19 copies of RF_cold_store_PropFit_crate-delivered: RF_Fix_Stack_1, RF_Fix_Stack_2, RF_Fix_Stack_3, RF_Fix_Stack_4 and 15 more
+[rf  603s] patch 42 duplicate 7 copies of RF_cold_store_PropFit_crate-delivered: RF_Fix_BayStack_1, RF_Fix_BayStack_2, RF_Fix_BayStack_3, RF_Fix_BayStack_4 and 3 more
+19:06:03 | INFO: Data are loaded, start creating Blender stuff
+19:06:03 | INFO: Blender create Mesh node 0
+19:06:03 | INFO: glTF import finished in 0.60s
+[rf  604s] prop RF_Fix_Goods_1: 1 objects from crates_sacks.glb
+[rf  604s] patch 43 add_model 2 copies of prop crates_sacks, 1.86 x 1.56 x 1.34 m: RF_Fix_Goods_1, RF_Fix_Goods_2
+19:06:03 | INFO: Data are loaded, start creating Blender stuff
+19:06:03 | INFO: Blender create Mesh node plain-crate
+19:06:05 | INFO: glTF import finished in 2.08s
+[rf  606s] prop RF_Fix_PlainCrate_1: 1 objects from plain-crate.glb
+[rf  607s] patch 44 add_model 4 copies of prop lira-calyx/plain-crate, 0.77 x 0.80 x 0.58 m: RF_Fix_PlainCrate_1, RF_Fix_PlainCrate_2, RF_Fix_PlainCrate_3, RF_Fix_PlainCrate_4
+19:06:06 | INFO: Data are loaded, start creating Blender stuff
+19:06:06 | INFO: Blender create Mesh node 0
+19:06:10 | INFO: glTF import finished in 3.90s
+[rf  611s] prop RF_Fix_Jack_1: 1 objects from lot_pallet_jack.glb
+[rf  611s] patch 45 add_model 1 copies of prop lot_pallet_jack, 1.91 x 1.08 x 1.10 m: RF_Fix_Jack_1
+19:06:10 | INFO: Data are loaded, start creating Blender stuff
+19:06:10 | INFO: Blender create Mesh node 0
+19:06:26 | INFO: glTF import finished in 16.22s
+[rf  627s] prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb
+[rf  627s] patch 46 add_model 1 copies of prop esc_oil_drums, 1.60 x 1.49 x 1.60 m: RF_Fix_Drums_1
+19:06:26 | INFO: Data are loaded, start creating Blender stuff
+19:06:26 | INFO: Blender create Mesh node snow-shovel
+19:06:27 | INFO: glTF import finished in 0.91s
+[rf  628s] prop RF_Fix_Shovel_1: 1 objects from snow-shovel.glb
+[rf  628s] patch 47 add_model 1 copies of prop man-eater/snow-shovel, 0.69 x 1.20 x 0.88 m: RF_Fix_Shovel_1
+19:06:27 | INFO: Data are loaded, start creating Blender stuff
+19:06:27 | INFO: Blender create Mesh node work-lamp
+19:06:28 | INFO: glTF import finished in 0.95s
+[rf  629s] prop RF_Fix_WorkLamp_1: 1 objects from work-lamp.glb
+[rf  629s] patch 48 add_model 1 copies of prop man-eater/work-lamp, 1.55 x 1.54 x 1.90 m: RF_Fix_WorkLamp_1
+19:06:29 | INFO: Data are loaded, start creating Blender stuff
+19:06:29 | INFO: Blender create Mesh node Cylinder
+19:06:29 | INFO: glTF import finished in 0.19s
+[rf  630s] prop RF_Fix_HangingLamp_1: 1 objects from hanging_industrial_lamp_1k.gltf
+[rf  630s] patch 49 add_model 4 copies of prop hanging_industrial_lamp, 0.41 x 0.41 x 1.00 m: RF_Fix_HangingLamp_1, RF_Fix_HangingLamp_2, RF_Fix_HangingLamp_3, RF_Fix_HangingLamp_4
+[rf  630s] patch 50 light_set lt-d1_duty_coldstore-corridor-lamp
+[rf  630s] patch 51 light_set lt-d1_duty_coldstore-cold-store-blue
+[rf  630s] patch 52 light_add RF_Fix_Light_Hall1 POINT 45
+[rf  630s] patch 53 light_add RF_Fix_Light_Hall2 POINT 45
+[rf  630s] patch 54 light_add RF_Fix_Light_Hall3 POINT 45
+[rf  630s] patch 55 light_add RF_Fix_Light_Hall4 POINT 45
+[rf  630s] patch 56 light_add RF_Fix_Light_Bay AREA 35
+[rf  630s] patch 57 light_add RF_Fix_Light_Work SPOT 160
+[rf  630s] patch 58 exposure 3.30 -> 2.90
+[rf  635s] patch 59 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  636s] patch 60 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  638s] patch 61 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  640s] patch 62 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted
+[rf  641s] patch 63 camera_pose RF_Cam_Story_04_leading: position 1 of 3 accepted
+[rf  642s] patch 64 camera_add RF_Cam_Fix_Forklift: position 1 of 3 accepted
+[rf  643s] patch 65 camera_add RF_Cam_Fix_Stores: position 1 of 3 accepted
+[rf  643s] patch cold-store.json: 66 of 66 ops done, 0 failed
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  645s] saved refined.blend: 484 -> 1362820 triangles, 118 objects added
+[rf  645s] REFINE OK man-eater/cold-store in 645s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
