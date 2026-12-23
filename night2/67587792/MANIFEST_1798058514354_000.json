@@ -1,0 +1,272 @@
+[
+{
+"path": "out/wdi/pal_saltflats/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/build.log",
+"size": 697,
+"sha256": "af792b499425cca562414eea121ac3be4415f87024498882d240363d741f9eca",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/sheet_r1.log",
+"size": 174,
+"sha256": "59683af3b2ed12714a7cb78e8a0532e28ec52f8c8b849452eaf9064a9bf6aac2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/stills_r1.log",
+"size": 2310,
+"sha256": "3dc47480677ec7773de6b3f790b929b4afcea299bf62316ecc1c192e1d1e4aaa",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/support.log",
+"size": 4877,
+"sha256": "2c196ae7cb1926199c250b8713db5e4f9ecd9829ba1d2baef8856d64287dc599",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/pal_report.json",
+"size": 96,
+"sha256": "94ade823fcfb985815974d1de73e063c25b156bc313e67f77fc362ce35c2c269",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/pal_saltflats.ok",
+"size": 102,
+"sha256": "5b05abbb5f0300fbadea2de7ed91fdfe97d761e0278843510170c3ba8b780d30",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/refine.json",
+"size": 163,
+"sha256": "d14dab184354f8f40b4c8c0a78b8d5ccd362cbfa4b5a68209720a4b38221d27a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/refined.blend",
+"size": 19451008,
+"sha256": "a1ef21d6360978d20dbd7f2a380afe73e2a1c59fee1137cb29393feba8e319af",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/sheet_r1.jpg",
+"size": 667990,
+"sha256": "53be7e35d24666aca06d67c040ac2e84db7cf7af849e801dd42c4d964e754b2e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_01_last_of_the_light.jpg",
+"size": 227704,
+"sha256": "95f916d321ce161671f00198452abcf62115262a6da4e09ea74da99a20c8c383",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_02_her_husband_s_rake.jpg",
+"size": 499316,
+"sha256": "a9f48fe972e62349e49c2fe07e310ac6bb0a0a4e6fb5d4c45d471c2c4050a0b9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_03_brine.jpg",
+"size": 172637,
+"sha256": "ff15b65b59435e66f86cfed289cc9d265684a1f03ce1228d3bef1f9bc0b175d1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_04_the_tide_pools.jpg",
+"size": 291676,
+"sha256": "ad5af9a477752057d4650fa0f306eeb2ddb18d9b522d18ea108e799bd7299486",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_05_kelp_trails.jpg",
+"size": 212015,
+"sha256": "0310a560112e362ab269706aa0dc33bdf2365abe91f7963e0e6fdc96fdf2d576",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_06_two_sets_or_one.jpg",
+"size": 310624,
+"sha256": "5aa95375f7444fbd099a8997592cc85c45c082efb487769ef9e3899a7f4e36b6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_07_the_shuttered_lantern.jpg",
+"size": 323725,
+"sha256": "7b729e1f74150e0429713ae555e81277e727e7d574cffc27d883670edd401758",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_08_edge_of_the_beam.jpg",
+"size": 188778,
+"sha256": "58f791726ca3eedfbb7917f5941160e501877acfc6288c92aa9a80fce4a717be",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_r1/stills.json",
+"size": 1250,
+"sha256": "d2e6d13636efa24036c7b82f65870c4d96f9a6a5f7690ee0b5de7a8ef2048d03",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support.json",
+"size": 151762,
+"sha256": "e09b2159956c193cd7328599f10ce94a27f3c79f6e6d42c0d7df1d3f0dd77115",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_sheet.png",
+"size": 2804176,
+"sha256": "09ef4a3da8916145f66811713ea2f99c248fcdde16e1f6fcb021f2bc3555e4cd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s00.png",
+"size": 142817,
+"sha256": "57de2b6426dcd2b8feeaa5ce4da27b220cbb9cbbe407e69bd447fe191f73bab0",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s01.png",
+"size": 147767,
+"sha256": "e520f886036f0f15ac0271bfd0dce6c8e599e029002cd370691ae83e3ab8f0ba",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s02.png",
+"size": 51275,
+"sha256": "37d5610570ffa5abcd35a1746fcdbceb7290f95b7dad1110d4932d077bb85a39",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s03.png",
+"size": 50912,
+"sha256": "75a6d65d5e5c5cf6f4e4612c39a18aa10529bd80898354893a47c08aa03e4386",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s04.png",
+"size": 133936,
+"sha256": "31b542850c209555760629f371e1b2b7d5809ba95fab9c2bd8ba79bc2946e69a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s05.png",
+"size": 133440,
+"sha256": "1c9072737bdd48b5330486da27c845b11a72f02f6df8efb8630bd3b313bff191",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s06.png",
+"size": 56919,
+"sha256": "49149cbb09c795dd92abd2d00133e3f2b1aa3ef0e9ca8839d12aece081ef8128",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s07.png",
+"size": 140291,
+"sha256": "b5aae3c075404cae5ea4c2bfca0954312c697d0b44c86fef8fcec953b681c9c2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s08.png",
+"size": 155731,
+"sha256": "4acadf01f8430e35d1ef7dc512f1649053d90a90d64cf7de729d007810f681a1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s09.png",
+"size": 145105,
+"sha256": "7793b16ac6cf5dfe2e22c1a33d8316f961973e49cca3134c0984400693e71963",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s10.png",
+"size": 51599,
+"sha256": "8b4ff69faebf2990410303ed1f9e22eaaa516c20c495a9e6340d286344b24428",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s11.png",
+"size": 134408,
+"sha256": "b9302e0b79ccba854d175b53160f5b682bae599fb85455c984226554d3af8fa7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s12.png",
+"size": 48545,
+"sha256": "bf523da18643a7fc127e1cc6590adda2ce36dd73525e7cc9bef8eb7ccc58abc9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s13.png",
+"size": 35521,
+"sha256": "039ae7b995228f351d2418ef9dc52e2485306203a88ec4b3ad593750b84fad9f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s14.png",
+"size": 130537,
+"sha256": "5df4cfdc69792ee399f241b8af1d8115779f834cbb697af84dcd4d403b3ac48f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s15.png",
+"size": 147401,
+"sha256": "ab550fa39b77fc53a334ea6aa1a289d25bf94eae5617630930f6bc985991e0e1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s16.png",
+"size": 152464,
+"sha256": "8395d84c75bfc0c9495751a1ca43e76a140dff82d61768945b8c7760b68dc5a9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s17.png",
+"size": 142150,
+"sha256": "aff0899cbff3ab8567f45bd4b21742d20d3f6b188c2e80346c0dc989ab2cef47",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s18.png",
+"size": 121349,
+"sha256": "ad688e08412770978e8ee3a474df014b9a30ef8a91c04cea67fec9923b8047a4",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s19.png",
+"size": 118675,
+"sha256": "6530fd19c2d494aac3797b048afc9f5ef4d728c42e87d1d9e7171e28deaae474",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s20.png",
+"size": 90446,
+"sha256": "ebeeb073290ff9a6dab413fec410e7a794d02b08fd80e8306795210f767658e8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s21.png",
+"size": 135969,
+"sha256": "397c0f3052f8f7a646f500913d9fb4aa2e878e92e343ded0a05a7d0de3592a3a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s22.png",
+"size": 148912,
+"sha256": "0b4057d35d2864bf0af071fddc39728515b281114ae59f7d0e3ec8c260826725",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/support_stills/s23.png",
+"size": 145885,
+"sha256": "c70866f670898c1e04d76a785e587b24c00b4b13ca8328e6ba6abe51a57299f2",
+"parts": 0
+}
+]
