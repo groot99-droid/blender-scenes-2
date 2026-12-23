@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "2_wide": {
+   "mean_luma": 0.1754,
+   "dark_share": 0.0587,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.1852,
+   "dark_share": 0.0564,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1721,
+   "dark_share": 0.072,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1954,
+   "dark_share": 0.0379,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1835,
+   "dark_share": 0.0533,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2099,
+   "dark_share": 0.0483,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.2365,
+   "dark_share": 0.0622,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_silhouette": {
+   "mean_luma": 0.2839,
+   "dark_share": 0.0996,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.3573,
+   "dark_share": 0.0002,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_ots": {
+   "mean_luma": 0.3375,
+   "dark_share": 0.0085,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1898,
+   "dark_share": 0.042,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "1_arrival": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same axis as Entrance, two thirds blank corridor wall"
+  },
+  "4_alarm": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: same frame as 2_wide"
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: map view from outside the set"
+  }
+ },
+ "warnings": []
+}

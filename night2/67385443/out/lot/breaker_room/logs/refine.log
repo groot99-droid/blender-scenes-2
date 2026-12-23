@@ -1,0 +1,188 @@
+00:01.708  blend            | Read blend: "/workspace/job/out/lot/breaker_room/built.blend"
+[rf    0s] built scene: 142 objects, 5922 triangles, 5 cameras
+[rf    0s] note: scene read: 15 Art meshes, 22 materials, 25 colliders from COL_ objects (15 wall, 4 floor, 3 ceiling, 0 step, 3 furniture boxes), 12 layout points, 27 lights that render, 5 cameras
+[rf    0s] note: floor finishes seen by rays: Floor_Concrete 100%; ceiling: Ceiling_Concrete 80%, Steel 16%
+[rf    1s] note: Poly Haven on the box matching ('plaster', 'paint', 'tile', 'terrazzo', 'block', 'ceiling')...: beam_wall_01, beige_wall_001, beige_wall_002, blue_floor_tiles_01, blue_metal_plate, blue_painted_planks, box_profile_metal_sheet, brick_wall_001, brick_wall_003, brick_wall_005, brick_wall_006, brick_wall_02, brick_wall_04, brick_wall_09, cast_iron_painted, ceiling_pressed_tin, ceiling_tile, clay_roof_tiles_02, concrete_brick_wall_001, concrete_floor_painted, concrete_wall_001, concrete_wall_003, concrete_wall_004, concrete_wall_006, concrete_wall_007, concrete_wall_008, coral_fort_wall_01, coral_fort_wall_02, damaged_plaster, floor_encaustic_tile, floor_tiles, floor_tiles_02, floor_tiles_04, floor_tiles_06, floor_tiles_08, floor_tiles_09, floor_vinyl, glazed_brick_white, granite_tile, green_metal_rust, grey_plaster, grey_plaster_02, grey_plaster_03, grey_roof_01, grey_roof_tiles, grey_roof_tiles_02, ground_grey, interior_tiles, large_floor_tiles_02, large_grey_tiles, large_sandstone_blocks_01, leather_white, long_white_tiles, marble012, marble_01, marble_bust_01, marble_rock_03, medieval_blocks_03, medieval_blocks_05, medieval_blocks_06, medieval_wall_01, metal_grate_rusty, metal_jug, metal_plate, metal_plate_02, paint_green, paint_grime, painted_concrete, painted_concrete_02, painted_metal_shutter, painted_plaster_wall, painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_nightstand, painted_wooden_table, paintedplaster017, patio_tiles, plaster_aged, plaster_brick_01, plaster_brick_pattern, plaster_grey_04, plaster_smoke_stained, plastered_stone_wall, plastered_wall, plastered_wall_02, plastered_wall_03, plastered_wall_04, plastered_wall_05, quarry_wall_02, red_brick_plaster_patch_02, red_plaster_weathered, red_slate_roof_tiles_01, rock_tile_floor, rock_wall_02, rock_wall_04, rock_wall_08, roof_tiles_14, rough_block_wall, rough_plaster_03, rough_plaster_brick, rough_plaster_brick_04, rough_plaster_broken, rough_plasterbrick_05, rubber_tiles, rustic_stone_wall_02, rusty_metal, rusty_metal_02, rusty_metal_03, rusty_metal_04, rusty_metal_grid, rusty_metal_sheet, sandstone_blocks_04, sandstone_blocks_05, sandstone_blocks_08, seaworn_stone_tiles, slab_tiles, stone_brick_wall_001, stone_tile_wall, stone_tiles, stone_tiles_02, stone_wall_04, terrazzo_tiles, tiled_floor_001, victorian_wall_tile_cream, victorian_wall_tile_green, wall_bricks_plaster, wall_paint, white_plaster_02, white_plaster_rough_01, white_plaster_rough_02, white_rough_plaster, white_sandstone_blocks_02, white_sandstone_bricks, white_sandstone_bricks_03, white_stucco, whitewash_flaking, wood_peeling_paint_weathered, wood_planks_grey, worn_metal_rack, yellow_plaster
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf    1s] changed: walls rebuilt in geometry: 13 finish objects (about 102 coursed units: blocks, tiles or panels with real joints), stopping at every door, window, sign and fitting
+[rf    1s] ph_texture ceiling_tile: diff
+[rf    1s] changed: suspended ceiling rebuilt: 15 lay-in tiles on real main and cross tees, 0 missing (the plenum, a duct and hangers show above), the scene's own lamps and vents left in their cells; the flat ceiling plane in RF_replaced
+[rf    1s] changed: Poly Haven CC0 textures used for the rebuilt surfaces: ceiling_tile, white_plaster_02
+[rf    2s] changed: 15 runs of surface conduit on the walls above head height (tube, saddles, couplings, junction boxes)
+[rf    2s] changed: 3 crumpled scraps of paper and card along the foot of the walls (real folded sheets, under 2 cm tall)
+[rf    2s] changed: 1163 grains of grit along the foot of the walls, bunched in the corners, none on a panel the page moves
+[rf    2s] changed: 4 clusters of cartons, bin bags, crates and pallets against the walls
+[rf    2s] changed: 6 cans, cups, wrappers and newspaper pages dropped on the open floor
+[rf    2s] changed: 7 printed notices pinned to the walls (real typefaces)
+[rf    2s] changed: film light: the scene's 35 lights x0.45 (every other one x0.15: half the bank off), 1 glows, the world x0.3: motivated contrast, not the game's flat fill
+[rf    2s] changed: ceiling services: 8 sprinkler heads, 4 smoke detectors, 1 air diffusers
+[rf    2s] changed: 12 switch and socket plates on the walls
+[rf    2s] changed: surface life spliced into 19 of the scene's 22 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    2s] changed: arrises rounded on 7 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 8 left: scaled, smooth or soft things)
+[rf    2s] changed: water stains with tide-lines on 2 ceiling material(s): Ceiling_Concrete, MAT_rf_secret_ops_ceiling_tile, Steel
+[rf    3s] changed: a film of dust on the upward faces of 19 materials
+[rf    3s] note: FILM SET (REFINE.md 4a): no collider contract; the layout check and contract sweep were not run
+[rf    3s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf    3s] interface: found 1 devices: screen/readout
+[rf    3s] interface: 0 screens rebuilt (0 live feeds)
+[rf    3s] interface: 0 controls rebuilt
+[rf    5s] storycam: plan: 9 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf    5s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf    6s] storycam: placed 1 of 1 shots (3829 rays)
+[rf    6s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf    6s] storycam: placed 0 of 1 shots (1023 rays)
+[rf   11s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   12s] storycam: placed 0 of 1 shots (3151 rays)
+[rf   12s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   12s] storycam: placed 1 of 1 shots (2091 rays)
+[rf   15s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   15s] storycam: placed 0 of 1 shots (1124 rays)
+[rf   15s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   16s] storycam: placed 1 of 1 shots (3700 rays)
+[rf   16s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   17s] storycam: placed 0 of 1 shots (3585 rays)
+[rf   19s] storycam: set 23.5 x 16.1 x 3.2 m, interior, floor 0.00; 2 doors, 2 entries, 27 lights, 0 lamps, 0 mirrors
+[rf   19s] storycam: placed 1 of 1 shots (2698 rays)
+00:22.750  render           | Saved: '/tmp/lotstory_dark_473540.png'
+00:23.741  render           | Saved: '/tmp/lotstory_dark_473540.png'
+00:24.582  render           | Saved: '/tmp/lotstory_dark_473540.png'
+00:25.449  render           | Saved: '/tmp/lotstory_dark_473540.png'
+00:26.386  render           | Saved: '/tmp/lotstory_dark_473540.png'
+[rf   24s] lotstory: story round 21s: 3 props, 1 devices, 5 cameras
+[rf   34s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   34s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 1 black materials
+[rf   34s] WARNING checks: 1 materials can only render black, first: Emergency_Emit
+[rf   34s] patch 0 hide 2 objects with what hangs on them (2): Trafo_01, Trafo_02
+[rf   34s] patch 1 hide 1 objects with what hangs on them (1): RF_breaker_room_Story_tag
+[rf   34s] patch 2 hide 1 objects with what hangs on them (1): RF_BreakerRoom_Skin_upper_011
+[rf   34s] patch 3 hide 1 objects with what hangs on them (1): RF_BreakerRoom_Clutter_cartons_00
+[rf   34s] ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough
+[rf   34s] patch 4 texture hangar_concrete_floor, 3 m, on Shell_Floor_Concrete
+[rf   34s] patch 5 duplicate 1 copies of Shell_Floor_Concrete: RF_Fix_SubFloor_1
+[rf   34s] ph_texture brushed_concrete: ao, arm, diff, disp, nor_gl, rough
+[rf   34s] patch 6 texture brushed_concrete, 3 m, on Shell_Ceiling_Concrete
+[rf   34s] ph_texture concrete_wall_008: ao, arm, diff, disp, nor_gl, rough
+[rf   34s] patch 7 texture concrete_wall_008, 2 m, on Barrier_01
+[rf   35s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf   35s] patch 8 texture green_metal_rust, 2 m, on Breaker_01, Breaker_02, Breaker_03
+[rf   35s] ph_texture metal_grate_rusty: ao, arm, diff, disp, nor_gl, rough
+[rf   35s] patch 9 texture metal_grate_rusty, 1 m, on RF_BreakerRoom_Ceiling_00
+[rf   35s] patch 10 duplicate 3 copies of RF_BreakerRoom_Ceiling_00: RF_Fix_Tray_1, RF_Fix_Tray_2, RF_Fix_Tray_3
+[rf   35s] patch 11 light_set L000, L001, L002, L003 and 23 more
+20:39:52 | INFO: Data are loaded, start creating Blender stuff
+20:39:52 | INFO: Blender create Mesh node switchboard-console
+20:39:53 | INFO: glTF import finished in 0.73s
+[rf   35s] prop RF_Fix_Switch_1: 1 objects from switchboard-console.glb
+[rf   36s] patch 12 add_model 10 copies of prop dr-tox-finale/switchboard-console, 1.15 x 0.82 x 2.00 m: RF_Fix_Switch_1, RF_Fix_Switch_2, RF_Fix_Switch_3, RF_Fix_Switch_4 and 6 more
+20:39:54 | INFO: Data are loaded, start creating Blender stuff
+20:39:54 | INFO: Blender create Mesh node air-handler
+20:39:54 | INFO: glTF import finished in 0.69s
+[rf   37s] prop RF_Fix_AirHandler_1: 1 objects from air-handler.glb
+[rf   37s] patch 13 add_model 2 copies of prop dr-tox-finale/air-handler, 2.67 x 1.86 x 2.50 m: RF_Fix_AirHandler_1, RF_Fix_AirHandler_2
+20:39:55 | INFO: Data are loaded, start creating Blender stuff
+20:39:55 | INFO: Blender create Mesh node boiler
+20:39:55 | INFO: glTF import finished in 0.71s
+[rf   38s] prop RF_Fix_Boiler_1: 1 objects from boiler.glb
+[rf   38s] patch 14 add_model 1 copies of prop man-eater/boiler, 3.20 x 1.95 x 2.68 m: RF_Fix_Boiler_1
+20:39:56 | INFO: Data are loaded, start creating Blender stuff
+20:39:56 | INFO: Blender create Mesh node generator-cart
+20:39:56 | INFO: glTF import finished in 0.70s
+[rf   39s] prop RF_Fix_GenCart_1: 1 objects from generator-cart.glb
+[rf   39s] patch 15 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.32 x 1.32 x 1.25 m: RF_Fix_GenCart_1
+20:39:56 | INFO: Data are loaded, start creating Blender stuff
+20:39:56 | INFO: Blender create Mesh node work-lamp
+20:39:58 | INFO: glTF import finished in 1.20s
+[rf   40s] prop RF_Fix_WorkLamp_1: 1 objects from work-lamp.glb
+[rf   40s] patch 16 add_model 1 copies of prop man-eater/work-lamp, 1.35 x 1.34 x 1.60 m: RF_Fix_WorkLamp_1
+20:39:58 | INFO: Data are loaded, start creating Blender stuff
+20:39:58 | INFO: Blender create Mesh node 0
+20:40:15 | INFO: glTF import finished in 16.96s
+[rf   57s] prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb
+[rf   60s] patch 17 add_model 1 copies of prop esc_oil_drums, 1.60 x 1.49 x 1.60 m: RF_Fix_Drums_1
+20:40:18 | INFO: Data are loaded, start creating Blender stuff
+20:40:18 | INFO: Blender create Mesh node steel-shelving-rack
+20:40:20 | INFO: glTF import finished in 1.34s
+[rf   62s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf   63s] patch 18 add_model 4 copies of prop dr-tox-fall/steel-shelving-rack, 1.02 x 1.26 x 2.00 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4
+20:40:20 | INFO: Data are loaded, start creating Blender stuff
+20:40:20 | INFO: Blender create Mesh node shielded-locker
+20:40:22 | INFO: glTF import finished in 2.07s
+[rf   65s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf   65s] patch 19 add_model 4 copies of prop dr-tox-finale/shielded-locker, 0.73 x 0.84 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4
+20:40:23 | INFO: Data are loaded, start creating Blender stuff
+20:40:23 | INFO: Blender create Mesh node Plane.006
+20:40:23 | INFO: Blender create Mesh node Cube.012
+20:40:23 | INFO: Blender create Mesh node Cube.008
+20:40:23 | INFO: Blender create Mesh node Cube.004
+20:40:23 | INFO: Blender create Mesh node Cube.002
+20:40:23 | INFO: Blender create Mesh node Cube.006
+20:40:23 | INFO: Blender create Mesh node Cube.009
+20:40:23 | INFO: Blender create Mesh node Cube.011
+20:40:23 | INFO: Blender create Mesh node Cube.014
+20:40:23 | INFO: glTF import finished in 0.13s
+[rf   65s] prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb
+[rf   66s] patch 20 add_model 1 copies of library ph/metal_office_desk, 1.90 x 0.90 x 0.75 m: RF_Fix_Desk_1
+20:40:23 | INFO: Data are loaded, start creating Blender stuff
+20:40:23 | INFO: Blender create Mesh node Cube.012
+20:40:23 | INFO: Blender create Mesh node Cylinder.015
+20:40:24 | INFO: Blender create Mesh node Cylinder.021
+20:40:24 | INFO: Blender create Mesh node Cylinder.003
+20:40:24 | INFO: Blender create Mesh node Cylinder.006
+20:40:24 | INFO: Blender create Mesh node Cube.013
+20:40:24 | INFO: glTF import finished in 0.22s
+[rf   66s] prop RF_Fix_Toolbox_1: 6 objects from metal_toolbox.glb
+[rf   66s] patch 21 add_model 2 copies of library ph/metal_toolbox, 0.50 x 0.45 x 0.36 m: RF_Fix_Toolbox_1, RF_Fix_Toolbox_2
+20:40:24 | INFO: Data are loaded, start creating Blender stuff
+20:40:24 | INFO: Blender create Mesh node office-chair
+20:40:25 | INFO: glTF import finished in 1.07s
+[rf   67s] prop RF_Fix_Chair_1: 1 objects from office-chair.glb
+[rf   68s] patch 22 add_model 1 copies of prop man-eater/office-chair, 0.70 x 0.76 x 0.95 m: RF_Fix_Chair_1
+20:40:25 | INFO: Data are loaded, start creating Blender stuff
+20:40:25 | INFO: Blender create Mesh node log-cabinet
+20:40:27 | INFO: glTF import finished in 1.86s
+[rf   69s] prop RF_Fix_LogCab_1: 1 objects from log-cabinet.glb
+[rf   70s] patch 23 add_model 1 copies of prop lira-calyx/log-cabinet, 0.71 x 0.76 x 1.35 m: RF_Fix_LogCab_1
+20:40:28 | INFO: Data are loaded, start creating Blender stuff
+20:40:28 | INFO: Blender create Mesh node archive-cabinet
+20:40:29 | INFO: glTF import finished in 1.92s
+[rf   72s] prop RF_Fix_Archive_1: 1 objects from archive-cabinet.glb
+[rf   72s] patch 24 add_model 1 copies of prop dr-tox-rise/archive-cabinet, 0.80 x 0.66 x 1.70 m: RF_Fix_Archive_1
+20:40:30 | INFO: Data are loaded, start creating Blender stuff
+20:40:30 | INFO: Blender create Mesh node Cube.002
+20:40:30 | INFO: Blender create Mesh node Plane
+20:40:30 | INFO: glTF import finished in 0.32s
+[rf   72s] prop RF_Fix_PowerBox_1: 2 objects from power_box_01.glb
+[rf   72s] patch 25 add_model 1 copies of library ph/power_box_01, 0.55 x 0.48 x 0.60 m: RF_Fix_PowerBox_1
+20:40:30 | INFO: Data are loaded, start creating Blender stuff
+20:40:30 | INFO: Blender create Mesh node 0
+20:40:32 | INFO: glTF import finished in 2.17s
+[rf   75s] prop RF_Fix_PalletJack_1: 1 objects from lot_pallet_jack.glb
+[rf   75s] patch 26 add_model 1 copies of prop lot_pallet_jack, 1.74 x 1.20 x 0.98 m: RF_Fix_PalletJack_1
+20:40:33 | INFO: Data are loaded, start creating Blender stuff
+20:40:33 | INFO: Blender create Mesh node supply-crate
+20:40:34 | INFO: glTF import finished in 1.54s
+[rf   77s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf   77s] patch 27 add_model 2 copies of prop dr-tox-rise/supply-crate, 1.10 x 0.71 x 0.71 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+[rf   77s] patch 28 light_add RF_Fix_Light_WorkLamp SPOT 90
+[rf   78s] patch 29 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   79s] patch 30 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   79s] patch 31 camera_pose 2_wide: position 1 of 3 accepted
+[rf   80s] patch 32 camera_pose 3_detail: position 1 of 3 accepted
+[rf   81s] patch 33 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   83s] patch 34 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   84s] patch 35 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   85s] patch 36 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted
+[rf   85s] patch 37 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted
+[rf   85s] patch 38 camera_skip 1_arrival: same axis as Entrance, two thirds blank corridor wall
+[rf   85s] patch 39 camera_skip 4_alarm: same frame as 2_wide
+[rf   85s] patch 40 camera_skip plan: map view from outside the set
+[rf   85s] patch breaker_room.json: 41 of 41 ops done, 0 failed
+Info: Packed 32 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   86s] saved refined.blend: 5922 -> 81634 triangles, 77 objects added
+[rf   86s] REFINE OK breaker_room in 86s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
