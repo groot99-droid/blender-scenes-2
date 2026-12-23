@@ -1,0 +1,1079 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/fire-ring",
+ "tag": "fire_ring",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/fire-ring/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:35:25",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 45.2,
+  "measure_after": 0.3,
+  "checks": 0.7,
+  "patch": 59.3,
+  "pack": 0.0,
+  "save": 1.2,
+  "total": 106.8
+ },
+ "tris_before": {
+  "objects": 24,
+  "tris": 1408,
+  "tris_with_instances": 1408
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "woodpile": {
+    "model_dims_m": [
+     0.9,
+     0.811,
+     0.687
+    ],
+    "box_m": [
+     0.9,
+     0.7,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3101,
+    "worst_side_ratio": 1.52
+   },
+   "log-west": {
+    "model_dims_m": [
+     1.6,
+     0.442,
+     0.439
+    ],
+    "box_m": [
+     1.6,
+     0.45,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0144,
+    "worst_side_ratio": 1.01
+   },
+   "log-east": {
+    "model_dims_m": [
+     1.6,
+     0.442,
+     0.439
+    ],
+    "box_m": [
+     1.6,
+     0.45,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0144,
+    "worst_side_ratio": 1.01
+   },
+   "table-top": {
+    "model_dims_m": [
+     1.8,
+     1.35,
+     0.788
+    ],
+    "box_m": [
+     1.8,
+     1.4,
+     0.78
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0088,
+    "worst_side_ratio": 1.03
+   },
+   "fire-ring": {
+    "model_dims_m": [
+     0.9,
+     0.943,
+     0.704
+    ],
+    "box_m": [
+     0.9,
+     0.9,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.78,
+    "worst_side_ratio": 1.57
+   },
+   "chair-1": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "chair-2": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "chair-3": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "chair-4": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "chair-5": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "chair-guest": {
+    "model_dims_m": [
+     0.712,
+     0.662,
+     0.85
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.85
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.19
+   },
+   "cooler": {
+    "model_dims_m": [
+     0.7,
+     0.446,
+     0.474
+    ],
+    "box_m": [
+     0.7,
+     0.4,
+     0.45
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9474,
+    "worst_side_ratio": 1.06
+   },
+   "firewood": {
+    "model_dims_m": [
+     0.5,
+     0.391,
+     0.27
+    ],
+    "box_m": [
+     0.4,
+     0.3,
+     0.35
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2955,
+    "worst_side_ratio": 1.69
+   },
+   "lantern": {
+    "model_dims_m": [
+     0.163,
+     0.159,
+     0.3
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.09
+   }
+  },
+  "changed": [
+   "woodpile -> catalogue model split-wood-pile (x1.31)",
+   "log-west -> catalogue model log-seat (x1.01)",
+   "log-east -> catalogue model log-seat (x1.01)",
+   "table-top -> catalogue model picnic-table (x1.01)",
+   "table-bench -> catalogue model picnic-table (x1.01)",
+   "table-legs -> catalogue model picnic-table (x1.01)",
+   "ash-ring -> floor as a dressed solid, gravel",
+   "ground -> bevelled solid, soil",
+   "trunk-1-trunk -> bevelled solid, bark",
+   "trunk-2-trunk -> bevelled solid, bark",
+   "trunk-3-trunk -> bevelled solid, bark",
+   "trunk-4-trunk -> bevelled solid, bark",
+   "trunk-5-trunk -> bevelled solid, bark",
+   "trunk-6-trunk -> bevelled solid, bark",
+   "trunk-7-trunk -> bevelled solid, bark",
+   "prop fire-ring -> model fire-ring",
+   "prop chair-1 -> model camp-chair",
+   "prop chair-2 -> model camp-chair",
+   "prop chair-3 -> model camp-chair",
+   "prop chair-4 -> model camp-chair",
+   "prop chair-5 -> model camp-chair",
+   "prop chair-guest -> model camp-chair",
+   "prop cooler -> model cooler",
+   "prop firewood -> model firewood-bundle",
+   "prop lantern -> model camp-lantern",
+   "light 'fire': logs, embers and flame at its foot, in 2 scene(s)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 5 of 5 things the story leaves behind built and seated",
+   "story: 1 practical light(s) for the beats",
+   "story: black flecks lifted in 13 baked textures: Material_0.001 (metal flecks 2.4%), Material_0.001 (0.9% black), Material_0.002 (metal flecks 1.2%), Material_0.002 (normal map 0.3% steep: strength 1.0 -> 0.3), Material_0 (normal map 2.0% steep: strength 1.0 -> 0.3), Material_0.004 (metal flecks 0.4%)",
+   "story cameras: 8 placed from 6 beats"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     4.244,
+     -4.956,
+     1.5
+    ],
+    "look_at": [
+     0.195,
+     0.525,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "campfire_night1",
+    "why": "the whole room from its far corner",
+    "openness": 7.62
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.0,
+     2.911,
+     1.309
+    ],
+    "look_at": [
+     0.0,
+     0.0,
+     0.193
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "campfire_night1",
+    "why": "close on 'fire-ring' (2 interactions)",
+    "openness": 4.01
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     2.6,
+     1.6
+    ],
+    "look_at": [
+     0.39,
+     1.05,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "campfire_night1",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.06
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -5.38,
+     1.93,
+     1.45
+    ],
+    "look_at": [
+     0.0,
+     1.941,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "campfire_night1",
+    "why": "the largest group of props (5: chair-1, chair-2, chair-3, chair-4, chair-5)",
+    "openness": 7.27
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_silhouette"
+  ],
+  "lights": [
+   {
+    "scene": "campfire_night1",
+    "key": "fire",
+    "type": "POINT",
+    "energy": 400,
+    "world_strength": 0.12,
+    "lights": 3,
+    "fills_above_a_tenth_of_the_key": [
+     "ember"
+    ]
+   },
+   {
+    "scene": "campfire_night2",
+    "key": "fire",
+    "type": "POINT",
+    "energy": 380,
+    "world_strength": 0.0001,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "ember"
+    ]
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "dark by the build file (world strength under 0.02): campfire_night2; no fill was added",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 9 (reveal, lantern) not placed: subject share 0.01 off x24, mostly sky x9, outside the set x8"
+  ]
+ },
+ "added_objects": 73,
+ "cameras": {
+  "kept": [
+   "campfire_night1",
+   "campfire_night2"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_silhouette",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 31,
+  "tris": 1119187,
+  "tris_with_instances": 1119187
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_fire_ring_Solid_ash-ring",
+     "top_share": 0.493,
+     "plane_share": 0.917,
+     "thing_share": 0.493,
+     "one_plane": false,
+     "median_m": 3.57
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.312,
+     "objects": 8,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.319,
+     "plane_share": 0.549,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 3.64
+    },
+    "RF_Cam_Group": {
+     "miss": 0.34,
+     "objects": 14,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.326,
+     "plane_share": 0.403,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 4.43
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.451,
+     "objects": 9,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.375,
+     "plane_share": 0.403,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 4.82
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.347,
+     "objects": 11,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.465,
+     "plane_share": 0.5,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 9.12
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.285,
+     "objects": 6,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.444,
+     "plane_share": 0.639,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 3.86
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.542,
+     "objects": 7,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.194,
+     "plane_share": 0.208,
+     "thing_share": 0.069,
+     "one_plane": false,
+     "median_m": 2.18
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.41,
+     "objects": 9,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.326,
+     "plane_share": 0.368,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 8.97
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_fire_ring_Model_table-top_picnic-table",
+     "top_share": 0.556,
+     "plane_share": 0.681,
+     "thing_share": 0.556,
+     "one_plane": false,
+     "median_m": 1.02
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_fire_ring_Model_table-top_picnic-table",
+     "top_share": 0.917,
+     "plane_share": 1.0,
+     "thing_share": 0.917,
+     "one_plane": true,
+     "median_m": 0.42,
+     "nearly_blank": "one object (RF_fire_ring_Model_table-top_picnic-table) fills 92% of the frame"
+    },
+    "campfire_night1": {
+     "miss": 0.312,
+     "objects": 6,
+     "top_object": "RF_fire_ring_Solid_ash-ring",
+     "top_share": 0.368,
+     "plane_share": 0.646,
+     "thing_share": 0.368,
+     "one_plane": false,
+     "median_m": 2.93
+    },
+    "RF_Cam_Story_07_ots": {
+     "miss": 0.264,
+     "objects": 12,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.5,
+     "plane_share": 0.549,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 4.58
+    },
+    "RF_Cam_Story_08_silhouette": {
+     "miss": 0.229,
+     "objects": 12,
+     "top_object": "RF_fire_ring_Solid_ground",
+     "top_share": 0.486,
+     "plane_share": 0.542,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 2.82
+    },
+    "campfire_night2": {
+     "miss": 0.299,
+     "objects": 7,
+     "top_object": "RF_fire_ring_Solid_ash-ring",
+     "top_share": 0.368,
+     "plane_share": 0.632,
+     "thing_share": 0.368,
+     "one_plane": false,
+     "median_m": 3.08
+    }
+   }
+  },
+  "materials": {
+   "objects": 32,
+   "materials": 22,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.6
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/fire-ring.json",
+  "ops": 48,
+  "done": 48,
+  "failed": [],
+  "notes": [
+   "op 12: no surface to give a material (empties?), left alone: RF_Fix_PineA_1, RF_Fix_PineA_10, RF_Fix_PineA_11, RF_Fix_PineA_12 and 86 more",
+   "op 15: grass_medium_02: 1 helper part(s) of the model file kept out of the render (RF_Fix_Grass_1_grass_medium_02_geometry_nodes)",
+   "op 21: no surface to give a material (empties?), left alone: RF_Fix_LogSeat_1, RF_Fix_LogSeat_2",
+   "op 21: 1 objects that were not named share these meshes and change too: RF_fire_ring_Model_log-west_log-seat.001",
+   "op 37: size means nothing for a SUN"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_ots",
+   "RF_Cam_Story_08_silhouette",
+   "RF_Cam_Wide",
+   "campfire_night1",
+   "campfire_night2"
+  ],
+  "seconds": 59.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 131592531,
+ "polyhaven": [
+  {
+   "id": "burned_ground_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/burned_ground_01",
+   "in_catalogue": false,
+   "files": [
+    "burned_ground_01_ao_2k.jpg",
+    "burned_ground_01_arm_2k.jpg",
+    "burned_ground_01_diff_2k.jpg",
+    "burned_ground_01_disp_2k.jpg",
+    "burned_ground_01_nor_gl_2k.jpg",
+    "burned_ground_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "dry_branches_medium_01",
+   "type": "model",
+   "title": "Dry Branches Medium 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dry_branches_medium_01",
+   "in_catalogue": true,
+   "files": [
+    "dry_branches_medium_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "fern_02",
+   "type": "model",
+   "title": "Fern 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fern_02",
+   "in_catalogue": true,
+   "files": [
+    "fern_02_1k.blend"
+   ]
+  },
+  {
+   "id": "forrest_ground_01",
+   "type": "texture",
+   "title": "Forest Ground 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/forrest_ground_01",
+   "in_catalogue": true,
+   "files": [
+    "forrest_ground_01_ao_2k.jpg",
+    "forrest_ground_01_arm_2k.jpg",
+    "forrest_ground_01_diff_2k.jpg",
+    "forrest_ground_01_disp_2k.jpg",
+    "forrest_ground_01_nor_gl_2k.jpg",
+    "forrest_ground_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "grass_medium_02",
+   "type": "model",
+   "title": "Grass Medium 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/grass_medium_02",
+   "in_catalogue": true,
+   "files": [
+    "grass_medium_02_1k.blend"
+   ]
+  },
+  {
+   "id": "pine_bark",
+   "type": "texture",
+   "title": "Pine Bark",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/pine_bark",
+   "in_catalogue": true,
+   "files": [
+    "pine_bark_ao_2k.jpg",
+    "pine_bark_arm_2k.jpg",
+    "pine_bark_diff_2k.jpg",
+    "pine_bark_disp_2k.jpg",
+    "pine_bark_nor_gl_2k.jpg",
+    "pine_bark_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  },
+  {
+   "id": "tree_stump_01",
+   "type": "model",
+   "title": "Tree Stump 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/tree_stump_01",
+   "in_catalogue": true,
+   "files": [
+    "tree_stump_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dry_branches_medium_01",
+   "section": "polyhaven",
+   "file": "dry_branches_medium_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "fern_02",
+   "section": "polyhaven",
+   "file": "fern_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 44
+  },
+  {
+   "id": "grass_medium_02",
+   "section": "polyhaven",
+   "file": "grass_medium_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 46
+  },
+  {
+   "id": "missing-campsites/blue-kettle",
+   "section": "esc_comfy",
+   "file": "blue-kettle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/camp-chair",
+   "section": "esc_comfy",
+   "file": "camp-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "missing-campsites/camp-lantern",
+   "section": "esc_comfy",
+   "file": "camp-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/cooler",
+   "section": "esc_comfy",
+   "file": "cooler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/fire-ring",
+   "section": "esc_comfy",
+   "file": "fire-ring.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/firewood-bundle",
+   "section": "esc_comfy",
+   "file": "firewood-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/hiking-pack",
+   "section": "esc_comfy",
+   "file": "hiking-pack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "missing-campsites/log-seat",
+   "section": "esc_comfy",
+   "file": "log-seat.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "missing-campsites/picnic-table",
+   "section": "esc_comfy",
+   "file": "picnic-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/split-wood-pile",
+   "section": "esc_comfy",
+   "file": "split-wood-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/tent",
+   "section": "esc_comfy",
+   "file": "tent.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 18
+  },
+  {
+   "id": "pine_tall",
+   "section": "wdi_meshy",
+   "file": "pine_tall.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 90
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 22
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 26
+  },
+  {
+   "id": "tree_stump_01",
+   "section": "polyhaven",
+   "file": "tree_stump_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  }
+ ],
+ "warnings": [
+  "the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 37 objects, 1408 triangles, 2 cameras",
+  "0s esc missing-campsites/fire-ring: interior, 15 pieces, 10 props, 2 scenes, tier 3",
+  "1s prop RF_fire_ring_Model_woodpile: 1 objects from split-wood-pile.glb",
+  "1s prop RF_fire_ring_Model_log-west: 1 objects from log-seat.glb",
+  "3s prop RF_fire_ring_Model_table-top: 1 objects from picnic-table.glb",
+  "4s prop RF_fire_ring_Prop_fire-ring: 1 objects from fire-ring.glb",
+  "6s prop RF_fire_ring_Prop_chair-1: 1 objects from camp-chair.glb",
+  "7s prop RF_fire_ring_Prop_cooler: 1 objects from cooler.glb",
+  "9s prop RF_fire_ring_Prop_firewood: 1 objects from firewood-bundle.glb",
+  "10s prop RF_fire_ring_Prop_lantern: 1 objects from camp-lantern.glb",
+  "10s props: 10 swapped, 0 without a usable model",
+  "27s interface: found 0 devices: ",
+  "27s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "27s storycam: set 12.6 x 12.6 x 6.6 m, exterior, floor 0.00; 0 doors, 2 entries, 4 lights, 1 lamps, 0 mirrors",
+  "32s storycam: placed 8 of 16 shots (4977 rays)",
+  "46s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "46s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "46s patch 0 hide 7 objects with what hangs on them (7): RF_fire_ring_Solid_trunk-1-trunk, RF_fire_ring_Solid_trunk-2-trunk, RF_fire_ring_Solid_trunk-3-trunk, RF_fire_ring_Solid_trunk-4-trunk and 3 more",
+  "46s patch 1 scale RF_fire_ring_Solid_ground by [10, 10, 1]",
+  "47s ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough",
+  "47s patch 2 texture forrest_ground_01, 2.4 m, on RF_fire_ring_Solid_ground",
+  "47s ph_texture burned_ground_01: ao, arm, diff, disp, nor_gl, rough",
+  "47s patch 3 texture burned_ground_01, 1.5 m, on RF_fire_ring_Solid_ash-ring",
+  "49s prop RF_Fix_TreeA_1: 1 objects from tree_small_02.glb",
+  "50s patch 4 add_model 8 copies of library ph/tree_small_02, 11.51 x 10.90 x 10.20 m: RF_Fix_TreeA_1, RF_Fix_TreeA_2, RF_Fix_TreeA_3, RF_Fix_TreeA_4 and 4 more",
+  "50s patch 5 add_model 10 copies of library ph/tree_small_02, 9.77 x 7.72 x 9.20 m: RF_Fix_TreeB_1, RF_Fix_TreeB_2, RF_Fix_TreeB_3, RF_Fix_TreeB_4 and 6 more",
+  "52s prop RF_Fix_PineA_1: 1 objects from pine_tall.glb",
+  "52s patch 6 add_model 19 copies of prop pine_tall, 8.97 x 8.77 x 12.00 m: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 15 more",
+  "53s patch 7 add_model 16 copies of prop pine_tall, 10.25 x 10.32 x 13.50 m: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 12 more",
+  "53s patch 8 add_model 13 copies of prop pine_tall, 9.12 x 9.68 x 15.00 m: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 9 more",
+  "53s patch 9 add_model 12 copies of prop pine_tall, 10.03 x 10.64 x 16.50 m: RF_Fix_PineD_1, RF_Fix_PineD_2, RF_Fix_PineD_3, RF_Fix_PineD_4 and 8 more",
+  "54s patch 10 add_model 12 copies of prop pine_tall, 2.19 x 2.32 x 3.60 m: RF_Fix_YoungA_1, RF_Fix_YoungA_2, RF_Fix_YoungA_3, RF_Fix_YoungA_4 and 8 more",
+  "55s patch 11 add_model 18 copies of prop pine_tall, 3.52 x 3.49 x 4.60 m: RF_Fix_YoungB_1, RF_Fix_YoungB_2, RF_Fix_YoungB_3, RF_Fix_YoungB_4 and 14 more",
+  "55s patch 12 material_new RF_Fix_NeedleGreen on RF_Fix_PineA_10_Mesh_0, RF_Fix_PineA_11_Mesh_0, RF_Fix_PineA_12_Mesh_0, RF_Fix_PineA_13_Mesh_0 and 87 more",
+  "55s prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend",
+  "58s patch 13 add_model 44 copies of prop fern_02, 2.22 x 2.54 x 0.55 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 40 more",
+  "58s prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend",
+  "62s patch 14 add_model 26 copies of prop shrub_02, 2.32 x 1.67 x 0.95 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 22 more",
+  "62s prop RF_Fix_Grass_1: 11 objects from grass_medium_02_1k.blend",
+  "73s patch 15 add_model 46 copies of prop grass_medium_02, 2.52 x 0.57 x 0.59 m: RF_Fix_Grass_1, RF_Fix_Grass_2, RF_Fix_Grass_3, RF_Fix_Grass_4 and 42 more",
+  "74s prop RF_Fix_Branches_1: 3 objects from dry_branches_medium_01_1k.gltf",
+  "75s patch 16 add_model 5 copies of prop dry_branches_medium_01, 1.53 x 1.56 x 0.37 m: RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3, RF_Fix_Branches_4 and 1 more",
+  "76s prop RF_Fix_Stump_1: 1 objects from tree_stump_01_1k.gltf",
+  "76s patch 17 add_model 2 copies of prop tree_stump_01, 1.55 x 1.57 x 0.42 m: RF_Fix_Stump_1, RF_Fix_Stump_2",
+  "77s prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb",
+  "77s patch 18 add_model 2 copies of prop missing-campsites/split-boulder, 2.24 x 2.53 x 0.75 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2",
+  "77s prop RF_Fix_RingStone_1: 1 objects from rock_07_1k.gltf",
+  "83s patch 19 add_model 22 copies of prop rock_07, 0.25 x 0.39 x 0.16 m: RF_Fix_RingStone_1, RF_Fix_RingStone_2, RF_Fix_RingStone_3, RF_Fix_RingStone_4 and 18 more",
+  "84s patch 20 add_model 2 copies of prop missing-campsites/log-seat, 1.66 x 0.76 x 0.44 m: RF_Fix_LogSeat_1, RF_Fix_LogSeat_2",
+  "84s ph_texture pine_bark: ao, arm, diff, disp, nor_gl, rough",
+  "84s patch 21 texture pine_bark, 0.9 m, on RF_Fix_LogSeat_1_RF_fire_ring_Model_log-west_log-seat, RF_Fix_LogSeat_2_RF_fire_ring_Model_log-west_log-seat, RF_fire_ring_Model_log-west_log-seat",
+  "84s patch 22 hide 2 objects with what hangs on them (6): RF_fire_ring_ModelFit_log-west, RF_fire_ring_ModelFit_log-east",
+  "85s prop RF_Fix_Tent_1: 1 objects from tent.glb",
+  "86s patch 23 add_model 2 copies of prop missing-campsites/tent, 3.18 x 3.00 x 1.39 m: RF_Fix_Tent_1, RF_Fix_Tent_2",
+  "87s prop RF_Fix_Pack_1: 1 objects from hiking-pack.glb",
+  "88s patch 24 add_model 3 copies of prop missing-campsites/hiking-pack, 0.66 x 0.67 x 0.65 m: RF_Fix_Pack_1, RF_Fix_Pack_2, RF_Fix_Pack_3",
+  "89s prop RF_Fix_Kettle_1: 1 objects from blue-kettle.glb",
+  "89s patch 25 add_model 1 copies of prop missing-campsites/blue-kettle, 0.30 x 0.31 x 0.27 m: RF_Fix_Kettle_1",
+  "91s patch 26 add_model 1 copies of prop missing-campsites/firewood-bundle, 0.56 x 0.64 x 0.30 m: RF_Fix_Firewood_1",
+  "91s patch 27 rotate RF_fire_ring_PropFit_chair-1 yaw 180",
+  "91s patch 28 rotate RF_fire_ring_PropFit_chair-2 yaw 180",
+  "91s patch 29 rotate RF_fire_ring_PropFit_chair-3 yaw 180",
+  "91s patch 30 rotate RF_fire_ring_PropFit_chair-4 yaw 180",
+  "91s patch 31 rotate RF_fire_ring_PropFit_chair-5 yaw 180",
+  "91s patch 32 rotate RF_fire_ring_PropFit_chair-guest yaw 180",
+  "91s patch 33 move RF_fire_ring_Story_mug-2 by [-0.32, -0.2, 0]",
+  "91s patch 34 light_set lt-campfire_night1-ember, lt-campfire_night2-ember",
+  "91s patch 35 light_set lt-campfire_night1-fire, lt-campfire_night2-fire",
+  "91s patch 36 light_add RF_Fix_Light_FireReach POINT 500",
+  "91s patch 37 light_add RF_Fix_Light_Moon SUN 0.5",
+  "94s patch 38 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "97s patch 39 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "99s patch 40 camera_pose RF_Cam_Story_04_high: position 1 of 3 accepted",
+  "101s patch 41 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "102s patch 42 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "102s patch 43 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "103s patch 44 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "104s patch 45 camera_pose RF_Cam_Story_07_ots: position 1 of 3 accepted",
+  "105s patch 46 camera_pose campfire_night1: position 1 of 2 accepted",
+  "106s patch 47 camera_pose campfire_night2: position 1 of 2 accepted",
+  "106s patch fire-ring.json: 48 of 48 ops done, 0 failed",
+  "106s WARNING the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "107s saved refined.blend: 1408 -> 1119187 triangles, 73 objects added"
+ ]
+}

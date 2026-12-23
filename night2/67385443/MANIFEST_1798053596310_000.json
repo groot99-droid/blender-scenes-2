@@ -1,0 +1,146 @@
+[
+{
+"path": "out/esc/missing-campsites/fire-ring/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/fire-ring.ok",
+"size": 142,
+"sha256": "d2c0ab2daf9934eb7e0ea1a1eb2d08ebde3b6b6248d804093590ce02a7992f46",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/logs/refine.log",
+"size": 11701,
+"sha256": "f3c3c236f45c7e38d3c738ecf086e94a48978871d7076f0d87f57c3652ebd1f6",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/logs/stills_r1.log",
+"size": 3665,
+"sha256": "b536b60aad77540ffed0a213f9556abce9641b870e602876960054bcd7b82701",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/refine.json",
+"size": 30053,
+"sha256": "9c485f79e8ff6aef38ed4e093db994f4b1bbefc383d68756b4dc155877e43e45",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/refined.blend",
+"size": 131592531,
+"sha256": "d124b969dedc772d3085b50fd8499fbaa516791f8f7cd5c1ef942dee02c8bd83",
+"parts": 2
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/sheet_r1.jpg",
+"size": 2164159,
+"sha256": "46a8115efae3eb657946f4f5e45b9edbff488038390646f1eb7b4cb85c0467b6",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/shotlist.json",
+"size": 7032,
+"sha256": "b5300c53d68af79ee943e8811b9aa0e1173136b09e909c48e35fc6c0026dd192",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Detail.jpg",
+"size": 796519,
+"sha256": "1359e86cb2867a0ac996895d19db0c038a9b266fb25913b239a920bafd5cb9ad",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Entrance.jpg",
+"size": 675386,
+"sha256": "663eede125cf8c7c6755899b3737d3d6894bfb52e8c203d7c9e4c7ac2e955f70",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Group.jpg",
+"size": 651458,
+"sha256": "4273f3b54ac5d4ad94cd497466b1d0a73f30dc29bf5ca6595c7a51595f734bbc",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 691525,
+"sha256": "e77a25962a7641db6bd23a3751981115b9a4adde647d252b7c1c8f005f9a8ea2",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 574283,
+"sha256": "0294b5f1f82a86e695b95794e69a3b1810b23c87cfc68077781929532d464012",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 622997,
+"sha256": "14f4c41ff81f992def57a43b8ed19759e5a4c6d2c78029189b8fac0eb94f1b96",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 708412,
+"sha256": "af6c84248eb8d6ebc9088a710dbb5979a93d299d4143b0e2f3f6cff69dbd37e3",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 213356,
+"sha256": "73ea35506feac42bf4dc23f4130e0a9f34ef3c6e997e76b176408ba8e1ef552a",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 200076,
+"sha256": "25a82f12a5576fc49e0643378fa0533f3a5edb9f84e2d796a2500fe352910ee0",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_07_ots.jpg",
+"size": 596699,
+"sha256": "ddb34ad22be58f2cc6e4c7d0525a35f713972e2da59b6244def3a47f2ef87869",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Story_08_silhouette.jpg",
+"size": 552596,
+"sha256": "7e6cd714c2b91e36e3d49d97d2f5e32811e03af90a1d59aabae76a4f0cd5ffc4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/RF_Cam_Wide.jpg",
+"size": 657956,
+"sha256": "f1ec6e1c8a221f6e095a4613aaa42979cb717a637aa74cca93470ea050d3a7df",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/campfire_night1.jpg",
+"size": 626389,
+"sha256": "43fd97905b6c099958ea8cb7808bf97edaf54b376ccead404aca961c2e88a3ce",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/campfire_night2.jpg",
+"size": 623581,
+"sha256": "faf436f0d2ccfecab3c02289a19b022edb9c7823adc7d2b53a3e62da98c13f15",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/stills_r1/stills.json",
+"size": 2000,
+"sha256": "29abe629d432218585b25fcc01803ab074297394a325e6712588fb13597cd6dd",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/fire-ring/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
