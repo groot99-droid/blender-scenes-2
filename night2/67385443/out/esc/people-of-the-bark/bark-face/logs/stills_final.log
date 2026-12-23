@@ -1,0 +1,43 @@
+00:02.968  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/bark-face/refined.blend"
+00:06.079  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.003  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+01:45.824  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 100s
+01:49.682  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+03:42.550  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 116s
+03:46.384  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+04:57.805  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 75s
+05:01.338  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+06:26.575  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 89s
+06:30.931  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+09:08.288  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 162s
+09:11.769  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+10:41.899  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Story_03_dutch.jpg'
+RENDERED RF_Cam_Story_03_dutch in 94s
+10:45.262  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+12:52.908  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 131s
+12:56.468  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+14:54.668  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 122s
+14:58.065  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+17:19.360  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/c6_ring.jpg'
+RENDERED c6_ring in 145s
+17:23.438  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+19:22.623  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/c6_shadow.jpg'
+RENDERED c6_shadow in 123s
+19:26.794  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+21:32.391  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/c6_stand.jpg'
+RENDERED c6_stand in 130s
+21:35.046  render           | Saved: '/tmp/cat_probe_4_kdnxov/probe.jpg'
+23:00.781  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/bark-face/stills_final/c6_touch.jpg'
+RENDERED c6_touch in 88s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/bark-face/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
