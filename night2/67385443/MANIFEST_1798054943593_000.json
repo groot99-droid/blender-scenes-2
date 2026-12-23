@@ -1,0 +1,206 @@
+[
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/build.json",
+"size": 311,
+"sha256": "1753c9dd6526aa992efd3a6b2ea36a1544c98c372917d47df4415fb8eee021d3",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/build.log",
+"size": 984,
+"sha256": "c8ee887536adcba26979c3dc206d2d3538212800789e878e20aa2e22ba353917",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/compile.log",
+"size": 72,
+"sha256": "1b9a69e3a109f6145d5d6abcde982996b61cd2b07ebf16e3b7ca0e686aba9655",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/compiled/s3_lower_ring/assembly.json",
+"size": 2872,
+"sha256": "32f39822fa10e43518d016f6030de6af32389418e9e404f8e8245ce76295491c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/compiled/s3_lower_ring/blockout.json",
+"size": 2763,
+"sha256": "0da25a84981181f378c462ab7174a5630edf0d47b96ecf4dacb7952e17cb6a38",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/compiled/s3_lower_ring_after/assembly.json",
+"size": 2881,
+"sha256": "9ad5e7df4ab9ea0a1242ca75f15399e8d1dc1f72e0e20928cccd76fc3dc1125b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/compiled/s3_lower_ring_after/blockout.json",
+"size": 2771,
+"sha256": "8049648aec02eb2d8c8fe60900e254a76559670ae09ef68fd2e7545acbfaa860",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/logs/build.log",
+"size": 942,
+"sha256": "80a71ffd6d4582f3803d2a3eb0f6d3c6046b0817ed21cc58429f974dbd2cb134",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/logs/refine.log",
+"size": 4394,
+"sha256": "2cbbdc73c2de52b79009479079ab54b7ee60b8bc5e1fcac4c480173048fb3fae",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/logs/sheet_r1.log",
+"size": 193,
+"sha256": "ea14f63a967dd6b1e650e291117c87aa204f22f77b89f411aeefbafb3335be50",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/logs/stills_r1.log",
+"size": 3722,
+"sha256": "a06b389b4ac6cd0315f15a2594cbf4fa4b6ba995a176832aca1d74f93a99a1f6",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/logs/support.log",
+"size": 881,
+"sha256": "8b07fa697d7637db8f89ba378349ce5ec0675d8337b0d26337b112e4ba206694",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/lower-ring-corridor.ok",
+"size": 157,
+"sha256": "c0aa7014a69d4ee92bba0573dfce5033868d20865297e71355469a4cdc278093",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/refine.json",
+"size": 15990,
+"sha256": "6987fa3a713dcd51b3e72e5ef595d5362fb327325449c0e5d5737a2af27d632e",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/refined.blend",
+"size": 73398245,
+"sha256": "66290dc90d7ba3d647c65b45b72bdee13b6e5069da04780586941ea0b71f5c53",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/sheet_r1.jpg",
+"size": 891174,
+"sha256": "19c97b6719184f3aaef3e77d1590a52b9dfed06b070a25dddd92611a5996a2cd",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/shotlist.json",
+"size": 6703,
+"sha256": "8524a496fa0cbd05b40ea42e4cd3911c33f9906e06518234235b1d24865a0e1b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Detail.jpg",
+"size": 263687,
+"sha256": "043ec0fa61152480a6f841aabff0b6e931444e02efb5ef2bdc8b77582f296a65",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Entrance.jpg",
+"size": 211103,
+"sha256": "a8f59048fac3c4601eb1e9e0e0f866f714c62c7386dd1ebc4ede1ef569e84550",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Group.jpg",
+"size": 204905,
+"sha256": "27ab0a4674ffe95df87874d6298bbcd2701f870a5129b745aff968870abdf4d1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_01_entrance.jpg",
+"size": 194010,
+"sha256": "344359acb1d95cea9b4c498baae3aadf879e48829c450a88a53ef7e503af3aab",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_02_leading.jpg",
+"size": 256139,
+"sha256": "ce27aa4bfe56657021202728d277665518dd8ad03c46bb4bbdeaba7a7c162f52",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_03_establishing.jpg",
+"size": 177943,
+"sha256": "a034b09bd242750a11d7e5375b2a15c9bbf9ecb8cbdd347ae885069700405be8",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_04_reveal.jpg",
+"size": 263710,
+"sha256": "162b9ae795fafa34c601995842410d133cecc3444a1ec812f5af5132082ae7e1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 299478,
+"sha256": "d4d1cf8e489de24fefcf5990672049777a1d8e17ca73ddd9b5f444ef4b44116c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 239084,
+"sha256": "ba33df351c5df42c597f92f4accb27ea9b4316a04f283ff24314ca50a714f10a",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 145412,
+"sha256": "4a3666a9f3f88e4c05fd8df934c2d6bb3af5417e8762912ccf46408dab3a4b1b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_08_insert.jpg",
+"size": 158906,
+"sha256": "f153f798bc2d27f203dec8208f323c56b4fb75125aa250baf32010e7b9891d1d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Wide.jpg",
+"size": 192087,
+"sha256": "855bc74884931873bf39fc616da6824ccf3656baf2eb2458e713d9312ac32bf9",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/s3_lower_ring.jpg",
+"size": 229000,
+"sha256": "8c3e4ffa526365a8d407d4ce9e455ab44aa2f66743139d11036c782d7823be11",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/s3_lower_ring_after.jpg",
+"size": 307437,
+"sha256": "64cedb1a7cb7fabe71147afe067d5bbf9c6474010fd3dce8c5f65e28c458887d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/stills.json",
+"size": 1988,
+"sha256": "bb8f94367a41f74c468206c25ef24848a73473eeaadc6bb5fd39153ed27ee8ea",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/story.json",
+"size": 2314,
+"sha256": "9f89492bd06793e260cf8469f63607697bc5b809839c712be038eb6a8cc903bd",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/lower-ring-corridor/support.json",
+"size": 29610,
+"sha256": "9e7719177a497ffb4a283fdff04d9ccefb675042ea1bf751cc699a45f2d36919",
+"parts": 0
+}
+]

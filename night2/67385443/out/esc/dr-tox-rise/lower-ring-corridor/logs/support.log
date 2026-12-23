@@ -1,0 +1,17 @@
+00:01.236  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/refined.blend"
+[sc 1s] instancers: 4 instances: 39214
+[sc 10s] gathered 53 objects, 39823 islands, 2890214 tris; skipped hang/scatter/hidden: 1 28 0
+[sc 16s] BVH built over 2890214 tris
+[sc 27s] contacts 2000 / 7598
+[sc 49s] contacts 4000 / 7598
+[sc 80s] contacts 6000 / 7598
+[sc 111s] contacts done in 95s
+[sc 130s] rigid bodies: 269 from 7598 islands
+[sc 130s] support resolved in 3 rounds; 42 unsupported bodies of 269
+[sc 136s] supported-only BVH built
+[sc 136s] findings: 44 {'floating': 9, 'leaning on air': 12, 'overlapping': 23}
+[sc 136s] wrote /workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/support.json
+[sc 136s] wrote /workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

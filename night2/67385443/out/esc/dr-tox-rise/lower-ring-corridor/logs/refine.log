@@ -1,0 +1,66 @@
+00:01.080  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/built.blend"
+[rf    0s] built scene: 26 objects, 168 triangles, 2 cameras
+[rf    0s] esc dr-tox-rise/lower-ring-corridor: interior, 7 pieces, 7 props, 2 scenes, tier 2
+18:01:14 | INFO: Data are loaded, start creating Blender stuff
+18:01:14 | INFO: Blender create Mesh node collapsed-scaffold
+18:01:16 | INFO: glTF import finished in 1.49s
+[rf    2s] prop RF_lower_ring_corridor_Prop_scaffold: 1 objects from collapsed-scaffold.glb
+18:01:16 | INFO: Data are loaded, start creating Blender stuff
+18:01:16 | INFO: Blender create Mesh node supply-crate
+18:01:18 | INFO: glTF import finished in 1.59s
+[rf    4s] prop RF_lower_ring_corridor_Prop_crate-1: 1 objects from supply-crate.glb
+18:01:18 | INFO: Data are loaded, start creating Blender stuff
+18:01:18 | INFO: Blender create Mesh node barrier-emitter
+18:01:19 | INFO: glTF import finished in 1.33s
+[rf    5s] prop RF_lower_ring_corridor_Prop_emitter-1: 1 objects from barrier-emitter.glb
+18:01:19 | INFO: Data are loaded, start creating Blender stuff
+18:01:19 | INFO: Blender create Mesh node armoured-transport
+18:01:20 | INFO: glTF import finished in 0.87s
+[rf    6s] prop RF_lower_ring_corridor_Prop_transport: 1 objects from armoured-transport.glb
+[rf    7s] props: 7 swapped, 0 without a usable model
+18:01:21 | INFO: Data are loaded, start creating Blender stuff
+18:01:21 | INFO: Blender create Mesh node water-drum
+18:01:22 | INFO: glTF import finished in 1.14s
+[rf    8s] prop RF_lower_ring_corridor_Dressing_water-drum_0: 1 objects from water-drum.glb
+18:01:22 | INFO: Data are loaded, start creating Blender stuff
+18:01:22 | INFO: Blender create Mesh node sandbag-pile
+18:01:23 | INFO: glTF import finished in 0.70s
+[rf    9s] prop RF_lower_ring_corridor_Dressing_sandbag-pile_0: 1 objects from sandbag-pile.glb
+18:01:23 | INFO: Data are loaded, start creating Blender stuff
+18:01:23 | INFO: Blender create Mesh node steel-shelving-rack
+18:01:24 | INFO: glTF import finished in 0.79s
+[rf   10s] prop RF_lower_ring_corridor_Dressing_steel-shelving-rack_0: 1 objects from steel-shelving-rack.glb
+18:01:24 | INFO: Data are loaded, start creating Blender stuff
+18:01:24 | INFO: Blender create Mesh node broken-barricade
+18:01:25 | INFO: glTF import finished in 0.68s
+[rf   11s] prop RF_lower_ring_corridor_Dressing_broken-barricade_0: 1 objects from broken-barricade.glb
+18:01:25 | INFO: Data are loaded, start creating Blender stuff
+18:01:25 | INFO: Blender create Mesh node crt-monitor-cart
+18:01:26 | INFO: glTF import finished in 0.74s
+[rf   12s] prop RF_lower_ring_corridor_Dressing_crt-monitor-cart_0: 1 objects from crt-monitor-cart.glb
+18:01:26 | INFO: Data are loaded, start creating Blender stuff
+18:01:26 | INFO: Blender create Mesh node salvaged-tools-bundle
+18:01:27 | INFO: glTF import finished in 0.63s
+[rf   13s] prop RF_lower_ring_corridor_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb
+18:01:27 | INFO: Data are loaded, start creating Blender stuff
+18:01:27 | INFO: Blender create Mesh node dented-bucket
+18:01:28 | INFO: glTF import finished in 0.73s
+[rf   14s] prop RF_lower_ring_corridor_Floor_dented-bucket_0: 1 objects from dented-bucket.glb
+18:01:28 | INFO: Data are loaded, start creating Blender stuff
+18:01:28 | INFO: Blender create Mesh node road-flare
+18:01:29 | INFO: glTF import finished in 0.73s
+[rf   15s] prop RF_lower_ring_corridor_Floor_road-flare_0: 1 objects from road-flare.glb
+[rf  117s] story: PROBLEM lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner
+[rf  119s] interface: found 0 devices: 
+[rf  119s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  119s] storycam: set 80.6 x 16.6 x 12.6 m, interior, floor 0.00; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors
+[rf  122s] storycam: placed 8 of 16 shots (10283 rays)
+[rf  238s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  238s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+Info: Packed 2 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  239s] saved refined.blend: 168 -> 2892076 triangles, 149 objects added
+[rf  239s] REFINE OK dr-tox-rise/lower-ring-corridor in 239s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
