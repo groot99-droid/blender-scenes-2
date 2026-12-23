@@ -1,0 +1,158 @@
+[
+{
+"path": "out/esc/behind-the-peephole/lobby/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/lobby.ok",
+"size": 142,
+"sha256": "d1d601caa586a07c070d19d45600e9477ff79197d8de74e9acb8bb8af9936b26",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/logs/refine.log",
+"size": 14636,
+"sha256": "8473bd0806d6c5744a5d17f2ab02ec0fa6f5e78f19e29a8625c688f5e3b9f1b8",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/logs/sheet_r1.log",
+"size": 187,
+"sha256": "cb5f7d4afcb70032eea9e3c89c5716fd210d180a2e547eeddfc595d99b8d0c7c",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/logs/stills_r1.log",
+"size": 4168,
+"sha256": "2fd45faafbbc5580424a935c2a8ece3f2082186ebe40a0eb3cb5f068f4caae72",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/refine.json",
+"size": 31930,
+"sha256": "6a08de3bfc09c5bef259a6fc35cae24f950720168299e641277bfe39be5bc7db",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/refined.blend",
+"size": 145639631,
+"sha256": "ccf20b5cfe206e80e4685ea086a9599223e0267bb466f93f8a99aa63e8c6e2fb",
+"parts": 2
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/sheet_r1.jpg",
+"size": 1730304,
+"sha256": "3afcdf98e5ee35ca111b760b495cdf452080096b49881d883c92405a731a1fc2",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Detail.jpg",
+"size": 293852,
+"sha256": "90caf4e616a4d995be5edecb7f6b6228823bbcb520017b798a395a13e1ae5a70",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Entrance.jpg",
+"size": 374291,
+"sha256": "8c6cefc2d25bfc682b795ea3e006d36d7df8b85d9d75757b0dc7f0a841594377",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Fix_Door.jpg",
+"size": 438569,
+"sha256": "676db1a90b3e84cebe2025c4d7d563c0ac9d5b63f22efad5eee04137a691c81c",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Fix_Reception.jpg",
+"size": 322131,
+"sha256": "59b398d84b13a7d3376cec8472af5367d479269e43b85579c517b74e91719ca6",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Group.jpg",
+"size": 445290,
+"sha256": "c2d67acaaf58b0bfc8f2497267e9927868ca4f53882d3eec39c9029dc36ae0d6",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 444792,
+"sha256": "2d255f3e3827f4b6319d9f91b32982cb62d75dd1faa66f41f6db0da995d291f9",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 410752,
+"sha256": "ad48a981cc04ccec489d76d1612be8b02c36861998fa8fcd39805112e997b1a0",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_03_high.jpg",
+"size": 380341,
+"sha256": "97ce861b8fd5094f3a4066b68969c6e45bd8a956831e48c492cdbc06ad894e62",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 523613,
+"sha256": "b40c4b6725fe04a1edd97c4bf5cc010cc6ccc3ee46ff21f17d925b99eea11afd",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 366573,
+"sha256": "ad4910ccbc8c12a13b60c00dce76221a8e9d802a2dec5c15523953eae94e7b63",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_07_leading.jpg",
+"size": 407597,
+"sha256": "7cd2e1dd463b9e579ea63a68cbcd9c50e8d8ac9fa1a18db4803f873e8e17e3af",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_08_dutch.jpg",
+"size": 335699,
+"sha256": "8573476a161bd342668fa23fdee906008a20402d180945415a8d2bed3761eb61",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Wide.jpg",
+"size": 406981,
+"sha256": "6ccedac42f0c332cba21eb764d3d41689e780261609dc1d47e2e95b6c59e2e26",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/dawn_lobby.jpg",
+"size": 349115,
+"sha256": "3d51909048807c6810f48b7ff941d65db264dd92f55e1c025ddaedc8622ac909",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/end_sitter.jpg",
+"size": 351973,
+"sha256": "858fb0cbed3a7b9bdad3593ebdf394b6eb7ad88e5d94db6cb0c9c0ec1d70bb40",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/end_wrong_picture.jpg",
+"size": 329834,
+"sha256": "cb3c2025baf2adc9a8bac24136afe87f6992b75859953813b564da7ce27e823f",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/stills_r1/stills.json",
+"size": 2463,
+"sha256": "baf29ca0d9936bc0d3d97dfb7d7fa77baf949e7534e6cf6f64b8c91c636fd252",
+"parts": 0
+},
+{
+"path": "out/esc/behind-the-peephole/lobby/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

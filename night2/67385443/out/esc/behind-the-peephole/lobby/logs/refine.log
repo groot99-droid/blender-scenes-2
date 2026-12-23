@@ -1,0 +1,177 @@
+00:02.027  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/lobby/built.blend"
+[rf    0s] built scene: 49 objects, 584 triangles, 3 cameras
+[rf    0s] esc behind-the-peephole/lobby: interior, 26 pieces, 5 props, 3 scenes, tier 2
+17:08:43 | INFO: Data are loaded, start creating Blender stuff
+17:08:43 | INFO: Blender create Mesh node reception-desk
+17:08:45 | INFO: glTF import finished in 1.77s
+[rf    8s] prop RF_lobby_Prop_reception-desk: 1 objects from reception-desk.glb
+17:08:45 | INFO: Data are loaded, start creating Blender stuff
+17:08:45 | INFO: Blender create Mesh node lobby-armchair
+17:08:46 | INFO: glTF import finished in 1.16s
+[rf   10s] prop RF_lobby_Prop_armchair-1: 1 objects from lobby-armchair.glb
+17:08:47 | INFO: Data are loaded, start creating Blender stuff
+17:08:47 | INFO: Blender create Mesh node luggage-trolley
+17:08:48 | INFO: glTF import finished in 1.14s
+[rf   11s] prop RF_lobby_Prop_luggage-trolley: 1 objects from luggage-trolley.glb
+17:08:48 | INFO: Data are loaded, start creating Blender stuff
+17:08:48 | INFO: Blender create Mesh node chandelier
+17:08:50 | INFO: glTF import finished in 1.60s
+[rf   13s] prop RF_lobby_Prop_chandelier: 1 objects from chandelier.glb
+[rf   13s] props: 5 swapped, 0 without a usable model
+17:08:50 | INFO: Data are loaded, start creating Blender stuff
+17:08:50 | INFO: Blender create Mesh node dustbin
+17:08:51 | INFO: glTF import finished in 1.11s
+[rf   14s] prop RF_lobby_Dressing_dustbin_0: 1 objects from dustbin.glb
+17:08:51 | INFO: Data are loaded, start creating Blender stuff
+17:08:51 | INFO: Blender create Mesh node maids-trolley
+17:08:53 | INFO: glTF import finished in 1.30s
+[rf   16s] prop RF_lobby_Dressing_maids-trolley_0: 1 objects from maids-trolley.glb
+[rf  133s] story: PROBLEM lore prop the_case left out: no level support under (1.44, 4.16); no level support under (1.52, 3.96); sloped top not planar: 398.0 mm; sloped top not planar: 398.2 mm; sloped top not planar: 398.4 mm; sloped top not planar: 398.5 mm; sloped top not planar: 398.6 mm; sloped top not planar: 398.7 mm; sloped top not planar: 398.8
+[rf  158s] story: PROBLEM lore prop top_watercolour left out: the surface under it is too steep
+[rf  337s] story: PROBLEM lore prop register left out: no level support under (0.87, 4.28); no level support under (1.02, 4.34); no level support under (1.50, 4.51); no level support under (1.52, 3.96); no level support under (2.16, 4.32); no level support under (2.18, 4.28); no level support under (2.19, 4.24); no level support under (2.29, 4.36); no l
+[rf  396s] interface: found 0 devices: 
+[rf  396s] story: PROBLEM beat picture: none of lore:top_watercolour is in the set
+[rf  396s] story: PROBLEM beat register: none of lore:register is in the set
+[rf  396s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  396s] storycam: set 20.6 x 14.6 x 9.6 m, interior, floor -0.02; 2 doors, 3 entries, 4 lights, 0 lamps, 0 mirrors
+[rf  404s] storycam: placed 8 of 16 shots (4486 rays)
+[rf  581s] checks: 15 cameras looked through, 0 re-aimed, 0 left out
+[rf  581s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+[rf  581s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_06_low
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  581s] ph_texture rosewood_veneer1: ao, arm, diff, disp, nor_gl, rough
+[rf  581s] patch 0 texture rosewood_veneer1, 1.2 m, on RF_lobby_Solid_mezzanine-north, RF_lobby_Solid_mezzanine-east, RF_lobby_Balustrade_rail-north, RF_lobby_Balustrade_rail-east and 3 more
+[rf  581s] patch 1 duplicate 1 copies of RF_lobby_Solid_revolving-door: RF_Fix_DoorCanopy_1
+[rf  581s] patch 2 scale RF_Fix_DoorCanopy_1 by [1, 1, 0.1667]
+[rf  582s] patch 3 duplicate 1 copies of RF_lobby_Solid_revolving-door: RF_Fix_DoorPost_1
+[rf  582s] patch 4 scale RF_Fix_DoorPost_1 by [0.018, 0.018, 0.83]
+[rf  582s] patch 5 duplicate 20 copies of RF_Fix_DoorPost_1: RF_Fix_DoorPosts_1, RF_Fix_DoorPosts_2, RF_Fix_DoorPosts_3, RF_Fix_DoorPosts_4 and 16 more
+[rf  582s] patch 6 duplicate 1 copies of RF_lobby_Solid_revolving-door: RF_Fix_DoorBar_1
+[rf  582s] patch 7 scale RF_Fix_DoorBar_1 by [0.19, 0.014, 0.015]
+[rf  582s] patch 8 duplicate 47 copies of RF_Fix_DoorBar_1: RF_Fix_DoorBars_1, RF_Fix_DoorBars_2, RF_Fix_DoorBars_3, RF_Fix_DoorBars_4 and 43 more
+[rf  582s] patch 9 duplicate 1 copies of RF_lobby_Solid_pigeonholes: RF_Fix_DoorPanel_1
+[rf  582s] patch 10 scale RF_Fix_DoorPanel_1 by [0.098, 0.133, 0.475]
+[rf  582s] patch 11 duplicate 28 copies of RF_Fix_DoorPanel_1: RF_Fix_DoorPanels_1, RF_Fix_DoorPanels_2, RF_Fix_DoorPanels_3, RF_Fix_DoorPanels_4 and 24 more
+[rf  582s] patch 12 duplicate 1 copies of RF_lobby_Solid_column-north-2: RF_Fix_RackV_1
+[rf  582s] patch 13 scale RF_Fix_RackV_1 by [0.03, 0.6, 0.436]
+[rf  583s] patch 14 duplicate 20 copies of RF_Fix_RackV_1: RF_Fix_RackVs_1, RF_Fix_RackVs_2, RF_Fix_RackVs_3, RF_Fix_RackVs_4 and 16 more
+[rf  583s] patch 15 duplicate 1 copies of RF_lobby_Solid_pigeonholes: RF_Fix_RackH_1
+[rf  583s] patch 16 scale RF_Fix_RackH_1 by [1.004, 1, 0.01]
+[rf  583s] patch 17 duplicate 10 copies of RF_Fix_RackH_1: RF_Fix_RackHs_1, RF_Fix_RackHs_2, RF_Fix_RackHs_3, RF_Fix_RackHs_4 and 6 more
+[rf  583s] patch 18 duplicate 1 copies of RF_lobby_Solid_ceiling: RF_Fix_Letter_1
+[rf  583s] patch 19 scale RF_Fix_Letter_1 by [0.01, 0.0125, 0.09]
+[rf  583s] patch 20 duplicate 54 copies of RF_Fix_Letter_1: RF_Fix_Letters_1, RF_Fix_Letters_2, RF_Fix_Letters_3, RF_Fix_Letters_4 and 50 more
+[rf  584s] patch 21 duplicate 60 copies of RF_Fix_DoorBar_1: RF_Fix_RackLabel_1, RF_Fix_RackLabel_2, RF_Fix_RackLabel_3, RF_Fix_RackLabel_4 and 56 more
+[rf  584s] patch 22 scale RF_lobby_Solid_pigeonholes by [1, 0.1, 1]
+[rf  584s] patch 23 move RF_lobby_Solid_pigeonholes to [2.0, 6.975, 2.1]
+[rf  584s] patch 24 duplicate 5 copies of RF_lobby_Wall_x-1015_-700_p_Skirt_Moulding: RF_Fix_RailWest_1, RF_Fix_RailWest_2, RF_Fix_RailWest_3, RF_Fix_RailWest_4 and 1 more
+[rf  585s] patch 25 duplicate 3 copies of RF_lobby_Wall_y715_-1000_n_Skirt_Moulding: RF_Fix_RailNorth_1, RF_Fix_RailNorth_2, RF_Fix_RailNorth_3
+[rf  585s] patch 26 duplicate 3 copies of RF_lobby_Wall_y-715_-1000_p_Skirt_Moulding: RF_Fix_RailSouth_1, RF_Fix_RailSouth_2, RF_Fix_RailSouth_3
+[rf  585s] patch 27 duplicate 1 copies of RF_lobby_Solid_column-north-1: RF_Fix_Column_1
+17:18:22 | INFO: Data are loaded, start creating Blender stuff
+17:18:22 | INFO: Blender create Mesh node low.008
+17:18:23 | INFO: Blender create Mesh node Circle.001
+17:18:23 | INFO: Blender create Mesh node Circle
+17:18:23 | INFO: glTF import finished in 0.97s
+[rf  586s] prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb
+[rf  590s] patch 28 add_model 6 copies of library ph/potted_plant_02, 1.33 x 1.25 x 1.60 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4 and 2 more
+17:18:27 | INFO: Data are loaded, start creating Blender stuff
+17:18:27 | INFO: Blender create Mesh node MO-11_rug
+17:18:27 | INFO: glTF import finished in 0.02s
+[rf  591s] prop RF_Fix_Rug_1: 1 objects from MO-11_Morpheus_Rug.glb
+[rf  591s] patch 29 add_model 2 copies of library rdwe/MO-11_Morpheus_Rug, 5.00 x 3.23 x 0.02 m: RF_Fix_Rug_1, RF_Fix_Rug_2
+17:18:28 | INFO: Data are loaded, start creating Blender stuff
+17:18:28 | INFO: Blender create Mesh node Cylinder
+17:18:28 | INFO: Blender create Mesh node Cylinder.007
+17:18:28 | INFO: glTF import finished in 0.06s
+[rf  591s] prop RF_Fix_Table_1: 2 objects from round_wooden_table_01_1k.gltf
+[rf  591s] patch 30 add_model 2 copies of prop round_wooden_table_01, 1.05 x 1.05 x 0.75 m: RF_Fix_Table_1, RF_Fix_Table_2
+[rf  594s] patch 31 duplicate 7 copies of RF_lobby_PropFit_armchair-1: RF_Fix_Armchair_1, RF_Fix_Armchair_2, RF_Fix_Armchair_3, RF_Fix_Armchair_4 and 3 more
+17:18:31 | INFO: Data are loaded, start creating Blender stuff
+17:18:31 | INFO: Blender create Mesh node Mesh.009
+17:18:31 | INFO: glTF import finished in 0.06s
+[rf  594s] prop RF_Fix_Sofa_1: 1 objects from sofa_03.glb
+[rf  597s] patch 32 add_model 3 copies of library ph/sofa_03, 2.10 x 0.71 x 0.86 m: RF_Fix_Sofa_1, RF_Fix_Sofa_2, RF_Fix_Sofa_3
+17:18:34 | INFO: Data are loaded, start creating Blender stuff
+17:18:34 | INFO: Blender create Mesh node Cube.001
+17:18:34 | INFO: glTF import finished in 0.05s
+[rf  597s] prop RF_Fix_SideTable_1: 1 objects from side_table_tall_01_1k.gltf
+[rf  598s] patch 33 add_model 3 copies of prop side_table_tall_01, 0.36 x 0.36 x 0.72 m: RF_Fix_SideTable_1, RF_Fix_SideTable_2, RF_Fix_SideTable_3
+17:18:35 | INFO: Data are loaded, start creating Blender stuff
+17:18:35 | INFO: Blender create Mesh node desk-lamp
+17:18:36 | INFO: glTF import finished in 0.70s
+[rf  599s] prop RF_Fix_Lamp_1: 1 objects from desk-lamp.glb
+[rf  603s] patch 34 add_model 4 copies of prop behind-the-peephole/desk-lamp, 0.33 x 0.34 x 0.42 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4
+17:18:40 | INFO: Data are loaded, start creating Blender stuff
+17:18:40 | INFO: Blender create Mesh node telephone
+17:18:42 | INFO: glTF import finished in 1.56s
+[rf  605s] prop RF_Fix_Telephone_1: 1 objects from telephone.glb
+[rf  606s] patch 35 add_model 1 copies of prop behind-the-peephole/telephone, 0.33 x 0.26 x 0.21 m: RF_Fix_Telephone_1
+17:18:43 | INFO: Data are loaded, start creating Blender stuff
+17:18:43 | INFO: Blender create Mesh node logbook
+17:18:44 | INFO: glTF import finished in 1.08s
+[rf  607s] prop RF_Fix_Register_1: 1 objects from logbook.glb
+[rf  610s] patch 36 add_model 3 copies of prop behind-the-peephole/logbook, 0.31 x 0.39 x 0.06 m: RF_Fix_Register_1, RF_Fix_Register_2, RF_Fix_Register_3
+[rf  611s] prop RF_Fix_Clock_1: 8 objects from vintage_grandfather_clock_01_1k.blend
+[rf  612s] patch 37 add_model 1 copies of prop vintage_grandfather_clock_01, 1.09 x 1.62 x 2.40 m: RF_Fix_Clock_1
+17:18:48 | INFO: Data are loaded, start creating Blender stuff
+17:18:48 | INFO: Blender create Mesh node lost-property-cabinet
+17:18:50 | INFO: glTF import finished in 1.70s
+[rf  613s] prop RF_Fix_Cabinet_1: 1 objects from lost-property-cabinet.glb
+[rf  615s] patch 38 add_model 2 copies of prop behind-the-peephole/lost-property-cabinet, 1.09 x 0.54 x 2.05 m: RF_Fix_Cabinet_1, RF_Fix_Cabinet_2
+17:18:52 | INFO: Data are loaded, start creating Blender stuff
+17:18:52 | INFO: Blender create Mesh node Plane.000
+17:18:52 | INFO: glTF import finished in 0.09s
+[rf  616s] prop RF_Fix_Console_1: 1 objects from ClassicConsole_01_1k.gltf
+[rf  616s] patch 39 add_model 1 copies of prop ClassicConsole_01, 1.38 x 0.53 x 0.85 m: RF_Fix_Console_1
+17:18:53 | INFO: Data are loaded, start creating Blender stuff
+17:18:53 | INFO: Blender create Mesh node Plane.001
+17:18:53 | INFO: glTF import finished in 0.08s
+[rf  616s] prop RF_Fix_Mirror_1: 1 objects from ornate_mirror_01_1k.gltf
+[rf  616s] patch 40 add_model 2 copies of prop ornate_mirror_01, 0.85 x 0.05 x 1.30 m: RF_Fix_Mirror_1, RF_Fix_Mirror_2
+17:18:53 | INFO: Data are loaded, start creating Blender stuff
+17:18:53 | INFO: Blender create Mesh node Plane
+17:18:53 | INFO: Blender create Mesh node Plane.003
+17:18:53 | INFO: glTF import finished in 0.20s
+[rf  616s] prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf
+[rf  616s] patch 41 add_model 1 copies of prop fancy_picture_frame_02, 0.16 x 1.16 x 1.35 m: RF_Fix_Painting_1
+17:18:53 | INFO: Data are loaded, start creating Blender stuff
+17:18:53 | INFO: Blender create Mesh node valet-door
+17:18:54 | INFO: glTF import finished in 0.73s
+[rf  617s] prop RF_Fix_RoomDoor_1: 1 objects from valet-door.glb
+[rf  618s] patch 42 add_model 11 copies of prop behind-the-peephole/valet-door, 0.99 x 0.20 x 2.15 m: RF_Fix_RoomDoor_1, RF_Fix_RoomDoor_2, RF_Fix_RoomDoor_3, RF_Fix_RoomDoor_4 and 7 more
+17:18:55 | INFO: Data are loaded, start creating Blender stuff
+17:18:55 | INFO: Blender create Mesh node 0
+17:19:02 | INFO: glTF import finished in 6.86s
+[rf  625s] prop RF_Fix_Sconce_1: 1 objects from esc_brass_sconce.glb
+[rf  630s] patch 43 add_model 17 copies of prop esc_brass_sconce, 0.25 x 0.31 x 0.45 m: RF_Fix_Sconce_1, RF_Fix_Sconce_2, RF_Fix_Sconce_3, RF_Fix_Sconce_4 and 13 more
+[rf  630s] patch 44 duplicate 4 copies of RF_lobby_PropFit_chandelier: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3, RF_Fix_Chandelier_4
+[rf  630s] patch 45 duplicate 1 copies of RF_lobby_FloorCore_marble-floor: RF_Fix_Pavement_1
+17:19:07 | INFO: Data are loaded, start creating Blender stuff
+17:19:07 | INFO: Blender create Mesh node iron-lamp-post
+17:19:08 | INFO: glTF import finished in 1.15s
+[rf  632s] prop RF_Fix_StreetLamp_1: 1 objects from iron-lamp-post.glb
+[rf  632s] patch 46 add_model 1 copies of prop behind-the-peephole/iron-lamp-post, 0.62 x 0.62 x 4.20 m: RF_Fix_StreetLamp_1
+[rf  632s] patch 47 hide 4 objects with what hangs on them (6): RF_lobby_Solid_palm-1, RF_lobby_Solid_palm-2, RF_lobby_Solid_revolving-door, RF_lobby_DressingFit_dustbin_0
+[rf  632s] patch 48 move RF_lobby_Lore_carbons by [0, 0, 0.028]
+[rf  632s] patch 49 light_set lt-dawn_lobby-revolving-door-dawn, lt-end_sitter-revolving-door-dawn, lt-end_wrong_picture-revolving-door-dawn
+[rf  632s] patch 50 light_add RF_Fix_Light_DoorDawn AREA 450
+[rf  632s] patch 51 light_add RF_Fix_Light_East POINT 250
+[rf  632s] patch 52 light_add RF_Fix_Light_Rack POINT 60
+[rf  632s] patch 53 light_add RF_Fix_Light_Trolley POINT 45
+[rf  632s] patch 54 light_add RF_Fix_Light_Corner POINT 60
+[rf  632s] patch 55 camera_skip RF_Cam_Story_06_low: second view of the chandelier and bare ceiling, Story_08 is the better one
+[rf  645s] patch 56 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  668s] patch 57 camera_pose RF_Cam_Story_07_leading: position 1 of 3 accepted
+[rf  680s] patch 58 camera_add RF_Cam_Fix_Reception: position 1 of 3 accepted
+[rf  700s] patch 59 camera_add RF_Cam_Fix_Door: position 1 of 3 accepted
+[rf  700s] patch lobby.json: 60 of 60 ops done, 0 failed
+Info: Packed 16 file(s)
+[rf  700s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  702s] saved refined.blend: 584 -> 1155744 triangles, 98 objects added
+[rf  702s] REFINE OK behind-the-peephole/lobby in 702s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

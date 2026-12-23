@@ -1,0 +1,56 @@
+00:01.832  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/lobby/refined.blend"
+00:05.105  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:30.240  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+04:17.330  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 252s
+04:34.587  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+08:48.366  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 271s
+09:06.920  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+12:34.432  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Fix_Door.jpg'
+RENDERED RF_Cam_Fix_Door in 226s
+12:48.832  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+16:03.628  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Fix_Reception.jpg'
+RENDERED RF_Cam_Fix_Reception in 209s
+16:20.483  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+19:03.864  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 180s
+19:12.127  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+21:36.646  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 153s
+21:46.903  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+24:10.702  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 154s
+24:24.177  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+26:24.231  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 133s
+26:36.116  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+29:15.656  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 171s
+29:28.209  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+31:58.903  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 163s
+SKIPPED RF_Cam_Story_06_low: fix: second view of the chandelier and bare ceiling, Story_08 is the better one
+32:16.087  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+35:26.290  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_07_leading.jpg'
+RENDERED RF_Cam_Story_07_leading in 207s
+35:36.104  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+38:39.726  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Story_08_dutch.jpg'
+RENDERED RF_Cam_Story_08_dutch in 194s
+38:55.932  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+41:34.557  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 175s
+41:44.516  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+44:07.841  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/dawn_lobby.jpg'
+RENDERED dawn_lobby in 153s
+44:17.006  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+46:42.533  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/end_sitter.jpg'
+RENDERED end_sitter in 155s
+46:53.767  render           | Saved: '/tmp/cat_probe_h7ocr2ai/probe.jpg'
+49:38.937  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/lobby/stills_r1/end_wrong_picture.jpg'
+RENDERED end_wrong_picture in 176s
+CAT DONE /workspace/job/out/esc/behind-the-peephole/lobby/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
