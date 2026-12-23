@@ -1,0 +1,39 @@
+00:00.864  blend            | Read blend: "/workspace/job/out/wdi/outskirts_crypt/built.blend"
+[rf    0s] built scene: 1475 objects, 6673642 triangles, 16 cameras
+[rf    1s] site outskirts_crypt: the Vane crypt, centre (np.float64(-56.6), np.float64(-11.0)), radius 30.0, 1 hero objects, front (np.float64(0.0), np.float64(1.0))
+[rf    3s] step ok: isolate
+[rf    3s] step ok: trees
+[rf    4s] step ok: night sky
+[rf    4s] step ok: still cam
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    4s] ph_texture rock_boulder_dry: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] ph_texture lichen_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] ph_texture grey_plaster_02: ao, arm, diff, disp, nor_gl, rough
+20:33:58 | INFO: Data are loaded, start creating Blender stuff
+20:33:58 | INFO: Blender create Mesh node 0
+20:34:04 | INFO: glTF import finished in 6.25s
+[rf   13s] prop RF_outskirts_crypt_crypt_skull: 1 objects from crypt_skull.glb
+20:34:46 | INFO: Data are loaded, start creating Blender stuff
+20:34:46 | INFO: Blender create Mesh node 0
+20:35:00 | INFO: glTF import finished in 13.72s
+[rf   69s] prop RF_outskirts_crypt_crypt_bones: 1 objects from crypt_bones.glb
+[rf  173s] step ok: rebuild
+[rf  173s] step ok: detail bump
+[rf  174s] step ok: dress
+[rf  174s] step ok: film light
+[rf  174s] step ok: mist
+[rf  174s] storycam: plan: 13 shots (5 cameras kept: RF_Cam_Approach, RF_Cam_Door, RF_Cam_Hero, RF_Cam_Reverse, RF_Cam_Wide)
+[rf  174s] storycam: set 181.9 x 122.9 x 31.3 m, exterior, floor 0.13; 1 doors, 0 entries, 9 lights, 8 lamps, 0 mirrors
+[rf  180s] storycam: placed 6 of 13 shots (23239 rays)
+[rf  182s] note: storycam placed 6 story cameras (11 RF_Cam_* in all)
+[rf  182s] step ok: cameras
+[rf  182s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  182s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 35 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  183s] saved refined.blend: 6673642 -> 4063391 triangles, 151 objects added
+[rf  183s] REFINE OK outskirts_crypt in 183s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

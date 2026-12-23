@@ -1,0 +1,194 @@
+{
+ "cameras": {
+  "RF_Cam_Approach": {
+   "mean_luma": 0.3589,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Door": {
+   "mean_luma": 0.1921,
+   "dark_share": 0.0047,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Hero": {
+   "mean_luma": 0.3708,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Reverse": {
+   "mean_luma": 0.3049,
+   "dark_share": 0.0016,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3032,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3165,
+   "dark_share": 0.0059,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_reveal": {
+   "mean_luma": 0.1391,
+   "dark_share": 0.0149,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.2715,
+   "dark_share": 0.0006,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.2873,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_low": {
+   "mean_luma": 0.3874,
+   "dark_share": 0.0012,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3845,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "HM_StillCam": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_aerial_east": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_aerial_west": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_crypt": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_dark_mass_chapel": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_hermit": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_hideout_close": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_hideout_far": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_mill_front": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_mill_wide": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_railyard": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_station_street": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_trapper": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_trestle": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_union_hall": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  },
+  "WDI_Cam_waystation": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "a village camera that frames another outskirts site"
+  }
+ },
+ "warnings": []
+}

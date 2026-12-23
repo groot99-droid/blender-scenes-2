@@ -1,0 +1,158 @@
+[
+{
+"path": "out/wdi/outskirts_crypt/build.json",
+"size": 178,
+"sha256": "bb2e946376d122f0cc3635909317c7ed340a1f291dda3e0b63188fe2aae2e21b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/build.log",
+"size": 1869,
+"sha256": "a96978275e5bdf32455a6932e0b31816dc4a2a9843929dbe18053a3b6c80a062",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/build.log",
+"size": 217,
+"sha256": "befd6dbe97bccade5dc1200a7d045ea66efbaa54a5ea42382c553c004cf81b7c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/refine.log",
+"size": 2329,
+"sha256": "1dc41a9396fd22eef8ff66683f70e6bdfb4624727fa80949b341b9063c76e262",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/sheet_r1.log",
+"size": 177,
+"sha256": "8424bbe4233a0239a28fa301d0b19ec810fc2558525f0e3c4a27a66caf0bf59a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/stills_r1.log",
+"size": 4059,
+"sha256": "5be2d24ab1ada7877b8b91c4ca1be8314d2da579c68f66d8026fb4dacd3d9931",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/support.log",
+"size": 1710,
+"sha256": "e70c855da84fd39ee0c93a8c9d423e0f7345ecf29b462de561cb17c002801511",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/outskirts_crypt.ok",
+"size": 160,
+"sha256": "5ac1ac044ba7597f833f9418278c4be8fe52cfb4ec0ff8b9e2097d83d8442188",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/refine.json",
+"size": 40808,
+"sha256": "e57a72d29db4349a9873c82ef6d48b75f0c35311df5da6a4e6ca79b2f084b434",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/refined.blend",
+"size": 669925878,
+"sha256": "8a1565f3399fa625308331d4c2a6878b92012cf94a34870c5d024dc8544b9090",
+"parts": 8
+},
+{
+"path": "out/wdi/outskirts_crypt/sheet_r1.jpg",
+"size": 1243319,
+"sha256": "8e26e6383f8cbb6c72ba35632a61297e3a7e15639cab3367dc4635b0ba2cc5d0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/shotlist.json",
+"size": 5387,
+"sha256": "54747346287b819df5aa24ace7a5b76409c5ec70126eee8af5ea5129f4ea0da0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Approach.jpg",
+"size": 310660,
+"sha256": "b78546370dba52cb6d38841e81a98fbc94720e3282cf69277f87feee2b4df79c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Door.jpg",
+"size": 450865,
+"sha256": "3ad16350a00ef2680659ef3b9542ed183fca085a23157630935e40efe1d2679d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Hero.jpg",
+"size": 400062,
+"sha256": "fbc5171e9d50da815db20fc699d133df62be72b9bb863db6007c15ce6fd80351",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Reverse.jpg",
+"size": 497080,
+"sha256": "ae695fa31c33fd07b9e399df12219656df9a8c9762015d4a1ee938f2ae4bbcad",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 571101,
+"sha256": "f718656b35c1d660cb827c1231eba5a8a4338cffcffe2c5a54d6199cad2055ff",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 460700,
+"sha256": "8bf8395c08d879857099089cc1ac8b3c5b44f66f78355c49ee0f59e4ef7fbea9",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_03_reveal.jpg",
+"size": 245709,
+"sha256": "9e3e3e98084ef979be7779c0647b3f80a49c4fa656027133e492e4ded2cc7547",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 272766,
+"sha256": "8f2eed721a3e1874b3e7edc9f58ab4edd6a9f181a5574f0f9693c3bded8a4d07",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 349137,
+"sha256": "1361323f56d3e5edbcd2fb92bb1caa8328f2d74fece887140844cd33518cc29e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Story_06_low.jpg",
+"size": 500892,
+"sha256": "fbca20e11ffc57cb971164b75b292178e0367254ca4aa01e8320014b139968c3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/RF_Cam_Wide.jpg",
+"size": 391795,
+"sha256": "e3b951f76045334d93e36aed0006a3332d9aa43a888a84c335580fe490881810",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_r1/stills.json",
+"size": 4530,
+"sha256": "40c37e9baecf6c638b321821b639db69b25f992e49489f12cfd347e8e8b12da0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/support.json",
+"size": 3138012,
+"sha256": "6f357999f46ae4975ae624f2e446e938cd241e3067db683310edf933e7be9fc0",
+"parts": 0
+}
+]
