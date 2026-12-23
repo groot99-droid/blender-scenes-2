@@ -1,0 +1,6313 @@
+{
+ "scene": "refined.blend",
+ "seconds": 350.0,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 168,
+  "islands": 118779,
+  "tested_nodes": 15866,
+  "unsupported_bodies": 260,
+  "tris": 9275993,
+  "skipped_hang": [
+   "RF_pal_gallows_Brazier_E_Embers",
+   "RF_pal_gallows_Brazier_E_Flame",
+   "RF_pal_gallows_Brazier_W_Embers",
+   "RF_pal_gallows_Brazier_W_Flame",
+   "RF_pal_gallows_Fog",
+   "RF_pal_gallows_Hall_Hearth_Embers",
+   "RF_pal_gallows_Hall_Hearth_Flame"
+  ],
+  "skipped_scatter": 1,
+  "cameras": 10
+ },
+ "findings": [
+  {
+   "object": "RF_pal_gallows_N2_East",
+   "island": 78,
+   "size_m": 18.207,
+   "pos": [
+    14.737,
+    0.491,
+    6.225
+   ],
+   "bbox_min": [
+    12.202,
+    -1.62,
+    -0.843
+   ],
+   "bbox_max": [
+    20.292,
+    6.8,
+    13.126
+   ],
+   "cam_dist": 17.31,
+   "score": 2.689,
+   "tris": 38724,
+   "islands_in_body": 395,
+   "body_objects": [
+    "RF_pal_gallows_N2_East"
+   ],
+   "assembly": "RF_pal_gallows_N2",
+   "kind": "leaning on air",
+   "gap_mm": 326.1,
+   "near": "RF_pal_gallows_Hall_Front",
+   "overhang_mm": 1702.6,
+   "contacts": 24,
+   "touches": [
+    "RF_pal_gallows_N2_East",
+    "RF_pal_gallows_Setts_E"
+   ],
+   "still": "s00.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 219,
+   "size_m": 3.547,
+   "pos": [
+    9.513,
+    -12.5,
+    -0.022
+   ],
+   "bbox_min": [
+    9.3,
+    -12.7,
+    -0.428
+   ],
+   "bbox_max": [
+    10.332,
+    -12.3,
+    2.942
+   ],
+   "cam_dist": 1.96,
+   "score": 2.1453,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 292.2,
+   "near": "RF_pal_gallows_Setts_E",
+   "overhang_mm": 238.2,
+   "contacts": 2,
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ],
+   "still": "s01.png",
+   "view_dir": [
+    -0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Front",
+   "island": 697,
+   "size_m": 7.159,
+   "pos": [
+    1.757,
+    -1.175,
+    13.369
+   ],
+   "bbox_min": [
+    -1.45,
+    -1.239,
+    11.811
+   ],
+   "bbox_max": [
+    4.75,
+    -1.13,
+    15.389
+   ],
+   "cam_dist": 7.04,
+   "score": 2.1399,
+   "tris": 5762,
+   "islands_in_body": 15,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Front"
+   ],
+   "assembly": "RF_pal_gallows_Hall",
+   "kind": "leaning on air",
+   "gap_mm": 13.8,
+   "near": "RF_pal_gallows_Hall_Front",
+   "overhang_mm": 1405.9,
+   "contacts": 2,
+   "touches": [
+    "RF_pal_gallows_Hall_Front",
+    "RF_pal_gallows_Hall_Shell"
+   ],
+   "still": "s02.png",
+   "view_dir": [
+    -0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 218,
+   "size_m": 3.547,
+   "pos": [
+    9.513,
+    -21.0,
+    -0.224
+   ],
+   "bbox_min": [
+    9.3,
+    -21.2,
+    -0.63
+   ],
+   "bbox_max": [
+    10.332,
+    -20.8,
+    2.74
+   ],
+   "cam_dist": 2.24,
+   "score": 2.0296,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 300.1,
+   "near": "RF_pal_gallows_Setts_E",
+   "overhang_mm": 123.2,
+   "contacts": 2,
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ],
+   "still": "s03.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_W2_ClosedShop",
+   "island": 292,
+   "size_m": 6.719,
+   "pos": [
+    -22.05,
+    -21.167,
+    5.834
+   ],
+   "bbox_min": [
+    -23.0,
+    -22.237,
+    2.851
+   ],
+   "bbox_max": [
+    -20.6,
+    -20.097,
+    8.751
+   ],
+   "cam_dist": 8.66,
+   "score": 1.7283,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_W2_ClosedShop"
+   ],
+   "assembly": "RF_pal_gallows_W2",
+   "kind": "floating",
+   "gap_mm": 99.7,
+   "near": "RF_pal_gallows_W2_ClosedShop",
+   "note": "no contact",
+   "still": "s04.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Gallows_Post",
+   "island": 0,
+   "size_m": 5.17,
+   "pos": [
+    14.763,
+    -14.0,
+    3.678
+   ],
+   "bbox_min": [
+    13.0,
+    -14.146,
+    0.77
+   ],
+   "bbox_max": [
+    15.2,
+    -13.856,
+    5.44
+   ],
+   "cam_dist": 6.26,
+   "score": 1.6747,
+   "tris": 3082,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_gallows_Gallows_Arm",
+    "RF_pal_gallows_Gallows_Brace",
+    "RF_pal_gallows_Gallows_Post"
+   ],
+   "assembly": "RF_pal_gallows_Gallows",
+   "kind": "leaning on air",
+   "gap_mm": 2888.2,
+   "near": "RF_pal_gallows_Gallows",
+   "overhang_mm": 231.3,
+   "contacts": 7,
+   "touches": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "still": "s05.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 81,
+   "size_m": 3.547,
+   "pos": [
+    -9.513,
+    -12.5,
+    -0.016
+   ],
+   "bbox_min": [
+    -10.332,
+    -12.7,
+    -0.423
+   ],
+   "bbox_max": [
+    -9.3,
+    -12.3,
+    2.947
+   ],
+   "cam_dist": 4.95,
+   "score": 1.339,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 272.5,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 215.2,
+   "contacts": 5,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s06.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_E3_House",
+   "island": 944,
+   "size_m": 6.719,
+   "pos": [
+    22.05,
+    -21.167,
+    5.827
+   ],
+   "bbox_min": [
+    20.6,
+    -22.237,
+    2.844
+   ],
+   "bbox_max": [
+    23.0,
+    -20.097,
+    8.744
+   ],
+   "cam_dist": 12.12,
+   "score": 1.3332,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_E3_House"
+   ],
+   "assembly": "RF_pal_gallows_E3",
+   "kind": "floating",
+   "gap_mm": 20.2,
+   "near": "RF_pal_gallows_E3_House",
+   "note": "no contact",
+   "still": "s07.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_E2_Cafe",
+   "island": 824,
+   "size_m": 6.719,
+   "pos": [
+    22.05,
+    -16.0,
+    6.028
+   ],
+   "bbox_min": [
+    20.6,
+    -17.07,
+    3.045
+   ],
+   "bbox_max": [
+    23.0,
+    -14.93,
+    8.945
+   ],
+   "cam_dist": 12.36,
+   "score": 1.312,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_E2_Cafe"
+   ],
+   "assembly": "RF_pal_gallows_E2",
+   "kind": "floating",
+   "gap_mm": 158.8,
+   "near": "RF_pal_gallows_E2_Cafe",
+   "note": "no contact",
+   "still": "s08.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_L1",
+   "island": 332,
+   "size_m": 6.719,
+   "pos": [
+    -5.05,
+    -43.333,
+    5.298
+   ],
+   "bbox_min": [
+    -6.0,
+    -44.403,
+    2.315
+   ],
+   "bbox_max": [
+    -3.6,
+    -42.263,
+    8.215
+   ],
+   "cam_dist": 12.48,
+   "score": 1.3022,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_L1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 150.0,
+   "near": "RF_pal_gallows_L1",
+   "note": "no contact",
+   "still": "s09.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 80,
+   "size_m": 3.547,
+   "pos": [
+    -9.513,
+    -21.0,
+    -0.226
+   ],
+   "bbox_min": [
+    -10.332,
+    -21.2,
+    -0.633
+   ],
+   "bbox_max": [
+    -9.3,
+    -20.8,
+    2.737
+   ],
+   "cam_dist": 5.25,
+   "score": 1.2893,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 297.4,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 189.1,
+   "contacts": 6,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s10.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_S3_Corner",
+   "island": 1784,
+   "size_m": 5.936,
+   "pos": [
+    -3.45,
+    -38.0,
+    11.588
+   ],
+   "bbox_min": [
+    -3.93,
+    -38.41,
+    8.675
+   ],
+   "bbox_max": [
+    -2.97,
+    -37.59,
+    14.474
+   ],
+   "cam_dist": 10.86,
+   "score": 1.2843,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_S3_Corner"
+   ],
+   "assembly": "RF_pal_gallows_S3",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_gallows_S3_Corner",
+   "note": "no contact",
+   "still": "s11.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 33,
+   "size_m": 3.738,
+   "pos": [
+    11.0,
+    -6.513,
+    0.139
+   ],
+   "bbox_min": [
+    10.8,
+    -7.332,
+    -0.286
+   ],
+   "bbox_max": [
+    11.2,
+    -6.3,
+    3.284
+   ],
+   "cam_dist": 6.0,
+   "score": 1.2463,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 51.6,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "no contact",
+   "still": "s12.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 93,
+   "size_m": 3.354,
+   "pos": [
+    -6.2,
+    -16.006,
+    1.189
+   ],
+   "bbox_min": [
+    -7.12,
+    -16.077,
+    -0.451
+   ],
+   "bbox_max": [
+    -5.28,
+    -15.93,
+    2.349
+   ],
+   "cam_dist": 5.47,
+   "score": 1.1885,
+   "tris": 1188,
+   "islands_in_body": 6,
+   "body_objects": [
+    "RF_pal_gallows_BoardOrdonnance0",
+    "RF_pal_gallows_BoardOrdonnance1",
+    "RF_pal_gallows_BoardOrdonnance2",
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 1563.8,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 901.4,
+   "contacts": 2,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s13.png",
+   "view_dir": [
+    0.85,
+    0.0,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_L2",
+   "island": 958,
+   "size_m": 6.719,
+   "pos": [
+    5.05,
+    -46.0,
+    5.292
+   ],
+   "bbox_min": [
+    3.6,
+    -47.07,
+    2.308
+   ],
+   "bbox_max": [
+    6.0,
+    -44.93,
+    8.208
+   ],
+   "cam_dist": 14.94,
+   "score": 1.1235,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_L2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 158.8,
+   "near": "RF_pal_gallows_L2",
+   "note": "no contact",
+   "still": "s14.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_L1",
+   "island": 329,
+   "size_m": 6.719,
+   "pos": [
+    -5.05,
+    -46.0,
+    5.298
+   ],
+   "bbox_min": [
+    -6.0,
+    -47.07,
+    2.315
+   ],
+   "bbox_max": [
+    -3.6,
+    -44.93,
+    8.215
+   ],
+   "cam_dist": 14.94,
+   "score": 1.1234,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_L1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 250.0,
+   "near": "RF_pal_gallows_L1",
+   "note": "no contact",
+   "still": "s15.png",
+   "view_dir": [
+    -0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_E1_Narrow",
+   "island": 453,
+   "size_m": 6.719,
+   "pos": [
+    22.05,
+    -6.75,
+    6.195
+   ],
+   "bbox_min": [
+    20.6,
+    -7.82,
+    3.212
+   ],
+   "bbox_max": [
+    23.0,
+    -5.68,
+    9.112
+   ],
+   "cam_dist": 15.4,
+   "score": 1.0958,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_E1_Narrow"
+   ],
+   "assembly": "RF_pal_gallows_E1",
+   "kind": "floating",
+   "gap_mm": 24.4,
+   "near": "RF_pal_gallows_E1_Narrow",
+   "note": "no contact",
+   "still": "s16.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 2,
+   "size_m": 3.738,
+   "pos": [
+    -13.5,
+    -11.987,
+    0.006
+   ],
+   "bbox_min": [
+    -13.7,
+    -12.2,
+    -0.419
+   ],
+   "bbox_max": [
+    -13.3,
+    -11.168,
+    3.151
+   ],
+   "cam_dist": 7.75,
+   "score": 1.0433,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 302.9,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 76.5,
+   "contacts": 3,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s17.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 1065,
+   "size_m": 4.572,
+   "pos": [
+    -13.667,
+    0.854,
+    5.037
+   ],
+   "bbox_min": [
+    -14.737,
+    -0.6,
+    3.412
+   ],
+   "bbox_max": [
+    -12.597,
+    1.8,
+    6.662
+   ],
+   "cam_dist": 10.74,
+   "score": 0.9984,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "floating",
+   "gap_mm": 46.5,
+   "near": "RF_pal_gallows_N1_West",
+   "note": "no contact",
+   "still": "s18.png",
+   "view_dir": [
+    -0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_L2",
+   "island": 955,
+   "size_m": 6.719,
+   "pos": [
+    5.05,
+    -48.667,
+    5.292
+   ],
+   "bbox_min": [
+    3.6,
+    -49.737,
+    2.308
+   ],
+   "bbox_max": [
+    6.0,
+    -47.597,
+    8.208
+   ],
+   "cam_dist": 17.47,
+   "score": 0.985,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_L2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 150.0,
+   "near": "RF_pal_gallows_L2",
+   "note": "no contact",
+   "still": "s19.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_S2_Corner",
+   "island": 1322,
+   "size_m": 4.36,
+   "pos": [
+    9.667,
+    -36.048,
+    0.816
+   ],
+   "bbox_min": [
+    8.567,
+    -37.0,
+    -0.634
+   ],
+   "bbox_max": [
+    10.767,
+    -34.6,
+    2.266
+   ],
+   "cam_dist": 10.66,
+   "score": 0.9578,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_S2_Corner"
+   ],
+   "assembly": "RF_pal_gallows_S2",
+   "kind": "leaning on air",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_S2_Corner",
+   "overhang_mm": 1132.1,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_gallows_S1_Corner"
+   ],
+   "still": "s20.png",
+   "view_dir": [
+    -0.42,
+    -0.73,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 18,
+   "size_m": 3.738,
+   "pos": [
+    -12.5,
+    -30.487,
+    -0.436
+   ],
+   "bbox_min": [
+    -12.7,
+    -30.7,
+    -0.861
+   ],
+   "bbox_max": [
+    -12.3,
+    -29.668,
+    2.709
+   ],
+   "cam_dist": 8.95,
+   "score": 0.9381,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 295.8,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 253.3,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s21.png",
+   "view_dir": [
+    -0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Bench_W",
+   "island": 0,
+   "size_m": 2.273,
+   "pos": [
+    -18.708,
+    -19.496,
+    -0.059
+   ],
+   "bbox_min": [
+    -18.864,
+    -20.591,
+    -0.445
+   ],
+   "bbox_max": [
+    -18.551,
+    -18.391,
+    0.035
+   ],
+   "cam_dist": 4.32,
+   "score": 0.9323,
+   "tris": 9612,
+   "islands_in_body": 24,
+   "body_objects": [
+    "RF_pal_gallows_Bench_W"
+   ],
+   "assembly": "RF_pal_gallows_Bench",
+   "kind": "leaning on air",
+   "gap_mm": 381.5,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 785.7,
+   "contacts": 59,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ],
+   "still": "s22.png",
+   "view_dir": [
+    0.84,
+    -0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_E3_House",
+   "island": 943,
+   "size_m": 4.36,
+   "pos": [
+    22.048,
+    -21.167,
+    1.144
+   ],
+   "bbox_min": [
+    20.6,
+    -22.267,
+    -0.306
+   ],
+   "bbox_max": [
+    23.0,
+    -20.067,
+    2.594
+   ],
+   "cam_dist": 11.42,
+   "score": 0.907,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_E3_House"
+   ],
+   "assembly": "RF_pal_gallows_E3",
+   "kind": "floating",
+   "gap_mm": 63.7,
+   "near": "RF_pal_gallows_E2_Cafe",
+   "note": "no contact",
+   "still": "s23.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Beyond0",
+   "island": 440,
+   "size_m": 6.719,
+   "pos": [
+    -34.05,
+    -19.875,
+    5.735
+   ],
+   "bbox_min": [
+    -35.0,
+    -20.945,
+    2.752
+   ],
+   "bbox_max": [
+    -32.6,
+    -18.805,
+    8.652
+   ],
+   "cam_dist": 19.6,
+   "score": 0.8921,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond0"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 193.6,
+   "near": "RF_pal_gallows_Beyond0",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_WellIron",
+   "island": 18,
+   "size_m": 3.146,
+   "pos": [
+    -8.408,
+    -25.536,
+    -0.134
+   ],
+   "bbox_min": [
+    -8.95,
+    -25.847,
+    -0.687
+   ],
+   "bbox_max": [
+    -7.826,
+    -24.88,
+    2.087
+   ],
+   "cam_dist": 7.61,
+   "score": 0.8892,
+   "tris": 4014,
+   "islands_in_body": 20,
+   "body_objects": [
+    "RF_pal_gallows_Well",
+    "RF_pal_gallows_WellIron"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 19.9,
+   "near": "RF_pal_gallows_Well",
+   "overhang_mm": 27.9,
+   "contacts": 5,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Easel",
+   "island": 3,
+   "size_m": 1.837,
+   "pos": [
+    1.4,
+    -7.19,
+    0.71
+   ],
+   "bbox_min": [
+    1.379,
+    -7.45,
+    -0.171
+   ],
+   "bbox_max": [
+    1.421,
+    -6.93,
+    1.59
+   ],
+   "cam_dist": 3.21,
+   "score": 0.8866,
+   "tris": 28,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Easel"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 42.6,
+   "near": "RF_pal_gallows_Stage",
+   "overhang_mm": 220.1,
+   "contacts": 59,
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 79,
+   "size_m": 3.547,
+   "pos": [
+    -9.513,
+    -29.0,
+    -0.424
+   ],
+   "bbox_min": [
+    -10.332,
+    -29.2,
+    -0.83
+   ],
+   "bbox_max": [
+    -9.3,
+    -28.8,
+    2.54
+   ],
+   "cam_dist": 9.04,
+   "score": 0.8835,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 278.1,
+   "near": "RF_pal_gallows_Setts_W",
+   "overhang_mm": 107.6,
+   "contacts": 4,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 92,
+   "size_m": 2.301,
+   "pos": [
+    -6.2,
+    -16.0,
+    2.334
+   ],
+   "bbox_min": [
+    -7.25,
+    -16.45,
+    2.199
+   ],
+   "bbox_max": [
+    -5.15,
+    -15.55,
+    2.469
+   ],
+   "cam_dist": 4.86,
+   "score": 0.8782,
+   "tris": 4,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 2553.4,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_E3_House",
+   "island": 940,
+   "size_m": 4.36,
+   "pos": [
+    22.048,
+    -23.5,
+    1.144
+   ],
+   "bbox_min": [
+    20.6,
+    -24.6,
+    -0.306
+   ],
+   "bbox_max": [
+    23.0,
+    -22.4,
+    2.594
+   ],
+   "cam_dist": 12.08,
+   "score": 0.8672,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_E3_House"
+   ],
+   "assembly": "RF_pal_gallows_E3",
+   "kind": "floating",
+   "gap_mm": 53.3,
+   "near": "RF_pal_gallows_E3_House",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 603,
+   "size_m": 4.572,
+   "pos": [
+    -16.2,
+    0.854,
+    5.037
+   ],
+   "bbox_min": [
+    -17.27,
+    -0.6,
+    3.412
+   ],
+   "bbox_max": [
+    -15.13,
+    1.8,
+    6.662
+   ],
+   "cam_dist": 12.97,
+   "score": 0.8589,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "floating",
+   "gap_mm": 288.3,
+   "near": "RF_pal_gallows_N1_West",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_W3_Chandelier",
+   "island": 291,
+   "size_m": 4.36,
+   "pos": [
+    -22.048,
+    -11.167,
+    1.399
+   ],
+   "bbox_min": [
+    -23.0,
+    -12.267,
+    -0.051
+   ],
+   "bbox_max": [
+    -20.6,
+    -10.067,
+    2.849
+   ],
+   "cam_dist": 12.49,
+   "score": 0.8444,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W3_Chandelier"
+   ],
+   "assembly": "RF_pal_gallows_W3",
+   "kind": "leaning on air",
+   "gap_mm": 33.3,
+   "near": "RF_pal_gallows_W4_Imprimerie",
+   "overhang_mm": 929.8,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_gallows_W4_Imprimerie"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 1064,
+   "size_m": 4.36,
+   "pos": [
+    -13.667,
+    0.848,
+    1.612
+   ],
+   "bbox_min": [
+    -14.767,
+    -0.6,
+    0.162
+   ],
+   "bbox_max": [
+    -12.567,
+    1.8,
+    3.062
+   ],
+   "cam_dist": 12.52,
+   "score": 0.8428,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "floating",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_N1_West",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_L1",
+   "island": 331,
+   "size_m": 4.36,
+   "pos": [
+    -5.048,
+    -43.333,
+    0.615
+   ],
+   "bbox_min": [
+    -6.0,
+    -44.433,
+    -0.835
+   ],
+   "bbox_max": [
+    -3.6,
+    -42.233,
+    2.065
+   ],
+   "cam_dist": 12.58,
+   "score": 0.8397,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_L1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_L1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 577,
+   "size_m": 4.598,
+   "pos": [
+    -16.2,
+    0.092,
+    0.987
+   ],
+   "bbox_min": [
+    -17.38,
+    -0.9,
+    -0.838
+   ],
+   "bbox_max": [
+    -15.02,
+    0.6,
+    2.812
+   ],
+   "cam_dist": 13.72,
+   "score": 0.8251,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "floating",
+   "gap_mm": 294.7,
+   "near": "RF_pal_gallows_N1_West",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_W1_House",
+   "island": 4,
+   "size_m": 5.936,
+   "pos": [
+    -24.0,
+    -33.55,
+    11.743
+   ],
+   "bbox_min": [
+    -24.41,
+    -34.03,
+    8.83
+   ],
+   "bbox_max": [
+    -23.59,
+    -33.07,
+    14.629
+   ],
+   "cam_dist": 18.74,
+   "score": 0.8192,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_W1_House"
+   ],
+   "assembly": "RF_pal_gallows_W1",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_gallows_W1_House",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_S4_Corner",
+   "island": 1540,
+   "size_m": 4.36,
+   "pos": [
+    -12.5,
+    -36.048,
+    0.825
+   ],
+   "bbox_min": [
+    -13.6,
+    -37.0,
+    -0.625
+   ],
+   "bbox_max": [
+    -11.4,
+    -34.6,
+    2.275
+   ],
+   "cam_dist": 13.28,
+   "score": 0.8035,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_S4_Corner"
+   ],
+   "assembly": "RF_pal_gallows_S4",
+   "kind": "floating",
+   "gap_mm": 153.0,
+   "near": "RF_pal_gallows_S4_Corner",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Front",
+   "island": 512,
+   "size_m": 1.679,
+   "pos": [
+    -4.949,
+    -1.178,
+    6.554
+   ],
+   "bbox_min": [
+    -5.804,
+    -1.233,
+    6.208
+   ],
+   "bbox_max": [
+    -4.244,
+    -1.13,
+    6.822
+   ],
+   "cam_dist": 3.74,
+   "score": 0.7475,
+   "tris": 374,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Front"
+   ],
+   "assembly": "RF_pal_gallows_Hall",
+   "kind": "floating",
+   "gap_mm": 16.7,
+   "near": "RF_pal_gallows_Hall_Front",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Hall_Front"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_N2_East",
+   "island": 601,
+   "size_m": 4.572,
+   "pos": [
+    16.2,
+    0.854,
+    5.032
+   ],
+   "bbox_min": [
+    15.13,
+    -0.6,
+    3.407
+   ],
+   "bbox_max": [
+    17.27,
+    1.8,
+    6.657
+   ],
+   "cam_dist": 15.38,
+   "score": 0.7464,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N2_East"
+   ],
+   "assembly": "RF_pal_gallows_N2",
+   "kind": "floating",
+   "gap_mm": 3080.0,
+   "near": "RF_pal_gallows_Hall_Front",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1698,
+   "size_m": 6.719,
+   "pos": [
+    34.05,
+    -12.833,
+    6.294
+   ],
+   "bbox_min": [
+    32.6,
+    -13.903,
+    3.311
+   ],
+   "bbox_max": [
+    35.0,
+    -11.763,
+    9.211
+   ],
+   "cam_dist": 24.43,
+   "score": 0.7348,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.1,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_L2",
+   "island": 957,
+   "size_m": 4.36,
+   "pos": [
+    5.048,
+    -46.0,
+    0.608
+   ],
+   "bbox_min": [
+    3.6,
+    -47.1,
+    -0.842
+   ],
+   "bbox_max": [
+    6.0,
+    -44.9,
+    2.058
+   ],
+   "cam_dist": 15.03,
+   "score": 0.7257,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_L2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 386.7,
+   "near": "RF_pal_gallows_L2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_N2_East",
+   "island": 581,
+   "size_m": 4.36,
+   "pos": [
+    16.2,
+    0.848,
+    1.607
+   ],
+   "bbox_min": [
+    15.1,
+    -0.6,
+    0.157
+   ],
+   "bbox_max": [
+    17.3,
+    1.8,
+    3.057
+   ],
+   "cam_dist": 15.03,
+   "score": 0.7253,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N2_East"
+   ],
+   "assembly": "RF_pal_gallows_N2",
+   "kind": "floating",
+   "gap_mm": 604.0,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1701,
+   "size_m": 6.719,
+   "pos": [
+    34.05,
+    -10.5,
+    6.294
+   ],
+   "bbox_min": [
+    32.6,
+    -11.57,
+    3.311
+   ],
+   "bbox_max": [
+    35.0,
+    -9.43,
+    9.211
+   ],
+   "cam_dist": 25.13,
+   "score": 0.7167,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 111.7,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1704,
+   "size_m": 6.719,
+   "pos": [
+    34.05,
+    -8.167,
+    6.294
+   ],
+   "bbox_min": [
+    32.6,
+    -9.237,
+    3.311
+   ],
+   "bbox_max": [
+    35.0,
+    -7.097,
+    9.211
+   ],
+   "cam_dist": 26.01,
+   "score": 0.6949,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 158.8,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 112,
+   "size_m": 4.36,
+   "pos": [
+    -18.733,
+    0.848,
+    1.612
+   ],
+   "bbox_min": [
+    -19.833,
+    -0.6,
+    0.162
+   ],
+   "bbox_max": [
+    -17.633,
+    1.8,
+    3.062
+   ],
+   "cam_dist": 16.06,
+   "score": 0.6861,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "floating",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_N1_West",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_E4_House",
+   "island": 880,
+   "size_m": 4.36,
+   "pos": [
+    22.65,
+    -30.592,
+    0.419
+   ],
+   "bbox_min": [
+    20.6,
+    -31.6,
+    -0.463
+   ],
+   "bbox_max": [
+    23.0,
+    -29.4,
+    2.437
+   ],
+   "cam_dist": 16.07,
+   "score": 0.686,
+   "tris": 404,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_E4_House"
+   ],
+   "assembly": "RF_pal_gallows_E4",
+   "kind": "floating",
+   "gap_mm": 53.3,
+   "near": "RF_pal_gallows_E4_House",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_N2_East",
+   "island": 1035,
+   "size_m": 4.36,
+   "pos": [
+    18.733,
+    0.848,
+    1.607
+   ],
+   "bbox_min": [
+    17.633,
+    -0.6,
+    0.157
+   ],
+   "bbox_max": [
+    19.833,
+    1.8,
+    3.057
+   ],
+   "cam_dist": 16.55,
+   "score": 0.669,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N2_East"
+   ],
+   "assembly": "RF_pal_gallows_N2",
+   "kind": "floating",
+   "gap_mm": 605.3,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond0",
+   "island": 4,
+   "size_m": 5.936,
+   "pos": [
+    -36.0,
+    -23.55,
+    11.815
+   ],
+   "bbox_min": [
+    -36.41,
+    -24.03,
+    8.902
+   ],
+   "bbox_max": [
+    -35.59,
+    -23.07,
+    14.702
+   ],
+   "cam_dist": 23.95,
+   "score": 0.6607,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond0"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_gallows_Beyond0",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Beyond0"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_W4_Imprimerie",
+   "island": 366,
+   "size_m": 4.36,
+   "pos": [
+    -22.048,
+    -2.667,
+    1.611
+   ],
+   "bbox_min": [
+    -23.0,
+    -3.767,
+    0.161
+   ],
+   "bbox_max": [
+    -20.6,
+    -1.567,
+    3.061
+   ],
+   "cam_dist": 17.02,
+   "score": 0.6534,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W4_Imprimerie"
+   ],
+   "assembly": "RF_pal_gallows_W4",
+   "kind": "floating",
+   "gap_mm": 153.0,
+   "near": "RF_pal_gallows_W4_Imprimerie",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_L2",
+   "island": 954,
+   "size_m": 4.36,
+   "pos": [
+    5.048,
+    -48.667,
+    0.608
+   ],
+   "bbox_min": [
+    3.6,
+    -49.767,
+    -0.842
+   ],
+   "bbox_max": [
+    6.0,
+    -47.567,
+    2.058
+   ],
+   "cam_dist": 17.54,
+   "score": 0.6369,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_L2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_L2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_E4_House",
+   "island": 877,
+   "size_m": 4.36,
+   "pos": [
+    22.048,
+    -32.833,
+    0.987
+   ],
+   "bbox_min": [
+    20.6,
+    -33.933,
+    -0.463
+   ],
+   "bbox_max": [
+    23.0,
+    -31.733,
+    2.437
+   ],
+   "cam_dist": 17.81,
+   "score": 0.6285,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_E4_House"
+   ],
+   "assembly": "RF_pal_gallows_E4",
+   "kind": "floating",
+   "gap_mm": 69.7,
+   "near": "RF_pal_gallows_E4_House",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 10,
+   "size_m": 1.929,
+   "pos": [
+    13.418,
+    -13.885,
+    4.303
+   ],
+   "bbox_min": [
+    13.227,
+    -14.136,
+    3.518
+   ],
+   "bbox_max": [
+    13.574,
+    -13.796,
+    5.385
+   ],
+   "cam_dist": 6.33,
+   "score": 0.6202,
+   "tris": 9744,
+   "islands_in_body": 24,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 2732.9,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Arm"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Beyond2",
+   "island": 2574,
+   "size_m": 5.936,
+   "pos": [
+    5.55,
+    -56.0,
+    11.339
+   ],
+   "bbox_min": [
+    5.07,
+    -56.41,
+    8.426
+   ],
+   "bbox_max": [
+    6.03,
+    -55.59,
+    14.226
+   ],
+   "cam_dist": 25.94,
+   "score": 0.6153,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Beyond2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_gallows_Beyond2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_W4_Imprimerie",
+   "island": 1150,
+   "size_m": 3.483,
+   "pos": [
+    -20.49,
+    -7.592,
+    2.043
+   ],
+   "bbox_min": [
+    -20.5,
+    -9.333,
+    2.041
+   ],
+   "bbox_max": [
+    -20.48,
+    -5.85,
+    2.045
+   ],
+   "cam_dist": 14.41,
+   "score": 0.6001,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W4_Imprimerie"
+   ],
+   "assembly": "RF_pal_gallows_W4",
+   "kind": "floating",
+   "gap_mm": 98.6,
+   "near": "RF_pal_gallows_W4_Imprimerie",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond0",
+   "island": 445,
+   "size_m": 4.36,
+   "pos": [
+    -34.048,
+    -14.375,
+    1.052
+   ],
+   "bbox_min": [
+    -35.0,
+    -15.475,
+    -0.398
+   ],
+   "bbox_max": [
+    -32.6,
+    -13.275,
+    2.502
+   ],
+   "cam_dist": 20.15,
+   "score": 0.565,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond0"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 150.3,
+   "near": "RF_pal_gallows_Beyond0",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Stage",
+   "island": 50,
+   "size_m": 3.763,
+   "pos": [
+    -3.782,
+    -5.551,
+    1.379
+   ],
+   "bbox_min": [
+    -5.661,
+    -5.658,
+    1.355
+   ],
+   "bbox_max": [
+    -1.904,
+    -5.444,
+    1.403
+   ],
+   "cam_dist": 2.1,
+   "score": 0.553,
+   "tris": 205340,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Stage"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Beyond2",
+   "island": 1191,
+   "size_m": 4.36,
+   "pos": [
+    0.0,
+    -54.048,
+    0.576
+   ],
+   "bbox_min": [
+    -1.1,
+    -55.0,
+    -0.874
+   ],
+   "bbox_max": [
+    1.1,
+    -52.6,
+    2.026
+   ],
+   "cam_dist": 21.96,
+   "score": 0.5241,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 120.0,
+   "near": "RF_pal_gallows_Beyond2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond2",
+   "island": 672,
+   "size_m": 4.36,
+   "pos": [
+    -2.4,
+    -54.048,
+    0.576
+   ],
+   "bbox_min": [
+    -3.5,
+    -55.0,
+    -0.874
+   ],
+   "bbox_max": [
+    -1.3,
+    -52.6,
+    2.026
+   ],
+   "cam_dist": 22.09,
+   "score": 0.5214,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 200.0,
+   "near": "RF_pal_gallows_Beyond2",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Beyond2"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Beyond2",
+   "island": 2235,
+   "size_m": 4.36,
+   "pos": [
+    4.8,
+    -54.048,
+    0.576
+   ],
+   "bbox_min": [
+    3.7,
+    -55.0,
+    -0.874
+   ],
+   "bbox_max": [
+    5.9,
+    -52.6,
+    2.026
+   ],
+   "cam_dist": 22.48,
+   "score": 0.5134,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 103.0,
+   "near": "RF_pal_gallows_Beyond2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Stage",
+   "island": 105,
+   "size_m": 3.988,
+   "pos": [
+    0.095,
+    -5.551,
+    1.378
+   ],
+   "bbox_min": [
+    -1.896,
+    -5.658,
+    1.355
+   ],
+   "bbox_max": [
+    2.086,
+    -5.444,
+    1.401
+   ],
+   "cam_dist": 2.96,
+   "score": 0.5021,
+   "tris": 205340,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Stage"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.56,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand4",
+   "island": 5,
+   "size_m": 0.772,
+   "pos": [
+    -4.008,
+    -5.574,
+    2.544
+   ],
+   "bbox_min": [
+    -4.225,
+    -5.819,
+    2.366
+   ],
+   "bbox_max": [
+    -3.789,
+    -5.328,
+    2.771
+   ],
+   "cam_dist": 1.7,
+   "score": 0.4934,
+   "tris": 136,
+   "islands_in_body": 11,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand4"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "floating",
+   "gap_mm": 21.2,
+   "near": "RF_pal_gallows_Musician_Stand4",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Music4"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1697,
+   "size_m": 4.36,
+   "pos": [
+    34.048,
+    -12.833,
+    1.611
+   ],
+   "bbox_min": [
+    32.6,
+    -13.933,
+    0.161
+   ],
+   "bbox_max": [
+    35.0,
+    -11.733,
+    3.061
+   ],
+   "cam_dist": 24.01,
+   "score": 0.4843,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 69.7,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1700,
+   "size_m": 4.36,
+   "pos": [
+    34.048,
+    -10.5,
+    1.611
+   ],
+   "bbox_min": [
+    32.6,
+    -11.6,
+    0.161
+   ],
+   "bbox_max": [
+    35.0,
+    -9.4,
+    3.061
+   ],
+   "cam_dist": 24.71,
+   "score": 0.4721,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1573,
+   "size_m": 4.598,
+   "pos": [
+    33.292,
+    -3.5,
+    0.986
+   ],
+   "bbox_min": [
+    32.3,
+    -4.68,
+    -0.839
+   ],
+   "bbox_max": [
+    33.8,
+    -2.32,
+    2.811
+   ],
+   "cam_dist": 26.47,
+   "score": 0.4681,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 294.7,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1703,
+   "size_m": 4.36,
+   "pos": [
+    34.048,
+    -8.167,
+    1.611
+   ],
+   "bbox_min": [
+    32.6,
+    -9.267,
+    0.161
+   ],
+   "bbox_max": [
+    35.0,
+    -7.067,
+    3.061
+   ],
+   "cam_dist": 25.6,
+   "score": 0.4573,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 298.6,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 8,
+   "size_m": 1.697,
+   "pos": [
+    -8.0,
+    -25.0,
+    -2.187
+   ],
+   "bbox_min": [
+    -8.6,
+    -25.6,
+    -2.187
+   ],
+   "bbox_max": [
+    -7.4,
+    -24.4,
+    -2.187
+   ],
+   "cam_dist": 8.22,
+   "score": 0.4539,
+   "tris": 2,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 1500.1,
+   "near": "RF_pal_gallows_Well",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1706,
+   "size_m": 4.36,
+   "pos": [
+    34.048,
+    -5.833,
+    1.611
+   ],
+   "bbox_min": [
+    32.6,
+    -6.933,
+    0.161
+   ],
+   "bbox_max": [
+    35.0,
+    -4.733,
+    3.061
+   ],
+   "cam_dist": 26.53,
+   "score": 0.443,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 250.0,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 0,
+   "size_m": 4.938,
+   "pos": [
+    1.5,
+    -2.5,
+    1.725
+   ],
+   "bbox_min": [
+    -0.968,
+    -2.524,
+    1.667
+   ],
+   "bbox_max": [
+    3.968,
+    -2.476,
+    1.783
+   ],
+   "cam_dist": 5.37,
+   "score": 0.4424,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 1711,
+   "size_m": 4.36,
+   "pos": [
+    34.048,
+    -1.167,
+    1.611
+   ],
+   "bbox_min": [
+    32.6,
+    -2.267,
+    0.161
+   ],
+   "bbox_max": [
+    35.0,
+    -0.067,
+    3.061
+   ],
+   "cam_dist": 27.98,
+   "score": 0.4222,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 69.7,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand1",
+   "island": 2,
+   "size_m": 0.772,
+   "pos": [
+    -5.192,
+    -5.574,
+    2.544
+   ],
+   "bbox_min": [
+    -5.411,
+    -5.82,
+    2.366
+   ],
+   "bbox_max": [
+    -4.975,
+    -5.328,
+    2.77
+   ],
+   "cam_dist": 2.84,
+   "score": 0.3963,
+   "tris": 136,
+   "islands_in_body": 11,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand1"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "floating",
+   "gap_mm": 19.5,
+   "near": "RF_pal_gallows_Musician_Stand1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_S1_Corner",
+   "island": 1081,
+   "size_m": 2.452,
+   "pos": [
+    16.614,
+    -34.019,
+    2.656
+   ],
+   "bbox_min": [
+    15.5,
+    -34.06,
+    2.242
+   ],
+   "bbox_max": [
+    17.78,
+    -33.985,
+    3.141
+   ],
+   "cam_dist": 16.22,
+   "score": 0.3827,
+   "tris": 616,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_S1_Corner"
+   ],
+   "assembly": "RF_pal_gallows_S1",
+   "kind": "floating",
+   "gap_mm": 17.5,
+   "near": "RF_pal_gallows_S1_Corner",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_S1_Corner"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Music4",
+   "island": 0,
+   "size_m": 0.599,
+   "pos": [
+    -4.02,
+    -5.565,
+    2.55
+   ],
+   "bbox_min": [
+    -4.203,
+    -5.76,
+    2.409
+   ],
+   "bbox_max": [
+    -3.848,
+    -5.369,
+    2.691
+   ],
+   "cam_dist": 1.72,
+   "score": 0.3806,
+   "tris": 154,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Music4"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.8,
+   "near": "RF_pal_gallows_Musician_Stand4",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Musician_Stand4"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_E",
+   "island": 0,
+   "size_m": 0.946,
+   "pos": [
+    7.499,
+    -7.699,
+    0.616
+   ],
+   "bbox_min": [
+    7.189,
+    -8.012,
+    0.428
+   ],
+   "bbox_max": [
+    7.811,
+    -7.388,
+    0.772
+   ],
+   "cam_dist": 4.49,
+   "score": 0.3788,
+   "tris": 1112,
+   "islands_in_body": 17,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_E"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "floating",
+   "gap_mm": 463.4,
+   "near": "RF_pal_gallows_Stage",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand0",
+   "island": 4,
+   "size_m": 0.705,
+   "pos": [
+    -5.482,
+    -5.227,
+    2.544
+   ],
+   "bbox_min": [
+    -5.598,
+    -5.493,
+    2.366
+   ],
+   "bbox_max": [
+    -5.376,
+    -4.96,
+    2.77
+   ],
+   "cam_dist": 3.2,
+   "score": 0.3414,
+   "tris": 136,
+   "islands_in_body": 11,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand0"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "floating",
+   "gap_mm": 19.6,
+   "near": "RF_pal_gallows_Musician_Stand0",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Music0"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 7,
+   "size_m": 1.153,
+   "pos": [
+    -8.405,
+    -24.425,
+    -0.241
+   ],
+   "bbox_min": [
+    -8.712,
+    -24.682,
+    -0.687
+   ],
+   "bbox_max": [
+    -8.161,
+    -24.144,
+    0.171
+   ],
+   "cam_dist": 7.18,
+   "score": 0.3399,
+   "tris": 72,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 13.3,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Handcart",
+   "island": 19,
+   "size_m": 1.352,
+   "pos": [
+    13.184,
+    -27.471,
+    0.843
+   ],
+   "bbox_min": [
+    12.702,
+    -27.887,
+    0.62
+   ],
+   "bbox_max": [
+    13.698,
+    -27.113,
+    1.106
+   ],
+   "cam_dist": 8.93,
+   "score": 0.3399,
+   "tris": 1038,
+   "islands_in_body": 6,
+   "body_objects": [
+    "RF_pal_gallows_Handcart"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 186.1,
+   "near": "RF_pal_gallows_Handcart",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_W",
+   "island": 8,
+   "size_m": 0.674,
+   "pos": [
+    -7.618,
+    -7.905,
+    0.157
+   ],
+   "bbox_min": [
+    -7.676,
+    -7.992,
+    -0.161
+   ],
+   "bbox_max": [
+    -7.546,
+    -7.789,
+    0.468
+   ],
+   "cam_dist": 3.2,
+   "score": 0.326,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_W"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "floating",
+   "gap_mm": 17.6,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_W",
+   "island": 16,
+   "size_m": 0.67,
+   "pos": [
+    -7.263,
+    -7.7,
+    0.157
+   ],
+   "bbox_min": [
+    -7.395,
+    -7.715,
+    -0.161
+   ],
+   "bbox_max": [
+    -7.165,
+    -7.684,
+    0.468
+   ],
+   "cam_dist": 3.17,
+   "score": 0.326,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_W"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "leaning on air",
+   "gap_mm": 36.5,
+   "near": "RF_pal_gallows_Brazier_W",
+   "overhang_mm": 18.5,
+   "contacts": 10,
+   "touches": [
+    "RF_pal_gallows_Setts_W",
+    "RF_pal_gallows_Stage"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Front",
+   "island": 450,
+   "size_m": 0.583,
+   "pos": [
+    -5.09,
+    -1.237,
+    12.647
+   ],
+   "bbox_min": [
+    -5.35,
+    -1.238,
+    12.491
+   ],
+   "bbox_max": [
+    -4.85,
+    -1.236,
+    12.791
+   ],
+   "cam_dist": 2.53,
+   "score": 0.3161,
+   "tris": 106,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Front"
+   ],
+   "assembly": "RF_pal_gallows_Hall",
+   "kind": "floating",
+   "gap_mm": 17.0,
+   "near": "RF_pal_gallows_Hall_Front",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_W",
+   "island": 9,
+   "size_m": 0.674,
+   "pos": [
+    -7.618,
+    -7.495,
+    0.157
+   ],
+   "bbox_min": [
+    -7.676,
+    -7.61,
+    -0.161
+   ],
+   "bbox_max": [
+    -7.545,
+    -7.407,
+    0.468
+   ],
+   "cam_dist": 3.4,
+   "score": 0.3159,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_W"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "leaning on air",
+   "gap_mm": 41.6,
+   "near": "RF_pal_gallows_Brazier_W",
+   "overhang_mm": 67.9,
+   "contacts": 32,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 16,
+   "size_m": 1.155,
+   "pos": [
+    -7.578,
+    -24.437,
+    -0.241
+   ],
+   "bbox_min": [
+    -7.825,
+    -24.694,
+    -0.687
+   ],
+   "bbox_max": [
+    -7.272,
+    -24.153,
+    0.17
+   ],
+   "cam_dist": 8.0,
+   "score": 0.315,
+   "tris": 72,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 15.6,
+   "near": "RF_pal_gallows_Well",
+   "overhang_mm": 159.9,
+   "contacts": 4,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 12,
+   "size_m": 1.09,
+   "pos": [
+    -7.989,
+    -24.297,
+    -0.242
+   ],
+   "bbox_min": [
+    -8.252,
+    -24.505,
+    -0.687
+   ],
+   "bbox_max": [
+    -7.722,
+    -24.1,
+    0.175
+   ],
+   "cam_dist": 7.55,
+   "score": 0.3101,
+   "tris": 72,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 336.2,
+   "near": "RF_pal_gallows_Well",
+   "overhang_mm": 215.3,
+   "contacts": 3,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 14,
+   "size_m": 1.152,
+   "pos": [
+    -7.595,
+    -25.575,
+    -0.24
+   ],
+   "bbox_min": [
+    -7.839,
+    -25.856,
+    -0.687
+   ],
+   "bbox_max": [
+    -7.288,
+    -25.318,
+    0.169
+   ],
+   "cam_dist": 8.47,
+   "score": 0.3013,
+   "tris": 72,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 15.6,
+   "near": "RF_pal_gallows_Well",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Stage",
+   "island": 144,
+   "size_m": 3.554,
+   "pos": [
+    2.529,
+    -2.911,
+    1.377
+   ],
+   "bbox_min": [
+    0.756,
+    -3.018,
+    1.355
+   ],
+   "bbox_max": [
+    4.303,
+    -2.804,
+    1.398
+   ],
+   "cam_dist": 6.01,
+   "score": 0.2957,
+   "tris": 205340,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Stage"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Well",
+   "island": 10,
+   "size_m": 1.094,
+   "pos": [
+    -8.011,
+    -25.703,
+    -0.241
+   ],
+   "bbox_min": [
+    -8.278,
+    -25.9,
+    -0.687
+   ],
+   "bbox_max": [
+    -7.748,
+    -25.495,
+    0.179
+   ],
+   "cam_dist": 8.13,
+   "score": 0.2948,
+   "tris": 72,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Well"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "leaning on air",
+   "gap_mm": 336.2,
+   "near": "RF_pal_gallows_Well",
+   "overhang_mm": 234.3,
+   "contacts": 3,
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_W1_House",
+   "island": 913,
+   "size_m": 1.577,
+   "pos": [
+    -20.5,
+    -28.167,
+    10.822
+   ],
+   "bbox_min": [
+    -20.5,
+    -28.862,
+    10.574
+   ],
+   "bbox_max": [
+    -20.5,
+    -27.472,
+    11.319
+   ],
+   "cam_dist": 13.55,
+   "score": 0.2859,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W1_House"
+   ],
+   "assembly": "RF_pal_gallows_W1",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_gallows_W1_House",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_E",
+   "island": 8,
+   "size_m": 0.674,
+   "pos": [
+    7.382,
+    -7.905,
+    0.155
+   ],
+   "bbox_min": [
+    7.324,
+    -7.992,
+    -0.163
+   ],
+   "bbox_max": [
+    7.454,
+    -7.789,
+    0.466
+   ],
+   "cam_dist": 4.47,
+   "score": 0.2707,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_E"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "floating",
+   "gap_mm": 24.1,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_S4_Corner",
+   "island": 1645,
+   "size_m": 1.577,
+   "pos": [
+    -12.5,
+    -34.5,
+    10.667
+   ],
+   "bbox_min": [
+    -13.195,
+    -34.5,
+    10.419
+   ],
+   "bbox_max": [
+    -11.805,
+    -34.5,
+    11.164
+   ],
+   "cam_dist": 14.84,
+   "score": 0.2653,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_S4_Corner"
+   ],
+   "assembly": "RF_pal_gallows_S4",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_gallows_S4_Corner",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_E",
+   "island": 16,
+   "size_m": 0.67,
+   "pos": [
+    7.737,
+    -7.7,
+    0.155
+   ],
+   "bbox_min": [
+    7.605,
+    -7.715,
+    -0.163
+   ],
+   "bbox_max": [
+    7.835,
+    -7.684,
+    0.466
+   ],
+   "cam_dist": 4.61,
+   "score": 0.2641,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_E"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "leaning on air",
+   "gap_mm": 347.2,
+   "near": "RF_pal_gallows_Setts_E",
+   "overhang_mm": 67.7,
+   "contacts": 4,
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Music0",
+   "island": 0,
+   "size_m": 0.541,
+   "pos": [
+    -5.467,
+    -5.225,
+    2.55
+   ],
+   "bbox_min": [
+    -5.548,
+    -5.44,
+    2.409
+   ],
+   "bbox_max": [
+    -5.387,
+    -5.008,
+    2.691
+   ],
+   "cam_dist": 3.18,
+   "score": 0.2625,
+   "tris": 154,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Music0"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 17.6,
+   "near": "RF_pal_gallows_Musician_Stand0",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Musician_Stand0"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Seats",
+   "island": 0,
+   "size_m": 0.507,
+   "pos": [
+    -2.0,
+    -3.4,
+    1.913
+   ],
+   "bbox_min": [
+    -2.18,
+    -3.577,
+    1.88
+   ],
+   "bbox_max": [
+    -1.82,
+    -3.223,
+    1.92
+   ],
+   "cam_dist": 2.81,
+   "score": 0.2615,
+   "tris": 90,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Seats"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 23.2,
+   "near": "RF_pal_gallows_Seats",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_E",
+   "island": 9,
+   "size_m": 0.674,
+   "pos": [
+    7.382,
+    -7.495,
+    0.155
+   ],
+   "bbox_min": [
+    7.324,
+    -7.61,
+    -0.163
+   ],
+   "bbox_max": [
+    7.455,
+    -7.407,
+    0.466
+   ],
+   "cam_dist": 4.82,
+   "score": 0.2584,
+   "tris": 38,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_E"
+   ],
+   "assembly": "RF_pal_gallows_Brazier",
+   "kind": "leaning on air",
+   "gap_mm": 330.1,
+   "near": "RF_pal_gallows_Setts_E",
+   "overhang_mm": 67.9,
+   "contacts": 60,
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Oilcloth5",
+   "island": 0,
+   "size_m": 1.52,
+   "pos": [
+    -3.179,
+    -5.306,
+    1.729
+   ],
+   "bbox_min": [
+    -3.638,
+    -5.696,
+    1.405
+   ],
+   "bbox_max": [
+    -2.837,
+    -4.896,
+    2.42
+   ],
+   "cam_dist": 1.47,
+   "score": 0.2548,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Oilcloth5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_W_Logs",
+   "island": 0,
+   "size_m": 0.501,
+   "pos": [
+    -7.506,
+    -7.711,
+    0.646
+   ],
+   "bbox_min": [
+    -7.687,
+    -7.877,
+    0.592
+   ],
+   "bbox_max": [
+    -7.335,
+    -7.535,
+    0.691
+   ],
+   "cam_dist": 2.9,
+   "score": 0.2544,
+   "tris": 16912,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_W_Logs"
+   ],
+   "assembly": "RF_pal_gallows_Brazier_W",
+   "kind": "floating",
+   "gap_mm": 43.7,
+   "near": "RF_pal_gallows_Brazier_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_W1_House",
+   "island": 1611,
+   "size_m": 1.1,
+   "pos": [
+    -20.02,
+    -29.479,
+    4.013
+   ],
+   "bbox_min": [
+    -20.02,
+    -29.752,
+    3.535
+   ],
+   "bbox_max": [
+    -20.02,
+    -29.214,
+    4.494
+   ],
+   "cam_dist": 10.0,
+   "score": 0.2537,
+   "tris": 148,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W1_House"
+   ],
+   "assembly": "RF_pal_gallows_W1",
+   "kind": "floating",
+   "gap_mm": 48.7,
+   "near": "RF_pal_gallows_W1_House",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_W1_House"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 14,
+   "size_m": 0.475,
+   "pos": [
+    -5.006,
+    -6.221,
+    1.897
+   ],
+   "bbox_min": [
+    -5.139,
+    -6.289,
+    1.876
+   ],
+   "bbox_max": [
+    -4.703,
+    -6.108,
+    1.924
+   ],
+   "cam_dist": 2.72,
+   "score": 0.249,
+   "tris": 680,
+   "islands_in_body": 13,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 20.6,
+   "near": "RF_pal_gallows_Musician_Chair2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_W4_Imprimerie",
+   "island": 1152,
+   "size_m": 1.577,
+   "pos": [
+    -20.5,
+    -5.6,
+    11.453
+   ],
+   "bbox_min": [
+    -20.5,
+    -6.295,
+    11.205
+   ],
+   "bbox_max": [
+    -20.5,
+    -4.905,
+    11.95
+   ],
+   "cam_dist": 16.56,
+   "score": 0.2419,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_W4_Imprimerie"
+   ],
+   "assembly": "RF_pal_gallows_W4",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_gallows_W4_Imprimerie",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Front",
+   "island": 314,
+   "size_m": 0.559,
+   "pos": [
+    -7.513,
+    -1.17,
+    7.323
+   ],
+   "bbox_min": [
+    -7.8,
+    -1.17,
+    7.194
+   ],
+   "bbox_max": [
+    -7.3,
+    -1.17,
+    7.444
+   ],
+   "cam_dist": 4.21,
+   "score": 0.2325,
+   "tris": 52,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Front"
+   ],
+   "assembly": "RF_pal_gallows_Hall",
+   "kind": "floating",
+   "gap_mm": 30.0,
+   "near": "RF_pal_gallows_Hall_Front",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Hall_Front"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_L1",
+   "island": 1743,
+   "size_m": 1.235,
+   "pos": [
+    -3.014,
+    -45.169,
+    2.679
+   ],
+   "bbox_min": [
+    -3.06,
+    -45.522,
+    2.212
+   ],
+   "bbox_max": [
+    -2.979,
+    -44.748,
+    3.17
+   ],
+   "cam_dist": 13.49,
+   "score": 0.2248,
+   "tris": 248,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_gallows_L1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 12.6,
+   "near": "RF_pal_gallows_L1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_L1"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 15,
+   "size_m": 0.419,
+   "pos": [
+    -4.997,
+    -6.123,
+    1.9
+   ],
+   "bbox_min": [
+    -5.117,
+    -6.177,
+    1.879
+   ],
+   "bbox_max": [
+    -4.722,
+    -6.041,
+    1.921
+   ],
+   "cam_dist": 2.71,
+   "score": 0.2202,
+   "tris": 680,
+   "islands_in_body": 13,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 22.0,
+   "near": "RF_pal_gallows_Musician_Chair2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Seats",
+   "island": 4,
+   "size_m": 0.507,
+   "pos": [
+    0.4,
+    -3.45,
+    1.913
+   ],
+   "bbox_min": [
+    0.22,
+    -3.627,
+    1.88
+   ],
+   "bbox_max": [
+    0.58,
+    -3.273,
+    1.92
+   ],
+   "cam_dist": 3.92,
+   "score": 0.2198,
+   "tris": 90,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Seats"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 23.2,
+   "near": "RF_pal_gallows_Seats",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 334,
+   "size_m": 1.831,
+   "pos": [
+    31.936,
+    -9.333,
+    1.862
+   ],
+   "bbox_min": [
+    31.922,
+    -9.817,
+    1.082
+   ],
+   "bbox_max": [
+    31.95,
+    -8.85,
+    2.637
+   ],
+   "cam_dist": 23.42,
+   "score": 0.2079,
+   "tris": 264,
+   "islands_in_body": 6,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.6,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Beyond1"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Beyond1",
+   "island": 378,
+   "size_m": 1.958,
+   "pos": [
+    31.936,
+    -2.615,
+    5.186
+   ],
+   "bbox_min": [
+    31.922,
+    -2.847,
+    4.234
+   ],
+   "bbox_max": [
+    31.95,
+    -2.383,
+    6.135
+   ],
+   "cam_dist": 25.93,
+   "score": 0.203,
+   "tris": 132,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_gallows_Beyond1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.6,
+   "near": "RF_pal_gallows_Beyond1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Beyond1"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Brazier_E_Logs",
+   "island": 0,
+   "size_m": 0.506,
+   "pos": [
+    7.492,
+    -7.7,
+    0.636
+   ],
+   "bbox_min": [
+    7.315,
+    -7.875,
+    0.58
+   ],
+   "bbox_max": [
+    7.667,
+    -7.532,
+    0.701
+   ],
+   "cam_dist": 4.48,
+   "score": 0.203,
+   "tris": 17090,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_gallows_Brazier_E_Logs"
+   ],
+   "assembly": "RF_pal_gallows_Brazier_E",
+   "kind": "floating",
+   "gap_mm": 667.7,
+   "near": "RF_pal_gallows_Stage",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Hearth_Logs",
+   "island": 2,
+   "size_m": 3.358,
+   "pos": [
+    -0.144,
+    45.714,
+    1.156
+   ],
+   "bbox_min": [
+    -1.329,
+    44.977,
+    0.82
+   ],
+   "bbox_max": [
+    1.236,
+    46.98,
+    1.647
+   ],
+   "cam_dist": 48.57,
+   "score": 0.1953,
+   "tris": 266920,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Hearth_Logs"
+   ],
+   "assembly": "RF_pal_gallows_Hall_Hearth",
+   "kind": "floating",
+   "gap_mm": 74.6,
+   "near": "RF_pal_gallows_Hall_Shell",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond2",
+   "island": 222,
+   "size_m": 1.577,
+   "pos": [
+    -4.8,
+    -52.5,
+    10.418
+   ],
+   "bbox_min": [
+    -5.495,
+    -52.5,
+    10.17
+   ],
+   "bbox_max": [
+    -4.105,
+    -52.5,
+    10.915
+   ],
+   "cam_dist": 22.3,
+   "score": 0.187,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond2"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_gallows_Beyond2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 23,
+   "size_m": 1.022,
+   "pos": [
+    -3.062,
+    -5.553,
+    1.903
+   ],
+   "bbox_min": [
+    -3.086,
+    -5.577,
+    1.4
+   ],
+   "bbox_max": [
+    -3.039,
+    -5.53,
+    2.42
+   ],
+   "cam_dist": 1.27,
+   "score": 0.1795,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.45,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_L1",
+   "island": 1818,
+   "size_m": 1.065,
+   "pos": [
+    -2.968,
+    -47.068,
+    4.249
+   ],
+   "bbox_min": [
+    -2.97,
+    -47.493,
+    3.83
+   ],
+   "bbox_max": [
+    -2.967,
+    -46.836,
+    4.669
+   ],
+   "cam_dist": 15.49,
+   "score": 0.1729,
+   "tris": 116,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_L1"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.6,
+   "near": "RF_pal_gallows_L1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 30,
+   "size_m": 1.022,
+   "pos": [
+    -2.997,
+    -5.098,
+    1.903
+   ],
+   "bbox_min": [
+    -3.02,
+    -5.122,
+    1.4
+   ],
+   "bbox_max": [
+    -2.973,
+    -5.074,
+    2.42
+   ],
+   "cam_dist": 1.47,
+   "score": 0.1717,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Barrow",
+   "island": 20,
+   "size_m": 0.578,
+   "pos": [
+    -3.786,
+    -23.007,
+    -0.24
+   ],
+   "bbox_min": [
+    -3.849,
+    -23.07,
+    -0.515
+   ],
+   "bbox_max": [
+    -3.723,
+    -22.943,
+    0.035
+   ],
+   "cam_dist": 8.43,
+   "score": 0.1518,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Barrow"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 20.0,
+   "near": "RF_pal_gallows_Barrow",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 48,
+   "size_m": 0.453,
+   "pos": [
+    13.0,
+    -24.5,
+    2.91
+   ],
+   "bbox_min": [
+    12.86,
+    -24.64,
+    2.832
+   ],
+   "bbox_max": [
+    13.14,
+    -24.36,
+    3.052
+   ],
+   "cam_dist": 6.13,
+   "score": 0.1489,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 18.7,
+   "near": "RF_pal_gallows_LanternPosts",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 32,
+   "size_m": 0.453,
+   "pos": [
+    11.0,
+    -6.5,
+    3.342
+   ],
+   "bbox_min": [
+    10.86,
+    -6.64,
+    3.264
+   ],
+   "bbox_max": [
+    11.14,
+    -6.36,
+    3.484
+   ],
+   "cam_dist": 6.46,
+   "score": 0.1437,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 3412.2,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Handcart",
+   "island": 26,
+   "size_m": 0.58,
+   "pos": [
+    13.464,
+    -27.983,
+    -0.364
+   ],
+   "bbox_min": [
+    13.399,
+    -28.048,
+    -0.639
+   ],
+   "bbox_max": [
+    13.529,
+    -27.918,
+    -0.089
+   ],
+   "cam_dist": 9.65,
+   "score": 0.1375,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Handcart"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 20.0,
+   "near": "RF_pal_gallows_Handcart",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 62,
+   "size_m": 0.428,
+   "pos": [
+    15.0,
+    -14.0,
+    1.72
+   ],
+   "bbox_min": [
+    14.85,
+    -14.15,
+    1.69
+   ],
+   "bbox_max": [
+    15.15,
+    -13.85,
+    1.75
+   ],
+   "cam_dist": 6.66,
+   "score": 0.1331,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 900.0,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Post"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 61,
+   "size_m": 0.428,
+   "pos": [
+    15.0,
+    -14.0,
+    1.02
+   ],
+   "bbox_min": [
+    14.85,
+    -14.15,
+    0.99
+   ],
+   "bbox_max": [
+    15.15,
+    -13.85,
+    1.05
+   ],
+   "cam_dist": 6.69,
+   "score": 0.1326,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 200.0,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Post"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 10,
+   "size_m": 1.014,
+   "pos": [
+    -4.897,
+    -5.509,
+    1.695
+   ],
+   "bbox_min": [
+    -5.362,
+    -5.708,
+    1.665
+   ],
+   "bbox_max": [
+    -4.432,
+    -5.306,
+    1.715
+   ],
+   "cam_dist": 2.82,
+   "score": 0.1308,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 9,
+   "size_m": 1.014,
+   "pos": [
+    -4.9,
+    -5.503,
+    1.695
+   ],
+   "bbox_min": [
+    -5.365,
+    -5.7,
+    1.665
+   ],
+   "bbox_max": [
+    -4.434,
+    -5.301,
+    1.716
+   ],
+   "cam_dist": 2.82,
+   "score": 0.1307,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 5,
+   "size_m": 1.014,
+   "pos": [
+    -4.908,
+    -5.483,
+    1.697
+   ],
+   "bbox_min": [
+    -5.375,
+    -5.676,
+    1.667
+   ],
+   "bbox_max": [
+    -4.44,
+    -5.286,
+    1.718
+   ],
+   "cam_dist": 2.83,
+   "score": 0.1305,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 6,
+   "size_m": 1.014,
+   "pos": [
+    -4.906,
+    -5.489,
+    1.696
+   ],
+   "bbox_min": [
+    -5.372,
+    -5.684,
+    1.667
+   ],
+   "bbox_max": [
+    -4.438,
+    -5.291,
+    1.717
+   ],
+   "cam_dist": 2.83,
+   "score": 0.1305,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 4,
+   "size_m": 1.014,
+   "pos": [
+    -4.911,
+    -5.476,
+    1.697
+   ],
+   "bbox_min": [
+    -5.379,
+    -5.668,
+    1.668
+   ],
+   "bbox_max": [
+    -4.442,
+    -5.281,
+    1.719
+   ],
+   "cam_dist": 2.83,
+   "score": 0.1304,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.41,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 43,
+   "size_m": 0.413,
+   "pos": [
+    13.6,
+    -14.0,
+    5.24
+   ],
+   "bbox_min": [
+    13.575,
+    -14.14,
+    5.09
+   ],
+   "bbox_max": [
+    13.625,
+    -13.86,
+    5.39
+   ],
+   "cam_dist": 6.82,
+   "score": 0.1263,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 4275.8,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Arm"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 1,
+   "size_m": 0.453,
+   "pos": [
+    -13.5,
+    -12.0,
+    3.21
+   ],
+   "bbox_min": [
+    -13.64,
+    -12.14,
+    3.131
+   ],
+   "bbox_max": [
+    -13.36,
+    -11.86,
+    3.351
+   ],
+   "cam_dist": 7.78,
+   "score": 0.1261,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 3411.6,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 63,
+   "size_m": 0.428,
+   "pos": [
+    15.0,
+    -14.0,
+    4.92
+   ],
+   "bbox_min": [
+    14.85,
+    -14.15,
+    4.89
+   ],
+   "bbox_max": [
+    15.15,
+    -13.85,
+    4.95
+   ],
+   "cam_dist": 7.4,
+   "score": 0.1236,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 4100.0,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Post"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Gallows",
+   "island": 52,
+   "size_m": 0.413,
+   "pos": [
+    14.3,
+    -14.0,
+    5.24
+   ],
+   "bbox_min": [
+    14.275,
+    -14.14,
+    5.09
+   ],
+   "bbox_max": [
+    14.325,
+    -13.86,
+    5.39
+   ],
+   "cam_dist": 7.16,
+   "score": 0.1221,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gallows"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 4263.3,
+   "near": "RF_pal_gallows_Gallows",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Gallows_Arm"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_N1_West",
+   "island": 1521,
+   "size_m": 1.901,
+   "pos": [
+    -12.625,
+    -1.264,
+    5.286
+   ],
+   "bbox_min": [
+    -12.7,
+    -1.278,
+    4.338
+   ],
+   "bbox_max": [
+    -12.55,
+    -1.25,
+    6.233
+   ],
+   "cam_dist": 9.5,
+   "score": 0.1141,
+   "tris": 37750,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_N1_West"
+   ],
+   "assembly": "RF_pal_gallows_N1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 17,
+   "size_m": 0.453,
+   "pos": [
+    -12.5,
+    -30.5,
+    2.767
+   ],
+   "bbox_min": [
+    -12.64,
+    -30.64,
+    2.689
+   ],
+   "bbox_max": [
+    -12.36,
+    -30.36,
+    2.909
+   ],
+   "cam_dist": 9.54,
+   "score": 0.1084,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 3327.6,
+   "near": "RF_pal_gallows_S4_Corner",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Beyond0",
+   "island": 2292,
+   "size_m": 0.698,
+   "pos": [
+    -32.02,
+    -20.099,
+    2.725
+   ],
+   "bbox_min": [
+    -32.02,
+    -20.353,
+    2.529
+   ],
+   "bbox_max": [
+    -32.02,
+    -19.755,
+    2.889
+   ],
+   "cam_dist": 17.24,
+   "score": 0.1034,
+   "tris": 80,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Beyond0"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 49.1,
+   "near": "RF_pal_gallows_Beyond0",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Beyond0"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Gutter",
+   "island": 69,
+   "size_m": 0.903,
+   "pos": [
+    0.001,
+    -3.553,
+    -0.144
+   ],
+   "bbox_min": [
+    -0.36,
+    -3.815,
+    -0.224
+   ],
+   "bbox_max": [
+    0.36,
+    -3.28,
+    -0.122
+   ],
+   "cam_dist": 4.61,
+   "score": 0.089,
+   "tris": 205340,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Gutter"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 26,
+   "size_m": 0.468,
+   "pos": [
+    -3.03,
+    -5.326,
+    2.05
+   ],
+   "bbox_min": [
+    -3.071,
+    -5.554,
+    2.02
+   ],
+   "bbox_max": [
+    -2.988,
+    -5.098,
+    2.08
+   ],
+   "cam_dist": 1.25,
+   "score": 0.0825,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.37,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 20,
+   "size_m": 0.894,
+   "pos": [
+    1.5,
+    -2.5,
+    1.823
+   ],
+   "bbox_min": [
+    1.465,
+    -2.827,
+    1.5
+   ],
+   "bbox_max": [
+    1.535,
+    -2.173,
+    2.105
+   ],
+   "cam_dist": 5.35,
+   "score": 0.0802,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.61,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 19,
+   "size_m": 0.877,
+   "pos": [
+    1.5,
+    -2.5,
+    2.13
+   ],
+   "bbox_min": [
+    1.455,
+    -2.935,
+    2.098
+   ],
+   "bbox_max": [
+    1.545,
+    -2.065,
+    2.16
+   ],
+   "cam_dist": 5.3,
+   "score": 0.0793,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 22,
+   "size_m": 0.592,
+   "pos": [
+    -4.698,
+    -5.399,
+    1.618
+   ],
+   "bbox_min": [
+    -4.963,
+    -5.525,
+    1.575
+   ],
+   "bbox_max": [
+    -4.434,
+    -5.273,
+    1.661
+   ],
+   "cam_dist": 2.7,
+   "score": 0.0779,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.58,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 25,
+   "size_m": 0.466,
+   "pos": [
+    -3.03,
+    -5.326,
+    1.62
+   ],
+   "bbox_min": [
+    -3.072,
+    -5.555,
+    1.61
+   ],
+   "bbox_max": [
+    -2.987,
+    -5.097,
+    1.63
+   ],
+   "cam_dist": 1.58,
+   "score": 0.0764,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 24,
+   "size_m": 0.466,
+   "pos": [
+    -3.03,
+    -5.326,
+    1.52
+   ],
+   "bbox_min": [
+    -3.072,
+    -5.555,
+    1.51
+   ],
+   "bbox_max": [
+    -2.987,
+    -5.097,
+    1.53
+   ],
+   "cam_dist": 1.66,
+   "score": 0.075,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.62,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 0,
+   "size_m": 0.464,
+   "pos": [
+    -3.478,
+    -5.494,
+    1.629
+   ],
+   "bbox_min": [
+    -3.5,
+    -5.515,
+    1.4
+   ],
+   "bbox_max": [
+    -3.456,
+    -5.472,
+    1.86
+   ],
+   "cam_dist": 1.74,
+   "score": 0.0734,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.79,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 29,
+   "size_m": 0.429,
+   "pos": [
+    -3.035,
+    -5.325,
+    1.844
+   ],
+   "bbox_min": [
+    -3.071,
+    -5.535,
+    1.826
+   ],
+   "bbox_max": [
+    -2.988,
+    -5.116,
+    1.86
+   ],
+   "cam_dist": 1.4,
+   "score": 0.073,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.59,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 22,
+   "size_m": 0.429,
+   "pos": [
+    -3.062,
+    -5.321,
+    1.844
+   ],
+   "bbox_min": [
+    -3.099,
+    -5.531,
+    1.826
+   ],
+   "bbox_max": [
+    -3.016,
+    -5.112,
+    1.86
+   ],
+   "cam_dist": 1.42,
+   "score": 0.0728,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 2,
+   "size_m": 0.466,
+   "pos": [
+    -3.445,
+    -5.266,
+    1.62
+   ],
+   "bbox_min": [
+    -3.488,
+    -5.495,
+    1.61
+   ],
+   "bbox_max": [
+    -3.403,
+    -5.037,
+    1.63
+   ],
+   "cam_dist": 1.81,
+   "score": 0.0727,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.58,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 21,
+   "size_m": 0.429,
+   "pos": [
+    -3.09,
+    -5.317,
+    1.844
+   ],
+   "bbox_min": [
+    -3.126,
+    -5.527,
+    1.826
+   ],
+   "bbox_max": [
+    -3.044,
+    -5.108,
+    1.86
+   ],
+   "cam_dist": 1.43,
+   "score": 0.0725,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.75,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 20,
+   "size_m": 0.429,
+   "pos": [
+    -3.118,
+    -5.313,
+    1.844
+   ],
+   "bbox_min": [
+    -3.154,
+    -5.523,
+    1.826
+   ],
+   "bbox_max": [
+    -3.072,
+    -5.104,
+    1.86
+   ],
+   "cam_dist": 1.45,
+   "score": 0.0723,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair4",
+   "island": 18,
+   "size_m": 0.464,
+   "pos": [
+    -3.65,
+    -5.567,
+    1.629
+   ],
+   "bbox_min": [
+    -3.671,
+    -5.589,
+    1.4
+   ],
+   "bbox_max": [
+    -3.629,
+    -5.545,
+    1.86
+   ],
+   "cam_dist": 1.83,
+   "score": 0.072,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair4"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 19,
+   "size_m": 0.429,
+   "pos": [
+    -3.145,
+    -5.309,
+    1.844
+   ],
+   "bbox_min": [
+    -3.182,
+    -5.519,
+    1.826
+   ],
+   "bbox_max": [
+    -3.099,
+    -5.1,
+    1.86
+   ],
+   "cam_dist": 1.46,
+   "score": 0.072,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 18,
+   "size_m": 0.429,
+   "pos": [
+    -3.173,
+    -5.305,
+    1.844
+   ],
+   "bbox_min": [
+    -3.209,
+    -5.515,
+    1.826
+   ],
+   "bbox_max": [
+    -3.127,
+    -5.096,
+    1.86
+   ],
+   "cam_dist": 1.48,
+   "score": 0.0718,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.79,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 1,
+   "size_m": 0.466,
+   "pos": [
+    -3.445,
+    -5.266,
+    1.52
+   ],
+   "bbox_min": [
+    -3.488,
+    -5.495,
+    1.51
+   ],
+   "bbox_max": [
+    -3.403,
+    -5.037,
+    1.53
+   ],
+   "cam_dist": 1.88,
+   "score": 0.0716,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 17,
+   "size_m": 0.429,
+   "pos": [
+    -3.201,
+    -5.301,
+    1.844
+   ],
+   "bbox_min": [
+    -3.237,
+    -5.511,
+    1.826
+   ],
+   "bbox_max": [
+    -3.155,
+    -5.092,
+    1.86
+   ],
+   "cam_dist": 1.5,
+   "score": 0.0715,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.67,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 16,
+   "size_m": 0.429,
+   "pos": [
+    -3.229,
+    -5.297,
+    1.844
+   ],
+   "bbox_min": [
+    -3.265,
+    -5.507,
+    1.826
+   ],
+   "bbox_max": [
+    -3.182,
+    -5.088,
+    1.86
+   ],
+   "cam_dist": 1.51,
+   "score": 0.0713,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.56,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 15,
+   "size_m": 0.429,
+   "pos": [
+    -3.256,
+    -5.293,
+    1.844
+   ],
+   "bbox_min": [
+    -3.293,
+    -5.503,
+    1.826
+   ],
+   "bbox_max": [
+    -3.21,
+    -5.084,
+    1.86
+   ],
+   "cam_dist": 1.53,
+   "score": 0.071,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.72,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 14,
+   "size_m": 0.429,
+   "pos": [
+    -3.284,
+    -5.289,
+    1.844
+   ],
+   "bbox_min": [
+    -3.32,
+    -5.499,
+    1.826
+   ],
+   "bbox_max": [
+    -3.238,
+    -5.08,
+    1.86
+   ],
+   "cam_dist": 1.55,
+   "score": 0.0707,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.72,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 13,
+   "size_m": 0.429,
+   "pos": [
+    -3.312,
+    -5.285,
+    1.844
+   ],
+   "bbox_min": [
+    -3.348,
+    -5.495,
+    1.826
+   ],
+   "bbox_max": [
+    -3.266,
+    -5.076,
+    1.86
+   ],
+   "cam_dist": 1.57,
+   "score": 0.0704,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.74,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 12,
+   "size_m": 0.429,
+   "pos": [
+    -3.339,
+    -5.281,
+    1.844
+   ],
+   "bbox_min": [
+    -3.376,
+    -5.491,
+    1.826
+   ],
+   "bbox_max": [
+    -3.293,
+    -5.072,
+    1.86
+   ],
+   "cam_dist": 1.58,
+   "score": 0.0702,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.55,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 11,
+   "size_m": 0.429,
+   "pos": [
+    -3.367,
+    -5.277,
+    1.844
+   ],
+   "bbox_min": [
+    -3.403,
+    -5.487,
+    1.826
+   ],
+   "bbox_max": [
+    -3.321,
+    -5.068,
+    1.86
+   ],
+   "cam_dist": 1.6,
+   "score": 0.0699,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.81,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 8,
+   "size_m": 0.429,
+   "pos": [
+    -3.395,
+    -5.273,
+    1.844
+   ],
+   "bbox_min": [
+    -3.431,
+    -5.483,
+    1.826
+   ],
+   "bbox_max": [
+    -3.349,
+    -5.064,
+    1.86
+   ],
+   "cam_dist": 1.62,
+   "score": 0.0696,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.56,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 6,
+   "size_m": 0.429,
+   "pos": [
+    -3.423,
+    -5.269,
+    1.844
+   ],
+   "bbox_min": [
+    -3.459,
+    -5.479,
+    1.826
+   ],
+   "bbox_max": [
+    -3.376,
+    -5.06,
+    1.86
+   ],
+   "cam_dist": 1.64,
+   "score": 0.0693,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 5,
+   "size_m": 0.426,
+   "pos": [
+    -3.27,
+    -5.524,
+    1.62
+   ],
+   "bbox_min": [
+    -3.479,
+    -5.563,
+    1.61
+   ],
+   "bbox_max": [
+    -3.061,
+    -5.484,
+    1.63
+   ],
+   "cam_dist": 1.62,
+   "score": 0.0692,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 3,
+   "size_m": 0.429,
+   "pos": [
+    -3.45,
+    -5.265,
+    1.844
+   ],
+   "bbox_min": [
+    -3.487,
+    -5.475,
+    1.826
+   ],
+   "bbox_max": [
+    -3.404,
+    -5.056,
+    1.86
+   ],
+   "cam_dist": 1.66,
+   "score": 0.069,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Chair5",
+   "island": 4,
+   "size_m": 0.426,
+   "pos": [
+    -3.27,
+    -5.524,
+    1.52
+   ],
+   "bbox_min": [
+    -3.479,
+    -5.563,
+    1.51
+   ],
+   "bbox_max": [
+    -3.061,
+    -5.484,
+    1.53
+   ],
+   "cam_dist": 1.7,
+   "score": 0.068,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Chair5"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.94,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_WellIron",
+   "island": 7,
+   "size_m": 0.238,
+   "pos": [
+    -8.373,
+    -25.0,
+    1.628
+   ],
+   "bbox_min": [
+    -8.475,
+    -25.008,
+    1.552
+   ],
+   "bbox_max": [
+    -8.302,
+    -24.992,
+    1.714
+   ],
+   "cam_dist": 7.53,
+   "score": 0.0677,
+   "tris": 296,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_WellIron"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 260.7,
+   "near": "RF_pal_gallows_WellIron",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 33,
+   "size_m": 0.894,
+   "pos": [
+    3.75,
+    -2.5,
+    1.823
+   ],
+   "bbox_min": [
+    3.713,
+    -2.827,
+    1.5
+   ],
+   "bbox_max": [
+    3.787,
+    -2.173,
+    2.105
+   ],
+   "cam_dist": 7.16,
+   "score": 0.066,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.37,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_WellIron",
+   "island": 21,
+   "size_m": 0.236,
+   "pos": [
+    -7.626,
+    -25.0,
+    1.628
+   ],
+   "bbox_min": [
+    -7.697,
+    -25.008,
+    1.551
+   ],
+   "bbox_max": [
+    -7.526,
+    -24.992,
+    1.714
+   ],
+   "cam_dist": 8.22,
+   "score": 0.0631,
+   "tris": 296,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_WellIron"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 261.3,
+   "near": "RF_pal_gallows_WellIron",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 269,
+   "size_m": 0.161,
+   "pos": [
+    13.764,
+    -22.012,
+    -0.502
+   ],
+   "bbox_min": [
+    13.711,
+    -22.072,
+    -0.503
+   ],
+   "bbox_max": [
+    13.818,
+    -21.952,
+    -0.501
+   ],
+   "cam_dist": 4.89,
+   "score": 0.0612,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 21.1,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Hall_Ware",
+   "island": 282,
+   "size_m": 0.455,
+   "pos": [
+    -2.68,
+    16.8,
+    0.892
+   ],
+   "bbox_min": [
+    -2.841,
+    16.639,
+    0.887
+   ],
+   "bbox_max": [
+    -2.519,
+    16.961,
+    0.892
+   ],
+   "cam_dist": 20.66,
+   "score": 0.0577,
+   "tris": 158,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Hall_Ware"
+   ],
+   "assembly": "RF_pal_gallows_Hall",
+   "kind": "floating",
+   "gap_mm": 28.5,
+   "near": "RF_pal_gallows_Hall_Table1_Top",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Hall_Ware"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 138,
+   "size_m": 0.145,
+   "pos": [
+    -2.348,
+    -18.105,
+    -0.417
+   ],
+   "bbox_min": [
+    -2.393,
+    -18.161,
+    -0.418
+   ],
+   "bbox_max": [
+    -2.303,
+    -18.048,
+    -0.416
+   ],
+   "cam_dist": 4.86,
+   "score": 0.0552,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 19.0,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Seats",
+   "island": 5,
+   "size_m": 0.499,
+   "pos": [
+    0.279,
+    -3.338,
+    1.64
+   ],
+   "bbox_min": [
+    0.236,
+    -3.378,
+    1.398
+   ],
+   "bbox_max": [
+    0.322,
+    -3.296,
+    1.883
+   ],
+   "cam_dist": 3.98,
+   "score": 0.0536,
+   "tris": 205340,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Seats"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand4",
+   "island": 14,
+   "size_m": 0.34,
+   "pos": [
+    -3.886,
+    -5.516,
+    1.498
+   ],
+   "bbox_min": [
+    -4.003,
+    -5.569,
+    1.405
+   ],
+   "bbox_max": [
+    -3.756,
+    -5.458,
+    1.611
+   ],
+   "cam_dist": 2.09,
+   "score": 0.0501,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand4"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.9,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand4",
+   "island": 4,
+   "size_m": 0.344,
+   "pos": [
+    -4.129,
+    -5.473,
+    1.497
+   ],
+   "bbox_min": [
+    -4.238,
+    -5.559,
+    1.405
+   ],
+   "bbox_max": [
+    -4.03,
+    -5.377,
+    1.611
+   ],
+   "cam_dist": 2.29,
+   "score": 0.0489,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand4"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.75,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 262,
+   "size_m": 0.159,
+   "pos": [
+    11.278,
+    -25.44,
+    -0.585
+   ],
+   "bbox_min": [
+    11.225,
+    -25.499,
+    -0.586
+   ],
+   "bbox_max": [
+    11.33,
+    -25.38,
+    -0.584
+   ],
+   "cam_dist": 6.87,
+   "score": 0.0482,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 15.2,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_E"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_Musician_Stand3",
+   "island": 9,
+   "size_m": 0.339,
+   "pos": [
+    -4.44,
+    -5.594,
+    1.498
+   ],
+   "bbox_min": [
+    -4.491,
+    -5.713,
+    1.405
+   ],
+   "bbox_max": [
+    -4.393,
+    -5.462,
+    1.611
+   ],
+   "cam_dist": 2.51,
+   "score": 0.0462,
+   "tris": 17808,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Musician_Stand3"
+   ],
+   "assembly": "RF_pal_gallows_Musician",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 20,
+   "size_m": 0.166,
+   "pos": [
+    -11.759,
+    -30.148,
+    -0.703
+   ],
+   "bbox_min": [
+    -11.819,
+    -30.204,
+    -0.704
+   ],
+   "bbox_max": [
+    -11.698,
+    -30.091,
+    -0.702
+   ],
+   "cam_dist": 9.21,
+   "score": 0.0408,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 16.7,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_SquareLife",
+   "island": 95,
+   "size_m": 0.133,
+   "pos": [
+    -7.066,
+    -30.072,
+    -0.704
+   ],
+   "bbox_min": [
+    -7.105,
+    -30.125,
+    -0.705
+   ],
+   "bbox_max": [
+    -7.026,
+    -30.019,
+    -0.703
+   ],
+   "cam_dist": 8.3,
+   "score": 0.0352,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_SquareLife"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 21.0,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_gallows_Setts_W"
+   ]
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 1,
+   "size_m": 0.279,
+   "pos": [
+    -0.812,
+    -2.5,
+    1.75
+   ],
+   "bbox_min": [
+    -0.829,
+    -2.516,
+    1.6
+   ],
+   "bbox_max": [
+    -0.798,
+    -2.484,
+    1.875
+   ],
+   "cam_dist": 4.01,
+   "score": 0.0298,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 11,
+   "size_m": 0.279,
+   "pos": [
+    -0.688,
+    -2.5,
+    1.75
+   ],
+   "bbox_min": [
+    -0.702,
+    -2.516,
+    1.6
+   ],
+   "bbox_max": [
+    -0.671,
+    -2.484,
+    1.875
+   ],
+   "cam_dist": 4.07,
+   "score": 0.0296,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 40,
+   "size_m": 0.086,
+   "pos": [
+    11.0,
+    -7.22,
+    2.761
+   ],
+   "bbox_min": [
+    10.986,
+    -7.233,
+    2.728
+   ],
+   "bbox_max": [
+    11.014,
+    -7.207,
+    2.805
+   ],
+   "cam_dist": 5.73,
+   "score": 0.0296,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 2898.9,
+   "near": "RF_pal_gallows_Setts_E",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 41,
+   "size_m": 0.196,
+   "pos": [
+    -4.404,
+    -5.274,
+    1.611
+   ],
+   "bbox_min": [
+    -4.477,
+    -5.319,
+    1.564
+   ],
+   "bbox_max": [
+    -4.331,
+    -5.229,
+    1.659
+   ],
+   "cam_dist": 2.49,
+   "score": 0.0267,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.84,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 56,
+   "size_m": 0.086,
+   "pos": [
+    13.0,
+    -25.22,
+    2.329
+   ],
+   "bbox_min": [
+    12.986,
+    -25.233,
+    2.296
+   ],
+   "bbox_max": [
+    13.014,
+    -25.207,
+    2.373
+   ],
+   "cam_dist": 6.7,
+   "score": 0.0267,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 63.0,
+   "near": "RF_pal_gallows_LanternPosts",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 23,
+   "size_m": 0.279,
+   "pos": [
+    1.56,
+    -2.5,
+    1.75
+   ],
+   "bbox_min": [
+    1.547,
+    -2.516,
+    1.6
+   ],
+   "bbox_max": [
+    1.578,
+    -2.484,
+    1.875
+   ],
+   "cam_dist": 5.41,
+   "score": 0.0248,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.55,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LanternPosts",
+   "island": 9,
+   "size_m": 0.086,
+   "pos": [
+    -13.5,
+    -11.28,
+    2.629
+   ],
+   "bbox_min": [
+    -13.514,
+    -11.293,
+    2.595
+   ],
+   "bbox_max": [
+    -13.486,
+    -11.267,
+    2.672
+   ],
+   "cam_dist": 7.54,
+   "score": 0.0245,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LanternPosts"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "floating",
+   "gap_mm": 2862.8,
+   "near": "RF_pal_gallows_Setts_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_gallows_Setts_E",
+   "island": 1087,
+   "size_m": 0.258,
+   "pos": [
+    1.011,
+    -4.03,
+    -0.109
+   ],
+   "bbox_min": [
+    0.896,
+    -4.08,
+    -0.149
+   ],
+   "bbox_max": [
+    1.125,
+    -3.98,
+    -0.084
+   ],
+   "cam_dist": 4.96,
+   "score": 0.0243,
+   "tris": 909296,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Setts_E"
+   ],
+   "assembly": "RF_pal_gallows_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.56,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 26,
+   "size_m": 0.279,
+   "pos": [
+    3.688,
+    -2.5,
+    1.75
+   ],
+   "bbox_min": [
+    3.67,
+    -2.516,
+    1.6
+   ],
+   "bbox_max": [
+    3.701,
+    -2.484,
+    1.875
+   ],
+   "cam_dist": 7.12,
+   "score": 0.0207,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.61,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 46,
+   "size_m": 0.143,
+   "pos": [
+    -4.325,
+    -5.24,
+    1.607
+   ],
+   "bbox_min": [
+    -4.364,
+    -5.264,
+    1.563
+   ],
+   "bbox_max": [
+    -4.263,
+    -5.206,
+    1.647
+   ],
+   "cam_dist": 2.43,
+   "score": 0.0198,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 44,
+   "size_m": 0.106,
+   "pos": [
+    -4.385,
+    -5.266,
+    1.612
+   ],
+   "bbox_min": [
+    -4.409,
+    -5.313,
+    1.604
+   ],
+   "bbox_max": [
+    -4.362,
+    -5.219,
+    1.621
+   ],
+   "cam_dist": 2.48,
+   "score": 0.0146,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 45,
+   "size_m": 0.106,
+   "pos": [
+    -4.36,
+    -5.255,
+    1.612
+   ],
+   "bbox_min": [
+    -4.383,
+    -5.302,
+    1.604
+   ],
+   "bbox_max": [
+    -4.336,
+    -5.208,
+    1.621
+   ],
+   "cam_dist": 2.46,
+   "score": 0.0146,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.88,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 42,
+   "size_m": 0.106,
+   "pos": [
+    -4.437,
+    -5.288,
+    1.612
+   ],
+   "bbox_min": [
+    -4.46,
+    -5.335,
+    1.604
+   ],
+   "bbox_max": [
+    -4.413,
+    -5.241,
+    1.621
+   ],
+   "cam_dist": 2.51,
+   "score": 0.0145,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_Consort",
+   "island": 43,
+   "size_m": 0.106,
+   "pos": [
+    -4.411,
+    -5.277,
+    1.612
+   ],
+   "bbox_min": [
+    -4.435,
+    -5.324,
+    1.604
+   ],
+   "bbox_max": [
+    -4.388,
+    -5.23,
+    1.621
+   ],
+   "cam_dist": 2.49,
+   "score": 0.0145,
+   "tris": 1292,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_Consort"
+   ],
+   "assembly": "RF_pal_gallows",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.79,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_gallows_LongTable_Trestles",
+   "island": 38,
+   "size_m": 0.024,
+   "pos": [
+    3.803,
+    -2.43,
+    1.47
+   ],
+   "bbox_min": [
+    3.799,
+    -2.438,
+    1.462
+   ],
+   "bbox_max": [
+    3.808,
+    -2.422,
+    1.478
+   ],
+   "cam_dist": 7.3,
+   "score": 0.0017,
+   "tris": 98562,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_gallows_LongTable_Trestles"
+   ],
+   "assembly": "RF_pal_gallows_LongTable",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_gallows_Hall_Shell",
+   "inside_is_shell": true
+  }
+ ]
+}

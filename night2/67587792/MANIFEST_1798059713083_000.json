@@ -1,0 +1,272 @@
+[
+{
+"path": "out/wdi/pal_gallows/logs/build.log",
+"size": 557,
+"sha256": "32679116ed31a44df15c09c37da6c4ad92b1e2ca8b40e30b4753e71c6c658dea",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/logs/sheet_r1.log",
+"size": 173,
+"sha256": "d30439b675ee47f1853e35d84327886b859fbdfcc40449990f4c2610ae00cd6e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/logs/stills_r1.log",
+"size": 2659,
+"sha256": "2c9bc760292b22f3d7a9d372d6f23fbcfc05edccb33b6064299fa6ef39a2770c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/logs/support.log",
+"size": 5108,
+"sha256": "2eb915edf27e18811c1232ea78d3d7daebe4342a5eed5a614c6eca711a6c2787",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/pal_gallows.ok",
+"size": 101,
+"sha256": "7e44be0c0ce6e61ced8e244996495e93d1471fd83654481b402865eed3b62d49",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/refine.json",
+"size": 1287,
+"sha256": "ab185b82787e91ff41ba0297a4867949d78ef1d0449e03eeda39531c68c9b8b3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/refined.blend",
+"size": 204251470,
+"sha256": "db6cf3899319081d034b9742e857cbf88e9719a1d3040ca0d7c8b4a0166152b8",
+"parts": 3
+},
+{
+"path": "out/wdi/pal_gallows/sheet_r1.jpg",
+"size": 1090072,
+"sha256": "b24f808aa241cc84498b2d2003a0de7fe6f984d12a95c4cb82334df2944b4e0e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_01_the_square_at_the_turning.jpg",
+"size": 382956,
+"sha256": "0758419e320b8be816fb9c61310d01a4c3734d06d1130816abc254776581e0e9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_02_cloches_by_size.jpg",
+"size": 374362,
+"sha256": "8154096a6b97cbf5c07d0c56b9488978ac1d16e85cf6a55b201673aed55be5cd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_03_the_iron_cloche.jpg",
+"size": 357466,
+"sha256": "5c8e1d0a6ff3cc6d6fd6c7b68a22f235906296859d491110b6a4302c8c1ec761",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_04_the_menu.jpg",
+"size": 227853,
+"sha256": "d68599ce3e51abf7f8e9144d30dbdf6b7f6806e86580bf16b87002a55be6d673",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_05_the_half_moon.jpg",
+"size": 314740,
+"sha256": "760c359b3d61e6d8ec08dc1a355355a2e45490d19631d75a0d94758f8a6870b1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_06_the_rope.jpg",
+"size": 309083,
+"sha256": "e9672c3e6760aaf5b6d1b7c6083b6a9b300476da4b605190901681eb184f06dc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_07_the_chalk_line.jpg",
+"size": 485963,
+"sha256": "f6192cf4df9a653a85e669038eca86c27d8625c9f4140f1719a7392686aee316",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_08_from_the_gallery.jpg",
+"size": 508196,
+"sha256": "38a2df70c60b62c1da5ef232cce357ed6d68ca28cf5c9e93e325a7d1de7ccf48",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_09_the_doors_open.jpg",
+"size": 346378,
+"sha256": "9ce95893fb18dd259eabcf86ac330a7b44eea0f29553f5ae77588750a2f91903",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/RF_Cam_10_1793_the_committee.jpg",
+"size": 467327,
+"sha256": "afba10a1a381b6eb4bdfd65b195482604e316618b8886ef7c9355f4dd260334b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_r1/stills.json",
+"size": 1480,
+"sha256": "9feef5d9b9fa6711104419525f787647e0b9353cf37613021804deff8dd8ed05",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support.json",
+"size": 106659,
+"sha256": "7b4db5c5c3a841e303134376006201ba53197dcdc3f299784b9fae15a0e91b0d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_sheet.png",
+"size": 4251182,
+"sha256": "494afa002a3e1f8bf7a5482f4ed22d5031b84356adbc7772f37926d8148ece7e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s00.png",
+"size": 122221,
+"sha256": "a619ea240fda3110e992f6b0be567ec80ff0bf50b0d1dd452ddca046458d1e65",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s01.png",
+"size": 272860,
+"sha256": "f694634441fcce7e69909cc41fadfdbc67871e0c29e9ffd401a2919d3c203775",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s02.png",
+"size": 142985,
+"sha256": "ee2b9c1588a04fd44e8a095dda8af2b8c72fa1843e64e8edd633c37a7c8d42bd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s03.png",
+"size": 251744,
+"sha256": "77c90bc0743b5395a0f3ce9a92e71ba850e76ae900ec89995f64ccbca45bf3f1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s04.png",
+"size": 86250,
+"sha256": "0eb045d01bc6587bfb249d8e0620f0431f7021f62f75abb09f687df1d3ff949e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s05.png",
+"size": 248558,
+"sha256": "d6a192579cb6418f679d8b014129c5b436b9639f23c514c3b3fe44dbe93bc6b9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s06.png",
+"size": 272210,
+"sha256": "32a81c12c842fe7cee804cb2f9ad785ddea73417c9868d9d30f8116f3b8bdfd8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s07.png",
+"size": 87284,
+"sha256": "fc4e28add8fc861ca78706402e43b7eca39559b1efe50f65ad93a3f0d15a00da",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s08.png",
+"size": 96106,
+"sha256": "2d3704df005f3c8c0a1cd5f9ad1f1f3c52801d0855db9661bca3e86b588ac973",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s09.png",
+"size": 90404,
+"sha256": "2c96117c25ec459b7b64b534e95542b679de046687e9fc4770c95805c1e1d774",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s10.png",
+"size": 258775,
+"sha256": "f5178443c84e72f5778eca4126838e1f921bafc6ee5e05cf64329dbb69e4687b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s11.png",
+"size": 109807,
+"sha256": "1c9536507ee60fb67e615365ec104d096a8be6a064a34e166c87e503c41d13d7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s12.png",
+"size": 249924,
+"sha256": "765ea88ffc92e33c19e3d3b6282bad0ec2cc044c929ea3ad889ac78ff3ec303a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s13.png",
+"size": 284266,
+"sha256": "07f5e02a7a6b292710bcdf56714d86027f3bbc87a3485dc41470485114adedbd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s14.png",
+"size": 122232,
+"sha256": "1937d51ddf7589abd04ef7decfc8145290ff67a51747a3260e94526d9425c621",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s15.png",
+"size": 83624,
+"sha256": "b210fad2d3b5615f4d1f20038475f8efc939dca3381e79c2833123a3c25fc57f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s16.png",
+"size": 94634,
+"sha256": "aad306e02b07f78d756e760617de456894f2391d02701e9cca497549efe4d41d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s17.png",
+"size": 268864,
+"sha256": "d5f8a0a7b2f68e883563083c1f80e085c1ffc9f9ecba84175c03b6eb41c4887d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s18.png",
+"size": 88228,
+"sha256": "7d8e9d63689fff0516a6a1776a2609ef878fed1a6cebb95de39fd99ec89a5c0c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s19.png",
+"size": 84423,
+"sha256": "22bded1df82647b7796fa8b493dfd741961e095d6022414e96330cb3a8adca2a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s20.png",
+"size": 98186,
+"sha256": "95853a80002aacba5d7fd295d784defdabff8756c79ed634cbc8b2f0b4573619",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s21.png",
+"size": 268614,
+"sha256": "a0ad15c4d12f8976d8f89f664e7f0376152acae50021a16e9e52f39ab0d0d785",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s22.png",
+"size": 159910,
+"sha256": "89567796628c941bddda8e2df38e71e27cdad2e77d1be9092998206c7a048857",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/support_stills/s23.png",
+"size": 91694,
+"sha256": "4c6f16e8766af8390eac0a9d0075cdf1109ffb4a508f8b63aaf70c5cd91a29f6",
+"parts": 0
+}
+]

@@ -1,0 +1,75 @@
+{
+ "cameras": {
+  "RF_Cam_01_the_square_at_the_turning": {
+   "mean_luma": 0.4127,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_02_cloches_by_size": {
+   "mean_luma": 0.2068,
+   "dark_share": 0.0133,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_03_the_iron_cloche": {
+   "mean_luma": 0.31,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_04_the_menu": {
+   "mean_luma": 0.1585,
+   "dark_share": 0.0271,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_05_the_half_moon": {
+   "mean_luma": 0.2179,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_06_the_rope": {
+   "mean_luma": 0.4366,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_07_the_chalk_line": {
+   "mean_luma": 0.4031,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_08_from_the_gallery": {
+   "mean_luma": 0.2874,
+   "dark_share": 0.0003,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_09_the_doors_open": {
+   "mean_luma": 0.2978,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_10_1793_the_committee": {
+   "mean_luma": 0.3024,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

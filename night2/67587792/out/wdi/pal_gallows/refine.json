@@ -1,0 +1,42 @@
+{
+ "scene": "pal_gallows",
+ "family": "port_au_levain",
+ "builder": "pal_kit_1 (builder 2)",
+ "build_s": 99.1,
+ "cameras": [
+  "RF_Cam_01_the_square_at_the_turning",
+  "RF_Cam_02_cloches_by_size",
+  "RF_Cam_03_the_iron_cloche",
+  "RF_Cam_04_the_menu",
+  "RF_Cam_05_the_half_moon",
+  "RF_Cam_06_the_rope",
+  "RF_Cam_07_the_chalk_line",
+  "RF_Cam_08_from_the_gallery",
+  "RF_Cam_09_the_doors_open",
+  "RF_Cam_10_1793_the_committee"
+ ],
+ "polyhaven": [
+  "castle_wall_slates",
+  "hessian_230",
+  "monastery_stone_floor",
+  "old_planks_02",
+  "rock_wall_08",
+  "rough_plaster_03",
+  "rusty_metal_02",
+  "stone_wall",
+  "weathered_planks",
+  "white_plaster_rough_01",
+  "white_plaster_rough_02",
+  "wood_floor_worn",
+  "worn_rock_natural_01"
+ ],
+ "notes": [
+  "Hall south gable is a stand-in built here (builder 1 owns the Hall); align with pal_hearth when both exist",
+  "typefaces are stand-ins on this PC (Bodoni MT for Didot, Baskerville for Caslon, Goudy for IM Fell, Castellar for Cinzel, Edwardian Script for Pinyon); EB Garamond is real",
+  "frames: 1 = 1788 base (doors shut), 2 = doors open (beat 9), 3 = V1793 (beat 10); every camera carries esc_frame",
+  "tumbril and the consort instruments are built in code (no Meshy)"
+ ],
+ "objects": 247,
+ "triangles": null,
+ "render_s": {}
+}

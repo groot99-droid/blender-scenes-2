@@ -1,0 +1,75 @@
+00:01.021  blend            | Read blend: "/workspace/job/out/wdi/pal_gallows/refined.blend"
+[sc 0s] instancers: 0 instances: 0
+[sc 21s] gathered 168 objects, 118779 islands, 9275993 tris; skipped hang/scatter/hidden: 7 1 0
+[sc 32s] BVH built over 9275993 tris
+[sc 37s] contacts 2000 / 15866
+[sc 52s] contacts 4000 / 15866
+[sc 71s] contacts 6000 / 15866
+[sc 100s] contacts 8000 / 15866
+[sc 104s] contacts 10000 / 15866
+[sc 109s] contacts 12000 / 15866
+[sc 115s] contacts 14000 / 15866
+[sc 128s] contacts done in 95s
+[sc 143s] rigid bodies: 790 from 15866 islands
+[sc 143s] support resolved in 5 rounds; 260 unsupported bodies of 790
+[sc 149s] supported-only BVH built
+[sc 149s] findings: 184 {'floating': 102, 'leaning on air': 23, 'overlapping': 59}
+[sc 149s] wrote /workspace/job/out/wdi/pal_gallows/support.json
+02:34.558  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/workspace/job/sets/box/support_check.py:676: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/workspace/job/sets/box/support_check.py:681: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+02:47.236  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s00.png'
+[sc 162s] rendered 1/24  12.7s  RF_pal_gallows_N2_East
+02:55.396  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s01.png'
+[sc 170s] rendered 2/24  8.2s  RF_pal_gallows_SquareLife
+03:09.606  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s02.png'
+[sc 185s] rendered 3/24  14.2s  RF_pal_gallows_Hall_Front
+03:18.146  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s03.png'
+[sc 193s] rendered 4/24  8.5s  RF_pal_gallows_SquareLife
+03:25.823  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s04.png'
+[sc 201s] rendered 5/24  7.7s  RF_pal_gallows_W2_ClosedShop
+03:36.204  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s05.png'
+[sc 211s] rendered 6/24  10.4s  RF_pal_gallows_Gallows_Post
+03:44.695  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s06.png'
+[sc 220s] rendered 7/24  8.5s  RF_pal_gallows_SquareLife
+03:52.890  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s07.png'
+[sc 228s] rendered 8/24  8.2s  RF_pal_gallows_E3_House
+04:04.515  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s08.png'
+[sc 239s] rendered 9/24  11.6s  RF_pal_gallows_E2_Cafe
+04:13.625  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s09.png'
+[sc 249s] rendered 10/24  9.1s  RF_pal_gallows_L1
+04:21.612  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s10.png'
+[sc 257s] rendered 11/24  8.0s  RF_pal_gallows_SquareLife
+04:29.466  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s11.png'
+[sc 264s] rendered 12/24  7.8s  RF_pal_gallows_S3_Corner
+04:38.591  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s12.png'
+[sc 273s] rendered 13/24  9.1s  RF_pal_gallows_LanternPosts
+04:44.885  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s13.png'
+[sc 280s] rendered 14/24  6.3s  RF_pal_gallows_SquareLife
+04:52.133  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s14.png'
+[sc 287s] rendered 15/24  7.2s  RF_pal_gallows_L2
+04:59.558  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s15.png'
+[sc 294s] rendered 16/24  7.4s  RF_pal_gallows_L1
+05:07.639  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s16.png'
+[sc 303s] rendered 17/24  8.1s  RF_pal_gallows_E1_Narrow
+05:13.346  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s17.png'
+[sc 308s] rendered 18/24  5.7s  RF_pal_gallows_LanternPosts
+05:23.580  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s18.png'
+[sc 318s] rendered 19/24  10.2s  RF_pal_gallows_N1_West
+05:29.849  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s19.png'
+[sc 325s] rendered 20/24  6.3s  RF_pal_gallows_L2
+05:36.280  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s20.png'
+[sc 331s] rendered 21/24  6.4s  RF_pal_gallows_S2_Corner
+05:41.897  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s21.png'
+[sc 337s] rendered 22/24  5.6s  RF_pal_gallows_LanternPosts
+05:47.628  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s22.png'
+[sc 343s] rendered 23/24  5.7s  RF_pal_gallows_Bench_W
+05:54.222  render           | Saved: '/workspace/job/out/wdi/pal_gallows/support_stills/s23.png'
+[sc 349s] rendered 24/24  6.6s  RF_pal_gallows_E3_House
+[sc 350s] contact sheet /workspace/job/out/wdi/pal_gallows/support_sheet.png
+[sc 350s] wrote /workspace/job/out/wdi/pal_gallows/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
