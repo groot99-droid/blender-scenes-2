@@ -1,0 +1,122 @@
+[
+{
+"path": "out/lot/service_entry/logs/sheet.log",
+"size": 172,
+"sha256": "bac6b7fbbe565bdfb949bfea1b9b161842257717741f57c9df8dc5ef2ca780c8",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/logs/stills_final.log",
+"size": 3717,
+"sha256": "222b1f137fea70b53fb6cc406fd0f32c9afcec974eab2a4f404ad4f6b54b008b",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/service_entry.final.ok",
+"size": 70,
+"sha256": "bbc5c0fbc1fbc6f62af30dd3cb800598cca9c368f1e12acd09c04be6754fadb7",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/sheet.jpg",
+"size": 1291621,
+"sha256": "8134021fbd9f92c013505de66a6a295ba09d998b3d0ac6c672177386434daa3a",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/1_arrival.jpg",
+"size": 319361,
+"sha256": "4f14a420c59bb19e8dcebde5b163524520eb450a20e100aed41c58977c68426f",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/2_wide.jpg",
+"size": 340297,
+"sha256": "4cf064f774681f1c8b628fd1b77e7b7220d056c37f44630fe404fee62330d7ac",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/3_detail.jpg",
+"size": 436361,
+"sha256": "a4ed10462517ddb0b465f0349b381e3dd1216e17f7b50a6b457b98df37ff0b09",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/4_alarm.jpg",
+"size": 324376,
+"sha256": "7c2918d01a234490fe8fc873532a815aff0912aa9deea42a6e5519b19a20d8ec",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Detail.jpg",
+"size": 332270,
+"sha256": "c5f572a44ee0aaa91bd63de676fddff53ef773919d0b7b38d9d6f3d7c35a9bcf",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Entrance.jpg",
+"size": 312330,
+"sha256": "8c99fcb24cf33d5b6b13d8aacc42d0c3de4ca36256087a19af98c5045609d03c",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Fix_Cargo.jpg",
+"size": 328182,
+"sha256": "b5d9a7eb9d99aab1a625bd4aa68456cef6d6a2f37827496ad0510c93d7951875",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Fix_GuardDesk.jpg",
+"size": 293001,
+"sha256": "13f1c23faefa4881a571426c46b3402ec6dccfed3e595ba7120a3a16c1fbd419",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Group.jpg",
+"size": 325475,
+"sha256": "49b7404189e5cbe5755eb55e565d6a2976681ceac7be33d4f302f2dc86ce3eaf",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 292145,
+"sha256": "bb07f941ba5e65a1d78e747dfdd981f59d26099b8f863584e98131ea822f7b72",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 296787,
+"sha256": "8fa13e299afb55988f56e7a3c1204d0b283439cd652a69af0c321e6a0acd24e0",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 323166,
+"sha256": "1b5ce1db3d2a1e701ccea5071ae1a4b0794a4cdc44ec71310ea22116c45f297e",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 178806,
+"sha256": "1b73747abc9213a4db2f23d65d356330b2358e27702b93cf367fe18bd656e146",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 261529,
+"sha256": "e8a0eb9eee9bf3a856b4ca16b8a9016eee6b0924bb6878b4548a639c9e428d99",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/RF_Cam_Wide.jpg",
+"size": 356924,
+"sha256": "2550f72e59b478c17a03d6ab92b0aa81bf40fb89965da08a9ef724bfa2d564c2",
+"parts": 0
+},
+{
+"path": "out/lot/service_entry/stills_final/stills.json",
+"size": 2411,
+"sha256": "4561b81997a3a1f847ae2cafd5ef8f6208bfd708376540b41bdd344f72775dbb",
+"parts": 0
+}
+]
