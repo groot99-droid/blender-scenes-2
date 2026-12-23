@@ -1,0 +1,60 @@
+00:00.866  blend            | Read blend: "/workspace/job/out/lot/gbi_L1_4/refined.blend"
+00:01.923  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.471  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+05:07.460  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 306s
+05:20.363  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+10:48.012  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/2_wide.jpg'
+RENDERED 2_wide in 341s
+11:03.178  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+18:19.375  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/3_detail.jpg'
+RENDERED 3_detail in 451s
+18:33.328  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+23:19.546  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/4_night.jpg'
+RENDERED 4_night in 300s
+23:28.728  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+27:15.823  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 236s
+27:25.413  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+32:48.276  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 332s
+32:57.554  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+36:30.137  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Fix_Records.jpg'
+RENDERED RF_Cam_Fix_Records in 222s
+36:44.767  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+41:26.179  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 296s
+41:36.755  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+45:06.748  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_01_high.jpg'
+RENDERED RF_Cam_Story_01_high in 221s
+45:17.616  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+50:28.012  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 321s
+50:37.810  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+56:05.660  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 338s
+56:16.660  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:01:57.766  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 352s
+01:02:10.553  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:07:05.097  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 307s
+01:07:18.684  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:11:37.227  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 272s
+01:11:48.088  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:15:21.450  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 224s
+01:15:33.826  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:21:31.169  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Story_08_low.jpg'
+RENDERED RF_Cam_Story_08_low in 370s
+SKIPPED RF_Cam_Story_09_high: fix: overhead plan; footprints on bare floor, already in Story_05
+01:21:39.498  render           | Saved: '/tmp/cat_probe_in3f1n2t/probe.jpg'
+01:26:32.344  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 301s
+SKIPPED plan: fix: overhead plan; footprints on bare floor, already in Story_05
+CAT DONE /workspace/job/out/lot/gbi_L1_4/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
