@@ -1,0 +1,152 @@
+[
+{
+"path": "out/esc/stuffed-ones/ritual-room/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/logs/refine.log",
+"size": 10299,
+"sha256": "991dbc4894cc25f63dc7740ba6bee7da71829052c9681bffbc22026a7ed740ca",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/logs/sheet_r1.log",
+"size": 186,
+"sha256": "dd72992557e5e9f06dd9c57c7885ada20334c8e34217c60b17f9c1e311d48d3d",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/logs/stills_r1.log",
+"size": 3824,
+"sha256": "3df7f906fae10bbbc6221f33467518be4bf862896e520e60c0f62bc3b6ad11d1",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/refine.json",
+"size": 22749,
+"sha256": "aa089ba5a7c4d8647fc4221a3c935d0b0111572c6b66bc14cbe93d0335311968",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/refined.blend",
+"size": 249160725,
+"sha256": "dff236d076ec2db5068504b4cb4ea43a3ad1c4ccd7344c3488858b4b641af0a3",
+"parts": 3
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/ritual-room.ok",
+"size": 142,
+"sha256": "bfc77361247e0f9e37675f112750a55459b1ff1ef3890a9d4601d4a6b5a3f9f0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/sheet_r1.jpg",
+"size": 1750531,
+"sha256": "0645925b918375d40b4521ac5cf90eab33fae7b94aa87915b96d3a60b3c78380",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Detail.jpg",
+"size": 486136,
+"sha256": "07b0e67cb517df5b8cfe12fe42335b7257b9a59a2338d946bcad5200e4aa6cb0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Entrance.jpg",
+"size": 365977,
+"sha256": "5db6639c8433cbe3796566e9cb26a77cf34a28420bff554dbd7623b84922d4a5",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Fix_WayIn.jpg",
+"size": 416526,
+"sha256": "f1681ff0ae857cfc65853ecbd20992b6363f8ebfd533c3c2c80f5468f54c8516",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Group.jpg",
+"size": 358551,
+"sha256": "ca33a6ddca011b818c62d926c115d98469f9e4f21a503df9f9707ddcdda8590b",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 487975,
+"sha256": "8cb0d990f2128fd30f426e549399eefff7969f5fc74291cafdb3a30ec681f5aa",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 406205,
+"sha256": "6c5663833e1ca79fd2fcbc98a5e53c0643583e7ed0602f70dda25cfd86b8ed04",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 344015,
+"sha256": "0143c1b92d1b8744eb0acff4fe863db213c948186aa7dcc42303c8605034e0fb",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 393226,
+"sha256": "53fd44b3864069a89a0d35d0bf5e0c798b3dc30dc86355fa9fe0688dbc73347f",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_05_silhouette.jpg",
+"size": 373313,
+"sha256": "49da60c8846c65a757d4f9ed94db6cfbc4a6a0459e25ea55832d23a6e8eadd8f",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 437475,
+"sha256": "88fce97ce8366819e2c8a7572224334de3df1089edb6ecf7bb437b783cfb01cc",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_07_insert.jpg",
+"size": 164705,
+"sha256": "df9d740efb14a26f3c61b956b1c7e84473a89d90830a13e1fb83f89ab7ed9dd6",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Wide.jpg",
+"size": 464312,
+"sha256": "cc661fa441aa193d50d109b007df3ca4e9d9138678e081e47b480ecc4afde07e",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/a5_last_thing.jpg",
+"size": 502904,
+"sha256": "f9260b5960873a8f694234c91cee3c3233a51ce37c578091a05eb6623c91f0b7",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/a5_ritual_room.jpg",
+"size": 438285,
+"sha256": "6b43a802aef7d9f85060f7b04e40a51d29d541c8212d3e9603de52b219cda2a1",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/e_page_circle.jpg",
+"size": 268614,
+"sha256": "ff2ed2d4f6f4d03ffe10f60862b118170feccb03f626e4a233dde6cab2e5b07d",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/stills_r1/stills.json",
+"size": 3314,
+"sha256": "c7fc3fe352cc4421df34d23f22cc3fc56064603548a883a842a2e9fd5538fcf8",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ritual-room/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

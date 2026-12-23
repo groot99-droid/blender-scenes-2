@@ -1,0 +1,52 @@
+00:02.171  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/ritual-room/refined.blend"
+00:04.725  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:35.067  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+03:34.761  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 210s
+03:58.121  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+06:58.652  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 204s
+07:16.183  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+10:51.245  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Fix_WayIn.jpg'
+RENDERED RF_Cam_Fix_WayIn in 233s
+11:12.079  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+14:44.800  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 234s
+15:03.606  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+18:25.801  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 221s
+18:44.154  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+21:57.588  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 212s
+22:16.099  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+24:44.476  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 167s
+25:02.336  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+28:24.690  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 220s
+28:40.787  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+31:33.009  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_05_silhouette.jpg'
+RENDERED RF_Cam_Story_05_silhouette in 188s
+31:47.621  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+34:51.780  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 199s
+35:06.556  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+39:16.348  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 265s
+39:34.167  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+42:50.314  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 214s
+43:09.576  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+46:10.936  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/a5_last_thing.jpg'
+RENDERED a5_last_thing in 201s
+46:29.368  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+49:47.755  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/a5_ritual_room.jpg'
+RENDERED a5_ritual_room in 217s
+50:09.410  render           | Saved: '/tmp/cat_probe_5teb42vo/probe.jpg'
+53:32.236  render           | Saved: '/workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1/e_page_circle.jpg'
+RENDERED e_page_circle in 225s
+CAT DONE /workspace/job/out/esc/stuffed-ones/ritual-room/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

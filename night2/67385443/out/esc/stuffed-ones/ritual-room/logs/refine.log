@@ -1,0 +1,145 @@
+00:01.792  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/ritual-room/built.blend"
+[rf    0s] built scene: 42 objects, 536 triangles, 3 cameras
+[rf    0s] esc stuffed-ones/ritual-room: interior, 22 pieces, 4 props, 3 scenes, tier 2
+20:36:17 | INFO: Data are loaded, start creating Blender stuff
+20:36:17 | INFO: Blender create Mesh node altar
+20:36:19 | INFO: glTF import finished in 1.19s
+[rf    5s] prop RF_ritual_room_Prop_altar: 1 objects from altar.glb
+20:36:19 | INFO: Data are loaded, start creating Blender stuff
+20:36:19 | INFO: Blender create Mesh node lectern
+20:36:20 | INFO: glTF import finished in 1.14s
+[rf    7s] prop RF_ritual_room_Prop_lectern: 1 objects from lectern.glb
+20:36:20 | INFO: Data are loaded, start creating Blender stuff
+20:36:20 | INFO: Blender create Mesh node book-page
+20:36:22 | INFO: glTF import finished in 1.26s
+[rf    8s] prop RF_ritual_room_Prop_page: 1 objects from book-page.glb
+20:36:22 | INFO: Data are loaded, start creating Blender stuff
+20:36:22 | INFO: Blender create Mesh node hand-sewn-book
+20:36:24 | INFO: glTF import finished in 1.72s
+[rf   10s] prop RF_ritual_room_Prop_book: 1 objects from hand-sewn-book.glb
+[rf   11s] props: 4 swapped, 0 without a usable model
+[rf  149s] interface: found 0 devices: 
+[rf  149s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  149s] storycam: set 7.6 x 7.6 x 4.1 m, interior, floor -0.01; 1 doors, 5 entries, 2 lights, 0 lamps, 0 mirrors
+[rf  150s] storycam: placed 7 of 15 shots (3249 rays)
+[rf  158s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  158s] checks: 0 images relinked, 0 missing, 2 objects given a fallback material, 0 black materials
+[rf  158s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_07_insert
+[rf  158s] patch 0 hide 8 objects with what hangs on them (8): RF_ritual_room_Solid_skin-1, RF_ritual_room_Solid_skin-2, RF_ritual_room_Solid_skin-3, RF_ritual_room_Solid_skin-4 and 4 more
+20:38:51 | INFO: Data are loaded, start creating Blender stuff
+20:38:51 | INFO: Blender create Mesh node 0
+20:38:52 | INFO: glTF import finished in 0.40s
+[rf  159s] prop RF_Fix_Door_1: 1 objects from wolf_pelt_door.glb
+[rf  159s] patch 1 add_model 1 copies of prop wolf_pelt_door, 2.12 x 0.71 x 2.45 m: RF_Fix_Door_1
+[rf  159s] patch 2 duplicate 1 copies of RF_ritual_room_WallCore_wall-090: RF_Fix_DoorBack_1
+20:38:52 | INFO: Data are loaded, start creating Blender stuff
+20:38:52 | INFO: Blender create Mesh node 0
+20:39:02 | INFO: glTF import finished in 10.02s
+[rf  169s] prop RF_Fix_SkinQuilt_1: 1 objects from esc_patch_quilt.glb
+[rf  169s] patch 3 add_model 4 copies of prop esc_patch_quilt, 1.41 x 1.40 x 0.50 m: RF_Fix_SkinQuilt_1, RF_Fix_SkinQuilt_2, RF_Fix_SkinQuilt_3, RF_Fix_SkinQuilt_4
+[rf  169s] patch 4 scale RF_Fix_SkinQuilt_1 by [1, 1, 0.3]
+[rf  169s] patch 5 scale RF_Fix_SkinQuilt_2 by [1, 1, 0.3]
+[rf  169s] patch 6 scale RF_Fix_SkinQuilt_3 by [1, 1, 0.3]
+[rf  169s] patch 7 scale RF_Fix_SkinQuilt_4 by [1, 1, 0.3]
+20:39:02 | INFO: Data are loaded, start creating Blender stuff
+20:39:02 | INFO: Blender create Mesh node tarp
+20:39:03 | INFO: glTF import finished in 1.07s
+[rf  170s] prop RF_Fix_SkinPlush_1: 1 objects from tarp.glb
+[rf  170s] patch 8 add_model 4 copies of prop stuffed-ones/tarp, 1.50 x 1.49 x 0.41 m: RF_Fix_SkinPlush_1, RF_Fix_SkinPlush_2, RF_Fix_SkinPlush_3, RF_Fix_SkinPlush_4
+[rf  170s] patch 9 scale RF_Fix_SkinPlush_1 by [1, 1, 0.38]
+[rf  170s] patch 10 scale RF_Fix_SkinPlush_2 by [1, 1, 0.38]
+[rf  170s] patch 11 scale RF_Fix_SkinPlush_3 by [1, 1, 0.38]
+[rf  170s] patch 12 scale RF_Fix_SkinPlush_4 by [1, 1, 0.38]
+[rf  172s] patch 13 drop 8 of 8 objects stand: RF_Fix_SkinQuilt_1, RF_Fix_SkinQuilt_2, RF_Fix_SkinQuilt_3, RF_Fix_SkinQuilt_4 and 4 more
+[rf  172s] patch 14 add_model 1 copies of prop esc_patch_quilt, 1.90 x 1.88 x 0.87 m: RF_Fix_WallQuiltA_1
+[rf  172s] patch 15 scale RF_Fix_WallQuiltA_1 by [1, 1, 0.12]
+[rf  172s] patch 16 rotate RF_Fix_WallQuiltA_1 euler [90, 0, 0]
+[rf  172s] patch 17 add_model 1 copies of prop esc_patch_quilt, 1.60 x 1.59 x 0.73 m: RF_Fix_WallQuiltB_1
+[rf  172s] patch 18 scale RF_Fix_WallQuiltB_1 by [1, 1, 0.12]
+[rf  172s] patch 19 rotate RF_Fix_WallQuiltB_1 euler [90, 90, 120]
+[rf  172s] patch 20 add_model 1 copies of prop esc_patch_quilt, 1.60 x 1.59 x 0.73 m: RF_Fix_WallQuiltC_1
+[rf  172s] patch 21 scale RF_Fix_WallQuiltC_1 by [1, 1, 0.12]
+[rf  172s] patch 22 rotate RF_Fix_WallQuiltC_1 euler [90, 180, -60]
+20:39:06 | INFO: Data are loaded, start creating Blender stuff
+20:39:06 | INFO: Blender create Mesh node 0
+20:39:18 | INFO: glTF import finished in 12.36s
+[rf  185s] prop RF_Fix_WallSpiralA_1: 1 objects from esc_rag_rug.glb
+[rf  185s] patch 23 add_model 1 copies of prop esc_rag_rug, 1.40 x 1.40 x 0.08 m: RF_Fix_WallSpiralA_1
+[rf  185s] patch 24 scale RF_Fix_WallSpiralA_1 by [1, 1, 0.5]
+[rf  185s] patch 25 rotate RF_Fix_WallSpiralA_1 euler [90, 0, 60]
+[rf  185s] patch 26 add_model 1 copies of prop esc_rag_rug, 1.40 x 1.40 x 0.08 m: RF_Fix_WallSpiralB_1
+[rf  185s] patch 27 scale RF_Fix_WallSpiralB_1 by [1, 1, 0.5]
+[rf  185s] patch 28 rotate RF_Fix_WallSpiralB_1 euler [90, 50, 240]
+20:39:18 | INFO: Data are loaded, start creating Blender stuff
+20:39:18 | INFO: Blender create Mesh node sampler
+20:39:21 | INFO: glTF import finished in 2.35s
+[rf  187s] prop RF_Fix_Sampler_1: 1 objects from sampler.glb
+[rf  187s] patch 29 add_model 3 copies of prop stuffed-ones/sampler, 0.55 x 0.35 x 0.54 m: RF_Fix_Sampler_1, RF_Fix_Sampler_2, RF_Fix_Sampler_3
+20:39:21 | INFO: Data are loaded, start creating Blender stuff
+20:39:21 | INFO: Blender create Mesh node toy-shelf
+20:39:23 | INFO: glTF import finished in 2.15s
+[rf  190s] prop RF_Fix_ToyShelf_1: 1 objects from toy-shelf.glb
+[rf  190s] patch 30 add_model 1 copies of prop stuffed-ones/toy-shelf, 0.56 x 1.51 x 2.00 m: RF_Fix_ToyShelf_1
+20:39:23 | INFO: Data are loaded, start creating Blender stuff
+20:39:23 | INFO: Blender create Mesh node game-box
+20:39:25 | INFO: glTF import finished in 1.65s
+[rf  192s] prop RF_Fix_ShelfBox_1: 1 objects from game-box.glb
+[rf  192s] patch 31 add_model 2 copies of prop stuffed-ones/game-box, 0.24 x 0.34 x 0.28 m: RF_Fix_ShelfBox_1, RF_Fix_ShelfBox_2
+20:39:25 | INFO: Data are loaded, start creating Blender stuff
+20:39:25 | INFO: Blender create Mesh node rubberduck
+20:39:25 | INFO: glTF import finished in 0.05s
+[rf  192s] prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb
+[rf  192s] patch 32 add_model 6 copies of library ph/rubber_duck_toy, 0.21 x 0.18 x 0.17 m: RF_Fix_Duck_1, RF_Fix_Duck_2, RF_Fix_Duck_3, RF_Fix_Duck_4 and 2 more
+[rf  192s] patch 33 add_model 1 copies of prop stuffed-ones/game-box, 0.40 x 0.29 x 0.33 m: RF_Fix_AltarBox_1
+20:39:25 | INFO: Data are loaded, start creating Blender stuff
+20:39:25 | INFO: Blender create Mesh node counting-game-board
+20:39:27 | INFO: glTF import finished in 1.33s
+[rf  193s] prop RF_Fix_AltarBoard_1: 1 objects from counting-game-board.glb
+[rf  194s] patch 34 add_model 1 copies of prop stuffed-ones/counting-game-board, 0.36 x 0.36 x 0.03 m: RF_Fix_AltarBoard_1
+20:39:27 | INFO: Data are loaded, start creating Blender stuff
+20:39:27 | INFO: Blender create Mesh node candlestick
+20:39:28 | INFO: glTF import finished in 1.00s
+[rf  195s] prop RF_Fix_Candle_1: 1 objects from candlestick.glb
+[rf  195s] patch 35 add_model 13 copies of prop endless-temple/candlestick, 0.23 x 0.20 x 0.20 m: RF_Fix_Candle_1, RF_Fix_Candle_2, RF_Fix_Candle_3, RF_Fix_Candle_4 and 9 more
+20:39:29 | INFO: Data are loaded, start creating Blender stuff
+20:39:29 | INFO: Blender create Mesh node candle-stand
+20:39:30 | INFO: glTF import finished in 1.15s
+[rf  196s] prop RF_Fix_CandleStand_1: 1 objects from candle-stand.glb
+[rf  197s] patch 36 add_model 2 copies of prop wrymwretch/candle-stand, 0.73 x 0.70 x 1.35 m: RF_Fix_CandleStand_1, RF_Fix_CandleStand_2
+20:39:30 | INFO: Data are loaded, start creating Blender stuff
+20:39:30 | INFO: Blender create Mesh node broken-crib
+20:39:31 | INFO: glTF import finished in 1.20s
+[rf  198s] prop RF_Fix_Crib_1: 1 objects from broken-crib.glb
+[rf  198s] patch 37 add_model 1 copies of prop stuffed-ones/broken-crib, 1.40 x 1.23 x 0.98 m: RF_Fix_Crib_1
+20:39:31 | INFO: Data are loaded, start creating Blender stuff
+20:39:31 | INFO: Blender create Mesh node rocking-chair
+20:39:32 | INFO: glTF import finished in 1.09s
+[rf  199s] prop RF_Fix_Rocker_1: 1 objects from rocking-chair.glb
+[rf  199s] patch 38 add_model 1 copies of prop stuffed-ones/rocking-chair, 0.95 x 1.02 x 1.00 m: RF_Fix_Rocker_1
+20:39:33 | INFO: Data are loaded, start creating Blender stuff
+20:39:33 | INFO: Blender create Mesh node mail-sack
+20:39:34 | INFO: glTF import finished in 1.07s
+[rf  200s] prop RF_Fix_Sack_1: 1 objects from mail-sack.glb
+[rf  201s] patch 39 add_model 3 copies of prop man-eater/mail-sack, 0.65 x 0.57 x 0.72 m: RF_Fix_Sack_1, RF_Fix_Sack_2, RF_Fix_Sack_3
+[rf  203s] patch 40 add_model 1 copies of prop esc_rag_rug, 1.40 x 1.40 x 0.08 m: RF_Fix_Rug_1
+20:39:36 | INFO: Data are loaded, start creating Blender stuff
+20:39:36 | INFO: Blender create Mesh node kneeling-cushion
+20:39:37 | INFO: glTF import finished in 1.12s
+[rf  204s] prop RF_Fix_Cushion_1: 1 objects from kneeling-cushion.glb
+[rf  204s] patch 41 add_model 1 copies of prop dr-tox-altrulan/kneeling-cushion, 0.57 x 0.55 x 0.17 m: RF_Fix_Cushion_1
+[rf  204s] patch 42 light_add RF_Fix_Light_StandL POINT 6
+[rf  204s] patch 43 light_add RF_Fix_Light_StandR POINT 6
+[rf  204s] patch 44 light_add RF_Fix_Light_Door POINT 14
+[rf  204s] patch 45 light_add RF_Fix_Light_Shelf POINT 6
+[rf  205s] patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  205s] patch 47 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted
+[rf  205s] patch 48 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf  205s] patch 49 camera_add RF_Cam_Fix_WayIn: position 1 of 3 accepted
+[rf  205s] patch ritual-room.json: 50 of 50 ops done, 0 failed
+Info: Packed 3 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  207s] saved refined.blend: 536 -> 543150 triangles, 56 objects added
+[rf  207s] REFINE OK stuffed-ones/ritual-room in 207s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
