@@ -1,0 +1,30 @@
+00:02.114  blend            | Read blend: "/workspace/job/out/wdi/widow_parlour/refined.blend"
+/workspace/job/refine/cast.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m.use_nodes or m.node_tree is None:
+[cast] set: 296 objects, 260 render-visible, 22 hidden from rays
+17:59:13 | INFO: Data are loaded, start creating Blender stuff
+17:59:13 | INFO: Blender create Mesh node geometry_0
+17:59:13 | INFO: glTF import finished in 0.45s
+[rf    1s] prop RF_Cast_01_widow: 3 objects from widow_vane.glb
+[cast] obstacles: 2089 meshes and instances
+/workspace/job/refine/cast.py:1539: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mt is None or not mt.use_nodes:
+/workspace/job/refine/cast.py:1134: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat is None or not mat.use_nodes or mat.get("rf_cast_look"):
+[cast] member 1 widow: placed 
+Info: No new files have been packed
+Info: Saved copy as "cast.blend"
+[cast] saved /workspace/job/out/wdi/widow_parlour/cast.blend
+00:30.250  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[cast] render on ['NVIDIA GeForce RTX 3090']
+04:55.977  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_cast/RF_Cam_Cast_01.jpg'
+[cast] RENDERED RF_Cam_Cast_01 in 266s
+09:43.952  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_cast/RF_Cam_Entrance.jpg'
+[cast] RENDERED RF_Cam_Entrance in 288s
+15:01.167  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_cast/RF_Cam_Wide.jpg'
+[cast] RENDERED RF_Cam_Wide in 317s
+20:41.714  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_cast/RF_Cam_Fix_SecondTable.jpg'
+[cast] RENDERED RF_Cam_Fix_SecondTable in 341s
+27:41.275  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_cast/RF_Cam_Story_01_establishing.jpg'
+[cast] RENDERED RF_Cam_Story_01_establishing in 420s
+CAST DONE 1 placed, 0 dropped, 5 stills

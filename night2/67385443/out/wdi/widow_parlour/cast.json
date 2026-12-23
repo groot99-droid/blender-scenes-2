@@ -1,0 +1,131 @@
+{
+ "project": "wdi",
+ "family": "rooms",
+ "scene": "widow_parlour",
+ "status": "ok",
+ "blend": "/workspace/job/out/wdi/widow_parlour/refined.blend",
+ "table": "/workspace/job/refine/cast/wdi.json",
+ "started": "2026-12-23 17:59:12",
+ "members": [
+  {
+   "n": 1,
+   "id": "widow",
+   "who": "Widow Vane",
+   "model": "wdi_char/widow_vane",
+   "beat": "tea",
+   "lore": "rooms/story/widow_parlour.json: 'Tea is laid for two, one cup never used'",
+   "doing": "in her armchair at the tea table laid for two, the second cup untouched",
+   "stray_bones": {
+    "bones": {
+     "Bone_029": "toe.L",
+     "Bone_063": "toe.L",
+     "Bone_024": "toe.R",
+     "Bone_064": "toe.R"
+    },
+    "weights_moved": 196
+   },
+   "hem_verts_to_shins": 21,
+   "rig": {
+    "bones": 82,
+    "roles": 14,
+    "missing": [],
+    "capes": [],
+    "forward_from": "foot mesh",
+    "followers": 6,
+    "skirt": [
+     "Bone_007",
+     "Bone_011",
+     "Bone_015",
+     "Bone_019"
+    ],
+    "head": "spine.005",
+    "spine": "spine.001",
+    "clips": [
+     "Running",
+     "Walking"
+    ]
+   },
+   "target": "{'wdi_id': 'wp.armchair_1'}",
+   "beat_focus": [
+    -0.5,
+    0.0,
+    0.48
+   ],
+   "placed_at": [
+    1.801,
+    -0.212,
+    -0.114
+   ],
+   "yaw": -1.9,
+   "tries": 1,
+   "seat_z": 0.482,
+   "seat_how": "body (189 verts)",
+   "thigh_down_deg": 14.0,
+   "hip_back": 0.2,
+   "feet_gap_mm": 2.6,
+   "status": "placed",
+   "pose": "sit",
+   "flecks_fixed": 2,
+   "texels_padded": 293169,
+   "film_look": 1,
+   "key_light": {
+    "name": "RF_Cast_01_Key",
+    "energy": 35.0,
+    "linked_to_member_only": true,
+    "at": [
+     2.86,
+     -1.74,
+     1.62
+    ]
+   },
+   "framed_with": "{'wdi_id': 'wp.tea_table'}",
+   "camera": {
+    "name": "RF_Cam_Cast_01",
+    "lens": 23.2,
+    "dist": 2.4,
+    "angle": 15,
+    "at": [
+     2.39,
+     -2.76,
+     1.2
+    ]
+   },
+   "root": "RF_Cast_01_widow"
+  }
+ ],
+ "placed": 1,
+ "dropped": 0,
+ "cameras": {
+  "cast": [
+   "RF_Cam_Cast_01"
+  ],
+  "existing_seeing_cast": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Fix_SecondTable",
+   "RF_Cam_Story_01_establishing"
+  ],
+  "test": []
+ },
+ "cast_blend": "/workspace/job/out/wdi/widow_parlour/cast.blend",
+ "stills": [
+  "RF_Cam_Cast_01",
+  "RF_Cam_Entrance",
+  "RF_Cam_Wide",
+  "RF_Cam_Fix_SecondTable",
+  "RF_Cam_Story_01_establishing"
+ ],
+ "seconds": 1652.0,
+ "log": [
+  "0s set: 296 objects, 260 render-visible, 22 hidden from rays",
+  "9s obstacles: 2089 meshes and instances",
+  "18s member 1 widow: placed ",
+  "21s saved /workspace/job/out/wdi/widow_parlour/cast.blend",
+  "21s render on ['NVIDIA GeForce RTX 3090']",
+  "287s RENDERED RF_Cam_Cast_01 in 266s",
+  "575s RENDERED RF_Cam_Entrance in 288s",
+  "892s RENDERED RF_Cam_Wide in 317s",
+  "1232s RENDERED RF_Cam_Fix_SecondTable in 341s",
+  "1652s RENDERED RF_Cam_Story_01_establishing in 420s"
+ ]
+}
