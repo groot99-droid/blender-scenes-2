@@ -1,0 +1,140 @@
+[
+{
+"path": "out/esc/heartstream/beast-hold/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/beast-hold.ok",
+"size": 142,
+"sha256": "77f9d997f1182be202defce464efbabd4b0a04f11de1ff4e3d2cf7a4f599a3a2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/logs/refine.log",
+"size": 9890,
+"sha256": "5de7db370ffbe49896c98eb7ad85189500713eeeb5dcc1f4e52601e84e2c1ff4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/logs/sheet_r1.log",
+"size": 184,
+"sha256": "2bbf72470c62cc9cdd01236ef4a2468bb9a0153268d42f32c89b6d454077aba2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/logs/stills_r1.log",
+"size": 3352,
+"sha256": "e379a778bf07ff129ec0e7b60be6db1f08692ee3e02303b1fe37708c30cf9396",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/refine.json",
+"size": 21878,
+"sha256": "bd93bc4bebf48f95388f8e044ff4c7e7f00e03e759fda5268dbbe9a7e6bd53e1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/refined.blend",
+"size": 92084198,
+"sha256": "725cf59e73a10b4f2fd26a6cacd1752b762cc8a948de124927a34ab6fd104a0a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/sheet_r1.jpg",
+"size": 1554656,
+"sha256": "32d4068bc4ea2967385aab9421db84b63f28affec1430959a51dd1f137a6ecb1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Detail.jpg",
+"size": 374856,
+"sha256": "e43750b55d171d9629ead95cc7e80f2a195dbb3a64a5734465f8d0530ce55a71",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Entrance.jpg",
+"size": 465457,
+"sha256": "9ce3f14a11b4581516bb2caa55a61cecace0cabecc595071f97071b2899681c7",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 460956,
+"sha256": "3336ca534e5e7ea19f66478e5a4f1e6507ac52676109e33f95031c37cc666bfc",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 432324,
+"sha256": "067ea9640e883a9b430efdc6151af9905c6982a324ace2b68445ab3bd2f25f6c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 249211,
+"sha256": "278915c8287ed27589e0cb783b718d46d7bab2cdb393787b11e20fcc7c6dad8d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 326878,
+"sha256": "cbd0384afaaa1e9d976ef909ef46837abb3c3feb02426142569a3525efa1ef6f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_05_leading.jpg",
+"size": 318548,
+"sha256": "9a14df592f05334356a951d95ce81136a68f4c38539661ddf3f6b45534a952fc",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_06_dutch.jpg",
+"size": 414622,
+"sha256": "280c0160f658b6758c2c136d45b04f6615d9716283e724bc5069d61125f2c34c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_07_leading.jpg",
+"size": 386828,
+"sha256": "463484feebe786e71e5a00b527e8c5a3a6e428ce87d76658c5c35dc57ca46cc4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Story_08_low.jpg",
+"size": 432755,
+"sha256": "a47eebe6f510584100ffd3805b23125ddc049c039e7827ffa8d81e98236b828e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/RF_Cam_Wide.jpg",
+"size": 491424,
+"sha256": "e35c425264910637af9ea56cfcce4620098ef609649be9b12231462a3a11c280",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/s3_hold.jpg",
+"size": 461044,
+"sha256": "33d43137b0eb185ca67dff246df36edf2a238a5a6b153f2bae70f827d379dc3f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/s3_hold_turn.jpg",
+"size": 388343,
+"sha256": "3b4392472f210149cc8208aeec2afbb62496671ff5e8ab037a5f2a87ed901049",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_r1/stills.json",
+"size": 1861,
+"sha256": "44847d9e0c9803fc844256948713de2639a43b28a68c65f1a171fd3dd42a207c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]

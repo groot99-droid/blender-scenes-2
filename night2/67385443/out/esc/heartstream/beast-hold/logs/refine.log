@@ -1,0 +1,135 @@
+00:00.877  blend            | Read blend: "/workspace/job/out/esc/heartstream/beast-hold/built.blend"
+[rf    0s] built scene: 23 objects, 1204 triangles, 2 cameras
+[rf    0s] esc heartstream/beast-hold: exterior, 12 pieces, 1 props, 2 scenes, tier 3
+18:26:59 | INFO: Data are loaded, start creating Blender stuff
+18:26:59 | INFO: Blender create Mesh node old-carved-hook
+18:27:00 | INFO: glTF import finished in 0.65s
+[rf    4s] prop RF_beast_hold_Prop_old-hook: 1 objects from old-carved-hook.glb
+[rf    4s] props: 1 swapped, 0 without a usable model
+[rf   33s] interface: found 0 devices: 
+[rf   33s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf   33s] storycam: set 15.6 x 15.6 x 10.6 m, interior, floor 0.03; 0 doors, 2 entries, 3 lights, 0 lamps, 0 mirrors
+[rf  633s] storycam: placed 8 of 15 shots (5246 rays)
+[rf  667s] checks: 13 cameras looked through, 1 re-aimed, 0 left out
+[rf  667s] checks: 0 images relinked, 0 missing, 16 objects given a fallback material, 0 black materials
+[rf  667s] WARNING checks: 2 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_03_insert, RF_Cam_Story_04_insert
+[rf  667s] patch 0 hide 6 objects with what hangs on them (6): RF_beast_hold_Solid_rib-1, RF_beast_hold_Solid_rib-2, RF_beast_hold_Solid_rib-3, RF_beast_hold_Solid_rib-4 and 2 more
+[rf  667s] patch 1 hide 3 objects with what hangs on them (3): RF_beast_hold_Solid_fold-1, RF_beast_hold_Solid_fold-2, RF_beast_hold_Solid_fold-3
+[rf  667s] patch 2 hide 2 objects with what hangs on them (4): RF_beast_hold_Lore_sunk_awl, RF_beast_hold_Lore_sunk_comb
+18:38:02 | INFO: Data are loaded, start creating Blender stuff
+18:38:02 | INFO: Blender create Mesh node wyrm-rib
+18:38:03 | INFO: glTF import finished in 0.71s
+[rf  667s] prop RF_Fix_Rib_1: 1 objects from wyrm-rib.glb
+[rf  668s] patch 3 add_model 6 copies of prop wrymwretch/wyrm-rib, 5.22 x 3.30 x 6.60 m: RF_Fix_Rib_1, RF_Fix_Rib_2, RF_Fix_Rib_3, RF_Fix_Rib_4 and 2 more
+18:38:03 | INFO: Data are loaded, start creating Blender stuff
+18:38:03 | INFO: Blender create Mesh node raft
+18:38:05 | INFO: glTF import finished in 1.47s
+[rf  669s] prop RF_Fix_OldRaft_1: 1 objects from raft.glb
+[rf  669s] patch 4 add_model 1 copies of prop heartstream/raft, 4.52 x 5.99 x 3.03 m: RF_Fix_OldRaft_1
+[rf  669s] patch 5 rotate RF_Fix_OldRaft_1 euler [7, 4, 25]
+18:38:05 | INFO: Data are loaded, start creating Blender stuff
+18:38:05 | INFO: Blender create Mesh node membrane-pillar
+18:38:06 | INFO: glTF import finished in 1.26s
+[rf  670s] prop RF_Fix_Pillar_1: 1 objects from membrane-pillar.glb
+[rf  671s] patch 6 add_model 2 copies of prop heartstream/membrane-pillar, 2.62 x 2.57 x 3.00 m: RF_Fix_Pillar_1, RF_Fix_Pillar_2
+18:38:06 | INFO: Data are loaded, start creating Blender stuff
+18:38:06 | INFO: Blender create Mesh node river-boulder
+18:38:07 | INFO: glTF import finished in 1.15s
+[rf  672s] prop RF_Fix_ClotBig_1: 1 objects from river-boulder.glb
+[rf  672s] patch 7 add_model 4 copies of prop heartstream/river-boulder, 2.05 x 2.05 x 1.37 m: RF_Fix_ClotBig_1, RF_Fix_ClotBig_2, RF_Fix_ClotBig_3, RF_Fix_ClotBig_4
+[rf  672s] patch 8 add_model 5 copies of prop heartstream/river-boulder, 0.75 x 0.75 x 0.59 m: RF_Fix_ClotSmall_1, RF_Fix_ClotSmall_2, RF_Fix_ClotSmall_3, RF_Fix_ClotSmall_4 and 1 more
+18:38:08 | INFO: Data are loaded, start creating Blender stuff
+18:38:08 | INFO: Blender create Mesh node resonant-growth
+18:38:09 | INFO: glTF import finished in 1.29s
+[rf  673s] prop RF_Fix_GrowthTall_1: 1 objects from resonant-growth.glb
+[rf  673s] patch 9 add_model 1 copies of prop heartstream/resonant-growth, 2.30 x 2.30 x 2.40 m: RF_Fix_GrowthTall_1
+[rf  674s] patch 10 add_model 1 copies of prop heartstream/resonant-growth, 1.34 x 1.34 x 1.70 m: RF_Fix_GrowthLow_1
+18:38:09 | INFO: Data are loaded, start creating Blender stuff
+18:38:09 | INFO: Blender create Mesh node giant-bone
+18:38:11 | INFO: glTF import finished in 1.31s
+[rf  675s] prop RF_Fix_BigBone_1: 1 objects from giant-bone.glb
+[rf  675s] patch 11 add_model 1 copies of prop endless-temple/giant-bone, 2.02 x 2.04 x 0.46 m: RF_Fix_BigBone_1
+[rf  675s] patch 12 add_model 1 copies of prop endless-temple/giant-bone, 1.52 x 1.57 x 0.40 m: RF_Fix_SmallBone_1
+18:38:11 | INFO: Data are loaded, start creating Blender stuff
+18:38:11 | INFO: Blender create Mesh node mark-stone
+18:38:12 | INFO: glTF import finished in 1.09s
+[rf  677s] prop RF_Fix_MarkStone_1: 1 objects from mark-stone.glb
+[rf  677s] patch 13 add_model 2 copies of prop heartstream/mark-stone, 1.29 x 1.29 x 1.30 m: RF_Fix_MarkStone_1, RF_Fix_MarkStone_2
+18:38:13 | INFO: Data are loaded, start creating Blender stuff
+18:38:13 | INFO: Blender create Mesh node oar
+18:38:14 | INFO: glTF import finished in 1.01s
+[rf  678s] prop RF_Fix_Oar_1: 1 objects from oar.glb
+[rf  678s] patch 14 add_model 2 copies of prop heartstream/oar, 0.93 x 2.00 x 1.96 m: RF_Fix_Oar_1, RF_Fix_Oar_2
+[rf  678s] patch 15 rotate RF_Fix_Oar_1 euler [90, 0, -112]
+[rf  678s] patch 16 rotate RF_Fix_Oar_2 euler [90, 0, -103]
+[rf  679s] patch 17 drop 2 of 2 objects stand: RF_Fix_Oar_1, RF_Fix_Oar_2
+18:38:15 | INFO: Data are loaded, start creating Blender stuff
+18:38:15 | INFO: Blender create Mesh node marrow-lamp
+18:38:16 | INFO: glTF import finished in 1.12s
+[rf  680s] prop RF_Fix_Lamp_1: 1 objects from marrow-lamp.glb
+[rf  681s] patch 18 add_model 1 copies of prop heartstream/marrow-lamp, 0.68 x 0.76 x 0.80 m: RF_Fix_Lamp_1
+[rf  681s] patch 19 add_model 1 copies of prop heartstream/marrow-lamp, 0.60 x 0.56 x 0.60 m: RF_Fix_LampSmall_1
+18:38:16 | INFO: Data are loaded, start creating Blender stuff
+18:38:16 | INFO: Blender create Mesh node gathering-basket
+18:38:18 | INFO: glTF import finished in 1.24s
+[rf  682s] prop RF_Fix_Basket_1: 1 objects from gathering-basket.glb
+[rf  683s] patch 20 add_model 3 copies of prop heartstream/gathering-basket, 0.61 x 0.61 x 0.42 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3
+18:38:18 | INFO: Data are loaded, start creating Blender stuff
+18:38:18 | INFO: Blender create Mesh node bone-bowl
+18:38:19 | INFO: glTF import finished in 1.01s
+[rf  684s] prop RF_Fix_Bowl_1: 1 objects from bone-bowl.glb
+[rf  685s] patch 21 add_model 3 copies of prop heartstream/bone-bowl, 0.36 x 0.36 x 0.17 m: RF_Fix_Bowl_1, RF_Fix_Bowl_2, RF_Fix_Bowl_3
+18:38:20 | INFO: Data are loaded, start creating Blender stuff
+18:38:20 | INFO: Blender create Mesh node gift-comb
+18:38:21 | INFO: glTF import finished in 1.06s
+[rf  686s] prop RF_Fix_Comb_1: 1 objects from gift-comb.glb
+[rf  686s] patch 22 add_model 2 copies of prop heartstream/gift-comb, 0.15 x 0.06 x 0.08 m: RF_Fix_Comb_1, RF_Fix_Comb_2
+[rf  686s] patch 23 rotate RF_Fix_Comb_1 euler [90, 0, 20]
+[rf  686s] patch 24 rotate RF_Fix_Comb_2 euler [90, 0, 70]
+[rf  687s] patch 25 drop 2 of 2 objects stand: RF_Fix_Comb_1, RF_Fix_Comb_2
+18:38:22 | INFO: Data are loaded, start creating Blender stuff
+18:38:22 | INFO: Blender create Mesh node gift-flute
+18:38:23 | INFO: glTF import finished in 1.05s
+[rf  688s] prop RF_Fix_Flute_1: 1 objects from gift-flute.glb
+[rf  688s] patch 26 add_model 2 copies of prop heartstream/gift-flute, 0.11 x 0.26 x 0.05 m: RF_Fix_Flute_1, RF_Fix_Flute_2
+18:38:24 | INFO: Data are loaded, start creating Blender stuff
+18:38:24 | INFO: Blender create Mesh node gift-awl
+18:38:25 | INFO: glTF import finished in 0.95s
+[rf  689s] prop RF_Fix_Awl_1: 1 objects from gift-awl.glb
+[rf  690s] patch 27 add_model 2 copies of prop heartstream/gift-awl, 0.15 x 0.17 x 0.05 m: RF_Fix_Awl_1, RF_Fix_Awl_2
+18:38:26 | INFO: Data are loaded, start creating Blender stuff
+18:38:26 | INFO: Blender create Mesh node gift-scraper
+18:38:27 | INFO: glTF import finished in 1.03s
+[rf  691s] prop RF_Fix_Scraper_1: 1 objects from gift-scraper.glb
+[rf  692s] patch 28 add_model 2 copies of prop heartstream/gift-scraper, 0.22 x 0.19 x 0.03 m: RF_Fix_Scraper_1, RF_Fix_Scraper_2
+[rf  692s] patch 29 add_model 1 copies of prop heartstream/old-carved-hook, 0.18 x 0.14 x 0.20 m: RF_Fix_OldHook_1
+[rf  692s] patch 30 rotate RF_Fix_OldHook_1 euler [90, 0, 35]
+[rf  692s] patch 31 drop 1 of 1 objects stand: RF_Fix_OldHook_1
+[rf  692s] patch 32 light_set lt-s3_hold-skin-diffuse, lt-s3_hold_turn-skin-diffuse
+[rf  692s] patch 33 light_set RF_beast_hold_Raft_Glow
+[rf  692s] patch 34 light_add RF_Fix_Light_Blood1 POINT 55
+[rf  692s] patch 35 light_add RF_Fix_Light_Blood2 POINT 55
+[rf  692s] patch 36 light_add RF_Fix_Light_Blood3 POINT 55
+[rf  692s] patch 37 light_add RF_Fix_Light_Blood4 POINT 55
+[rf  692s] patch 38 light_add RF_Fix_Light_Blood5 POINT 55
+[rf  692s] patch 39 light_add RF_Fix_Light_Blood6 POINT 70
+[rf  692s] patch 40 light_add RF_Fix_Light_Lamp POINT 40
+[rf  692s] patch 41 light_add RF_Fix_Light_LampSmall POINT 18
+[rf  696s] patch 42 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  698s] patch 43 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  702s] patch 44 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  705s] patch 45 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  711s] patch 46 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf  717s] patch 47 camera_pose RF_Cam_Story_05_leading: position 1 of 3 accepted
+[rf  723s] patch 48 camera_pose RF_Cam_Story_06_dutch: position 1 of 3 accepted
+[rf  729s] patch 49 camera_pose RF_Cam_Story_07_leading: position 1 of 3 accepted
+[rf  734s] patch 50 camera_pose RF_Cam_Story_08_low: position 1 of 3 accepted
+[rf  740s] patch 51 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  740s] patch beast-hold.json: 52 of 52 ops done, 0 failed
+Info: Packed 1 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  741s] saved refined.blend: 1204 -> 214492 triangles, 64 objects added
+[rf  741s] REFINE OK heartstream/beast-hold in 741s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
