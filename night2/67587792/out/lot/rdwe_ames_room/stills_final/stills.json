@@ -1,0 +1,110 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.2427,
+   "dark_share": 0.051,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.1968,
+   "dark_share": 0.1307,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.2309,
+   "dark_share": 0.0421,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2877,
+   "dark_share": 0.0425,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.192,
+   "dark_share": 0.055,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.257,
+   "dark_share": 0.0624,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.1976,
+   "dark_share": 0.1458,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": 0.1636,
+   "dark_share": 0.0892,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.1882,
+   "dark_share": 0.2686,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_reveal": {
+   "mean_luma": 0.2509,
+   "dark_share": 0.0217,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_dutch": {
+   "mean_luma": 0.1808,
+   "dark_share": 0.1001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.19,
+   "dark_share": 0.4854,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_reveal": {
+   "mean_luma": 0.1359,
+   "dark_share": 0.0533,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2318,
+   "dark_share": 0.0851,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": 0.1792,
+   "dark_share": 0.4102,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
