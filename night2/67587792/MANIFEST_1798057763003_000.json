@@ -1,0 +1,20 @@
+[
+{
+"path": "out/wdi/outskirts_chapel/build.log",
+"size": 1618,
+"sha256": "592ab4ea337b1c984624b462ecf00c704c3df189b070417e0ac5cd727451bae3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/logs/build.log",
+"size": 1865,
+"sha256": "e16fb3d55f47e6da21d842738f60d6edcad6b8aa0985efbbf14dc0f8641351bb",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_chapel/outskirts_chapel.fail",
+"size": 282,
+"sha256": "8d7e6b619fa511a839bbd4b3b6b66223fccd0a1eeb46fb8edb93d7b777deb8a4",
+"parts": 0
+}
+]
