@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/man-eater/cold-store/cold-store.final.ok",
+"size": 70,
+"sha256": "d80a232dbeb0df62a5e2079801add908bece903c28c1180bfae5839e03557a3d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/logs/sheet.log",
+"size": 179,
+"sha256": "2d51f66472526d44601b72f6f39d7481fdf20b8920b33d09c74845635d5cec4b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/logs/stills_final.log",
+"size": 3395,
+"sha256": "746fd1a67a2dbf317eb65715fbcedf297c2d36b2a3b8ab28a21c01703786d46a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/sheet.jpg",
+"size": 1176938,
+"sha256": "9186e0f0de4e71366f9f7d8035d21649c6dcd7287254b15cc89c5a6f08eb60b9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Detail.jpg",
+"size": 286271,
+"sha256": "d972c3d42982f1a7ce092d6f8be11c6e622ee3915f8f0e34e8f648a5fa0d93f2",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Entrance.jpg",
+"size": 401370,
+"sha256": "eec7318e770973301c89ee3f351755aaf0e55c44560d53345eeae21172f143a3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Fix_Forklift.jpg",
+"size": 245906,
+"sha256": "839668e25a0791111eec164bb297d58ad616cd6d4df562536c03a0085385b9d7",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 413857,
+"sha256": "a157e2a4ca9247a35cf1cfaf9a31b076a420abc45e05c0c22ba7de4586b03985",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Group.jpg",
+"size": 331809,
+"sha256": "64cbc53031df46e83367ec1c7e932d89f4cabbdd9fd6454f2a8312527b69fef9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 414263,
+"sha256": "5692a281dccfaf1017695e859edc75d71ed7bee2af5a52ec0ad973ad249703a1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 291586,
+"sha256": "a9b91f449b7e405da255f0e4192a0b23687d9e8f585f802cd35701ef0e7cabfe",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 290914,
+"sha256": "7f74f3094fbb3a7cbb0d7d864590ec0522f137037ee8c3e6199e1c499a700a2a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 335907,
+"sha256": "380a3a49a731f6e0f0d460ae0f457b0c875c2686719cc09c8d2b4fa3b722dd51",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 161261,
+"sha256": "edb0a2ef7bbf34770033819188c6035f901e2831e59c14da9bfec79f363db9f2",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 185407,
+"sha256": "8b7b8f29d59e1218af7f6a81327358c43e5550dbee9febb86ea92c768b71b94e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/RF_Cam_Wide.jpg",
+"size": 372487,
+"sha256": "5f462d1250fa42305a08e073cc5aa3fe6bc8848a943f85cf75708018147fa512",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/d1_duty_coldstore.jpg",
+"size": 294491,
+"sha256": "ed2f1eb70b2df17d96545de4b6e3b82973729591f55141f666f718e750cf383e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cold-store/stills_final/stills.json",
+"size": 1847,
+"sha256": "18746eca759f2f704cd1970b5241c4428a1543755733ff884d83d831fe233471",
+"parts": 0
+}
+]
