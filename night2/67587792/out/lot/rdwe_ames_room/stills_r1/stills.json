@@ -1,0 +1,110 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.2285,
+   "dark_share": 0.0869,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.2421,
+   "dark_share": 0.117,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.2293,
+   "dark_share": 0.1604,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1965,
+   "dark_share": 0.1401,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2216,
+   "dark_share": 0.0844,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2201,
+   "dark_share": 0.0814,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2178,
+   "dark_share": 0.1594,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": 0.2466,
+   "dark_share": 0.1627,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.2164,
+   "dark_share": 0.1924,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_reveal": {
+   "mean_luma": 0.2575,
+   "dark_share": 0.0859,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_dutch": {
+   "mean_luma": 0.166,
+   "dark_share": 0.0831,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.2411,
+   "dark_share": 0.194,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_reveal": {
+   "mean_luma": 0.2217,
+   "dark_share": 0.0541,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2218,
+   "dark_share": 0.1587,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: map view, black corner"
+  }
+ },
+ "warnings": []
+}

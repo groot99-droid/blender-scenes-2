@@ -1,0 +1,50 @@
+00:00.723  blend            | Read blend: "/workspace/job/out/lot/rdwe_ames_room/refined.blend"
+00:01.350  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.768  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+00:32.977  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 32s
+00:36.879  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+01:04.569  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/2_wide.jpg'
+RENDERED 2_wide in 32s
+01:06.508  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+01:20.208  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 16s
+01:22.178  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+01:36.663  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 16s
+01:38.664  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+01:59.438  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 23s
+02:03.410  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+02:31.559  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 32s
+02:35.439  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+02:55.415  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 24s
+02:58.400  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+03:19.244  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 24s
+03:22.210  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+03:48.710  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 29s
+03:52.332  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+04:14.386  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 26s
+04:18.431  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+04:49.285  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_05_dutch.jpg'
+RENDERED RF_Cam_Story_05_dutch in 35s
+04:54.316  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+05:27.723  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 38s
+05:32.705  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+06:04.847  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Story_07_reveal.jpg'
+RENDERED RF_Cam_Story_07_reveal in 37s
+06:10.140  render           | Saved: '/tmp/cat_probe_zmi7a9w1/probe.jpg'
+06:44.727  render           | Saved: '/workspace/job/out/lot/rdwe_ames_room/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 40s
+SKIPPED plan: fix: map view, black corner
+CAT DONE /workspace/job/out/lot/rdwe_ames_room/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
