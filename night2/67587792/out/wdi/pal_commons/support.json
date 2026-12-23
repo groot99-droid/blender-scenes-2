@@ -1,0 +1,2836 @@
+{
+ "scene": "refined.blend",
+ "seconds": 183.6,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 103,
+  "islands": 59746,
+  "tested_nodes": 7316,
+  "unsupported_bodies": 117,
+  "tris": 2422438,
+  "skipped_hang": [
+   "RF_pal_commons_Fire_Embers",
+   "RF_pal_commons_Fire_Flame",
+   "RF_pal_commons_Fire_Logs",
+   "RF_pal_commons_LaneMist",
+   "RF_pal_commons_PipeSmoke",
+   "RF_pal_commons_YardHaze"
+  ],
+  "skipped_scatter": 3,
+  "cameras": 8
+ },
+ "findings": [
+  {
+   "object": "RF_pal_commons_Quay",
+   "island": 1,
+   "size_m": 123.098,
+   "pos": [
+    71.787,
+    -0.187,
+    -4.048
+   ],
+   "bbox_min": [
+    28.0,
+    -40.0,
+    -4.6
+   ],
+   "bbox_max": [
+    120.0,
+    40.0,
+    12.4
+   ],
+   "cam_dist": 58.23,
+   "score": 6.0309,
+   "tris": 110,
+   "islands_in_body": 7,
+   "body_objects": [
+    "RF_pal_commons_LaneThings",
+    "RF_pal_commons_Quay"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 7882.4,
+   "near": "RF_pal_commons_Quay",
+   "note": "no contact",
+   "still": "s00.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_End_W",
+   "island": 0,
+   "size_m": 18.666,
+   "pos": [
+    -12.56,
+    -3.34,
+    5.592
+   ],
+   "bbox_min": [
+    -20.0,
+    -6.696,
+    -0.537
+   ],
+   "bbox_max": [
+    -11.58,
+    0.65,
+    14.416
+   ],
+   "cam_dist": 11.26,
+   "score": 3.9263,
+   "tris": 43572,
+   "islands_in_body": 391,
+   "body_objects": [
+    "RF_pal_commons_End_W"
+   ],
+   "assembly": "RF_pal_commons_End",
+   "kind": "leaning on air",
+   "gap_mm": 1803.1,
+   "near": "RF_pal_commons_S_House3",
+   "overhang_mm": 412.7,
+   "contacts": 16,
+   "touches": [
+    "RF_pal_commons_End_W",
+    "RF_pal_commons_LaneSetts",
+    "RF_pal_commons_N_West"
+   ],
+   "still": "s01.png",
+   "view_dir": [
+    0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_LaneSetts",
+   "island": 0,
+   "size_m": 40.437,
+   "pos": [
+    8.0,
+    -3.0,
+    -1.376
+   ],
+   "bbox_min": [
+    -12.02,
+    -5.27,
+    -3.072
+   ],
+   "bbox_max": [
+    28.02,
+    -0.73,
+    0.297
+   ],
+   "cam_dist": 5.14,
+   "score": 3.7243,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneSetts"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true,
+   "still": "s02.png",
+   "view_dir": [
+    -0.85,
+    0.0,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack2",
+   "island": 81,
+   "size_m": 17.169,
+   "pos": [
+    19.331,
+    17.237,
+    4.682
+   ],
+   "bbox_min": [
+    18.18,
+    10.294,
+    -0.6
+   ],
+   "bbox_max": [
+    24.6,
+    21.15,
+    11.05
+   ],
+   "cam_dist": 18.06,
+   "score": 2.4461,
+   "tris": 41014,
+   "islands_in_body": 393,
+   "body_objects": [
+    "RF_pal_commons_YardBack2"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 1058.5,
+   "near": "RF_pal_commons_Yard_Things",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_YardBack2"
+   ],
+   "still": "s03.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_N_West",
+   "island": 2550,
+   "size_m": 6.695,
+   "pos": [
+    -4.25,
+    1.298,
+    3.362
+   ],
+   "bbox_min": [
+    -5.35,
+    -0.15,
+    0.456
+   ],
+   "bbox_max": [
+    -3.15,
+    2.25,
+    6.306
+   ],
+   "cam_dist": 5.54,
+   "score": 2.3507,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_N_West"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 55.0,
+   "near": "RF_pal_commons_N_West",
+   "note": "no contact",
+   "still": "s04.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Tavern_Upper",
+   "island": 6315,
+   "size_m": 3.961,
+   "pos": [
+    10.15,
+    0.675,
+    3.825
+   ],
+   "bbox_min": [
+    9.1,
+    -0.75,
+    2.65
+   ],
+   "bbox_max": [
+    11.2,
+    1.65,
+    5.0
+   ],
+   "cam_dist": 2.75,
+   "score": 2.0656,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Tavern_Upper"
+   ],
+   "assembly": "RF_pal_commons_Tavern",
+   "kind": "leaning on air",
+   "gap_mm": 223.0,
+   "near": "RF_pal_commons_Tavern_Upper",
+   "overhang_mm": 1064.4,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_commons_Inside_Shell"
+   ],
+   "still": "s05.png",
+   "view_dir": [
+    0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_N_West",
+   "island": 1319,
+   "size_m": 4.598,
+   "pos": [
+    -6.55,
+    0.542,
+    1.281
+   ],
+   "bbox_min": [
+    -7.73,
+    -0.45,
+    -0.544
+   ],
+   "bbox_max": [
+    -5.37,
+    1.05,
+    3.106
+   ],
+   "cam_dist": 4.94,
+   "score": 1.7371,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_N_West"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 20.0,
+   "near": "RF_pal_commons_N_West",
+   "note": "no contact",
+   "still": "s06.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_End_W",
+   "island": 291,
+   "size_m": 6.719,
+   "pos": [
+    -14.05,
+    -3.0,
+    6.596
+   ],
+   "bbox_min": [
+    -15.0,
+    -4.07,
+    3.613
+   ],
+   "bbox_max": [
+    -12.6,
+    -1.93,
+    9.513
+   ],
+   "cam_dist": 9.38,
+   "score": 1.6279,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_End_W"
+   ],
+   "assembly": "RF_pal_commons_End",
+   "kind": "floating",
+   "gap_mm": 2724.4,
+   "near": "RF_pal_commons_S_House3",
+   "note": "no contact",
+   "still": "s07.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_End_W",
+   "island": 294,
+   "size_m": 6.719,
+   "pos": [
+    -14.05,
+    -0.667,
+    6.596
+   ],
+   "bbox_min": [
+    -15.0,
+    -1.737,
+    3.613
+   ],
+   "bbox_max": [
+    -12.6,
+    0.403,
+    9.513
+   ],
+   "cam_dist": 10.05,
+   "score": 1.545,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_End_W"
+   ],
+   "assembly": "RF_pal_commons_End",
+   "kind": "floating",
+   "gap_mm": 2453.9,
+   "near": "RF_pal_commons_N_West",
+   "note": "no contact",
+   "still": "s08.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_N_West",
+   "island": 1383,
+   "size_m": 4.398,
+   "pos": [
+    -6.55,
+    1.298,
+    4.806
+   ],
+   "bbox_min": [
+    -7.62,
+    -0.15,
+    3.306
+   ],
+   "bbox_max": [
+    -5.48,
+    2.25,
+    6.306
+   ],
+   "cam_dist": 6.52,
+   "score": 1.3859,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_N_West"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 55.0,
+   "near": "RF_pal_commons_N_West",
+   "note": "no contact",
+   "still": "s09.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_N_West",
+   "island": 177,
+   "size_m": 6.298,
+   "pos": [
+    -9.55,
+    3.25,
+    9.471
+   ],
+   "bbox_min": [
+    -10.03,
+    2.84,
+    6.556
+   ],
+   "bbox_max": [
+    -9.07,
+    3.66,
+    12.726
+   ],
+   "cam_dist": 11.78,
+   "score": 1.2778,
+   "tris": 256,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_commons_N_West"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_commons_N_West",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_N_West"
+   ],
+   "still": "s10.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack0",
+   "island": 2075,
+   "size_m": 6.608,
+   "pos": [
+    4.438,
+    24.647,
+    3.024
+   ],
+   "bbox_min": [
+    3.338,
+    23.2,
+    0.16
+   ],
+   "bbox_max": [
+    5.537,
+    25.6,
+    5.91
+   ],
+   "cam_dist": 13.72,
+   "score": 1.1858,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_YardBack0"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 331.5,
+   "near": "RF_pal_commons_YardBack0",
+   "note": "no contact",
+   "still": "s11.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack2",
+   "island": 1725,
+   "size_m": 6.608,
+   "pos": [
+    20.647,
+    11.813,
+    3.024
+   ],
+   "bbox_min": [
+    19.2,
+    10.712,
+    0.16
+   ],
+   "bbox_max": [
+    21.6,
+    12.913,
+    5.91
+   ],
+   "cam_dist": 14.02,
+   "score": 1.1647,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_YardBack2"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 2000.0,
+   "near": "RF_pal_commons_Yard_Things",
+   "note": "no contact",
+   "still": "s12.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack0",
+   "island": 2996,
+   "size_m": 6.608,
+   "pos": [
+    6.813,
+    24.647,
+    3.024
+   ],
+   "bbox_min": [
+    5.713,
+    23.2,
+    0.16
+   ],
+   "bbox_max": [
+    7.912,
+    25.6,
+    5.91
+   ],
+   "cam_dist": 14.36,
+   "score": 1.1416,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_YardBack0"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 90.5,
+   "near": "RF_pal_commons_YardBack0",
+   "note": "no contact",
+   "still": "s13.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack1",
+   "island": 1412,
+   "size_m": 7.643,
+   "pos": [
+    13.244,
+    25.061,
+    3.483
+   ],
+   "bbox_min": [
+    11.92,
+    22.9,
+    -0.84
+   ],
+   "bbox_max": [
+    14.28,
+    25.6,
+    5.91
+   ],
+   "cam_dist": 17.43,
+   "score": 1.1223,
+   "tris": 764,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_commons_YardBack1"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 243.1,
+   "near": "RF_pal_commons_YardBack1",
+   "note": "no contact",
+   "still": "s14.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_End_W",
+   "island": 293,
+   "size_m": 4.36,
+   "pos": [
+    -14.048,
+    -0.667,
+    1.913
+   ],
+   "bbox_min": [
+    -15.0,
+    -1.767,
+    0.463
+   ],
+   "bbox_max": [
+    -12.6,
+    0.433,
+    3.363
+   ],
+   "cam_dist": 8.74,
+   "score": 1.114,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_End_W"
+   ],
+   "assembly": "RF_pal_commons_End",
+   "kind": "floating",
+   "gap_mm": 605.5,
+   "near": "RF_pal_commons_LaneSetts",
+   "note": "no contact",
+   "still": "s15.png",
+   "view_dir": [
+    -0.0,
+    -0.85,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack2",
+   "island": 1727,
+   "size_m": 6.608,
+   "pos": [
+    20.647,
+    14.438,
+    3.024
+   ],
+   "bbox_min": [
+    19.2,
+    13.337,
+    0.16
+   ],
+   "bbox_max": [
+    21.6,
+    15.538,
+    5.91
+   ],
+   "cam_dist": 16.13,
+   "score": 1.0362,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_YardBack2"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 1921.0,
+   "near": "RF_pal_commons_Yard_Things",
+   "note": "no contact",
+   "still": "s16.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_End_W",
+   "island": 4,
+   "size_m": 5.936,
+   "pos": [
+    -16.0,
+    -6.05,
+    12.676
+   ],
+   "bbox_min": [
+    -16.41,
+    -6.53,
+    9.763
+   ],
+   "bbox_max": [
+    -15.59,
+    -5.57,
+    15.563
+   ],
+   "cam_dist": 14.98,
+   "score": 0.9902,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_End_W"
+   ],
+   "assembly": "RF_pal_commons_End",
+   "kind": "floating",
+   "gap_mm": 5670.3,
+   "near": "RF_pal_commons_S_House3",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_End_W"
+   ],
+   "still": "s17.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack0",
+   "island": 1098,
+   "size_m": 4.598,
+   "pos": [
+    2.063,
+    23.892,
+    0.985
+   ],
+   "bbox_min": [
+    0.882,
+    22.9,
+    -0.84
+   ],
+   "bbox_max": [
+    3.243,
+    24.4,
+    2.81
+   ],
+   "cam_dist": 12.68,
+   "score": 0.88,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_YardBack0"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 95.0,
+   "near": "RF_pal_commons_YardBack0",
+   "note": "no contact",
+   "still": "s18.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack1",
+   "island": 2609,
+   "size_m": 6.608,
+   "pos": [
+    16.1,
+    24.647,
+    3.024
+   ],
+   "bbox_min": [
+    15.0,
+    23.2,
+    0.16
+   ],
+   "bbox_max": [
+    17.2,
+    25.6,
+    5.91
+   ],
+   "cam_dist": 19.64,
+   "score": 0.8756,
+   "tris": 720,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_YardBack1"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 153.0,
+   "near": "RF_pal_commons_YardBack1",
+   "note": "no contact",
+   "still": "s19.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Oilskins",
+   "island": 5,
+   "size_m": 1.144,
+   "pos": [
+    1.399,
+    0.088,
+    1.189
+   ],
+   "bbox_min": [
+    1.16,
+    0.019,
+    0.74
+   ],
+   "bbox_max": [
+    1.64,
+    0.139,
+    1.772
+   ],
+   "cam_dist": 1.06,
+   "score": 0.8451,
+   "tris": 328,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_Oilskins"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 16.8,
+   "near": "RF_pal_commons_Inside_Shell",
+   "note": "no contact",
+   "still": "s20.png",
+   "view_dir": [
+    -0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Oilskins",
+   "island": 0,
+   "size_m": 1.144,
+   "pos": [
+    0.4,
+    0.088,
+    1.191
+   ],
+   "bbox_min": [
+    0.16,
+    0.019,
+    0.74
+   ],
+   "bbox_max": [
+    0.64,
+    0.14,
+    1.772
+   ],
+   "cam_dist": 1.15,
+   "score": 0.8269,
+   "tris": 328,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_Oilskins"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 17.0,
+   "near": "RF_pal_commons_Inside_Shell",
+   "note": "no contact",
+   "still": "s21.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack0",
+   "island": 135,
+   "size_m": 5.05,
+   "pos": [
+    -1.05,
+    25.6,
+    8.434
+   ],
+   "bbox_min": [
+    -1.53,
+    25.19,
+    6.16
+   ],
+   "bbox_max": [
+    -0.57,
+    26.01,
+    11.05
+   ],
+   "cam_dist": 16.38,
+   "score": 0.7818,
+   "tris": 256,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_commons_YardBack0"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_commons_YardBack0",
+   "note": "no contact",
+   "still": "s22.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack0",
+   "island": 1135,
+   "size_m": 4.33,
+   "pos": [
+    2.062,
+    24.645,
+    4.46
+   ],
+   "bbox_min": [
+    0.993,
+    23.2,
+    3.01
+   ],
+   "bbox_max": [
+    3.132,
+    25.6,
+    5.91
+   ],
+   "cam_dist": 13.67,
+   "score": 0.7791,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_YardBack0"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 130.0,
+   "near": "RF_pal_commons_YardBack0",
+   "note": "no contact",
+   "still": "s23.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_commons_YardBack2",
+   "island": 1397,
+   "size_m": 4.598,
+   "pos": [
+    19.892,
+    17.063,
+    0.985
+   ],
+   "bbox_min": [
+    18.9,
+    15.882,
+    -0.84
+   ],
+   "bbox_max": [
+    20.4,
+    18.243,
+    2.81
+   ],
+   "cam_dist": 17.98,
+   "score": 0.6576,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_YardBack2"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 1684.2,
+   "near": "RF_pal_commons_Yard_Things",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneThings",
+   "island": 51,
+   "size_m": 0.793,
+   "pos": [
+    16.8,
+    -2.38,
+    0.7
+   ],
+   "bbox_min": [
+    16.6,
+    -2.4,
+    0.359
+   ],
+   "bbox_max": [
+    17.0,
+    -2.361,
+    1.043
+   ],
+   "cam_dist": 1.48,
+   "score": 0.5308,
+   "tris": 60,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 229.6,
+   "near": "RF_pal_commons_LaneThings",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Tavern_Upper",
+   "island": 2553,
+   "size_m": 1.577,
+   "pos": [
+    3.8,
+    -0.65,
+    7.844
+   ],
+   "bbox_min": [
+    3.105,
+    -0.65,
+    7.595
+   ],
+   "bbox_max": [
+    4.495,
+    -0.65,
+    8.341
+   ],
+   "cam_dist": 6.52,
+   "score": 0.4972,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Tavern_Upper"
+   ],
+   "assembly": "RF_pal_commons_Tavern",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_commons_Tavern_Upper",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Tavern_Upper",
+   "island": 7790,
+   "size_m": 1.577,
+   "pos": [
+    12.1,
+    -0.65,
+    7.844
+   ],
+   "bbox_min": [
+    11.405,
+    -0.65,
+    7.595
+   ],
+   "bbox_max": [
+    12.795,
+    -0.65,
+    8.341
+   ],
+   "cam_dist": 6.65,
+   "score": 0.4905,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Tavern_Upper"
+   ],
+   "assembly": "RF_pal_commons_Tavern",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_commons_Tavern_Upper",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_YardWet",
+   "island": 0,
+   "size_m": 1.456,
+   "pos": [
+    7.192,
+    14.303,
+    0.027
+   ],
+   "bbox_min": [
+    6.718,
+    13.82,
+    0.027
+   ],
+   "bbox_max": [
+    7.705,
+    14.89,
+    0.027
+   ],
+   "cam_dist": 6.6,
+   "score": 0.4553,
+   "tris": 40,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_YardWet"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 17.6,
+   "near": "RF_pal_commons_Yard",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneLanterns",
+   "island": 7,
+   "size_m": 0.784,
+   "pos": [
+    -4.0,
+    -4.784,
+    2.605
+   ],
+   "bbox_min": [
+    -4.104,
+    -5.22,
+    2.376
+   ],
+   "bbox_max": [
+    -3.896,
+    -4.646,
+    2.867
+   ],
+   "cam_dist": 2.27,
+   "score": 0.4462,
+   "tris": 420,
+   "islands_in_body": 9,
+   "body_objects": [
+    "RF_pal_commons_LaneLanterns"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 54.2,
+   "near": "RF_pal_commons_S_House3",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneThings",
+   "island": 26,
+   "size_m": 0.738,
+   "pos": [
+    14.7,
+    -1.6,
+    0.908
+   ],
+   "bbox_min": [
+    14.5,
+    -1.619,
+    0.6
+   ],
+   "bbox_max": [
+    14.9,
+    -1.581,
+    1.219
+   ],
+   "cam_dist": 2.28,
+   "score": 0.4198,
+   "tris": 60,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 127.0,
+   "near": "RF_pal_commons_LaneThings",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneThings",
+   "island": 57,
+   "size_m": 0.725,
+   "pos": [
+    18.2,
+    -2.9,
+    0.608
+   ],
+   "bbox_min": [
+    18.0,
+    -2.919,
+    0.307
+   ],
+   "bbox_max": [
+    18.4,
+    -2.88,
+    0.91
+   ],
+   "cam_dist": 2.43,
+   "score": 0.4003,
+   "tris": 60,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 773.9,
+   "near": "RF_pal_commons_LaneThings",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneThings",
+   "island": 43,
+   "size_m": 0.576,
+   "pos": [
+    15.4,
+    -1.86,
+    0.955
+   ],
+   "bbox_min": [
+    15.2,
+    -1.878,
+    0.75
+   ],
+   "bbox_max": [
+    15.6,
+    -1.84,
+    1.162
+   ],
+   "cam_dist": 1.84,
+   "score": 0.3572,
+   "tris": 60,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 124.9,
+   "near": "RF_pal_commons_LaneThings",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Yard_Things",
+   "island": 571,
+   "size_m": 1.229,
+   "pos": [
+    9.288,
+    14.079,
+    0.048
+   ],
+   "bbox_min": [
+    8.923,
+    13.585,
+    0.03
+   ],
+   "bbox_max": [
+    9.653,
+    14.573,
+    0.065
+   ],
+   "cam_dist": 8.27,
+   "score": 0.3271,
+   "tris": 28,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Yard_Things"
+   ],
+   "assembly": "RF_pal_commons_Yard",
+   "kind": "floating",
+   "gap_mm": 20.4,
+   "near": "RF_pal_commons_YardFlags2_1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_Yard_Things"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Yard_Things",
+   "island": 468,
+   "size_m": 1.082,
+   "pos": [
+    8.004,
+    14.997,
+    2.034
+   ],
+   "bbox_min": [
+    7.715,
+    14.715,
+    1.648
+   ],
+   "bbox_max": [
+    8.285,
+    15.285,
+    2.37
+   ],
+   "cam_dist": 7.38,
+   "score": 0.3127,
+   "tris": 560,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_Yard_Things"
+   ],
+   "assembly": "RF_pal_commons_Yard",
+   "kind": "floating",
+   "gap_mm": 517.1,
+   "near": "RF_pal_commons_PillarChain",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Yard_Things",
+   "island": 625,
+   "size_m": 1.353,
+   "pos": [
+    11.287,
+    16.619,
+    0.54
+   ],
+   "bbox_min": [
+    10.884,
+    16.14,
+    0.27
+   ],
+   "bbox_max": [
+    11.716,
+    17.06,
+    0.81
+   ],
+   "cam_dist": 11.09,
+   "score": 0.2881,
+   "tris": 1266,
+   "islands_in_body": 5,
+   "body_objects": [
+    "RF_pal_commons_Yard_Things"
+   ],
+   "assembly": "RF_pal_commons_Yard",
+   "kind": "floating",
+   "gap_mm": 262.6,
+   "near": "RF_pal_commons_YardFlags2_1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Yard_Things",
+   "island": 466,
+   "size_m": 0.957,
+   "pos": [
+    7.994,
+    15.001,
+    1.28
+   ],
+   "bbox_min": [
+    7.765,
+    14.772,
+    0.928
+   ],
+   "bbox_max": [
+    8.223,
+    15.23,
+    1.632
+   ],
+   "cam_dist": 7.39,
+   "score": 0.2763,
+   "tris": 392,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Yard_Things"
+   ],
+   "assembly": "RF_pal_commons_Yard",
+   "kind": "floating",
+   "gap_mm": 16.0,
+   "near": "RF_pal_commons_Yard_Things",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_Yard_Things"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Licence",
+   "island": 0,
+   "size_m": 0.4,
+   "pos": [
+    1.3,
+    -0.745,
+    1.55
+   ],
+   "bbox_min": [
+    1.18,
+    -0.753,
+    1.39
+   ],
+   "bbox_max": [
+    1.42,
+    -0.744,
+    1.71
+   ],
+   "cam_dist": 1.77,
+   "score": 0.2514,
+   "tris": 330,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Licence"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 13.6,
+   "near": "RF_pal_commons_Tavern_Ground",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_DoorThings",
+   "island": 6,
+   "size_m": 1.87,
+   "pos": [
+    2.55,
+    -1.3,
+    -0.798
+   ],
+   "bbox_min": [
+    1.85,
+    -1.9,
+    -0.955
+   ],
+   "bbox_max": [
+    3.25,
+    -0.7,
+    -0.641
+   ],
+   "cam_dist": 2.75,
+   "score": 0.2439,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.05,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_YardWet",
+   "island": 2,
+   "size_m": 0.939,
+   "pos": [
+    8.868,
+    15.898,
+    0.027
+   ],
+   "bbox_min": [
+    8.578,
+    15.57,
+    0.027
+   ],
+   "bbox_max": [
+    9.225,
+    16.25,
+    0.027
+   ],
+   "cam_dist": 8.8,
+   "score": 0.2386,
+   "tris": 40,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_YardWet"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 16.4,
+   "near": "RF_pal_commons_YardFlags2_1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_DoorThings",
+   "island": 7,
+   "size_m": 1.694,
+   "pos": [
+    2.55,
+    -1.15,
+    -0.584
+   ],
+   "bbox_min": [
+    1.85,
+    -1.6,
+    -0.741
+   ],
+   "bbox_max": [
+    3.25,
+    -0.7,
+    -0.427
+   ],
+   "cam_dist": 2.58,
+   "score": 0.2274,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_DoorThings",
+   "island": 8,
+   "size_m": 1.555,
+   "pos": [
+    2.55,
+    -1.0,
+    -0.371
+   ],
+   "bbox_min": [
+    1.85,
+    -1.3,
+    -0.527
+   ],
+   "bbox_max": [
+    3.25,
+    -0.7,
+    -0.214
+   ],
+   "cam_dist": 2.44,
+   "score": 0.2146,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.55,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Oilskins",
+   "island": 6,
+   "size_m": 0.284,
+   "pos": [
+    1.4,
+    0.12,
+    1.834
+   ],
+   "bbox_min": [
+    1.305,
+    0.027,
+    1.78
+   ],
+   "bbox_max": [
+    1.495,
+    0.213,
+    1.88
+   ],
+   "cam_dist": 0.99,
+   "score": 0.213,
+   "tris": 70,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Oilskins"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 25.1,
+   "near": "RF_pal_commons_Inside_Shell",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Oilskins",
+   "island": 1,
+   "size_m": 0.284,
+   "pos": [
+    0.4,
+    0.12,
+    1.834
+   ],
+   "bbox_min": [
+    0.305,
+    0.027,
+    1.78
+   ],
+   "bbox_max": [
+    0.495,
+    0.213,
+    1.88
+   ],
+   "cam_dist": 1.09,
+   "score": 0.208,
+   "tris": 70,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Oilskins"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 25.4,
+   "near": "RF_pal_commons_Inside_Shell",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_DoorThings",
+   "island": 9,
+   "size_m": 1.466,
+   "pos": [
+    2.55,
+    -0.85,
+    -0.157
+   ],
+   "bbox_min": [
+    1.85,
+    -1.0,
+    -0.314
+   ],
+   "bbox_max": [
+    3.25,
+    -0.7,
+    0.0
+   ],
+   "cam_dist": 2.31,
+   "score": 0.2072,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.75,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Table1_Benches",
+   "island": 1,
+   "size_m": 1.766,
+   "pos": [
+    7.111,
+    1.163,
+    0.383
+   ],
+   "bbox_min": [
+    6.233,
+    1.081,
+    0.332
+   ],
+   "bbox_max": [
+    7.989,
+    1.245,
+    0.432
+   ],
+   "cam_dist": 4.04,
+   "score": 0.1883,
+   "tris": 9640,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table1_Benches"
+   ],
+   "assembly": "RF_pal_commons_Table1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_S_NetLoft1",
+   "island": 850,
+   "size_m": 0.596,
+   "pos": [
+    22.54,
+    -7.745,
+    4.038
+   ],
+   "bbox_min": [
+    22.449,
+    -7.94,
+    3.827
+   ],
+   "bbox_max": [
+    22.64,
+    -7.55,
+    4.235
+   ],
+   "cam_dist": 9.29,
+   "score": 0.1455,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_S_NetLoft1"
+   ],
+   "assembly": "RF_pal_commons_S",
+   "kind": "floating",
+   "gap_mm": 17.9,
+   "near": "RF_pal_commons_S_NetLoft1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_S_NetLoft1"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_S_NetLoft1",
+   "island": 643,
+   "size_m": 0.501,
+   "pos": [
+    21.648,
+    -7.794,
+    4.095
+   ],
+   "bbox_min": [
+    21.523,
+    -7.943,
+    3.925
+   ],
+   "bbox_max": [
+    21.758,
+    -7.632,
+    4.239
+   ],
+   "cam_dist": 8.72,
+   "score": 0.1282,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_S_NetLoft1"
+   ],
+   "assembly": "RF_pal_commons_S",
+   "kind": "floating",
+   "gap_mm": 21.6,
+   "near": "RF_pal_commons_S_NetLoft1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_S_NetLoft1"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Trap",
+   "island": 2,
+   "size_m": 0.807,
+   "pos": [
+    4.3,
+    5.45,
+    0.055
+   ],
+   "bbox_min": [
+    3.9,
+    5.4,
+    0.04
+   ],
+   "bbox_max": [
+    4.7,
+    5.5,
+    0.07
+   ],
+   "cam_dist": 1.85,
+   "score": 0.1248,
+   "tris": 514,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Trap"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BarWare",
+   "island": 52,
+   "size_m": 0.775,
+   "pos": [
+    10.4,
+    2.204,
+    0.62
+   ],
+   "bbox_min": [
+    10.127,
+    2.194,
+    0.345
+   ],
+   "bbox_max": [
+    10.673,
+    2.234,
+    0.895
+   ],
+   "cam_dist": 1.94,
+   "score": 0.1176,
+   "tris": 18244,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BarWare"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Cellar_Casks",
+   "island": 16,
+   "size_m": 1.208,
+   "pos": [
+    7.2,
+    5.55,
+    -2.55
+   ],
+   "bbox_min": [
+    6.6,
+    5.5,
+    -2.6
+   ],
+   "bbox_max": [
+    7.8,
+    5.6,
+    -2.5
+   ],
+   "cam_dist": 4.91,
+   "score": 0.1146,
+   "tris": 1354,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Cellar_Casks"
+   ],
+   "assembly": "RF_pal_commons_Cellar",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BarWare",
+   "island": 26,
+   "size_m": 0.923,
+   "pos": [
+    10.4,
+    4.225,
+    0.1
+   ],
+   "bbox_min": [
+    9.95,
+    4.2,
+    0.0
+   ],
+   "bbox_max": [
+    10.85,
+    4.25,
+    0.2
+   ],
+   "cam_dist": 3.73,
+   "score": 0.1028,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BarWare"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Cellar_Casks",
+   "island": 53,
+   "size_m": 1.208,
+   "pos": [
+    8.9,
+    6.6,
+    -2.55
+   ],
+   "bbox_min": [
+    8.3,
+    6.55,
+    -2.6
+   ],
+   "bbox_max": [
+    9.5,
+    6.65,
+    -2.5
+   ],
+   "cam_dist": 6.55,
+   "score": 0.0949,
+   "tris": 1354,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Cellar_Casks"
+   ],
+   "assembly": "RF_pal_commons_Cellar",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_N_SaltStore",
+   "island": 1237,
+   "size_m": 0.366,
+   "pos": [
+    21.078,
+    2.06,
+    4.418
+   ],
+   "bbox_min": [
+    20.996,
+    1.948,
+    4.302
+   ],
+   "bbox_max": [
+    21.159,
+    2.181,
+    4.533
+   ],
+   "cam_dist": 8.6,
+   "score": 0.0946,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_N_SaltStore"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 22.5,
+   "near": "RF_pal_commons_N_SaltStore",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_N_SaltStore"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_S_NetLoft1",
+   "island": 1435,
+   "size_m": 0.433,
+   "pos": [
+    24.469,
+    -7.818,
+    4.116
+   ],
+   "bbox_min": [
+    24.33,
+    -7.942,
+    3.997
+   ],
+   "bbox_max": [
+    24.606,
+    -7.705,
+    4.232
+   ],
+   "cam_dist": 10.8,
+   "score": 0.0942,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_commons_S_NetLoft1"
+   ],
+   "assembly": "RF_pal_commons_S",
+   "kind": "floating",
+   "gap_mm": 18.2,
+   "near": "RF_pal_commons_S_NetLoft1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_S_NetLoft1"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_N_SaltStore",
+   "island": 1806,
+   "size_m": 0.339,
+   "pos": [
+    22.977,
+    1.982,
+    4.327
+   ],
+   "bbox_min": [
+    22.93,
+    1.871,
+    4.212
+   ],
+   "bbox_max": [
+    23.023,
+    2.103,
+    4.441
+   ],
+   "cam_dist": 9.76,
+   "score": 0.0797,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_N_SaltStore"
+   ],
+   "assembly": "RF_pal_commons_N",
+   "kind": "floating",
+   "gap_mm": 15.0,
+   "near": "RF_pal_commons_N_SaltStore",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_commons_N_SaltStore"
+   ]
+  },
+  {
+   "object": "RF_pal_commons_Trap",
+   "island": 12,
+   "size_m": 0.602,
+   "pos": [
+    5.0,
+    5.2,
+    -2.12
+   ],
+   "bbox_min": [
+    4.985,
+    4.9,
+    -2.136
+   ],
+   "bbox_max": [
+    5.015,
+    5.5,
+    -2.104
+   ],
+   "cam_dist": 3.16,
+   "score": 0.0733,
+   "tris": 288,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Trap"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.37,
+   "inside": "RF_pal_commons_Cellar_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BackRoom",
+   "island": 5,
+   "size_m": 1.144,
+   "pos": [
+    12.3,
+    9.836,
+    1.127
+   ],
+   "bbox_min": [
+    12.08,
+    9.78,
+    0.65
+   ],
+   "bbox_max": [
+    12.52,
+    9.892,
+    1.7
+   ],
+   "cam_dist": 8.87,
+   "score": 0.0723,
+   "tris": 332,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackRoom"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_commons_Tavern_GroundN",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Fireplace",
+   "island": 8,
+   "size_m": 0.612,
+   "pos": [
+    0.3,
+    5.15,
+    0.652
+   ],
+   "bbox_min": [
+    0.11,
+    4.963,
+    0.48
+   ],
+   "bbox_max": [
+    0.49,
+    5.337,
+    0.78
+   ],
+   "cam_dist": 4.11,
+   "score": 0.0646,
+   "tris": 6238,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Fireplace"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BackShutters",
+   "island": 6,
+   "size_m": 1.045,
+   "pos": [
+    14.24,
+    9.966,
+    1.499
+   ],
+   "bbox_min": [
+    14.156,
+    9.952,
+    0.984
+   ],
+   "bbox_max": [
+    14.324,
+    9.98,
+    2.015
+   ],
+   "cam_dist": 9.35,
+   "score": 0.0635,
+   "tris": 2486,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackShutters"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Tavern_GroundN",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_DoorBracket",
+   "island": 0,
+   "size_m": 0.381,
+   "pos": [
+    2.55,
+    -0.724,
+    2.61
+   ],
+   "bbox_min": [
+    2.535,
+    -0.728,
+    2.42
+   ],
+   "bbox_max": [
+    2.565,
+    -0.72,
+    2.8
+   ],
+   "cam_dist": 1.99,
+   "score": 0.0573,
+   "tris": 153859,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorBracket"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.72,
+   "inside": "RF_pal_commons_Tavern_Ground",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_DoorThings",
+   "island": 16,
+   "size_m": 0.08,
+   "pos": [
+    2.55,
+    -1.12,
+    2.389
+   ],
+   "bbox_min": [
+    2.537,
+    -1.132,
+    2.358
+   ],
+   "bbox_max": [
+    2.563,
+    -1.108,
+    2.43
+   ],
+   "cam_dist": 1.78,
+   "score": 0.0503,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_DoorThings"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_commons_DoorThings",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneLanterns",
+   "island": 26,
+   "size_m": 0.08,
+   "pos": [
+    16.4,
+    -4.75,
+    0.596
+   ],
+   "bbox_min": [
+    16.387,
+    -4.762,
+    0.565
+   ],
+   "bbox_max": [
+    16.413,
+    -4.738,
+    0.637
+   ],
+   "cam_dist": 2.16,
+   "score": 0.0465,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneLanterns"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_commons_LaneLanterns",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_LaneLanterns",
+   "island": 6,
+   "size_m": 0.08,
+   "pos": [
+    -4.0,
+    -4.75,
+    2.484
+   ],
+   "bbox_min": [
+    -4.013,
+    -4.762,
+    2.454
+   ],
+   "bbox_max": [
+    -3.987,
+    -4.738,
+    2.525
+   ],
+   "cam_dist": 2.19,
+   "score": 0.0462,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneLanterns"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 536.5,
+   "near": "RF_pal_commons_S_House3",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_BackRoom",
+   "island": 138,
+   "size_m": 0.103,
+   "pos": [
+    13.529,
+    3.871,
+    0.148
+   ],
+   "bbox_min": [
+    13.479,
+    3.865,
+    0.138
+   ],
+   "bbox_max": [
+    13.579,
+    3.878,
+    0.158
+   ],
+   "cam_dist": 3.73,
+   "score": 0.0458,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackRoom"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 15.0,
+   "near": "RF_pal_commons_BackRoom",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_BackRoom",
+   "island": 17,
+   "size_m": 0.618,
+   "pos": [
+    12.4,
+    9.4,
+    0.177
+   ],
+   "bbox_min": [
+    12.181,
+    9.183,
+    0.166
+   ],
+   "bbox_max": [
+    12.619,
+    9.617,
+    0.206
+   ],
+   "cam_dist": 8.55,
+   "score": 0.0401,
+   "tris": 1266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackRoom"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Tavern_GroundN",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BackRoom",
+   "island": 133,
+   "size_m": 0.101,
+   "pos": [
+    13.503,
+    4.99,
+    0.143
+   ],
+   "bbox_min": [
+    13.453,
+    4.983,
+    0.138
+   ],
+   "bbox_max": [
+    13.553,
+    4.996,
+    0.148
+   ],
+   "cam_dist": 4.64,
+   "score": 0.0397,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackRoom"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 66.8,
+   "near": "RF_pal_commons_BackRoom",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Table2_Trestles",
+   "island": 11,
+   "size_m": 0.279,
+   "pos": [
+    2.464,
+    7.646,
+    0.35
+   ],
+   "bbox_min": [
+    2.449,
+    7.63,
+    0.2
+   ],
+   "bbox_max": [
+    2.482,
+    7.663,
+    0.475
+   ],
+   "cam_dist": 3.7,
+   "score": 0.0312,
+   "tris": 18662,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table2_Trestles"
+   ],
+   "assembly": "RF_pal_commons_Table2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Table1_Trestles",
+   "island": 25,
+   "size_m": 0.279,
+   "pos": [
+    7.859,
+    2.147,
+    0.35
+   ],
+   "bbox_min": [
+    7.845,
+    2.13,
+    0.2
+   ],
+   "bbox_max": [
+    7.878,
+    2.164,
+    0.475
+   ],
+   "cam_dist": 4.09,
+   "score": 0.0295,
+   "tris": 18560,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table1_Trestles"
+   ],
+   "assembly": "RF_pal_commons_Table1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Table3_Things",
+   "island": 2,
+   "size_m": 0.295,
+   "pos": [
+    7.322,
+    7.951,
+    0.901
+   ],
+   "bbox_min": [
+    7.28,
+    7.909,
+    0.785
+   ],
+   "bbox_max": [
+    7.364,
+    7.993,
+    1.055
+   ],
+   "cam_dist": 5.04,
+   "score": 0.0275,
+   "tris": 18430,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table3_Things"
+   ],
+   "assembly": "RF_pal_commons_Table3",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_LaneLanterns",
+   "island": 16,
+   "size_m": 0.08,
+   "pos": [
+    9.5,
+    -4.75,
+    1.246
+   ],
+   "bbox_min": [
+    9.487,
+    -4.762,
+    1.216
+   ],
+   "bbox_max": [
+    9.513,
+    -4.738,
+    1.287
+   ],
+   "cam_dist": 6.13,
+   "score": 0.0263,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneLanterns"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_commons_LaneLanterns",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Card0_4",
+   "island": 0,
+   "size_m": 0.154,
+   "pos": [
+    3.291,
+    2.424,
+    0.789
+   ],
+   "bbox_min": [
+    3.237,
+    2.369,
+    0.787
+   ],
+   "bbox_max": [
+    3.344,
+    2.479,
+    0.792
+   ],
+   "cam_dist": 1.82,
+   "score": 0.0239,
+   "tris": 330,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Card0_4"
+   ],
+   "assembly": "RF_pal_commons_Card0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_LaneLanterns",
+   "island": 36,
+   "size_m": 0.08,
+   "pos": [
+    23.0,
+    -4.75,
+    0.011
+   ],
+   "bbox_min": [
+    22.987,
+    -4.762,
+    -0.02
+   ],
+   "bbox_max": [
+    23.013,
+    -4.738,
+    0.052
+   ],
+   "cam_dist": 7.25,
+   "score": 0.0234,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_LaneLanterns"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_commons_LaneLanterns",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_commons_Card2_5",
+   "island": 0,
+   "size_m": 0.147,
+   "pos": [
+    2.611,
+    7.486,
+    0.789
+   ],
+   "bbox_min": [
+    2.556,
+    7.436,
+    0.787
+   ],
+   "bbox_max": [
+    2.665,
+    7.535,
+    0.793
+   ],
+   "cam_dist": 3.73,
+   "score": 0.0164,
+   "tris": 330,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Card2_5"
+   ],
+   "assembly": "RF_pal_commons_Card2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Card3_8",
+   "island": 0,
+   "size_m": 0.15,
+   "pos": [
+    6.939,
+    7.951,
+    0.791
+   ],
+   "bbox_min": [
+    6.888,
+    7.896,
+    0.789
+   ],
+   "bbox_max": [
+    6.99,
+    8.006,
+    0.794
+   ],
+   "cam_dist": 4.82,
+   "score": 0.0144,
+   "tris": 990,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Card3_8"
+   ],
+   "assembly": "RF_pal_commons_Card3",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Card3_7",
+   "island": 0,
+   "size_m": 0.154,
+   "pos": [
+    7.536,
+    7.942,
+    0.79
+   ],
+   "bbox_min": [
+    7.481,
+    7.888,
+    0.788
+   ],
+   "bbox_max": [
+    7.59,
+    7.997,
+    0.794
+   ],
+   "cam_dist": 5.18,
+   "score": 0.0141,
+   "tris": 330,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Card3_7"
+   ],
+   "assembly": "RF_pal_commons_Card3",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Table0_Benches",
+   "island": 35,
+   "size_m": 0.077,
+   "pos": [
+    3.652,
+    3.337,
+    0.47
+   ],
+   "bbox_min": [
+    3.63,
+    3.306,
+    0.46
+   ],
+   "bbox_max": [
+    3.673,
+    3.367,
+    0.479
+   ],
+   "cam_dist": 1.13,
+   "score": 0.014,
+   "tris": 9302,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table0_Benches"
+   ],
+   "assembly": "RF_pal_commons_Table0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BackRoom",
+   "island": 63,
+   "size_m": 0.103,
+   "pos": [
+    12.849,
+    5.369,
+    0.144
+   ],
+   "bbox_min": [
+    12.808,
+    5.338,
+    0.138
+   ],
+   "bbox_max": [
+    12.89,
+    5.401,
+    0.15
+   ],
+   "cam_dist": 4.76,
+   "score": 0.01,
+   "tris": 740,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BackRoom"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_Table1_Benches",
+   "island": 35,
+   "size_m": 0.079,
+   "pos": [
+    7.812,
+    1.155,
+    0.469
+   ],
+   "bbox_min": [
+    7.79,
+    1.124,
+    0.46
+   ],
+   "bbox_max": [
+    7.834,
+    1.186,
+    0.479
+   ],
+   "cam_dist": 3.94,
+   "score": 0.0085,
+   "tris": 9640,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_Table1_Benches"
+   ],
+   "assembly": "RF_pal_commons_Table1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BarWare",
+   "island": 155,
+   "size_m": 0.05,
+   "pos": [
+    10.877,
+    3.09,
+    1.881
+   ],
+   "bbox_min": [
+    10.865,
+    3.078,
+    1.862
+   ],
+   "bbox_max": [
+    10.889,
+    3.102,
+    1.899
+   ],
+   "cam_dist": 2.24,
+   "score": 0.0072,
+   "tris": 18244,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BarWare"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_commons_BarWare",
+   "island": 14,
+   "size_m": 0.052,
+   "pos": [
+    9.324,
+    3.789,
+    1.259
+   ],
+   "bbox_min": [
+    9.307,
+    3.783,
+    1.241
+   ],
+   "bbox_max": [
+    9.341,
+    3.796,
+    1.278
+   ],
+   "cam_dist": 3.61,
+   "score": 0.0059,
+   "tris": 4048,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_commons_BarWare"
+   ],
+   "assembly": "RF_pal_commons",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_commons_Inside_Shell",
+   "inside_is_shell": true
+  }
+ ]
+}

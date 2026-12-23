@@ -1,0 +1,39 @@
+{
+ "scene": "pal_commons",
+ "family": "port_au_levain",
+ "builder": "pal_kit_1 (builder 2)",
+ "build_s": 11.4,
+ "cameras": [
+  "RF_Cam_01_the_tavern_door",
+  "RF_Cam_02_pol_s_whistle",
+  "RF_Cam_03_rumour_weighed",
+  "RF_Cam_04_the_trap",
+  "RF_Cam_05_the_rum_cellar_is_a_cellar",
+  "RF_Cam_06_the_pillar",
+  "RF_Cam_07_the_fish_lanes",
+  "RF_Cam_08_the_hearth_warden_s_chair"
+ ],
+ "polyhaven": [
+  "brown_mud_dry",
+  "castle_wall_slates",
+  "hessian_230",
+  "monastery_stone_floor",
+  "old_planks_02",
+  "rock_wall_08",
+  "rough_plaster_03",
+  "stone_wall",
+  "weathered_planks",
+  "white_plaster_rough_01",
+  "white_plaster_rough_02",
+  "wood_floor_worn",
+  "worn_rock_natural_01"
+ ],
+ "notes": [
+  "the upper room (dormitory) is not walkable; its windows are lit rooms",
+  "the lighthouse beam is a far spot light through haze volumes",
+  "oilskins are hanging cloth sheets, not solved garments"
+ ],
+ "objects": 152,
+ "triangles": null,
+ "render_s": {}
+}

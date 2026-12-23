@@ -1,0 +1,260 @@
+[
+{
+"path": "out/wdi/pal_commons/logs/build.log",
+"size": 352,
+"sha256": "c108346a7df6738368bfaa0a18099e87fe88573e6f93c67c3435dd6022b907b8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/logs/sheet_r1.log",
+"size": 172,
+"sha256": "313fa566da5df812448144b0f25e43b726002f7b7de0ae3d5f749faed4a31cbf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/logs/stills_r1.log",
+"size": 2947,
+"sha256": "0972aaaa19e7cb013010ea3197284684f6388a239be5eb1236b2a8bc183861c2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/logs/support.log",
+"size": 4930,
+"sha256": "f02089999292c14f48b0b26117b02d3e6394e69449003f1e4b3bb83b3fbe8a42",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/pal_commons.ok",
+"size": 100,
+"sha256": "2c4b8df2c4462cb8059e1cbce3a26a5f377aa945752cae6b4907dcc554b38ea9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/refine.json",
+"size": 957,
+"sha256": "a1084e3ab73a7e49eb8940cebdba04eeb19e4320373b00b2b771ecd083872a91",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/refined.blend",
+"size": 118049588,
+"sha256": "289080a12d4f2747086a3e554c09c0465d7bb70f1c19758e918164b006cd50b7",
+"parts": 2
+},
+{
+"path": "out/wdi/pal_commons/sheet_r1.jpg",
+"size": 828544,
+"sha256": "22a2c9223c9a1d7725cd01baf01a4688c6e637dd6b0ee9762ab5e7196bc7ebf1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_01_the_tavern_door.jpg",
+"size": 324211,
+"sha256": "e2458ab1aedcdf2782f0100f58d7c24b0c955e2657e6a8ce3aaf77bf61a19111",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_02_pol_s_whistle.jpg",
+"size": 662190,
+"sha256": "4c89567d10ebfd349c5e848710c99f01371d394a289d5c237b373ed30bc796df",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_03_rumour_weighed.jpg",
+"size": 276622,
+"sha256": "c76ce45c972385d1fb193121fa314f63553bad6e486e1c486a38bad8fc16025d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_04_the_trap.jpg",
+"size": 205743,
+"sha256": "8f69ea42df02cb54769c9b3b9f1921b54861b832dc39c371591554506a0c4b29",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_05_the_rum_cellar_is_a_cellar.jpg",
+"size": 484898,
+"sha256": "c945674322ac91a004537d8789619a44b8820cd9fcc30ed5269840e1a8c3793f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_06_the_pillar.jpg",
+"size": 272743,
+"sha256": "2a7316bf34e059712851d6328a974c03dfc63c7293d4962ddb726243e814a874",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_07_the_fish_lanes.jpg",
+"size": 278833,
+"sha256": "33981af4c53b65d9a4110ff7f602dc5676d22d77dfb2e66280653907ae586ad4",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/RF_Cam_08_the_hearth_warden_s_chair.jpg",
+"size": 353381,
+"sha256": "28db93155dee5e2c0bb524db5b92df04785bf2a577ddeefb019baf3cfc5dfdba",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_r1/stills.json",
+"size": 1219,
+"sha256": "17b1bdf7d5b5d23196e6bd386f9280da53b76a9e708c5b50c90107dd768f45c6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support.json",
+"size": 47054,
+"sha256": "354c2f2788569e8b8a768ee5f61e2d75b08b3ec2571f7d3ebd6cd0b5a72b155c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_sheet.png",
+"size": 2286779,
+"sha256": "4d9744f350395efac39b1fdd15baf9821e70537ce21d15c894b6989204db27c7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s00.png",
+"size": 94803,
+"sha256": "e77fa791f4b5845e044b7a35bacc0318ebc47c8576a01f6ff34787739ae207f8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s01.png",
+"size": 135936,
+"sha256": "79d1daf040a3dcbb5b0103cbda23d8674d1ea6ecb76e1a1f0210ed77ffbb0eef",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s02.png",
+"size": 153973,
+"sha256": "53850d96ab2b2214562870e15aeb08fee9410b63364d5156f4a3555c98f210f0",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s03.png",
+"size": 28240,
+"sha256": "0a10fb21956bcdf26b5df6948390746886371c258b0d7e9481b1d2e8045c9d8b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s04.png",
+"size": 81479,
+"sha256": "56e36bedcf80b11a41e03ba1f93cff76d138e1639b3ef6e52628fb84036d7b23",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s05.png",
+"size": 89508,
+"sha256": "8ca830f21394d151b981f8cbfa75ff58058e51383f5234d808d45a4d2c33c26a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s06.png",
+"size": 71563,
+"sha256": "01ab578e4ed99e3b3741981c4c15f8e214ada80285081c6211966a0b84072fd1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s07.png",
+"size": 59387,
+"sha256": "50d68fa8a4e212a034920027f8a988ef24a28774855611e01a4baebc7c682435",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s08.png",
+"size": 56405,
+"sha256": "4259c9f92bf1d85af0d4d0da9034d87c39fb4029ce78b9f476b9b11a7675fff6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s09.png",
+"size": 88860,
+"sha256": "2c2055bca4959c51cec4166cbd1dace6344aa363aa77e44b7347b23da8e09f9b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s10.png",
+"size": 107485,
+"sha256": "be9b3eec17033173f8b92f6e93be9882fe08574320ce6739de1b2e68a387b213",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s11.png",
+"size": 97576,
+"sha256": "f365db04a4cea645461974dec90bc5aa456154b4243236f6c6ad9803ff4d776e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s12.png",
+"size": 95610,
+"sha256": "8b660dd2bbd2382994db5b27efdab0a985043e7bb005c313e05b34fed043db78",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s13.png",
+"size": 77128,
+"sha256": "bd1c751e4ce6da434ca068f18e4015757a3af321938c9fddbc2a89b8228fb68d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s14.png",
+"size": 122061,
+"sha256": "a84d53eca4e6bf440e8ada4bd9a2f18e30cfa93646ff9ad3e9fdf10c9d577d3a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s15.png",
+"size": 3727,
+"sha256": "ef3f5a4ba24a17bd89ca9f66bdcf96bfd5282079472a411c9470b7770503547a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s16.png",
+"size": 66520,
+"sha256": "e03b1ea22d7ff2c8fff70b82ea646a4206095cb8044cc37e9bf5e3389a488269",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s17.png",
+"size": 129179,
+"sha256": "ec7854260b6ef94febcd6da466858678118871e4f864d4a4e381b50be79ebe90",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s18.png",
+"size": 73538,
+"sha256": "b537135d5db32aeb223e4151dbe17663d593c34083e5cbd2073a13723726ab62",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s19.png",
+"size": 133079,
+"sha256": "b10d7381fa3709ae96cfb7791d16bdf8f0bc0fe731862da734520925d2de238d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s20.png",
+"size": 80299,
+"sha256": "7c844734f65c417f9e01693b5829ec3307eb0a753b818826495c7dc2af6380c3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s21.png",
+"size": 46732,
+"sha256": "83cb3c8adeeb6e66e9c6cfe9c78ab3bfa47530f579838d058ba91b4cfce0454d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s22.png",
+"size": 144929,
+"sha256": "4a6ef0615129f670c736ecf2fd3dceb0610966f14c657a4df7ac0cf03b254ee8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/support_stills/s23.png",
+"size": 96530,
+"sha256": "6c0c875bc3fa3efe05df7155b38cdb1f3070c80eeedea3084994249e6ad35661",
+"parts": 0
+}
+]

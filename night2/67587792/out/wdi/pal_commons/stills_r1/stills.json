@@ -1,0 +1,61 @@
+{
+ "cameras": {
+  "RF_Cam_01_the_tavern_door": {
+   "mean_luma": 0.1189,
+   "dark_share": 0.3247,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_02_pol_s_whistle": {
+   "mean_luma": 0.1849,
+   "dark_share": 0.0181,
+   "exposure_added": 1.28,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_03_rumour_weighed": {
+   "mean_luma": 0.1792,
+   "dark_share": 0.1232,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_04_the_trap": {
+   "mean_luma": 0.1438,
+   "dark_share": 0.0946,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_05_the_rum_cellar_is_a_cellar": {
+   "mean_luma": 0.1661,
+   "dark_share": 0.212,
+   "exposure_added": 1.16,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_06_the_pillar": {
+   "mean_luma": 0.121,
+   "dark_share": 0.0467,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_07_the_fish_lanes": {
+   "mean_luma": 0.1927,
+   "dark_share": 0.0059,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_08_the_hearth_warden_s_chair": {
+   "mean_luma": 0.1627,
+   "dark_share": 0.1647,
+   "exposure_added": 1.42,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
