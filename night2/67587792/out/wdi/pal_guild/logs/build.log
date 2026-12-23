@@ -1,0 +1,9 @@
+[pal] built 13.8
+00:15.383  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Info: Packed 52 file(s)
+Info: Saved as "refined.tmp.blend"
+[pal] saved /workspace/job/out/wdi/pal_guild/refined.blend
+[pal] done pal_guild build 13.8 s
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

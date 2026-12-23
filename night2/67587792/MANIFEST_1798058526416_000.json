@@ -1,0 +1,260 @@
+[
+{
+"path": "out/wdi/pal_guild/logs/build.log",
+"size": 348,
+"sha256": "f888276e5ffa4d94967feafd526fad4955b9478bd5adf1c53c1ba2d398333fd9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/logs/sheet_r1.log",
+"size": 170,
+"sha256": "4fda32938c44738fd53e346aa8ca865e1472647330ed6e2d4706dd3d693aba9e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/logs/stills_r1.log",
+"size": 2239,
+"sha256": "f4d0236963c4de2705f3658f738ff04f11e3061825d44577577ded1e10f9f1fd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/logs/support.log",
+"size": 4953,
+"sha256": "754f70643ae879ff51bcf8b5ec937523f770430f2522ad209cc16253c337d807",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/pal_guild.ok",
+"size": 98,
+"sha256": "8b9f1292603889c8d75a3371fd5c1510d576bf384f1bdb10b23a26e32c4d8c93",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/refine.json",
+"size": 1164,
+"sha256": "652552ec2f513a70dcbd2f838e2d3b8daea84804a35559fb5b39b096fe2d1808",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/refined.blend",
+"size": 143639842,
+"sha256": "cd82535d4e61ce72d52db8f3c8bd28a7c0465b42276d9d286090816e883a357e",
+"parts": 2
+},
+{
+"path": "out/wdi/pal_guild/sheet_r1.jpg",
+"size": 872416,
+"sha256": "ef51b36172e609a4814dd64e3dddccd2633507c70d0d8d54855118b2ea19e99a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_01_the_counting_house_at_night.jpg",
+"size": 422487,
+"sha256": "931500c4ade8807e483786afcd0f180c17bf2bb0b4b9d161fd6598e29a2a4fe9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_02_the_debtor_s_place.jpg",
+"size": 385062,
+"sha256": "b2e8e9564bfaf481baf2d16751f9b1aca33a0d607e6ddfe592c1f92e72c2ce3c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_03_both_hands_moving.jpg",
+"size": 311286,
+"sha256": "832ea6b04d613be39084e02bff14fd39a79fda85b8e62d86430706ac6da4d04b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_04_unregistered.jpg",
+"size": 343580,
+"sha256": "c8cc45861bf24476b84d688b5098d67d3ef616af6047c69788343fdd741cbdab",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_05_the_archive.jpg",
+"size": 450720,
+"sha256": "1f64e6cf2a4c2c7ae2b94a2aec37864b23585d1fac41953386b92dfc690fb3ee",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_06_a_bird_after_the_seating.jpg",
+"size": 468622,
+"sha256": "0d1037310c5265bace198ac334144442d2c94da878d49610d19e983d73627a79",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_07_steam_taken_in_iron.jpg",
+"size": 431928,
+"sha256": "590dd86b5d502bebffec8c0bf4f826b4fba9b67b00c89b36daeaf253693ad523",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/RF_Cam_08_the_inspector_s_scales.jpg",
+"size": 301120,
+"sha256": "3910b19d69fa24c7bae111b6a6fa092f812f5ee8bc660628d608ef05f85c41f9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_r1/stills.json",
+"size": 1242,
+"sha256": "579b119bf0646207ea53dff853a1c0d516650ec21aef225a67de767e8293ce88",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support.json",
+"size": 125043,
+"sha256": "f5b65910a46a65eb8ffaf9a36f7d823000368583aae6a54c8aadf0122cb1cc7a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_sheet.png",
+"size": 3305193,
+"sha256": "e00fb5d464d189263e0ac9083da36a28de8b7f5a6d8a1a8ccf0f8218a0777fad",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s00.png",
+"size": 155888,
+"sha256": "380fd34968105e6caa0b096a428613319fa6ecebd0d249b9d4d218bf0a97388a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s01.png",
+"size": 107916,
+"sha256": "71956e67c49a66222f3c2487b6082d1a806a4794eaed7868a0fcb55d325e989f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s02.png",
+"size": 253938,
+"sha256": "3667e5dbfda775356c592d917cfd00ae830af8958999d4ec1f1e34b10bd89796",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s03.png",
+"size": 105631,
+"sha256": "53a5504ac1fb8c335fe1a0921e603aaf2c0ff8993dcd4381459eddeea69afd1a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s04.png",
+"size": 223712,
+"sha256": "8167acd40ad7b53b32f6a5cba355fd524891df4d93d5a35a873f8e6c99c15c1a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s05.png",
+"size": 248929,
+"sha256": "315c3d9472053e504a6fd3b56daca383e592de32eaff1698f04e1ed99accd8cb",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s06.png",
+"size": 205787,
+"sha256": "bb9ac049a5c45f94e3a340dc3ae9da738a24b2c9a75188249a51caf57e4497ca",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s07.png",
+"size": 118382,
+"sha256": "318f2d1143d7745418f3cded754bc404adf5a95ca0b38ee4f9b430bc71b1a98b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s08.png",
+"size": 120414,
+"sha256": "eeace194be8643872b466488dd91564ed9394405cba8f67414160a1cb1883acb",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s09.png",
+"size": 3725,
+"sha256": "4ddcce009b7bea799d070e454b3e07f6ea14b06126d391a1ce592b95e9fc6739",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s10.png",
+"size": 124273,
+"sha256": "64bfc7061d01f67805be8d898fdd0852db837bf79e5d4fae4e2680bdd756b390",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s11.png",
+"size": 252984,
+"sha256": "00eb6e9da5ef248b8f1b6dc6768b026b67553fd546728e534239bfc015201a8b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s12.png",
+"size": 3725,
+"sha256": "b6294217163d6a4a25dd3465ccdaa2f0efef1d5aab23edcc2efa1cdb6cc9babd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s13.png",
+"size": 118260,
+"sha256": "22c96876e8ae42c75dc475d2c99ae8fa35c3ad824a0eb8784cb18bca1bacd298",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s14.png",
+"size": 145672,
+"sha256": "961775ad767dd25d99b547834acf0d0ecdaf24ae32aebe9edda683907a558c75",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s15.png",
+"size": 125956,
+"sha256": "9f1906817d572afb6f053cd860c2a5e6cd7e94027f98c1fc509e023cf1f76193",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s16.png",
+"size": 109533,
+"sha256": "80c692575fda7205393332319c0445d25d62aec4c48f495eaaeade532960c687",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s17.png",
+"size": 79385,
+"sha256": "364a2c5f5699999e014f15e2adf843952c77d9236a3c64763b54a318c12c94a8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s18.png",
+"size": 95315,
+"sha256": "ae8c63f3924ca0d069b3ee6cc5bd0be4feb03ac8b3bbe7b8c54e551066b0e683",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s19.png",
+"size": 113297,
+"sha256": "6399f81b5ab72aad28288aa17ad582a541c9f2d0796eb24a04d499f11b29e6f0",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s20.png",
+"size": 67719,
+"sha256": "80109bfce9411b0d149c1c9931ca7d98f8501980107e2e141285b704995d4d9f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s21.png",
+"size": 76742,
+"sha256": "070c4e4b35ebadfeea12d5b06bacc6135cf1b2997e8676db0123749e77eb77ae",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s22.png",
+"size": 132842,
+"sha256": "dafa60834eeef7e726a0d758c32d047472aaee471f812c5e1a44b7901663fb3a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/support_stills/s23.png",
+"size": 123003,
+"sha256": "a0460f95de31ab7ec0817dfe9c8d1fc3a448dea8171e4bc50ac1fb2693c78c65",
+"parts": 0
+}
+]

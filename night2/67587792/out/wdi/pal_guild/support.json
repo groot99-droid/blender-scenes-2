@@ -1,0 +1,7450 @@
+{
+ "scene": "refined.blend",
+ "seconds": 201.5,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 200,
+  "islands": 73750,
+  "tested_nodes": 15071,
+  "unsupported_bodies": 186,
+  "tris": 3653867,
+  "skipped_hang": [
+   "RF_pal_guild_Mist",
+   "RF_pal_guild_Steam_Door",
+   "RF_pal_guild_Steam_Drain",
+   "RF_pal_guild_Steam_Valve"
+  ],
+  "skipped_scatter": 0,
+  "cameras": 8
+ },
+ "findings": [
+  {
+   "object": "RF_pal_guild_Beyond_W",
+   "island": 0,
+   "size_m": 19.087,
+   "pos": [
+    -28.052,
+    -9.891,
+    5.747
+   ],
+   "bbox_min": [
+    -36.0,
+    -14.15,
+    -0.941
+   ],
+   "bbox_max": [
+    -27.58,
+    -5.792,
+    14.012
+   ],
+   "cam_dist": 23.18,
+   "score": 2.1876,
+   "tris": 50806,
+   "islands_in_body": 395,
+   "body_objects": [
+    "RF_pal_guild_Beyond_W"
+   ],
+   "assembly": "RF_pal_guild_Beyond",
+   "kind": "leaning on air",
+   "gap_mm": 4768.8,
+   "near": "RF_pal_guild_W2",
+   "overhang_mm": 105.4,
+   "contacts": 4,
+   "touches": [
+    "RF_pal_guild_Beyond_W",
+    "RF_pal_guild_Setts_W"
+   ],
+   "still": "s00.png",
+   "view_dir": [
+    0.84,
+    -0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_S2",
+   "island": 1269,
+   "size_m": 4.36,
+   "pos": [
+    -8.75,
+    -22.048,
+    1.274
+   ],
+   "bbox_min": [
+    -9.85,
+    -23.0,
+    -0.176
+   ],
+   "bbox_max": [
+    -7.65,
+    -20.6,
+    2.724
+   ],
+   "cam_dist": 3.62,
+   "score": 1.9767,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_S2"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 220.0,
+   "near": "RF_pal_guild_S2",
+   "note": "no contact",
+   "still": "s01.png",
+   "view_dir": [
+    -0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 517,
+   "size_m": 2.802,
+   "pos": [
+    -0.0,
+    6.6,
+    11.22
+   ],
+   "bbox_min": [
+    -1.4,
+    6.55,
+    11.2
+   ],
+   "bbox_max": [
+    1.4,
+    6.65,
+    11.24
+   ],
+   "cam_dist": 2.19,
+   "score": 1.6182,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 674.0,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ],
+   "still": "s02.png",
+   "view_dir": [
+    0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_W1",
+   "island": 636,
+   "size_m": 4.598,
+   "pos": [
+    -16.292,
+    -16.0,
+    0.776
+   ],
+   "bbox_min": [
+    -16.8,
+    -17.18,
+    -1.049
+   ],
+   "bbox_max": [
+    -15.3,
+    -14.82,
+    2.601
+   ],
+   "cam_dist": 5.95,
+   "score": 1.5419,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_W1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 254.7,
+   "near": "RF_pal_guild_W1",
+   "note": "no contact",
+   "still": "s03.png",
+   "view_dir": [
+    -0.84,
+    0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 518,
+   "size_m": 2.802,
+   "pos": [
+    0.0,
+    6.6,
+    12.12
+   ],
+   "bbox_min": [
+    -1.4,
+    6.55,
+    12.1
+   ],
+   "bbox_max": [
+    1.4,
+    6.65,
+    12.14
+   ],
+   "cam_dist": 2.75,
+   "score": 1.4624,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1344.8,
+   "near": "RF_pal_guild_Loft",
+   "note": "no contact",
+   "still": "s04.png",
+   "view_dir": [
+    0.84,
+    -0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 519,
+   "size_m": 2.802,
+   "pos": [
+    0.0,
+    7.0,
+    11.67
+   ],
+   "bbox_min": [
+    -1.4,
+    6.95,
+    11.65
+   ],
+   "bbox_max": [
+    1.4,
+    7.05,
+    11.69
+   ],
+   "cam_dist": 2.76,
+   "score": 1.4592,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 964.9,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ],
+   "still": "s05.png",
+   "view_dir": [
+    0.49,
+    -0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 520,
+   "size_m": 2.802,
+   "pos": [
+    -0.0,
+    7.0,
+    12.57
+   ],
+   "bbox_min": [
+    -1.4,
+    6.95,
+    12.55
+   ],
+   "bbox_max": [
+    1.4,
+    7.05,
+    12.59
+   ],
+   "cam_dist": 3.34,
+   "score": 1.3255,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1758.1,
+   "near": "RF_pal_guild_Loft",
+   "note": "no contact",
+   "still": "s06.png",
+   "view_dir": [
+    0.84,
+    -0.49,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Cupola",
+   "island": 1,
+   "size_m": 5.091,
+   "pos": [
+    0.0,
+    7.0,
+    18.52
+   ],
+   "bbox_min": [
+    -1.72,
+    5.28,
+    18.02
+   ],
+   "bbox_max": [
+    1.72,
+    8.72,
+    19.52
+   ],
+   "cam_dist": 8.92,
+   "score": 1.281,
+   "tris": 4,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Cupola"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 33.1,
+   "near": "RF_pal_guild_Cupola",
+   "note": "no contact",
+   "still": "s07.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_W1",
+   "island": 4,
+   "size_m": 5.936,
+   "pos": [
+    -19.0,
+    -19.55,
+    12.164
+   ],
+   "bbox_min": [
+    -19.41,
+    -20.03,
+    9.251
+   ],
+   "bbox_max": [
+    -18.59,
+    -19.07,
+    15.051
+   ],
+   "cam_dist": 13.17,
+   "score": 1.101,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_W1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_guild_W1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_W1"
+   ],
+   "still": "s08.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2313,
+   "size_m": 5.628,
+   "pos": [
+    17.353,
+    4.143,
+    2.19
+   ],
+   "bbox_min": [
+    15.85,
+    2.863,
+    -0.01
+   ],
+   "bbox_max": [
+    18.25,
+    5.423,
+    4.39
+   ],
+   "cam_dist": 13.01,
+   "score": 1.0548,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s09.png",
+   "view_dir": [
+    -0.0,
+    -0.85,
+    0.53
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2311,
+   "size_m": 5.628,
+   "pos": [
+    17.867,
+    0.424,
+    1.104
+   ],
+   "bbox_min": [
+    15.85,
+    -0.851,
+    -0.01
+   ],
+   "bbox_max": [
+    18.25,
+    1.709,
+    4.39
+   ],
+   "cam_dist": 13.04,
+   "score": 1.0526,
+   "tris": 404,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s10.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Steps",
+   "island": 2,
+   "size_m": 3.738,
+   "pos": [
+    -8.5,
+    -9.487,
+    0.108
+   ],
+   "bbox_min": [
+    -8.7,
+    -9.7,
+    -0.316
+   ],
+   "bbox_max": [
+    -8.3,
+    -8.668,
+    3.254
+   ],
+   "cam_dist": 8.4,
+   "score": 0.9834,
+   "tris": 936,
+   "islands_in_body": 14,
+   "body_objects": [
+    "RF_pal_guild_Steps"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 28.2,
+   "near": "RF_pal_guild_Setts",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Setts"
+   ],
+   "still": "s11.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2314,
+   "size_m": 5.189,
+   "pos": [
+    17.336,
+    4.143,
+    6.84
+   ],
+   "bbox_min": [
+    15.85,
+    2.923,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    5.363,
+    8.79
+   ],
+   "cam_dist": 13.47,
+   "score": 0.9452,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s12.png",
+   "view_dir": [
+    -0.0,
+    -0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2310,
+   "size_m": 5.189,
+   "pos": [
+    17.336,
+    -3.286,
+    6.84
+   ],
+   "bbox_min": [
+    15.85,
+    -4.506,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    -2.066,
+    8.79
+   ],
+   "cam_dist": 14.52,
+   "score": 0.8887,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s13.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Cupola",
+   "island": 41,
+   "size_m": 2.816,
+   "pos": [
+    1.75,
+    7.0,
+    16.375
+   ],
+   "bbox_min": [
+    1.6,
+    5.6,
+    16.35
+   ],
+   "bbox_max": [
+    1.9,
+    8.4,
+    16.4
+   ],
+   "cam_dist": 6.74,
+   "score": 0.8678,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Cupola"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "leaning on air",
+   "gap_mm": 25.6,
+   "near": "RF_pal_guild_Cupola",
+   "overhang_mm": 62.4,
+   "contacts": 2,
+   "touches": [
+    "RF_pal_guild_Inner_Floors"
+   ],
+   "still": "s14.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2306,
+   "size_m": 5.628,
+   "pos": [
+    17.867,
+    -10.626,
+    1.104
+   ],
+   "bbox_min": [
+    15.85,
+    -11.994,
+    -0.01
+   ],
+   "bbox_max": [
+    18.25,
+    -9.434,
+    4.39
+   ],
+   "cam_dist": 16.48,
+   "score": 0.8666,
+   "tris": 404,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s15.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2308,
+   "size_m": 5.189,
+   "pos": [
+    17.336,
+    -7.0,
+    6.84
+   ],
+   "bbox_min": [
+    15.85,
+    -8.22,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    -5.78,
+    8.79
+   ],
+   "cam_dist": 16.16,
+   "score": 0.8125,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s16.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2304,
+   "size_m": 5.628,
+   "pos": [
+    17.353,
+    -14.429,
+    2.19
+   ],
+   "bbox_min": [
+    15.85,
+    -15.709,
+    -0.01
+   ],
+   "bbox_max": [
+    18.25,
+    -13.149,
+    4.39
+   ],
+   "cam_dist": 18.39,
+   "score": 0.7892,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s17.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 6777,
+   "size_m": 8.277,
+   "pos": [
+    22.5,
+    -19.55,
+    14.093
+   ],
+   "bbox_min": [
+    22.09,
+    -20.03,
+    9.99
+   ],
+   "bbox_max": [
+    22.91,
+    -19.07,
+    18.17
+   ],
+   "cam_dist": 28.74,
+   "score": 0.7823,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 33.0,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s18.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2307,
+   "size_m": 5.189,
+   "pos": [
+    17.336,
+    -10.714,
+    6.84
+   ],
+   "bbox_min": [
+    15.85,
+    -11.934,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    -9.494,
+    8.79
+   ],
+   "cam_dist": 17.33,
+   "score": 0.7658,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s19.png",
+   "view_dir": [
+    0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2302,
+   "size_m": 5.628,
+   "pos": [
+    17.353,
+    -18.143,
+    2.19
+   ],
+   "bbox_min": [
+    15.85,
+    -19.423,
+    -0.01
+   ],
+   "bbox_max": [
+    18.25,
+    -16.863,
+    4.39
+   ],
+   "cam_dist": 20.8,
+   "score": 0.7095,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s20.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2305,
+   "size_m": 5.189,
+   "pos": [
+    17.877,
+    -14.236,
+    5.917
+   ],
+   "bbox_min": [
+    15.85,
+    -15.649,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    -13.209,
+    8.79
+   ],
+   "cam_dist": 19.15,
+   "score": 0.7027,
+   "tris": 404,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 400.0,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact",
+   "still": "s21.png",
+   "view_dir": [
+    0.49,
+    0.84,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Beyond_W",
+   "island": 4,
+   "size_m": 5.936,
+   "pos": [
+    -32.0,
+    -13.55,
+    12.272
+   ],
+   "bbox_min": [
+    -32.41,
+    -14.03,
+    9.359
+   ],
+   "bbox_max": [
+    -31.59,
+    -13.07,
+    15.159
+   ],
+   "cam_dist": 24.13,
+   "score": 0.6564,
+   "tris": 88,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_Beyond_W"
+   ],
+   "assembly": "RF_pal_guild_Beyond",
+   "kind": "floating",
+   "gap_mm": 8669.3,
+   "near": "RF_pal_guild_W1",
+   "note": "no contact",
+   "still": "s22.png",
+   "view_dir": [
+    0.0,
+    0.97,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall_Door",
+   "island": 1,
+   "size_m": 3.488,
+   "pos": [
+    14.78,
+    -6.0,
+    4.64
+   ],
+   "bbox_min": [
+    14.714,
+    -7.68,
+    4.177
+   ],
+   "bbox_max": [
+    14.846,
+    -4.32,
+    5.102
+   ],
+   "cam_dist": 13.2,
+   "score": 0.6459,
+   "tris": 40,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_GuildHall_Door"
+   ],
+   "assembly": "RF_pal_guild_GuildHall",
+   "kind": "floating",
+   "gap_mm": 43.5,
+   "near": "RF_pal_guild_GuildHall_Door",
+   "note": "no contact",
+   "still": "s23.png",
+   "view_dir": [
+    -0.97,
+    0.0,
+    0.24
+   ]
+  },
+  {
+   "object": "RF_pal_guild_S1",
+   "island": 689,
+   "size_m": 4.36,
+   "pos": [
+    6.25,
+    -22.048,
+    1.271
+   ],
+   "bbox_min": [
+    5.15,
+    -23.0,
+    -0.179
+   ],
+   "bbox_max": [
+    7.35,
+    -20.6,
+    2.721
+   ],
+   "cam_dist": 17.48,
+   "score": 0.6386,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_S1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 220.0,
+   "near": "RF_pal_guild_S1",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 2303,
+   "size_m": 5.189,
+   "pos": [
+    17.336,
+    -18.143,
+    6.84
+   ],
+   "bbox_min": [
+    15.85,
+    -19.363,
+    4.89
+   ],
+   "bbox_max": [
+    18.25,
+    -16.923,
+    8.79
+   ],
+   "cam_dist": 21.47,
+   "score": 0.6361,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 403.4,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Beyond_S",
+   "island": 145,
+   "size_m": 4.36,
+   "pos": [
+    -2.667,
+    -36.048,
+    1.059
+   ],
+   "bbox_min": [
+    -3.767,
+    -37.0,
+    -0.391
+   ],
+   "bbox_max": [
+    -1.567,
+    -34.6,
+    2.509
+   ],
+   "cam_dist": 18.76,
+   "score": 0.601,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Beyond_S"
+   ],
+   "assembly": "RF_pal_guild_Beyond",
+   "kind": "floating",
+   "gap_mm": 198.7,
+   "near": "RF_pal_guild_Beyond_S",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 789,
+   "size_m": 0.998,
+   "pos": [
+    5.564,
+    1.576,
+    1.99
+   ],
+   "bbox_min": [
+    5.504,
+    1.52,
+    1.498
+   ],
+   "bbox_max": [
+    5.623,
+    1.633,
+    2.482
+   ],
+   "cam_dist": 2.0,
+   "score": 0.5987,
+   "tris": 24,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "leaning on air",
+   "gap_mm": 186.5,
+   "near": "RF_pal_guild_Seats",
+   "overhang_mm": 34.8,
+   "contacts": 33,
+   "touches": [
+    "RF_pal_guild_Floor_Hall",
+    "RF_pal_guild_Inner_Floors"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall_Door",
+   "island": 7,
+   "size_m": 3.178,
+   "pos": [
+    14.95,
+    -6.0,
+    4.503
+   ],
+   "bbox_min": [
+    14.95,
+    -7.55,
+    4.27
+   ],
+   "bbox_max": [
+    14.95,
+    -4.45,
+    4.97
+   ],
+   "cam_dist": 13.36,
+   "score": 0.5829,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall_Door"
+   ],
+   "assembly": "RF_pal_guild_GuildHall",
+   "kind": "floating",
+   "gap_mm": 16.5,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 791,
+   "size_m": 0.997,
+   "pos": [
+    5.659,
+    1.27,
+    1.99
+   ],
+   "bbox_min": [
+    5.627,
+    1.197,
+    1.498
+   ],
+   "bbox_max": [
+    5.69,
+    1.343,
+    2.482
+   ],
+   "cam_dist": 2.21,
+   "score": 0.5745,
+   "tris": 24,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "leaning on air",
+   "gap_mm": 186.5,
+   "near": "RF_pal_guild_Seats",
+   "overhang_mm": 35.2,
+   "contacts": 25,
+   "touches": [
+    "RF_pal_guild_Floor_Hall"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 434,
+   "size_m": 2.63,
+   "pos": [
+    14.936,
+    3.033,
+    7.089
+   ],
+   "bbox_min": [
+    14.922,
+    2.726,
+    5.811
+   ],
+   "bbox_max": [
+    14.95,
+    3.34,
+    8.368
+   ],
+   "cam_dist": 11.44,
+   "score": 0.5465,
+   "tris": 176,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 17.2,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_GuildHall"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 420,
+   "size_m": 2.63,
+   "pos": [
+    14.936,
+    1.539,
+    7.089
+   ],
+   "bbox_min": [
+    14.922,
+    1.232,
+    5.811
+   ],
+   "bbox_max": [
+    14.95,
+    1.846,
+    8.368
+   ],
+   "cam_dist": 11.45,
+   "score": 0.5459,
+   "tris": 176,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 16.3,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_GuildHall"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Beyond_W",
+   "island": 328,
+   "size_m": 4.36,
+   "pos": [
+    -30.048,
+    -7.333,
+    1.509
+   ],
+   "bbox_min": [
+    -31.0,
+    -8.433,
+    0.059
+   ],
+   "bbox_max": [
+    -28.6,
+    -6.233,
+    2.959
+   ],
+   "cam_dist": 22.13,
+   "score": 0.5206,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Beyond_W"
+   ],
+   "assembly": "RF_pal_guild_Beyond",
+   "kind": "floating",
+   "gap_mm": 613.7,
+   "near": "RF_pal_guild_Setts_W",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 388,
+   "size_m": 2.627,
+   "pos": [
+    14.936,
+    -8.11,
+    7.088
+   ],
+   "bbox_min": [
+    14.922,
+    -8.417,
+    5.81
+   ],
+   "bbox_max": [
+    14.95,
+    -7.803,
+    8.364
+   ],
+   "cam_dist": 14.64,
+   "score": 0.4468,
+   "tris": 176,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 17.3,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_GuildHall"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Register",
+   "island": 0,
+   "size_m": 0.905,
+   "pos": [
+    4.0,
+    3.0,
+    6.605
+   ],
+   "bbox_min": [
+    3.646,
+    2.721,
+    6.564
+   ],
+   "bbox_max": [
+    4.354,
+    3.279,
+    6.647
+   ],
+   "cam_dist": 3.46,
+   "score": 0.4199,
+   "tris": 132,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Register"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "leaning on air",
+   "gap_mm": 23.5,
+   "near": "RF_pal_guild_ArchiveThings",
+   "overhang_mm": 213.2,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_guild_Inner_Floors"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_W2",
+   "island": 931,
+   "size_m": 1.577,
+   "pos": [
+    -15.5,
+    -2.083,
+    11.457
+   ],
+   "bbox_min": [
+    -15.5,
+    -2.778,
+    11.209
+   ],
+   "bbox_max": [
+    -15.5,
+    -1.388,
+    11.954
+   ],
+   "cam_dist": 8.94,
+   "score": 0.3961,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_W2"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_guild_W2",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Press31",
+   "island": 2,
+   "size_m": 3.173,
+   "pos": [
+    0.66,
+    6.826,
+    7.022
+   ],
+   "bbox_min": [
+    -0.14,
+    6.82,
+    5.652
+   ],
+   "bbox_max": [
+    1.46,
+    6.832,
+    8.392
+   ],
+   "cam_dist": 3.76,
+   "score": 0.3522,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press31"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_CountingHouse",
+   "island": 2787,
+   "size_m": 2.696,
+   "pos": [
+    -0.448,
+    0.186,
+    2.845
+   ],
+   "bbox_min": [
+    -0.491,
+    0.103,
+    1.5
+   ],
+   "bbox_max": [
+    -0.405,
+    0.268,
+    4.189
+   ],
+   "cam_dist": 3.5,
+   "score": 0.3111,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_CountingHouse"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_S1",
+   "island": 1870,
+   "size_m": 1.964,
+   "pos": [
+    10.365,
+    -19.936,
+    4.847
+   ],
+   "bbox_min": [
+    10.133,
+    -19.95,
+    3.892
+   ],
+   "bbox_max": [
+    10.597,
+    -19.922,
+    5.801
+   ],
+   "cam_dist": 18.58,
+   "score": 0.2731,
+   "tris": 132,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_S1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 16.9,
+   "near": "RF_pal_guild_S1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_S1"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 88,
+   "size_m": 0.411,
+   "pos": [
+    -9.669,
+    0.838,
+    6.283
+   ],
+   "bbox_min": [
+    -9.82,
+    0.773,
+    6.129
+   ],
+   "bbox_max": [
+    -9.551,
+    0.885,
+    6.42
+   ],
+   "cam_dist": 1.54,
+   "score": 0.272,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "leaning on air",
+   "gap_mm": 35.2,
+   "near": "RF_pal_guild_Press22",
+   "overhang_mm": 127.9,
+   "contacts": 5,
+   "touches": [
+    "RF_pal_guild_Inner_Floors",
+    "RF_pal_guild_Press22"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 4,
+   "size_m": 2.56,
+   "pos": [
+    -9.97,
+    4.86,
+    2.805
+   ],
+   "bbox_min": [
+    -9.976,
+    4.779,
+    1.527
+   ],
+   "bbox_max": [
+    -9.964,
+    4.941,
+    4.082
+   ],
+   "cam_dist": 4.41,
+   "score": 0.2591,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.45,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_S1",
+   "island": 2405,
+   "size_m": 1.962,
+   "pos": [
+    12.865,
+    -19.936,
+    4.846
+   ],
+   "bbox_min": [
+    12.633,
+    -19.95,
+    3.892
+   ],
+   "bbox_max": [
+    13.097,
+    -19.922,
+    5.799
+   ],
+   "cam_dist": 19.8,
+   "score": 0.2581,
+   "tris": 132,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_S1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 17.0,
+   "near": "RF_pal_guild_S1",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_S1"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_CountingHouse",
+   "island": 1546,
+   "size_m": 2.411,
+   "pos": [
+    -5.222,
+    -0.964,
+    3.474
+   ],
+   "bbox_min": [
+    -5.31,
+    -0.978,
+    2.271
+   ],
+   "bbox_max": [
+    -5.133,
+    -0.95,
+    4.676
+   ],
+   "cam_dist": 4.04,
+   "score": 0.2567,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_CountingHouse"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 5,
+   "size_m": 2.556,
+   "pos": [
+    -9.97,
+    5.029,
+    2.8
+   ],
+   "bbox_min": [
+    -9.976,
+    4.944,
+    1.525
+   ],
+   "bbox_max": [
+    -9.964,
+    5.113,
+    4.075
+   ],
+   "cam_dist": 4.49,
+   "score": 0.2561,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_CountingHouse",
+   "island": 1081,
+   "size_m": 2.411,
+   "pos": [
+    -7.012,
+    -0.964,
+    3.474
+   ],
+   "bbox_min": [
+    -7.1,
+    -0.978,
+    2.271
+   ],
+   "bbox_max": [
+    -6.923,
+    -0.95,
+    4.676
+   ],
+   "cam_dist": 4.09,
+   "score": 0.2549,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_CountingHouse"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 1124,
+   "size_m": 0.388,
+   "pos": [
+    1.928,
+    4.755,
+    9.508
+   ],
+   "bbox_min": [
+    1.822,
+    4.678,
+    9.436
+   ],
+   "bbox_max": [
+    2.142,
+    4.841,
+    9.582
+   ],
+   "cam_dist": 1.62,
+   "score": 0.2521,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 22.7,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 6,
+   "size_m": 2.524,
+   "pos": [
+    -9.97,
+    5.198,
+    2.798
+   ],
+   "bbox_min": [
+    -9.976,
+    5.116,
+    1.538
+   ],
+   "bbox_max": [
+    -9.964,
+    5.279,
+    4.058
+   ],
+   "cam_dist": 4.57,
+   "score": 0.2503,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 1123,
+   "size_m": 0.39,
+   "pos": [
+    1.928,
+    5.388,
+    9.508
+   ],
+   "bbox_min": [
+    1.824,
+    5.31,
+    9.436
+   ],
+   "bbox_max": [
+    2.142,
+    5.481,
+    9.582
+   ],
+   "cam_dist": 1.74,
+   "score": 0.2467,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 13.4,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Cupola",
+   "island": 30,
+   "size_m": 1.073,
+   "pos": [
+    -0.0,
+    7.0,
+    19.765
+   ],
+   "bbox_min": [
+    -0.08,
+    6.924,
+    19.42
+   ],
+   "bbox_max": [
+    0.08,
+    7.076,
+    20.47
+   ],
+   "cam_dist": 10.06,
+   "score": 0.2464,
+   "tris": 90,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Cupola"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1951.8,
+   "near": "RF_pal_guild_Cupola",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 1130,
+   "size_m": 0.382,
+   "pos": [
+    1.927,
+    6.025,
+    9.508
+   ],
+   "bbox_min": [
+    1.819,
+    5.953,
+    9.436
+   ],
+   "bbox_max": [
+    2.141,
+    6.097,
+    9.582
+   ],
+   "cam_dist": 2.06,
+   "score": 0.2265,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 14.4,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 887,
+   "size_m": 0.384,
+   "pos": [
+    0.621,
+    6.601,
+    11.338
+   ],
+   "bbox_min": [
+    0.406,
+    6.526,
+    11.266
+   ],
+   "bbox_max": [
+    0.729,
+    6.672,
+    11.412
+   ],
+   "cam_dist": 2.2,
+   "score": 0.2214,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1349.4,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack2",
+   "island": 4,
+   "size_m": 2.547,
+   "pos": [
+    -9.97,
+    7.26,
+    2.797
+   ],
+   "bbox_min": [
+    -9.976,
+    7.177,
+    1.526
+   ],
+   "bbox_max": [
+    -9.964,
+    7.343,
+    4.068
+   ],
+   "cam_dist": 5.84,
+   "score": 0.216,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 960,
+   "size_m": 0.407,
+   "pos": [
+    0.964,
+    7.008,
+    11.788
+   ],
+   "bbox_min": [
+    0.774,
+    6.851,
+    11.716
+   ],
+   "bbox_max": [
+    1.062,
+    7.098,
+    11.862
+   ],
+   "cam_dist": 2.79,
+   "score": 0.2107,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1284.5,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack2",
+   "island": 6,
+   "size_m": 2.533,
+   "pos": [
+    -9.97,
+    7.601,
+    2.801
+   ],
+   "bbox_min": [
+    -9.976,
+    7.515,
+    1.537
+   ],
+   "bbox_max": [
+    -9.964,
+    7.686,
+    4.064
+   ],
+   "cam_dist": 6.1,
+   "score": 0.2089,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 15,
+   "size_m": 2.071,
+   "pos": [
+    -9.888,
+    5.2,
+    4.0
+   ],
+   "bbox_min": [
+    -9.968,
+    4.168,
+    3.987
+   ],
+   "bbox_max": [
+    -9.808,
+    6.232,
+    4.013
+   ],
+   "cam_dist": 4.52,
+   "score": 0.2065,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_GuildHall",
+   "island": 1952,
+   "size_m": 1.577,
+   "pos": [
+    15.5,
+    -14.429,
+    11.828
+   ],
+   "bbox_min": [
+    15.5,
+    -15.124,
+    11.58
+   ],
+   "bbox_max": [
+    15.5,
+    -13.734,
+    12.325
+   ],
+   "cam_dist": 20.11,
+   "score": 0.2047,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_GuildHall"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_guild_GuildHall",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Press24",
+   "island": 10,
+   "size_m": 1.593,
+   "pos": [
+    0.58,
+    6.564,
+    7.928
+   ],
+   "bbox_min": [
+    -0.192,
+    6.4,
+    7.884
+   ],
+   "bbox_max": [
+    1.352,
+    6.788,
+    7.943
+   ],
+   "cam_dist": 2.9,
+   "score": 0.2025,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 167,
+   "size_m": 0.397,
+   "pos": [
+    -1.929,
+    6.653,
+    9.808
+   ],
+   "bbox_min": [
+    -2.135,
+    6.571,
+    9.736
+   ],
+   "bbox_max": [
+    -1.83,
+    6.778,
+    9.882
+   ],
+   "cam_dist": 3.16,
+   "score": 0.1932,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 15.3,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 998,
+   "size_m": 0.408,
+   "pos": [
+    1.135,
+    6.992,
+    12.688
+   ],
+   "bbox_min": [
+    0.947,
+    6.9,
+    12.616
+   ],
+   "bbox_max": [
+    1.232,
+    7.153,
+    12.762
+   ],
+   "cam_dist": 3.46,
+   "score": 0.1893,
+   "tris": 164,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 1914.9,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 32,
+   "size_m": 0.468,
+   "pos": [
+    -9.741,
+    5.517,
+    3.765
+   ],
+   "bbox_min": [
+    -9.887,
+    5.45,
+    3.578
+   ],
+   "bbox_max": [
+    -9.626,
+    5.576,
+    3.946
+   ],
+   "cam_dist": 4.54,
+   "score": 0.1863,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "leaning on air",
+   "gap_mm": 41.4,
+   "near": "RF_pal_guild_Rack1",
+   "overhang_mm": 62.7,
+   "contacts": 6,
+   "touches": [
+    "RF_pal_guild_Inner_Floors",
+    "RF_pal_guild_Rack1"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Beyond_S",
+   "island": 1521,
+   "size_m": 1.577,
+   "pos": [
+    2.667,
+    -34.5,
+    10.901
+   ],
+   "bbox_min": [
+    1.972,
+    -34.5,
+    10.653
+   ],
+   "bbox_max": [
+    3.362,
+    -34.5,
+    11.398
+   ],
+   "cam_dist": 22.67,
+   "score": 0.1843,
+   "tris": 1,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Beyond_S"
+   ],
+   "assembly": "RF_pal_guild_Beyond",
+   "kind": "floating",
+   "gap_mm": 14.3,
+   "near": "RF_pal_guild_Beyond_S",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 1073,
+   "size_m": 0.419,
+   "pos": [
+    0.513,
+    10.427,
+    8.565
+   ],
+   "bbox_min": [
+    0.347,
+    10.299,
+    8.56
+   ],
+   "bbox_max": [
+    0.678,
+    10.556,
+    8.571
+   ],
+   "cam_dist": 5.89,
+   "score": 0.1413,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 27.6,
+   "near": "RF_pal_guild_Press41",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_ArchiveThings"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Candle_Archive_Stick",
+   "island": 0,
+   "size_m": 0.3,
+   "pos": [
+    4.566,
+    3.139,
+    6.751
+   ],
+   "bbox_min": [
+    4.488,
+    3.061,
+    6.67
+   ],
+   "bbox_max": [
+    4.644,
+    3.217,
+    6.874
+   ],
+   "cam_dist": 3.67,
+   "score": 0.1352,
+   "tris": 11776,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Candle_Archive_Stick"
+   ],
+   "assembly": "RF_pal_guild_Candle_Archive",
+   "kind": "leaning on air",
+   "gap_mm": 107.5,
+   "near": "RF_pal_guild_ArchiveThings",
+   "overhang_mm": 78.0,
+   "contacts": 1,
+   "touches": [
+    "RF_pal_guild_Candle_Archive",
+    "RF_pal_guild_Inner_Floors"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 1756,
+   "size_m": 0.474,
+   "pos": [
+    9.763,
+    4.889,
+    8.583
+   ],
+   "bbox_min": [
+    9.618,
+    4.707,
+    8.552
+   ],
+   "bbox_max": [
+    9.91,
+    5.075,
+    8.614
+   ],
+   "cam_dist": 8.13,
+   "score": 0.1278,
+   "tris": 176,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 20.0,
+   "near": "RF_pal_guild_Press12",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_ArchiveThings"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Press41",
+   "island": 6,
+   "size_m": 1.593,
+   "pos": [
+    0.66,
+    10.456,
+    6.114
+   ],
+   "bbox_min": [
+    -0.112,
+    10.232,
+    6.07
+   ],
+   "bbox_max": [
+    1.432,
+    10.62,
+    6.129
+   ],
+   "cam_dist": 6.97,
+   "score": 0.1198,
+   "tris": 19046,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press41"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press40",
+   "island": 5,
+   "size_m": 1.593,
+   "pos": [
+    -0.96,
+    10.456,
+    5.661
+   ],
+   "bbox_min": [
+    -1.732,
+    10.232,
+    5.617
+   ],
+   "bbox_max": [
+    -0.188,
+    10.62,
+    5.676
+   ],
+   "cam_dist": 7.33,
+   "score": 0.1157,
+   "tris": 19046,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press40"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 44,
+   "size_m": 0.234,
+   "pos": [
+    -2.155,
+    6.663,
+    9.747
+   ],
+   "bbox_min": [
+    -2.224,
+    6.567,
+    9.744
+   ],
+   "bbox_max": [
+    -2.08,
+    6.751,
+    9.751
+   ],
+   "cam_dist": 3.29,
+   "score": 0.1116,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 50.7,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Steps",
+   "island": 1,
+   "size_m": 0.453,
+   "pos": [
+    -8.5,
+    -9.5,
+    3.312
+   ],
+   "bbox_min": [
+    -8.64,
+    -9.64,
+    3.234
+   ],
+   "bbox_max": [
+    -8.36,
+    -9.36,
+    3.454
+   ],
+   "cam_dist": 9.56,
+   "score": 0.1082,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Steps"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 3404.7,
+   "near": "RF_pal_guild_Setts",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 741,
+   "size_m": 0.24,
+   "pos": [
+    -0.02,
+    8.495,
+    10.347
+   ],
+   "bbox_min": [
+    -0.094,
+    8.442,
+    10.344
+   ],
+   "bbox_max": [
+    0.07,
+    8.617,
+    10.351
+   ],
+   "cam_dist": 3.82,
+   "score": 0.1056,
+   "tris": 16,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 17.1,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Press4_Ledgers",
+   "island": 75,
+   "size_m": 0.424,
+   "pos": [
+    2.632,
+    13.658,
+    7.221
+   ],
+   "bbox_min": [
+    2.609,
+    13.552,
+    7.036
+   ],
+   "bbox_max": [
+    2.655,
+    13.785,
+    7.387
+   ],
+   "cam_dist": 9.63,
+   "score": 0.1007,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press4_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press4",
+   "kind": "leaning on air",
+   "gap_mm": 43.4,
+   "near": "RF_pal_guild_Press4",
+   "overhang_mm": 50.5,
+   "contacts": 3,
+   "touches": [
+    "RF_pal_guild_Press4"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 271,
+   "size_m": 1.1,
+   "pos": [
+    2.152,
+    0.852,
+    -1.95
+   ],
+   "bbox_min": [
+    2.146,
+    0.847,
+    -2.5
+   ],
+   "bbox_max": [
+    2.157,
+    0.858,
+    -1.4
+   ],
+   "cam_dist": 5.6,
+   "score": 0.0959,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 578,
+   "size_m": 0.227,
+   "pos": [
+    -0.934,
+    8.533,
+    9.448
+   ],
+   "bbox_min": [
+    -1.008,
+    8.447,
+    9.444
+   ],
+   "bbox_max": [
+    -0.86,
+    8.619,
+    9.451
+   ],
+   "cam_dist": 4.11,
+   "score": 0.0957,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 18.1,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Steps",
+   "island": 64,
+   "size_m": 0.453,
+   "pos": [
+    9.5,
+    -12.0,
+    3.28
+   ],
+   "bbox_min": [
+    9.36,
+    -12.14,
+    3.202
+   ],
+   "bbox_max": [
+    9.64,
+    -11.86,
+    3.422
+   ],
+   "cam_dist": 11.28,
+   "score": 0.0951,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Steps"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 19.0,
+   "near": "RF_pal_guild_Steps",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Candle_Archive",
+   "island": 3,
+   "size_m": 0.211,
+   "pos": [
+    4.569,
+    3.144,
+    6.933
+   ],
+   "bbox_min": [
+    4.533,
+    3.111,
+    6.848
+   ],
+   "bbox_max": [
+    4.595,
+    3.167,
+    7.042
+   ],
+   "cam_dist": 3.83,
+   "score": 0.0928,
+   "tris": 7612,
+   "islands_in_body": 10,
+   "body_objects": [
+    "RF_pal_guild_Candle_Archive"
+   ],
+   "assembly": "RF_pal_guild_Candle",
+   "kind": "floating",
+   "gap_mm": 199.4,
+   "near": "RF_pal_guild_ArchiveThings",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Candle_Archive_Stick"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 1396,
+   "size_m": 0.17,
+   "pos": [
+    2.086,
+    6.657,
+    10.647
+   ],
+   "bbox_min": [
+    2.079,
+    6.573,
+    10.644
+   ],
+   "bbox_max": [
+    2.093,
+    6.742,
+    10.651
+   ],
+   "cam_dist": 2.53,
+   "score": 0.092,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 50.0,
+   "near": "RF_pal_guild_Loft",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 1367,
+   "size_m": 0.179,
+   "pos": [
+    2.144,
+    7.638,
+    10.348
+   ],
+   "bbox_min": [
+    2.055,
+    7.627,
+    10.344
+   ],
+   "bbox_max": [
+    2.233,
+    7.648,
+    10.351
+   ],
+   "cam_dist": 3.33,
+   "score": 0.0847,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 26.4,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 653,
+   "size_m": 0.185,
+   "pos": [
+    -0.689,
+    8.544,
+    10.047
+   ],
+   "bbox_min": [
+    -0.714,
+    8.455,
+    10.044
+   ],
+   "bbox_max": [
+    -0.664,
+    8.633,
+    10.051
+   ],
+   "cam_dist": 3.98,
+   "score": 0.0795,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 27.7,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 718,
+   "size_m": 0.183,
+   "pos": [
+    -0.264,
+    8.546,
+    9.447
+   ],
+   "bbox_min": [
+    -0.303,
+    8.464,
+    9.444
+   ],
+   "bbox_max": [
+    -0.225,
+    8.629,
+    9.451
+   ],
+   "cam_dist": 3.94,
+   "score": 0.0792,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 34.6,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 31,
+   "size_m": 0.463,
+   "pos": [
+    -9.674,
+    1.397,
+    6.33
+   ],
+   "bbox_min": [
+    -9.816,
+    1.368,
+    6.129
+   ],
+   "bbox_max": [
+    -9.555,
+    1.425,
+    6.507
+   ],
+   "cam_dist": 1.56,
+   "score": 0.0762,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 68,
+   "size_m": 0.444,
+   "pos": [
+    -9.661,
+    1.217,
+    6.323
+   ],
+   "bbox_min": [
+    -9.804,
+    1.175,
+    6.129
+   ],
+   "bbox_max": [
+    -9.551,
+    1.259,
+    6.484
+   ],
+   "cam_dist": 1.52,
+   "score": 0.0737,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 97,
+   "size_m": 0.428,
+   "pos": [
+    -9.668,
+    1.337,
+    6.322
+   ],
+   "bbox_min": [
+    -9.792,
+    1.307,
+    6.129
+   ],
+   "bbox_max": [
+    -9.569,
+    1.368,
+    6.489
+   ],
+   "cam_dist": 1.54,
+   "score": 0.0706,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 388,
+   "size_m": 0.174,
+   "pos": [
+    -1.842,
+    8.48,
+    10.048
+   ],
+   "bbox_min": [
+    -1.923,
+    8.451,
+    10.044
+   ],
+   "bbox_max": [
+    -1.76,
+    8.509,
+    10.051
+   ],
+   "cam_dist": 4.41,
+   "score": 0.0703,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 21.7,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Loft",
+   "island": 567,
+   "size_m": 0.168,
+   "pos": [
+    -1.152,
+    8.542,
+    9.447
+   ],
+   "bbox_min": [
+    -1.161,
+    8.459,
+    9.444
+   ],
+   "bbox_max": [
+    -1.143,
+    8.626,
+    9.451
+   ],
+   "cam_dist": 4.2,
+   "score": 0.0699,
+   "tris": 8,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Loft"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 29.9,
+   "near": "RF_pal_guild_Loft",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Press21_Ledgers",
+   "island": 63,
+   "size_m": 0.432,
+   "pos": [
+    -9.67,
+    2.299,
+    8.133
+   ],
+   "bbox_min": [
+    -9.807,
+    2.26,
+    7.943
+   ],
+   "bbox_max": [
+    -9.564,
+    2.337,
+    8.292
+   ],
+   "cam_dist": 2.09,
+   "score": 0.0637,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press21_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press21",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.62,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 30,
+   "size_m": 0.464,
+   "pos": [
+    -4.151,
+    3.787,
+    1.729
+   ],
+   "bbox_min": [
+    -4.173,
+    3.766,
+    1.5
+   ],
+   "bbox_max": [
+    -4.129,
+    3.809,
+    1.96
+   ],
+   "cam_dist": 2.55,
+   "score": 0.0627,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 78,
+   "size_m": 0.371,
+   "pos": [
+    -9.676,
+    1.525,
+    6.734
+   ],
+   "bbox_min": [
+    -9.802,
+    1.504,
+    6.583
+   ],
+   "bbox_max": [
+    -9.569,
+    1.547,
+    6.868
+   ],
+   "cam_dist": 1.44,
+   "score": 0.0626,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press22_Ledgers",
+   "island": 98,
+   "size_m": 0.395,
+   "pos": [
+    -9.662,
+    0.967,
+    5.846
+   ],
+   "bbox_min": [
+    -9.791,
+    0.933,
+    5.676
+   ],
+   "bbox_max": [
+    -9.56,
+    1.0,
+    5.989
+   ],
+   "cam_dist": 1.8,
+   "score": 0.0617,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press22_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press22",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.27,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press24_Ledgers",
+   "island": 50,
+   "size_m": 0.459,
+   "pos": [
+    0.498,
+    6.501,
+    7.686
+   ],
+   "bbox_min": [
+    0.474,
+    6.379,
+    7.489
+   ],
+   "bbox_max": [
+    0.522,
+    6.644,
+    7.861
+   ],
+   "cam_dist": 3.04,
+   "score": 0.057,
+   "tris": 40,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press24",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press24_Ledgers",
+   "island": 66,
+   "size_m": 0.417,
+   "pos": [
+    0.678,
+    6.494,
+    8.124
+   ],
+   "bbox_min": [
+    0.66,
+    6.388,
+    7.943
+   ],
+   "bbox_max": [
+    0.696,
+    6.616,
+    8.29
+   ],
+   "cam_dist": 2.69,
+   "score": 0.0549,
+   "tris": 24,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press24",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 1195,
+   "size_m": 0.42,
+   "pos": [
+    1.309,
+    7.033,
+    8.705
+   ],
+   "bbox_min": [
+    1.145,
+    6.902,
+    8.699
+   ],
+   "bbox_max": [
+    1.473,
+    7.164,
+    8.711
+   ],
+   "cam_dist": 2.82,
+   "score": 0.0541,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.89,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 1130,
+   "size_m": 0.419,
+   "pos": [
+    0.912,
+    7.048,
+    8.57
+   ],
+   "bbox_min": [
+    0.746,
+    6.921,
+    8.566
+   ],
+   "bbox_max": [
+    1.078,
+    7.176,
+    8.574
+   ],
+   "cam_dist": 2.82,
+   "score": 0.0539,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.58,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press24_Ledgers",
+   "island": 20,
+   "size_m": 0.434,
+   "pos": [
+    0.114,
+    6.48,
+    7.682
+   ],
+   "bbox_min": [
+    0.076,
+    6.377,
+    7.489
+   ],
+   "bbox_max": [
+    0.153,
+    6.614,
+    7.845
+   ],
+   "cam_dist": 3.06,
+   "score": 0.0537,
+   "tris": 64,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press24",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 768,
+   "size_m": 0.454,
+   "pos": [
+    -1.515,
+    7.038,
+    8.559
+   ],
+   "bbox_min": [
+    -1.689,
+    6.892,
+    8.552
+   ],
+   "bbox_max": [
+    -1.342,
+    7.184,
+    8.567
+   ],
+   "cam_dist": 3.44,
+   "score": 0.0529,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.67,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press24_Ledgers",
+   "island": 7,
+   "size_m": 0.405,
+   "pos": [
+    -0.06,
+    6.506,
+    8.107
+   ],
+   "bbox_min": [
+    -0.081,
+    6.387,
+    7.943
+   ],
+   "bbox_max": [
+    -0.04,
+    6.644,
+    8.253
+   ],
+   "cam_dist": 2.76,
+   "score": 0.0527,
+   "tris": 16,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press24",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press31_Ledgers",
+   "island": 60,
+   "size_m": 0.45,
+   "pos": [
+    0.592,
+    7.114,
+    7.677
+   ],
+   "bbox_min": [
+    0.574,
+    6.972,
+    7.489
+   ],
+   "bbox_max": [
+    0.61,
+    7.24,
+    7.849
+   ],
+   "cam_dist": 3.42,
+   "score": 0.0526,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press31_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press31",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press25_Ledgers",
+   "island": 86,
+   "size_m": 0.432,
+   "pos": [
+    -0.847,
+    6.472,
+    7.684
+   ],
+   "bbox_min": [
+    -0.873,
+    6.372,
+    7.489
+   ],
+   "bbox_max": [
+    -0.821,
+    6.594,
+    7.857
+   ],
+   "cam_dist": 3.31,
+   "score": 0.0514,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press25_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press25",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.62,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press25_Ledgers",
+   "island": 94,
+   "size_m": 0.411,
+   "pos": [
+    -0.761,
+    6.498,
+    8.109
+   ],
+   "bbox_min": [
+    -0.796,
+    6.379,
+    7.943
+   ],
+   "bbox_max": [
+    -0.727,
+    6.645,
+    8.248
+   ],
+   "cam_dist": 2.99,
+   "score": 0.0514,
+   "tris": 104,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press25_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press25",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.59,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 1325,
+   "size_m": 0.421,
+   "pos": [
+    2.139,
+    7.041,
+    8.68
+   ],
+   "bbox_min": [
+    1.972,
+    6.913,
+    8.677
+   ],
+   "bbox_max": [
+    2.306,
+    7.169,
+    8.684
+   ],
+   "cam_dist": 3.18,
+   "score": 0.0511,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.83,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press23_Ledgers",
+   "island": 66,
+   "size_m": 0.419,
+   "pos": [
+    2.209,
+    6.477,
+    8.129
+   ],
+   "bbox_min": [
+    2.185,
+    6.377,
+    7.943
+   ],
+   "bbox_max": [
+    2.233,
+    6.599,
+    8.294
+   ],
+   "cam_dist": 3.17,
+   "score": 0.0509,
+   "tris": 112,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press23_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press23",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.38,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_DoorLanterns",
+   "island": 18,
+   "size_m": 0.437,
+   "pos": [
+    1.45,
+    -1.203,
+    4.071
+   ],
+   "bbox_min": [
+    1.439,
+    -1.415,
+    4.019
+   ],
+   "bbox_max": [
+    1.461,
+    -0.988,
+    4.112
+   ],
+   "cam_dist": 3.63,
+   "score": 0.0495,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_DoorLanterns"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press24_Ledgers",
+   "island": 64,
+   "size_m": 0.395,
+   "pos": [
+    0.666,
+    6.491,
+    7.659
+   ],
+   "bbox_min": [
+    0.645,
+    6.387,
+    7.489
+   ],
+   "bbox_max": [
+    0.687,
+    6.614,
+    7.809
+   ],
+   "cam_dist": 3.06,
+   "score": 0.0489,
+   "tris": 40,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press24_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press24",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 54,
+   "size_m": 0.461,
+   "pos": [
+    -9.738,
+    4.353,
+    2.477
+   ],
+   "bbox_min": [
+    -9.88,
+    4.323,
+    2.276
+   ],
+   "bbox_max": [
+    -9.621,
+    4.383,
+    2.653
+   ],
+   "cam_dist": 4.07,
+   "score": 0.0488,
+   "tris": 152,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 53,
+   "size_m": 0.444,
+   "pos": [
+    -9.743,
+    3.621,
+    3.775
+   ],
+   "bbox_min": [
+    -9.88,
+    3.58,
+    3.578
+   ],
+   "bbox_max": [
+    -9.637,
+    3.662,
+    3.941
+   ],
+   "cam_dist": 3.84,
+   "score": 0.0488,
+   "tris": 80,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack0_Ledgers",
+   "island": 50,
+   "size_m": 0.452,
+   "pos": [
+    -9.742,
+    1.881,
+    2.473
+   ],
+   "bbox_min": [
+    -9.885,
+    1.844,
+    2.276
+   ],
+   "bbox_max": [
+    -9.627,
+    1.917,
+    2.641
+   ],
+   "cam_dist": 4.01,
+   "score": 0.0484,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 25,
+   "size_m": 0.445,
+   "pos": [
+    -9.751,
+    3.907,
+    3.772
+   ],
+   "bbox_min": [
+    -9.89,
+    3.875,
+    3.578
+   ],
+   "bbox_max": [
+    -9.638,
+    3.94,
+    3.938
+   ],
+   "cam_dist": 3.9,
+   "score": 0.0484,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press23_Ledgers",
+   "island": 23,
+   "size_m": 0.406,
+   "pos": [
+    1.746,
+    6.477,
+    7.668
+   ],
+   "bbox_min": [
+    1.707,
+    6.379,
+    7.489
+   ],
+   "bbox_max": [
+    1.786,
+    6.606,
+    7.817
+   ],
+   "cam_dist": 3.29,
+   "score": 0.0484,
+   "tris": 152,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press23_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press23",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.44,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 76,
+   "size_m": 0.448,
+   "pos": [
+    -9.746,
+    3.343,
+    2.04
+   ],
+   "bbox_min": [
+    -9.872,
+    3.325,
+    1.842
+   ],
+   "bbox_max": [
+    -9.636,
+    3.361,
+    2.222
+   ],
+   "cam_dist": 3.98,
+   "score": 0.0482,
+   "tris": 40,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.36,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 141,
+   "size_m": 0.442,
+   "pos": [
+    -9.723,
+    4.099,
+    3.344
+   ],
+   "bbox_min": [
+    -9.85,
+    4.068,
+    3.144
+   ],
+   "bbox_max": [
+    -9.622,
+    4.13,
+    3.517
+   ],
+   "cam_dist": 3.89,
+   "score": 0.0481,
+   "tris": 160,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 38,
+   "size_m": 0.443,
+   "pos": [
+    -9.754,
+    4.112,
+    3.767
+   ],
+   "bbox_min": [
+    -9.888,
+    4.094,
+    3.578
+   ],
+   "bbox_max": [
+    -9.637,
+    4.131,
+    3.941
+   ],
+   "cam_dist": 3.95,
+   "score": 0.0478,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press23_Ledgers",
+   "island": 125,
+   "size_m": 0.439,
+   "pos": [
+    2.912,
+    6.487,
+    7.681
+   ],
+   "bbox_min": [
+    2.883,
+    6.376,
+    7.489
+   ],
+   "bbox_max": [
+    2.94,
+    6.622,
+    7.848
+   ],
+   "cam_dist": 3.88,
+   "score": 0.0478,
+   "tris": 152,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press23_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press23",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press25_Ledgers",
+   "island": 17,
+   "size_m": 0.427,
+   "pos": [
+    -1.594,
+    6.498,
+    7.669
+   ],
+   "bbox_min": [
+    -1.618,
+    6.381,
+    7.489
+   ],
+   "bbox_max": [
+    -1.57,
+    6.635,
+    7.829
+   ],
+   "cam_dist": 3.7,
+   "score": 0.0478,
+   "tris": 64,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press25_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press25",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press31_Ledgers",
+   "island": 43,
+   "size_m": 0.431,
+   "pos": [
+    0.386,
+    7.137,
+    7.225
+   ],
+   "bbox_min": [
+    0.367,
+    7.013,
+    7.036
+   ],
+   "bbox_max": [
+    0.406,
+    7.245,
+    7.397
+   ],
+   "cam_dist": 3.78,
+   "score": 0.0477,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press31_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press31",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 47,
+   "size_m": 0.435,
+   "pos": [
+    -9.745,
+    3.935,
+    3.325
+   ],
+   "bbox_min": [
+    -9.885,
+    3.915,
+    3.144
+   ],
+   "bbox_max": [
+    -9.623,
+    3.956,
+    3.489
+   ],
+   "cam_dist": 3.87,
+   "score": 0.0475,
+   "tris": 160,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 28,
+   "size_m": 0.43,
+   "pos": [
+    -9.745,
+    4.058,
+    3.758
+   ],
+   "bbox_min": [
+    -9.89,
+    4.026,
+    3.578
+   ],
+   "bbox_max": [
+    -9.627,
+    4.09,
+    3.912
+   ],
+   "cam_dist": 3.93,
+   "score": 0.0466,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_AreaWell_Lantern",
+   "island": 6,
+   "size_m": 0.08,
+   "pos": [
+    -6.25,
+    -1.3,
+    -1.391
+   ],
+   "bbox_min": [
+    -6.263,
+    -1.312,
+    -1.422
+   ],
+   "bbox_max": [
+    -6.237,
+    -1.288,
+    -1.35
+   ],
+   "cam_dist": 2.19,
+   "score": 0.0463,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_AreaWell_Lantern"
+   ],
+   "assembly": "RF_pal_guild_AreaWell",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_guild_AreaWell_Lantern",
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_pal_guild_Loft"
+   ]
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 27,
+   "size_m": 0.427,
+   "pos": [
+    -9.752,
+    4.219,
+    3.757
+   ],
+   "bbox_min": [
+    -9.89,
+    4.196,
+    3.578
+   ],
+   "bbox_max": [
+    -9.633,
+    4.241,
+    3.916
+   ],
+   "cam_dist": 3.98,
+   "score": 0.0459,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press25_Ledgers",
+   "island": 92,
+   "size_m": 0.387,
+   "pos": [
+    -0.775,
+    6.487,
+    7.643
+   ],
+   "bbox_min": [
+    -0.816,
+    6.373,
+    7.489
+   ],
+   "bbox_max": [
+    -0.735,
+    6.632,
+    7.765
+   ],
+   "cam_dist": 3.33,
+   "score": 0.0459,
+   "tris": 120,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press25_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press25",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.41,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 117,
+   "size_m": 0.415,
+   "pos": [
+    -9.73,
+    3.312,
+    2.456
+   ],
+   "bbox_min": [
+    -9.86,
+    3.283,
+    2.276
+   ],
+   "bbox_max": [
+    -9.623,
+    3.341,
+    2.611
+   ],
+   "cam_dist": 3.85,
+   "score": 0.0454,
+   "tris": 104,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press25_Ledgers",
+   "island": 21,
+   "size_m": 0.4,
+   "pos": [
+    -1.53,
+    6.491,
+    7.66
+   ],
+   "bbox_min": [
+    -1.568,
+    6.386,
+    7.489
+   ],
+   "bbox_max": [
+    -1.492,
+    6.625,
+    7.801
+   ],
+   "cam_dist": 3.67,
+   "score": 0.045,
+   "tris": 64,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press25_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press25",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 4,
+   "size_m": 0.457,
+   "pos": [
+    -9.683,
+    5.677,
+    6.325
+   ],
+   "bbox_min": [
+    -9.829,
+    5.647,
+    6.129
+   ],
+   "bbox_max": [
+    -9.561,
+    5.706,
+    6.495
+   ],
+   "cam_dist": 4.92,
+   "score": 0.0433,
+   "tris": 192,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack0_Ledgers",
+   "island": 100,
+   "size_m": 0.395,
+   "pos": [
+    -9.74,
+    2.512,
+    2.44
+   ],
+   "bbox_min": [
+    -9.868,
+    2.493,
+    2.276
+   ],
+   "bbox_max": [
+    -9.629,
+    2.531,
+    2.588
+   ],
+   "cam_dist": 3.88,
+   "score": 0.043,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.43,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press23_Ledgers",
+   "island": 51,
+   "size_m": 0.369,
+   "pos": [
+    2.057,
+    6.492,
+    7.64
+   ],
+   "bbox_min": [
+    2.017,
+    6.388,
+    7.489
+   ],
+   "bbox_max": [
+    2.096,
+    6.626,
+    7.76
+   ],
+   "cam_dist": 3.45,
+   "score": 0.0429,
+   "tris": 152,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press23_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press23",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.27,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 4,
+   "size_m": 0.388,
+   "pos": [
+    -9.752,
+    3.714,
+    3.294
+   ],
+   "bbox_min": [
+    -9.9,
+    3.679,
+    3.144
+   ],
+   "bbox_max": [
+    -9.632,
+    3.748,
+    3.416
+   ],
+   "cam_dist": 3.83,
+   "score": 0.0426,
+   "tris": 96,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1_Ledgers",
+   "island": 140,
+   "size_m": 0.389,
+   "pos": [
+    -9.728,
+    3.523,
+    2.445
+   ],
+   "bbox_min": [
+    -9.849,
+    3.496,
+    2.276
+   ],
+   "bbox_max": [
+    -9.628,
+    3.549,
+    2.592
+   ],
+   "cam_dist": 3.87,
+   "score": 0.0425,
+   "tris": 104,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack1",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press26_Ledgers",
+   "island": 15,
+   "size_m": 0.442,
+   "pos": [
+    -3.241,
+    6.481,
+    7.688
+   ],
+   "bbox_min": [
+    -3.262,
+    6.379,
+    7.489
+   ],
+   "bbox_max": [
+    -3.219,
+    6.602,
+    7.868
+   ],
+   "cam_dist": 4.81,
+   "score": 0.0424,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press26_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press26",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack0_Ledgers",
+   "island": 128,
+   "size_m": 0.408,
+   "pos": [
+    -9.729,
+    1.223,
+    2.45
+   ],
+   "bbox_min": [
+    -9.859,
+    1.197,
+    2.276
+   ],
+   "bbox_max": [
+    -9.62,
+    1.249,
+    2.603
+   ],
+   "cam_dist": 4.23,
+   "score": 0.0423,
+   "tris": 32,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.27,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 20,
+   "size_m": 0.464,
+   "pos": [
+    -9.748,
+    6.564,
+    2.48
+   ],
+   "bbox_min": [
+    -9.893,
+    6.528,
+    2.276
+   ],
+   "bbox_max": [
+    -9.633,
+    6.6,
+    2.654
+   ],
+   "cam_dist": 5.25,
+   "score": 0.0422,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 99,
+   "size_m": 0.424,
+   "pos": [
+    -9.74,
+    5.477,
+    2.462
+   ],
+   "bbox_min": [
+    -9.868,
+    5.45,
+    2.276
+   ],
+   "bbox_max": [
+    -9.634,
+    5.503,
+    2.625
+   ],
+   "cam_dist": 4.57,
+   "score": 0.0419,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press29_Ledgers",
+   "island": 33,
+   "size_m": 0.454,
+   "pos": [
+    -2.927,
+    7.131,
+    6.326
+   ],
+   "bbox_min": [
+    -2.957,
+    6.989,
+    6.129
+   ],
+   "bbox_max": [
+    -2.898,
+    7.249,
+    6.498
+   ],
+   "cam_dist": 5.13,
+   "score": 0.0419,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press29_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press29",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 97,
+   "size_m": 0.436,
+   "pos": [
+    -9.674,
+    5.497,
+    5.87
+   ],
+   "bbox_min": [
+    -9.795,
+    5.479,
+    5.676
+   ],
+   "bbox_max": [
+    -9.57,
+    5.516,
+    6.048
+   ],
+   "cam_dist": 4.84,
+   "score": 0.0417,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack0_Ledgers",
+   "island": 76,
+   "size_m": 0.389,
+   "pos": [
+    -9.738,
+    1.664,
+    2.434
+   ],
+   "bbox_min": [
+    -9.876,
+    1.63,
+    2.276
+   ],
+   "bbox_max": [
+    -9.626,
+    1.697,
+    2.566
+   ],
+   "cam_dist": 4.08,
+   "score": 0.0412,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.36,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 64,
+   "size_m": 0.413,
+   "pos": [
+    -9.741,
+    5.681,
+    2.882
+   ],
+   "bbox_min": [
+    -9.88,
+    5.654,
+    2.71
+   ],
+   "bbox_max": [
+    -9.624,
+    5.708,
+    3.03
+   ],
+   "cam_dist": 4.63,
+   "score": 0.0406,
+   "tris": 232,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press27_Ledgers",
+   "island": 92,
+   "size_m": 0.451,
+   "pos": [
+    -3.906,
+    6.485,
+    7.688
+   ],
+   "bbox_min": [
+    -3.946,
+    6.375,
+    7.489
+   ],
+   "bbox_max": [
+    -3.865,
+    6.626,
+    7.855
+   ],
+   "cam_dist": 5.35,
+   "score": 0.0405,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press27_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press27",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press29_Ledgers",
+   "island": 88,
+   "size_m": 0.389,
+   "pos": [
+    -2.297,
+    7.133,
+    8.109
+   ],
+   "bbox_min": [
+    -2.323,
+    7.008,
+    7.943
+   ],
+   "bbox_max": [
+    -2.271,
+    7.237,
+    8.253
+   ],
+   "cam_dist": 4.2,
+   "score": 0.0405,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press29_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press29",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press28_Ledgers",
+   "island": 89,
+   "size_m": 0.441,
+   "pos": [
+    -3.866,
+    7.119,
+    5.867
+   ],
+   "bbox_min": [
+    -3.907,
+    6.975,
+    5.676
+   ],
+   "bbox_max": [
+    -3.826,
+    7.231,
+    6.026
+   ],
+   "cam_dist": 5.24,
+   "score": 0.0401,
+   "tris": 80,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press28_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press28",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 330,
+   "size_m": 0.453,
+   "pos": [
+    -4.35,
+    7.041,
+    8.702
+   ],
+   "bbox_min": [
+    -4.524,
+    6.895,
+    8.696
+   ],
+   "bbox_max": [
+    -4.177,
+    7.186,
+    8.709
+   ],
+   "cam_dist": 5.56,
+   "score": 0.0397,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.55,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveLantern",
+   "island": 6,
+   "size_m": 0.074,
+   "pos": [
+    3.2,
+    2.2,
+    5.6
+   ],
+   "bbox_min": [
+    3.188,
+    2.189,
+    5.572
+   ],
+   "bbox_max": [
+    3.212,
+    2.211,
+    5.638
+   ],
+   "cam_dist": 2.61,
+   "score": 0.0395,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveLantern"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 54.0,
+   "near": "RF_pal_guild_ArchiveLantern",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 57,
+   "size_m": 0.4,
+   "pos": [
+    -9.74,
+    5.544,
+    2.44
+   ],
+   "bbox_min": [
+    -9.883,
+    5.505,
+    2.276
+   ],
+   "bbox_max": [
+    -9.628,
+    5.582,
+    2.574
+   ],
+   "cam_dist": 4.62,
+   "score": 0.0394,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.38,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press27_Ledgers",
+   "island": 99,
+   "size_m": 0.436,
+   "pos": [
+    -3.835,
+    6.483,
+    7.679
+   ],
+   "bbox_min": [
+    -3.862,
+    6.371,
+    7.489
+   ],
+   "bbox_max": [
+    -3.808,
+    6.617,
+    7.845
+   ],
+   "cam_dist": 5.29,
+   "score": 0.0394,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press27_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press27",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press27_Ledgers",
+   "island": 88,
+   "size_m": 0.438,
+   "pos": [
+    -3.976,
+    6.5,
+    7.675
+   ],
+   "bbox_min": [
+    -4.003,
+    6.381,
+    7.489
+   ],
+   "bbox_max": [
+    -3.948,
+    6.642,
+    7.837
+   ],
+   "cam_dist": 5.41,
+   "score": 0.039,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press27_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press27",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 163,
+   "size_m": 0.256,
+   "pos": [
+    -4.352,
+    -2.357,
+    -0.056
+   ],
+   "bbox_min": [
+    -4.404,
+    -2.47,
+    -0.098
+   ],
+   "bbox_max": [
+    -4.3,
+    -2.245,
+    -0.031
+   ],
+   "cam_dist": 1.97,
+   "score": 0.0387,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 89,
+   "size_m": 0.384,
+   "pos": [
+    -9.732,
+    5.611,
+    2.866
+   ],
+   "bbox_min": [
+    -9.872,
+    5.571,
+    2.71
+   ],
+   "bbox_max": [
+    -9.623,
+    5.652,
+    2.991
+   ],
+   "cam_dist": 4.59,
+   "score": 0.038,
+   "tris": 232,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 44,
+   "size_m": 0.254,
+   "pos": [
+    -5.322,
+    -2.615,
+    -0.054
+   ],
+   "bbox_min": [
+    -5.373,
+    -2.727,
+    -0.094
+   ],
+   "bbox_max": [
+    -5.271,
+    -2.503,
+    -0.031
+   ],
+   "cam_dist": 2.07,
+   "score": 0.0376,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 247,
+   "size_m": 0.257,
+   "pos": [
+    -3.704,
+    -2.577,
+    -0.066
+   ],
+   "bbox_min": [
+    -3.752,
+    -2.69,
+    -0.111
+   ],
+   "bbox_max": [
+    -3.656,
+    -2.463,
+    -0.038
+   ],
+   "cam_dist": 2.12,
+   "score": 0.0376,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 16,
+   "size_m": 0.443,
+   "pos": [
+    -9.686,
+    6.622,
+    8.13
+   ],
+   "bbox_min": [
+    -9.825,
+    6.602,
+    7.943
+   ],
+   "bbox_max": [
+    -9.565,
+    6.642,
+    8.299
+   ],
+   "cam_dist": 5.86,
+   "score": 0.0375,
+   "tris": 192,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press27_Ledgers",
+   "island": 52,
+   "size_m": 0.434,
+   "pos": [
+    -4.366,
+    6.473,
+    7.685
+   ],
+   "bbox_min": [
+    -4.392,
+    6.373,
+    7.489
+   ],
+   "bbox_max": [
+    -4.34,
+    6.595,
+    7.859
+   ],
+   "cam_dist": 5.73,
+   "score": 0.0373,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press27_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press27",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 42,
+   "size_m": 0.254,
+   "pos": [
+    -5.323,
+    -2.065,
+    -0.051
+   ],
+   "bbox_min": [
+    -5.374,
+    -2.177,
+    -0.092
+   ],
+   "bbox_max": [
+    -5.273,
+    -1.953,
+    -0.027
+   ],
+   "cam_dist": 2.14,
+   "score": 0.0371,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 47,
+   "size_m": 0.415,
+   "pos": [
+    -9.676,
+    6.185,
+    6.301
+   ],
+   "bbox_min": [
+    -9.814,
+    6.162,
+    6.129
+   ],
+   "bbox_max": [
+    -9.557,
+    6.208,
+    6.452
+   ],
+   "cam_dist": 5.4,
+   "score": 0.0371,
+   "tris": 192,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 79,
+   "size_m": 0.385,
+   "pos": [
+    -9.743,
+    5.9,
+    2.433
+   ],
+   "bbox_min": [
+    -9.876,
+    5.874,
+    2.276
+   ],
+   "bbox_max": [
+    -9.631,
+    5.926,
+    2.568
+   ],
+   "cam_dist": 4.82,
+   "score": 0.0369,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.43,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press29_Ledgers",
+   "island": 47,
+   "size_m": 0.401,
+   "pos": [
+    -2.782,
+    7.125,
+    6.746
+   ],
+   "bbox_min": [
+    -2.808,
+    6.987,
+    6.583
+   ],
+   "bbox_max": [
+    -2.755,
+    7.241,
+    6.888
+   ],
+   "cam_dist": 5.29,
+   "score": 0.0363,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press29_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press29",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.41,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press33_Ledgers",
+   "island": 113,
+   "size_m": 0.445,
+   "pos": [
+    2.818,
+    9.904,
+    7.678
+   ],
+   "bbox_min": [
+    2.779,
+    9.786,
+    7.489
+   ],
+   "bbox_max": [
+    2.858,
+    10.054,
+    7.835
+   ],
+   "cam_dist": 6.19,
+   "score": 0.0363,
+   "tris": 168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press33_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press33",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 48,
+   "size_m": 0.437,
+   "pos": [
+    -9.674,
+    6.825,
+    8.133
+   ],
+   "bbox_min": [
+    -9.814,
+    6.786,
+    7.943
+   ],
+   "bbox_max": [
+    -9.565,
+    6.865,
+    8.292
+   ],
+   "cam_dist": 6.05,
+   "score": 0.0362,
+   "tris": 192,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_ArchiveThings",
+   "island": 271,
+   "size_m": 0.43,
+   "pos": [
+    -4.745,
+    7.04,
+    8.648
+   ],
+   "bbox_min": [
+    -4.912,
+    6.904,
+    8.645
+   ],
+   "bbox_max": [
+    -4.578,
+    7.175,
+    8.651
+   ],
+   "cam_dist": 5.92,
+   "score": 0.0361,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_ArchiveThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.1,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press27_Ledgers",
+   "island": 66,
+   "size_m": 0.409,
+   "pos": [
+    -4.23,
+    6.496,
+    7.664
+   ],
+   "bbox_min": [
+    -4.263,
+    6.388,
+    7.489
+   ],
+   "bbox_max": [
+    -4.197,
+    6.63,
+    7.813
+   ],
+   "cam_dist": 5.63,
+   "score": 0.0356,
+   "tris": 176,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press27_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press27",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.38,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_LoftLantern",
+   "island": 6,
+   "size_m": 0.055,
+   "pos": [
+    -0.42,
+    6.2,
+    9.825
+   ],
+   "bbox_min": [
+    -0.429,
+    6.191,
+    9.804
+   ],
+   "bbox_max": [
+    -0.411,
+    6.209,
+    9.854
+   ],
+   "cam_dist": 1.75,
+   "score": 0.035,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_LoftLantern"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 40.5,
+   "near": "RF_pal_guild_LoftLantern",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Rack2_Ledgers",
+   "island": 10,
+   "size_m": 0.391,
+   "pos": [
+    -9.756,
+    6.916,
+    2.431
+   ],
+   "bbox_min": [
+    -9.898,
+    6.886,
+    2.276
+   ],
+   "bbox_max": [
+    -9.638,
+    6.945,
+    2.562
+   ],
+   "cam_dist": 5.51,
+   "score": 0.0345,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Rack2",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press41_Ledgers",
+   "island": 30,
+   "size_m": 0.444,
+   "pos": [
+    0.245,
+    10.54,
+    6.784
+   ],
+   "bbox_min": [
+    0.211,
+    10.413,
+    6.583
+   ],
+   "bbox_max": [
+    0.279,
+    10.641,
+    6.958
+   ],
+   "cam_dist": 6.7,
+   "score": 0.0343,
+   "tris": 184,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press41_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press41",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_HallBits",
+   "island": 6,
+   "size_m": 0.074,
+   "pos": [
+    1.4,
+    1.0,
+    1.6
+   ],
+   "bbox_min": [
+    1.388,
+    0.989,
+    1.572
+   ],
+   "bbox_max": [
+    1.412,
+    1.011,
+    1.638
+   ],
+   "cam_dist": 3.51,
+   "score": 0.034,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_HallBits"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 54.0,
+   "near": "RF_pal_guild_HallBits",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Press19_Ledgers",
+   "island": 56,
+   "size_m": 0.402,
+   "pos": [
+    -9.673,
+    6.766,
+    8.104
+   ],
+   "bbox_min": [
+    -9.811,
+    6.746,
+    7.943
+   ],
+   "bbox_max": [
+    -9.551,
+    6.785,
+    8.248
+   ],
+   "cam_dist": 5.99,
+   "score": 0.0336,
+   "tris": 192,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press19_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press19",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press36_Ledgers",
+   "island": 82,
+   "size_m": 0.421,
+   "pos": [
+    -2.435,
+    9.889,
+    7.667
+   ],
+   "bbox_min": [
+    -2.454,
+    9.773,
+    7.489
+   ],
+   "bbox_max": [
+    -2.415,
+    10.022,
+    7.827
+   ],
+   "cam_dist": 6.43,
+   "score": 0.0335,
+   "tris": 160,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press36_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press36",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press42_Ledgers",
+   "island": 94,
+   "size_m": 0.416,
+   "pos": [
+    2.628,
+    10.512,
+    7.205
+   ],
+   "bbox_min": [
+    2.597,
+    10.366,
+    7.036
+   ],
+   "bbox_max": [
+    2.658,
+    10.634,
+    7.348
+   ],
+   "cam_dist": 6.81,
+   "score": 0.0318,
+   "tris": 96,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press42_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press42",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.31,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 961,
+   "size_m": 0.246,
+   "pos": [
+    2.127,
+    -1.064,
+    -0.026
+   ],
+   "bbox_min": [
+    2.078,
+    -1.173,
+    -0.065
+   ],
+   "bbox_max": [
+    2.176,
+    -0.956,
+    -0.002
+   ],
+   "cam_dist": 2.94,
+   "score": 0.0311,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_DoorLanterns",
+   "island": 6,
+   "size_m": 0.08,
+   "pos": [
+    -1.45,
+    -1.41,
+    3.709
+   ],
+   "bbox_min": [
+    -1.463,
+    -1.422,
+    3.678
+   ],
+   "bbox_max": [
+    -1.437,
+    -1.398,
+    3.75
+   ],
+   "cam_dist": 4.82,
+   "score": 0.0307,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_DoorLanterns"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 58.5,
+   "near": "RF_pal_guild_DoorLanterns",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Press38_Ledgers",
+   "island": 121,
+   "size_m": 0.431,
+   "pos": [
+    -3.553,
+    10.536,
+    6.769
+   ],
+   "bbox_min": [
+    -3.588,
+    10.398,
+    6.583
+   ],
+   "bbox_max": [
+    -3.519,
+    10.645,
+    6.929
+   ],
+   "cam_dist": 7.83,
+   "score": 0.0298,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press38_Ledgers"
+   ],
+   "assembly": "RF_pal_guild_Press38",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.33,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 485,
+   "size_m": 0.255,
+   "pos": [
+    -1.757,
+    -1.214,
+    -0.02
+   ],
+   "bbox_min": [
+    -1.806,
+    -1.326,
+    -0.064
+   ],
+   "bbox_max": [
+    -1.709,
+    -1.102,
+    0.007
+   ],
+   "cam_dist": 3.73,
+   "score": 0.0284,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 230,
+   "size_m": 0.268,
+   "pos": [
+    2.0,
+    1.6,
+    -0.688
+   ],
+   "bbox_min": [
+    1.93,
+    1.53,
+    -0.77
+   ],
+   "bbox_max": [
+    2.07,
+    1.67,
+    -0.59
+   ],
+   "cam_dist": 4.53,
+   "score": 0.0266,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.74,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press4",
+   "island": 17,
+   "size_m": 0.108,
+   "pos": [
+    1.809,
+    14.259,
+    6.942
+   ],
+   "bbox_min": [
+    1.804,
+    14.239,
+    6.892
+   ],
+   "bbox_max": [
+    1.813,
+    14.279,
+    6.992
+   ],
+   "cam_dist": 10.12,
+   "score": 0.0247,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press4"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 12.0,
+   "near": "RF_pal_guild_Press4",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Rack0",
+   "island": 43,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    3.822,
+    3.53
+   ],
+   "bbox_min": [
+    -9.916,
+    3.808,
+    3.508
+   ],
+   "bbox_max": [
+    -9.704,
+    3.836,
+    3.552
+   ],
+   "cam_dist": 3.9,
+   "score": 0.0237,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.4,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Frieze_Letters",
+   "island": 10,
+   "size_m": 0.252,
+   "pos": [
+    -0.516,
+    -0.993,
+    4.87
+   ],
+   "bbox_min": [
+    -0.61,
+    -0.995,
+    4.784
+   ],
+   "bbox_max": [
+    -0.425,
+    -0.992,
+    4.955
+   ],
+   "cam_dist": 5.01,
+   "score": 0.0236,
+   "tris": 732,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Frieze_Letters"
+   ],
+   "assembly": "RF_pal_guild_Frieze",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack0",
+   "island": 44,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    3.822,
+    3.964
+   ],
+   "bbox_min": [
+    -9.916,
+    3.808,
+    3.942
+   ],
+   "bbox_max": [
+    -9.704,
+    3.836,
+    3.986
+   ],
+   "cam_dist": 3.95,
+   "score": 0.0235,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack0"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Candle0",
+   "island": 11,
+   "size_m": 0.17,
+   "pos": [
+    -4.582,
+    4.958,
+    2.648
+   ],
+   "bbox_min": [
+    -4.589,
+    4.952,
+    2.578
+   ],
+   "bbox_max": [
+    -4.576,
+    4.966,
+    2.748
+   ],
+   "cam_dist": 2.5,
+   "score": 0.0232,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Candle0"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 38,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    4.178,
+    3.964
+   ],
+   "bbox_min": [
+    -9.916,
+    4.164,
+    3.942
+   ],
+   "bbox_max": [
+    -9.704,
+    4.192,
+    3.986
+   ],
+   "cam_dist": 4.04,
+   "score": 0.0232,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.44,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Steps",
+   "island": 9,
+   "size_m": 0.086,
+   "pos": [
+    -8.5,
+    -8.78,
+    2.731
+   ],
+   "bbox_min": [
+    -8.514,
+    -8.793,
+    2.698
+   ],
+   "bbox_max": [
+    -8.486,
+    -8.767,
+    2.775
+   ],
+   "cam_dist": 8.71,
+   "score": 0.0221,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Steps"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 2855.9,
+   "near": "RF_pal_guild_Setts",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 44,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    6.222,
+    3.964
+   ],
+   "bbox_min": [
+    -9.916,
+    6.208,
+    3.942
+   ],
+   "bbox_max": [
+    -9.704,
+    6.236,
+    3.986
+   ],
+   "cam_dist": 5.03,
+   "score": 0.0204,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack1",
+   "island": 39,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    6.222,
+    1.794
+   ],
+   "bbox_min": [
+    -9.916,
+    6.208,
+    1.772
+   ],
+   "bbox_max": [
+    -9.704,
+    6.236,
+    1.816
+   ],
+   "cam_dist": 5.21,
+   "score": 0.0199,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack1"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Rack2",
+   "island": 37,
+   "size_m": 0.218,
+   "pos": [
+    -9.81,
+    6.578,
+    3.53
+   ],
+   "bbox_min": [
+    -9.916,
+    6.564,
+    3.508
+   ],
+   "bbox_max": [
+    -9.704,
+    6.592,
+    3.552
+   ],
+   "cam_dist": 5.23,
+   "score": 0.0199,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Rack2"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_DebtorThings",
+   "island": 11,
+   "size_m": 0.132,
+   "pos": [
+    0.92,
+    -1.72,
+    1.145
+   ],
+   "bbox_min": [
+    0.875,
+    -1.765,
+    1.125
+   ],
+   "bbox_max": [
+    0.965,
+    -1.675,
+    1.162
+   ],
+   "cam_dist": 2.29,
+   "score": 0.0187,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_DebtorThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.47,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 427,
+   "size_m": 0.238,
+   "pos": [
+    -11.494,
+    -2.377,
+    -0.053
+   ],
+   "bbox_min": [
+    -11.544,
+    -2.479,
+    -0.095
+   ],
+   "bbox_max": [
+    -11.443,
+    -2.274,
+    -0.028
+   ],
+   "cam_dist": 7.16,
+   "score": 0.0176,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.71,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 1932,
+   "size_m": 0.26,
+   "pos": [
+    10.014,
+    -2.486,
+    -0.05
+   ],
+   "bbox_min": [
+    9.961,
+    -2.6,
+    -0.091
+   ],
+   "bbox_max": [
+    10.066,
+    -2.372,
+    -0.025
+   ],
+   "cam_dist": 8.04,
+   "score": 0.0176,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Steps",
+   "island": 72,
+   "size_m": 0.086,
+   "pos": [
+    9.5,
+    -12.72,
+    2.699
+   ],
+   "bbox_min": [
+    9.486,
+    -12.733,
+    2.666
+   ],
+   "bbox_max": [
+    9.514,
+    -12.707,
+    2.743
+   ],
+   "cam_dist": 11.75,
+   "score": 0.0175,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Steps"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "floating",
+   "gap_mm": 63.0,
+   "near": "RF_pal_guild_Steps",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 2010,
+   "size_m": 0.257,
+   "pos": [
+    10.663,
+    -2.166,
+    -0.039
+   ],
+   "bbox_min": [
+    10.612,
+    -2.278,
+    -0.081
+   ],
+   "bbox_max": [
+    10.714,
+    -2.053,
+    -0.013
+   ],
+   "cam_dist": 8.55,
+   "score": 0.0167,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.61,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 285,
+   "size_m": 0.25,
+   "pos": [
+    -12.677,
+    -2.503,
+    -0.053
+   ],
+   "bbox_min": [
+    -12.728,
+    -2.613,
+    -0.094
+   ],
+   "bbox_max": [
+    -12.627,
+    -2.394,
+    -0.028
+   ],
+   "cam_dist": 8.31,
+   "score": 0.0166,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.45,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 229,
+   "size_m": 0.252,
+   "pos": [
+    -13.117,
+    -2.597,
+    -0.06
+   ],
+   "bbox_min": [
+    -13.167,
+    -2.708,
+    -0.102
+   ],
+   "bbox_max": [
+    -13.068,
+    -2.486,
+    -0.034
+   ],
+   "cam_dist": 8.73,
+   "score": 0.0161,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.63,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 220,
+   "size_m": 0.244,
+   "pos": [
+    -13.218,
+    -2.22,
+    -0.044
+   ],
+   "bbox_min": [
+    -13.266,
+    -2.328,
+    -0.083
+   ],
+   "bbox_max": [
+    -13.171,
+    -2.112,
+    -0.021
+   ],
+   "cam_dist": 8.84,
+   "score": 0.0154,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.85,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 69,
+   "size_m": 0.252,
+   "pos": [
+    -14.409,
+    -2.457,
+    -0.047
+   ],
+   "bbox_min": [
+    -14.462,
+    -2.566,
+    -0.088
+   ],
+   "bbox_max": [
+    -14.356,
+    -2.347,
+    -0.023
+   ],
+   "cam_dist": 9.96,
+   "score": 0.0146,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 14,
+   "size_m": 0.253,
+   "pos": [
+    -14.839,
+    -2.289,
+    -0.042
+   ],
+   "bbox_min": [
+    -14.893,
+    -2.399,
+    -0.082
+   ],
+   "bbox_max": [
+    -14.785,
+    -2.179,
+    -0.018
+   ],
+   "cam_dist": 10.17,
+   "score": 0.0144,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.0,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 36,
+   "size_m": 0.252,
+   "pos": [
+    -14.728,
+    -2.258,
+    -0.045
+   ],
+   "bbox_min": [
+    -14.777,
+    -2.368,
+    -0.092
+   ],
+   "bbox_max": [
+    -14.68,
+    -2.148,
+    -0.016
+   ],
+   "cam_dist": 10.09,
+   "score": 0.0144,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.95,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Door",
+   "island": 38,
+   "size_m": 0.074,
+   "pos": [
+    -5.4,
+    -2.9,
+    -1.8
+   ],
+   "bbox_min": [
+    -5.412,
+    -2.911,
+    -1.828
+   ],
+   "bbox_max": [
+    -5.388,
+    -2.889,
+    -1.762
+   ],
+   "cam_dist": 0.88,
+   "score": 0.0143,
+   "tris": 50,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Door"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 2324,
+   "size_m": 0.251,
+   "pos": [
+    13.147,
+    -2.635,
+    -0.053
+   ],
+   "bbox_min": [
+    13.1,
+    -2.747,
+    -0.094
+   ],
+   "bbox_max": [
+    13.194,
+    -2.523,
+    -0.028
+   ],
+   "cam_dist": 10.77,
+   "score": 0.0137,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_DebtorThings",
+   "island": 12,
+   "size_m": 0.095,
+   "pos": [
+    0.909,
+    -1.712,
+    1.141
+   ],
+   "bbox_min": [
+    0.885,
+    -1.748,
+    1.125
+   ],
+   "bbox_max": [
+    0.94,
+    -1.679,
+    1.161
+   ],
+   "cam_dist": 2.3,
+   "score": 0.0134,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_DebtorThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.55,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 2335,
+   "size_m": 0.24,
+   "pos": [
+    13.257,
+    -2.252,
+    -0.05
+   ],
+   "bbox_min": [
+    13.209,
+    -2.357,
+    -0.089
+   ],
+   "bbox_max": [
+    13.306,
+    -2.146,
+    -0.027
+   ],
+   "cam_dist": 10.69,
+   "score": 0.0132,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.79,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N2",
+   "island": 2392,
+   "size_m": 0.242,
+   "pos": [
+    13.792,
+    -2.56,
+    -0.06
+   ],
+   "bbox_min": [
+    13.741,
+    -2.665,
+    -0.098
+   ],
+   "bbox_max": [
+    13.843,
+    -2.454,
+    -0.038
+   ],
+   "cam_dist": 11.28,
+   "score": 0.0127,
+   "tris": 49146,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N2"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.58,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 122,
+   "size_m": 0.208,
+   "pos": [
+    -13.977,
+    -2.255,
+    -0.046
+   ],
+   "bbox_min": [
+    -14.027,
+    -2.34,
+    -0.086
+   ],
+   "bbox_max": [
+    -13.927,
+    -2.169,
+    -0.021
+   ],
+   "cam_dist": 9.58,
+   "score": 0.0124,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.89,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 155,
+   "size_m": 0.204,
+   "pos": [
+    -13.755,
+    -2.64,
+    -0.053
+   ],
+   "bbox_min": [
+    -13.805,
+    -2.723,
+    -0.092
+   ],
+   "bbox_max": [
+    -13.706,
+    -2.557,
+    -0.029
+   ],
+   "cam_dist": 9.36,
+   "score": 0.0124,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.3,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 106,
+   "size_m": 0.207,
+   "pos": [
+    -14.185,
+    -2.278,
+    -0.043
+   ],
+   "bbox_min": [
+    -14.231,
+    -2.363,
+    -0.088
+   ],
+   "bbox_max": [
+    -14.139,
+    -2.192,
+    -0.014
+   ],
+   "cam_dist": 9.76,
+   "score": 0.0122,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 1.0,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 22,
+   "size_m": 0.212,
+   "pos": [
+    -14.837,
+    -2.497,
+    -0.047
+   ],
+   "bbox_min": [
+    -14.885,
+    -2.586,
+    -0.086
+   ],
+   "bbox_max": [
+    -14.789,
+    -2.408,
+    -0.023
+   ],
+   "cam_dist": 10.24,
+   "score": 0.012,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.83,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 81,
+   "size_m": 0.206,
+   "pos": [
+    -14.307,
+    -2.635,
+    -0.049
+   ],
+   "bbox_min": [
+    -14.355,
+    -2.72,
+    -0.088
+   ],
+   "bbox_max": [
+    -14.26,
+    -2.55,
+    -0.024
+   ],
+   "cam_dist": 9.9,
+   "score": 0.012,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Setts_N1",
+   "island": 276,
+   "size_m": 0.183,
+   "pos": [
+    -12.783,
+    -2.15,
+    -0.047
+   ],
+   "bbox_min": [
+    -12.835,
+    -2.219,
+    -0.085
+   ],
+   "bbox_max": [
+    -12.732,
+    -2.081,
+    -0.022
+   ],
+   "cam_dist": 8.42,
+   "score": 0.012,
+   "tris": 26266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Setts_N1"
+   ],
+   "assembly": "RF_pal_guild_Setts",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_GardenWalls",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press30",
+   "island": 14,
+   "size_m": 0.088,
+   "pos": [
+    -1.697,
+    7.244,
+    5.842
+   ],
+   "bbox_min": [
+    -1.715,
+    7.238,
+    5.802
+   ],
+   "bbox_max": [
+    -1.68,
+    7.251,
+    5.882
+   ],
+   "cam_dist": 4.65,
+   "score": 0.0087,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press30"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press33",
+   "island": 20,
+   "size_m": 0.088,
+   "pos": [
+    2.937,
+    9.776,
+    8.192
+   ],
+   "bbox_min": [
+    2.92,
+    9.77,
+    8.152
+   ],
+   "bbox_max": [
+    2.955,
+    9.782,
+    8.232
+   ],
+   "cam_dist": 5.92,
+   "score": 0.0074,
+   "tris": 19046,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press33"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Press42",
+   "island": 23,
+   "size_m": 0.09,
+   "pos": [
+    2.936,
+    10.649,
+    8.192
+   ],
+   "bbox_min": [
+    2.918,
+    10.638,
+    8.152
+   ],
+   "bbox_max": [
+    2.954,
+    10.66,
+    8.232
+   ],
+   "cam_dist": 6.68,
+   "score": 0.007,
+   "tris": 19046,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Press42"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.42,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_TableThings",
+   "island": 128,
+   "size_m": 0.052,
+   "pos": [
+    1.421,
+    4.355,
+    2.436
+   ],
+   "bbox_min": [
+    1.41,
+    4.345,
+    2.416
+   ],
+   "bbox_max": [
+    1.431,
+    4.366,
+    2.458
+   ],
+   "cam_dist": 2.78,
+   "score": 0.0067,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_TableThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_TableThings",
+   "island": 129,
+   "size_m": 0.044,
+   "pos": [
+    1.45,
+    4.349,
+    2.433
+   ],
+   "bbox_min": [
+    1.441,
+    4.341,
+    2.416
+   ],
+   "bbox_max": [
+    1.459,
+    4.358,
+    2.452
+   ],
+   "cam_dist": 2.81,
+   "score": 0.0057,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_TableThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.53,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Door",
+   "island": 37,
+   "size_m": 0.026,
+   "pos": [
+    -5.412,
+    -2.334,
+    -1.92
+   ],
+   "bbox_min": [
+    -5.42,
+    -2.343,
+    -1.924
+   ],
+   "bbox_max": [
+    -5.404,
+    -2.325,
+    -1.915
+   ],
+   "cam_dist": 0.86,
+   "score": 0.005,
+   "tris": 1114,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Door"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.32,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_TableThings",
+   "island": 41,
+   "size_m": 0.025,
+   "pos": [
+    -0.903,
+    4.299,
+    2.369
+   ],
+   "bbox_min": [
+    -0.912,
+    4.29,
+    2.368
+   ],
+   "bbox_max": [
+    -0.894,
+    4.308,
+    2.369
+   ],
+   "cam_dist": 0.99,
+   "score": 0.0048,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_TableThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_TableThings",
+   "island": 54,
+   "size_m": 0.025,
+   "pos": [
+    -0.899,
+    4.326,
+    2.38
+   ],
+   "bbox_min": [
+    -0.908,
+    4.317,
+    2.379
+   ],
+   "bbox_max": [
+    -0.89,
+    4.335,
+    2.38
+   ],
+   "cam_dist": 1.0,
+   "score": 0.0048,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_TableThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_TableThings",
+   "island": 75,
+   "size_m": 0.025,
+   "pos": [
+    -0.874,
+    4.299,
+    2.369
+   ],
+   "bbox_min": [
+    -0.883,
+    4.29,
+    2.368
+   ],
+   "bbox_max": [
+    -0.865,
+    4.308,
+    2.369
+   ],
+   "cam_dist": 1.0,
+   "score": 0.0048,
+   "tris": 1008454,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_TableThings"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Door",
+   "island": 36,
+   "size_m": 0.026,
+   "pos": [
+    -5.412,
+    -2.334,
+    -2.56
+   ],
+   "bbox_min": [
+    -5.42,
+    -2.343,
+    -2.564
+   ],
+   "bbox_max": [
+    -5.404,
+    -2.325,
+    -2.555
+   ],
+   "cam_dist": 1.02,
+   "score": 0.0048,
+   "tris": 1114,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Door"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Door",
+   "island": 17,
+   "size_m": 0.026,
+   "pos": [
+    -5.805,
+    -2.059,
+    -1.92
+   ],
+   "bbox_min": [
+    -5.813,
+    -2.068,
+    -1.924
+   ],
+   "bbox_max": [
+    -5.797,
+    -2.05,
+    -1.915
+   ],
+   "cam_dist": 1.32,
+   "score": 0.0045,
+   "tris": 1114,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Door"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 693,
+   "size_m": 0.025,
+   "pos": [
+    5.309,
+    0.36,
+    2.335
+   ],
+   "bbox_min": [
+    5.3,
+    0.351,
+    2.334
+   ],
+   "bbox_max": [
+    5.318,
+    0.369,
+    2.335
+   ],
+   "cam_dist": 2.48,
+   "score": 0.0035,
+   "tris": 9250,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 702,
+   "size_m": 0.025,
+   "pos": [
+    5.309,
+    0.411,
+    2.346
+   ],
+   "bbox_min": [
+    5.3,
+    0.402,
+    2.345
+   ],
+   "bbox_max": [
+    5.318,
+    0.42,
+    2.347
+   ],
+   "cam_dist": 2.43,
+   "score": 0.0035,
+   "tris": 9250,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 725,
+   "size_m": 0.025,
+   "pos": [
+    5.334,
+    0.36,
+    2.372
+   ],
+   "bbox_min": [
+    5.325,
+    0.351,
+    2.371
+   ],
+   "bbox_max": [
+    5.343,
+    0.369,
+    2.372
+   ],
+   "cam_dist": 2.48,
+   "score": 0.0035,
+   "tris": 9250,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Seats",
+   "island": 764,
+   "size_m": 0.025,
+   "pos": [
+    5.335,
+    0.412,
+    2.359
+   ],
+   "bbox_min": [
+    5.326,
+    0.403,
+    2.358
+   ],
+   "bbox_max": [
+    5.344,
+    0.421,
+    2.359
+   ],
+   "cam_dist": 2.44,
+   "score": 0.0035,
+   "tris": 9250,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Seats"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.26,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_StrongroomDoor",
+   "island": 8,
+   "size_m": 0.034,
+   "pos": [
+    6.1,
+    8.02,
+    3.052
+   ],
+   "bbox_min": [
+    6.088,
+    8.01,
+    3.045
+   ],
+   "bbox_max": [
+    6.112,
+    8.03,
+    3.058
+   ],
+   "cam_dist": 5.93,
+   "score": 0.0029,
+   "tris": 1168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_StrongroomDoor"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.28,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 151,
+   "size_m": 0.033,
+   "pos": [
+    1.551,
+    0.982,
+    -1.647
+   ],
+   "bbox_min": [
+    1.542,
+    0.975,
+    -1.657
+   ],
+   "bbox_max": [
+    1.563,
+    0.992,
+    -1.637
+   ],
+   "cam_dist": 5.57,
+   "score": 0.0029,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_StrongroomDoor",
+   "island": 48,
+   "size_m": 0.034,
+   "pos": [
+    6.74,
+    8.02,
+    2.852
+   ],
+   "bbox_min": [
+    6.728,
+    8.01,
+    2.845
+   ],
+   "bbox_max": [
+    6.752,
+    8.03,
+    2.858
+   ],
+   "cam_dist": 6.18,
+   "score": 0.0028,
+   "tris": 1168,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_StrongroomDoor"
+   ],
+   "assembly": "RF_pal_guild",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.35,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 257,
+   "size_m": 0.032,
+   "pos": [
+    2.12,
+    0.845,
+    -1.703
+   ],
+   "bbox_min": [
+    2.108,
+    0.839,
+    -1.713
+   ],
+   "bbox_max": [
+    2.13,
+    0.852,
+    -1.693
+   ],
+   "cam_dist": 5.45,
+   "score": 0.0028,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.5,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 116,
+   "size_m": 0.033,
+   "pos": [
+    1.382,
+    2.049,
+    -2.253
+   ],
+   "bbox_min": [
+    1.375,
+    2.037,
+    -2.263
+   ],
+   "bbox_max": [
+    1.392,
+    2.058,
+    -2.243
+   ],
+   "cam_dist": 6.06,
+   "score": 0.0027,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.29,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  },
+  {
+   "object": "RF_pal_guild_Boiler_Works",
+   "island": 63,
+   "size_m": 0.032,
+   "pos": [
+    1.273,
+    1.364,
+    -2.528
+   ],
+   "bbox_min": [
+    1.268,
+    1.355,
+    -2.538
+   ],
+   "bbox_max": [
+    1.282,
+    1.376,
+    -2.518
+   ],
+   "cam_dist": 6.43,
+   "score": 0.0025,
+   "tris": 10714,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_pal_guild_Boiler_Works"
+   ],
+   "assembly": "RF_pal_guild_Boiler",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.39,
+   "inside": "RF_pal_guild_Inner_Floors",
+   "inside_is_shell": true
+  }
+ ]
+}
