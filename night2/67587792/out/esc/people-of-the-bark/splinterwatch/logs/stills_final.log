@@ -1,0 +1,34 @@
+00:00.633  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/splinterwatch/refined.blend"
+00:01.237  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.507  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+01:25.419  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 84s
+01:27.726  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+02:59.512  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 94s
+03:02.072  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+05:02.407  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Fix_GuardHouse.jpg'
+RENDERED RF_Cam_Fix_GuardHouse in 123s
+05:04.909  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+06:22.728  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Fix_TowerEast.jpg'
+RENDERED RF_Cam_Fix_TowerEast in 80s
+06:25.258  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+08:17.758  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 115s
+08:20.076  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+10:02.935  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 105s
+10:05.134  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+11:44.300  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 101s
+11:46.464  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+13:43.196  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/c1_battlements.jpg'
+RENDERED c1_battlements in 119s
+13:45.242  render           | Saved: '/tmp/cat_probe_ufi7z2p2/probe.jpg'
+14:58.911  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final/c3_wind.jpg'
+RENDERED c3_wind in 76s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/splinterwatch/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

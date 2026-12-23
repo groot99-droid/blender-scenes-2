@@ -1,0 +1,68 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2899,
+   "dark_share": 0.005,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2434,
+   "dark_share": 0.0458,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_GuardHouse": {
+   "mean_luma": 0.2977,
+   "dark_share": 0.0198,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_TowerEast": {
+   "mean_luma": 0.2594,
+   "dark_share": 0.0384,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2489,
+   "dark_share": 0.0416,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.2256,
+   "dark_share": 0.022,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2856,
+   "dark_share": 0.0131,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c1_battlements": {
+   "mean_luma": 0.2838,
+   "dark_share": 0.0185,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c3_wind": {
+   "mean_luma": 0.2672,
+   "dark_share": 0.0242,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
