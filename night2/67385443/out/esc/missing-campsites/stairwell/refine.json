@@ -1,0 +1,640 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "missing-campsites",
+ "scene": "missing-campsites/stairwell",
+ "tag": "stairwell",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/missing-campsites/stairwell/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:36:35",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 20.3,
+  "measure_after": 0.1,
+  "checks": 0.2,
+  "patch": 5.9,
+  "pack": 0.0,
+  "save": 0.9,
+  "total": 27.7
+ },
+ "tris_before": {
+  "objects": 34,
+  "tris": 408,
+  "tris_with_instances": 408
+ },
+ "script": "/workspace/job/refine/esc/missing_campsites/refine_missing_campsites.py",
+ "refine": {
+  "fits": {
+   "door-agnes": {
+    "model_dims_m": [
+     2.38,
+     0.27,
+     2.1
+    ],
+    "box_m": [
+     1.0,
+     0.08,
+     2.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6482,
+    "worst_side_ratio": 1.54
+   },
+   "notebook": {
+    "model_dims_m": [
+     0.997,
+     0.715,
+     0.21
+    ],
+    "box_m": [
+     0.15,
+     0.02,
+     0.21
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.2102,
+    "worst_side_ratio": 1.49
+   },
+   "postcard": {
+    "model_dims_m": [
+     0.15,
+     0.118,
+     0.005
+    ],
+    "box_m": [
+     0.15,
+     0.002,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.9206,
+    "worst_side_ratio": 1.48
+   }
+  },
+  "changed": [
+   "door-agnes -> catalogue model olive-door (x0.65)",
+   "wall-west -> wall core under plaster",
+   "wall-east -> wall core under plaster",
+   "wall-south -> wall core under plaster",
+   "wall-north -> wall core under plaster",
+   "floor -> flagstones",
+   "landing-mid -> flagstones",
+   "landing-top -> flagstones",
+   "ceiling -> ceiling body, plaster",
+   "ceiling: sagging lath-and-plaster skin under it",
+   "rail-a -> family construction",
+   "rail-b -> family construction",
+   "step-a1 -> family construction",
+   "step-a2 -> family construction",
+   "step-a3 -> family construction",
+   "step-a4 -> family construction",
+   "step-a5 -> family construction",
+   "step-a6 -> family construction",
+   "step-a7 -> family construction",
+   "step-a8 -> family construction",
+   "step-a9 -> family construction",
+   "step-a10 -> family construction",
+   "step-b1 -> family construction",
+   "step-b2 -> family construction",
+   "step-b3 -> family construction",
+   "step-b4 -> family construction",
+   "step-b5 -> family construction",
+   "step-b6 -> family construction",
+   "step-b7 -> family construction",
+   "step-b8 -> family construction",
+   "step-b9 -> family construction",
+   "step-b10 -> family construction",
+   "prop notebook -> model notebook",
+   "prop postcard -> model postcard",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "story: 2 of 2 things the story leaves behind built and seated",
+   "story: black flecks lifted in 6 baked textures: Material_0 (metal flecks 1.4%), Material_0 (normal map 0.3% steep: strength 1.0 -> 0.3), Material_0 (unwelded bake: inside shown in its own colour), Material_0.001 (metal flecks 1.8%), Material_0.001 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0.001 (0.4% black)",
+   "story cameras: 6 placed from 5 beats",
+   "contact fix: RF_stairwell_PropFit_notebook lifted 1 mm out of RF_stairwell_Floor_landing-top_0"
+  ],
+  "kept": [
+   "wall run Run_x-200_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x200_-300: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-300_-200: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y300_-200: 1 boxes kept as dressed cores behind the new faces",
+   "window-mid: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     1.115,
+     2.115,
+     1.749
+    ],
+    "look_at": [
+     -0.762,
+     -1.05,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "mothers_door",
+    "why": "the whole room from its far corner",
+    "openness": 3.68
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     0.069,
+     -1.837,
+     7.0
+    ],
+    "look_at": [
+     -1.2,
+     -2.2,
+     6.115
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "mothers_door",
+    "why": "close on 'notebook' (1 interactions)",
+    "openness": 2.36
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.2,
+     -1.8,
+     7.6
+    ],
+    "look_at": [
+     -1.525,
+     -2.1,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "mothers_door",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": -5.79
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -1.114,
+     -0.081,
+     8.05
+    ],
+    "look_at": [
+     -1.525,
+     -2.1,
+     7.1
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "mothers_door",
+    "why": "the largest group of props (2: postcard, notebook)",
+    "openness": 2.6
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_ots",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert"
+  ],
+  "lights": [
+   {
+    "scene": "mothers_door",
+    "key": "bulb-ground",
+    "type": "POINT",
+    "energy": 40,
+    "world_strength": 0.2,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "bulb-mid",
+     "bulb-top"
+    ]
+   }
+  ],
+  "notes": [
+   "exposure: every scene +2.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "still blockout primitives: window-mid",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (leading, stairs) not placed: no candidates"
+  ]
+ },
+ "added_objects": 64,
+ "cameras": {
+  "kept": [
+   "mothers_door"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_ots",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 49,
+  "tris": 1016843,
+  "tris_with_instances": 1016843
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_stairwell_Floor_landing-top_0",
+     "top_share": 0.736,
+     "plane_share": 0.882,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 1.8
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_stairwell_Floor_landing-top_0",
+     "top_share": 0.576,
+     "plane_share": 0.667,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 1.82
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_stairwell_Wall_y-300_-200_p_Plaster",
+     "top_share": 0.465,
+     "plane_share": 0.514,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 2.89
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_stairwell_Stone_step-a10",
+     "top_share": 0.271,
+     "plane_share": 0.424,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 2.8
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_stairwell_Floor_floor_0",
+     "top_share": 0.306,
+     "plane_share": 0.354,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 2.92
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_stairwell_Wall_y300_-200_n_Plaster",
+     "top_share": 0.556,
+     "plane_share": 0.583,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 5.03
+    },
+    "RF_Cam_Story_03_ots": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_stairwell_Wall_y-300_-200_p_Plaster",
+     "top_share": 0.472,
+     "plane_share": 0.5,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 4.72
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_stairwell_Wall_y-300_-200_p_Plaster",
+     "top_share": 0.625,
+     "plane_share": 0.66,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 1.93
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_stairwell_Floor_landing-top_0",
+     "top_share": 0.639,
+     "plane_share": 0.924,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 0.42
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_stairwell_Wall_y-300_-200_p_Plaster",
+     "top_share": 0.764,
+     "plane_share": 0.986,
+     "thing_share": 0.194,
+     "one_plane": true,
+     "median_m": 0.29
+    },
+    "mothers_door": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_stairwell_Wall_y-300_-200_p_Plaster",
+     "top_share": 0.646,
+     "plane_share": 0.757,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 1.54
+    }
+   }
+  },
+  "materials": {
+   "objects": 49,
+   "materials": 17,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/missing-campsites/stairwell.json",
+  "ops": 63,
+  "done": 63,
+  "failed": [],
+  "notes": [
+   "op 40: 1 objects that were not named share these meshes and change too: RF_stairwell_WallCore_wall-south"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_ots",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Wide",
+   "mothers_door"
+  ],
+  "seconds": 5.9
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 99322796,
+ "polyhaven": [
+  {
+   "id": "dark_wood",
+   "type": "texture",
+   "title": "Dark Wood",
+   "authors": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/dark_wood",
+   "in_catalogue": true,
+   "files": [
+    "dark_wood_ao_2k.jpg",
+    "dark_wood_arm_2k.jpg",
+    "dark_wood_diff_2k.jpg",
+    "dark_wood_disp_2k.jpg",
+    "dark_wood_nor_gl_2k.jpg",
+    "dark_wood_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/staff-door",
+   "section": "esc_comfy",
+   "file": "staff-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/hanging-bare-bulb",
+   "section": "esc_comfy",
+   "file": "hanging-bare-bulb.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/painted-steel-radiator",
+   "section": "esc_comfy",
+   "file": "painted-steel-radiator.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/bicycle",
+   "section": "esc_comfy",
+   "file": "bicycle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/notebook",
+   "section": "esc_comfy",
+   "file": "notebook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/olive-door",
+   "section": "esc_comfy",
+   "file": "olive-door.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "missing-campsites/postcard",
+   "section": "esc_comfy",
+   "file": "postcard.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/cardboard_box_01",
+   "section": "library",
+   "file": "cardboard_box_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/potted_plant_01",
+   "section": "library",
+   "file": "potted_plant_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/rag-rug",
+   "section": "esc_comfy",
+   "file": "rag-rug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 42 objects, 408 triangles, 1 cameras",
+  "0s esc missing-campsites/stairwell: interior, 32 pieces, 2 props, 1 scenes, tier 3",
+  "2s prop RF_stairwell_Model_door-agnes: 1 objects from olive-door.glb",
+  "12s prop RF_stairwell_Prop_notebook: 1 objects from notebook.glb",
+  "14s prop RF_stairwell_Prop_postcard: 1 objects from postcard.glb",
+  "14s props: 2 swapped, 0 without a usable model",
+  "19s interface: found 0 devices: ",
+  "19s storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "19s storycam: set 4.6 x 6.6 x 9.6 m, interior, floor -0.01; 1 doors, 1 entries, 4 lights, 1 lamps, 0 mirrors",
+  "20s storycam: placed 6 of 14 shots (17940 rays)",
+  "21s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "21s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "21s patch 0 scale RF_stairwell_Timber_rail-a by [1, 1, 1.2]",
+  "21s patch 1 move RF_stairwell_Timber_rail-a to [-0.05, 0.15, -0.38]",
+  "21s patch 2 scale RF_stairwell_Timber_rail-b by [1, 1, 1.2]",
+  "21s patch 3 move RF_stairwell_Timber_rail-b to [0.05, 0.18, -0.91]",
+  "21s patch 4 duplicate 1 copies of RF_stairwell_WallCore_wall-south: RF_Fix_Newel_1",
+  "21s patch 5 scale RF_Fix_Newel_1 by [0.02, 0.53333, 0.13889]",
+  "21s patch 6 duplicate 3 copies of RF_Fix_Newel_1: RF_Fix_NewelMore_1, RF_Fix_NewelMore_2, RF_Fix_NewelMore_3",
+  "21s patch 7 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_BalS_1",
+  "21s patch 8 scale RF_Fix_BalS_1 by [0.275, 0.275, 0.736]",
+  "21s patch 9 duplicate 32 copies of RF_Fix_BalS_1: RF_Fix_BalSMore_1, RF_Fix_BalSMore_2, RF_Fix_BalSMore_3, RF_Fix_BalSMore_4 and 28 more",
+  "21s patch 10 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_BalL_1",
+  "21s patch 11 scale RF_Fix_BalL_1 by [0.275, 0.275, 0.856]",
+  "21s patch 12 duplicate 17 copies of RF_Fix_BalL_1: RF_Fix_BalLMore_1, RF_Fix_BalLMore_2, RF_Fix_BalLMore_3, RF_Fix_BalLMore_4 and 13 more",
+  "21s patch 13 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_GuardRail_1",
+  "21s patch 14 scale RF_Fix_GuardRail_1 by [24.75, 0.75, 0.048]",
+  "21s patch 15 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_String_1",
+  "21s patch 16 scale RF_Fix_String_1 by [0.375, 46.0, 0.224]",
+  "21s patch 17 duplicate 1 copies of RF_Fix_String_1: RF_Fix_StringMore_1",
+  "21s patch 18 rotate RF_Fix_String_1 euler [45, 0, 0]",
+  "21s patch 19 rotate RF_Fix_StringMore_1 euler [-45, 0, 0]",
+  "21s patch 20 duplicate 1 copies of RF_stairwell_Solid_ceiling: RF_Fix_Soffit_1",
+  "21s patch 21 scale RF_Fix_Soffit_1 by [0.4725, 0.66, 0.6]",
+  "21s patch 22 rotate RF_Fix_Soffit_1 euler [-45, 0, 0]",
+  "21s patch 23 duplicate 1 copies of RF_stairwell_Solid_ceiling: RF_Fix_LandingSlab_1",
+  "21s patch 24 scale RF_Fix_LandingSlab_1 by [1.0, 0.27667, 1.6]",
+  "21s patch 25 duplicate 1 copies of RF_Fix_LandingSlab_1: RF_Fix_LandingSlabMore_1",
+  "21s patch 26 hide 2 objects with what hangs on them (6): RF_stairwell_ModelFit_door-agnes, RF_stairwell_PropFit_postcard",
+  "21s patch 27 add_model 1 copies of prop missing-campsites/olive-door, 2.49 x 0.28 x 2.20 m: RF_Fix_AgnesDoor_1",
+  "21s patch 28 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_DoorHead_1",
+  "21s patch 29 scale RF_Fix_DoorHead_1 by [12.875, 1.375, 0.152]",
+  "21s patch 30 move RF_stairwell_Story_bell-card by [0.25, 0, 0]",
+  "21s patch 31 move bo-window-mid to [1.0, 2.91, 4.4]",
+  "21s patch 32 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_WinPost_1",
+  "21s patch 33 scale RF_Fix_WinPost_1 by [0.625, 0.625, 0.8]",
+  "21s patch 34 duplicate 2 copies of RF_Fix_WinPost_1: RF_Fix_WinPostMore_1, RF_Fix_WinPostMore_2",
+  "21s patch 35 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_WinBar_1",
+  "21s patch 36 scale RF_Fix_WinBar_1 by [13.25, 0.75, 0.04]",
+  "21s patch 37 duplicate 2 copies of RF_Fix_WinBar_1: RF_Fix_WinBarMore_1, RF_Fix_WinBarMore_2",
+  "21s patch 38 duplicate 1 copies of RF_Fix_Newel_1: RF_Fix_Flex_1",
+  "21s patch 39 scale RF_Fix_Flex_1 by [0.15, 0.15, 2.392]",
+  "21s ph_texture dark_wood: ao, arm, diff, disp, nor_gl, rough",
+  "21s patch 40 texture dark_wood, 1 m, on RF_Fix_BalLMore_1, RF_Fix_BalLMore_10, RF_Fix_BalLMore_11, RF_Fix_BalLMore_12 and 62 more",
+  "22s prop RF_Fix_Bulb_1: 1 objects from hanging-bare-bulb.glb",
+  "22s patch 41 add_model 3 copies of prop lira-calyx/hanging-bare-bulb, 0.13 x 0.13 x 0.36 m: RF_Fix_Bulb_1, RF_Fix_Bulb_2, RF_Fix_Bulb_3",
+  "22s patch 42 light_add RF_Fix_Light_GroundBulb POINT 60",
+  "22s patch 43 duplicate 1 copies of RF_Fix_Flex_1: RF_Fix_FlexHall_1",
+  "22s patch 44 scale RF_Fix_FlexHall_1 by [1, 1, 0.201]",
+  "22s patch 45 duplicate 1 copies of RF_Fix_Flex_1: RF_Fix_FlexTop_1",
+  "22s patch 46 scale RF_Fix_FlexTop_1 by [1, 1, 0.134]",
+  "22s patch 47 light_set lt-mothers_door-bulb-top",
+  "22s patch 48 light_add RF_Fix_Light_TopBulb POINT 40",
+  "23s prop RF_Fix_Doormat_1: 1 objects from rag-rug.glb",
+  "23s patch 49 add_model 1 copies of prop stuffed-ones/rag-rug, 0.85 x 0.81 x 0.08 m: RF_Fix_Doormat_1",
+  "23s patch 50 scale RF_Fix_Doormat_1 by [1, 1, 0.35]",
+  "23s prop RF_Fix_Plant_1: 4 objects from potted_plant_01.glb",
+  "23s patch 51 add_model 2 copies of library ph/potted_plant_01, 0.57 x 0.59 x 1.00 m: RF_Fix_Plant_1, RF_Fix_Plant_2",
+  "24s prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb",
+  "24s patch 52 add_model 1 copies of prop man-eater/painted-steel-radiator, 0.82 x 0.22 x 0.55 m: RF_Fix_Radiator_1",
+  "25s prop RF_Fix_Bike_1: 1 objects from bicycle.glb",
+  "25s patch 53 add_model 1 copies of prop missing-campsites/bicycle, 0.81 x 1.25 x 0.96 m: RF_Fix_Bike_1",
+  "25s prop RF_Fix_Box_1: 1 objects from cardboard_box_01.glb",
+  "25s patch 54 add_model 2 copies of library ph/cardboard_box_01, 0.42 x 0.53 x 0.33 m: RF_Fix_Box_1, RF_Fix_Box_2",
+  "26s prop RF_Fix_StreetDoor_1: 1 objects from staff-door.glb",
+  "26s patch 55 add_model 1 copies of prop behind-the-peephole/staff-door, 1.26 x 0.31 x 2.10 m: RF_Fix_StreetDoor_1",
+  "26s patch 56 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "26s patch 57 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "27s patch 58 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "27s patch 59 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "27s patch 60 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "27s patch 61 camera_pose mothers_door: position 1 of 3 accepted",
+  "27s patch 62 camera_pose RF_Cam_Story_06_insert: position 1 of 3 accepted",
+  "27s patch stairwell.json: 63 of 63 ops done, 0 failed",
+  "28s saved refined.blend: 408 -> 1016843 triangles, 64 objects added"
+ ]
+}

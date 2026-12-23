@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/missing-campsites/stairwell/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/logs/refine.log",
+"size": 9169,
+"sha256": "f845f66d35f4e88b9662be1c017258fd815d49586900d070b83a19e226be632d",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/logs/stills_r1.log",
+"size": 2949,
+"sha256": "a7a89e3643365263083181917c03ca658406c04ee1a14027a5bd1ce0b1f1856f",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/refine.json",
+"size": 19899,
+"sha256": "a73f1fc461a4f0cfd165405cbc35e8c03083a493dc17449c51d8b38d910f8bff",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/refined.blend",
+"size": 99322796,
+"sha256": "7d060fc8a08939d725a0696c8fae46fedfc7c1e35bd3f6cabceb0cfa34beee2a",
+"parts": 2
+},
+{
+"path": "out/esc/missing-campsites/stairwell/sheet_r1.jpg",
+"size": 867851,
+"sha256": "13b60fa205381123fe654b1f1a0b7b4f7077225347d0a2d5f1ffd01d86727cc2",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stairwell.ok",
+"size": 142,
+"sha256": "6f178010725b95280bcc8a2a6552db40cf3f72f96486e2b25fe55fe31010501b",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Detail.jpg",
+"size": 220164,
+"sha256": "9c7942ca739c5099ea9428a0e75ac57dc501837b108bb3ea33de613286954d0b",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Entrance.jpg",
+"size": 299153,
+"sha256": "0acb8514c82faa0b084624e37d5681b773d253e85589f0536db96ba467f75003",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Group.jpg",
+"size": 324788,
+"sha256": "cc990c730e8f220c91280f54c49ddc6c96f23f05db1f514aeaac522bd106dad4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 372669,
+"sha256": "dd5b587d3ea57fba7f2126ff8c41e56bd74946a117c5270c874157d1129b344a",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 338430,
+"sha256": "94af42889a9a5e5a4ec8dcb6a367adfd7ffc313a0b389a1d3f98c6a5cbfdb418",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_03_ots.jpg",
+"size": 270346,
+"sha256": "b551100d95d92cab7f67481e979d6ea36a92a3ed676b1bb33ad344301dc5f89a",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 254927,
+"sha256": "962e3f8a6d3561a9cc38db39b393480e305f9b699127f5b12abe2b56b6d183e8",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 161792,
+"sha256": "92ea7ea5e3c3b87ec86f2d401cb4d8637b7b0713da8b796dcecb8ade6ce22820",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 105434,
+"sha256": "89fd3e1ecd965077035449f22093933039b471c7fa18c5430646486d700ce703",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/RF_Cam_Wide.jpg",
+"size": 319384,
+"sha256": "0669bdd47d057ba6d7af2731dc02b1ef437866108234d8dea87fd2b65709cc45",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/mothers_door.jpg",
+"size": 271857,
+"sha256": "2ccf2d8f842f9ba5718ff0553720105cf88ba77870744f84a860aa13293d7ae7",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/stills_r1/stills.json",
+"size": 1569,
+"sha256": "04b54d157548c2fb3f8d489baeacd4faa4803b453bb02d114b97f1864a5b5857",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/stairwell/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
