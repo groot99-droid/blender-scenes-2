@@ -1,0 +1,34 @@
+00:01.704  blend            | Read blend: "/workspace/job/out/esc/heartstream/stencil-gallery/refined.blend"
+00:03.216  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.399  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+07:18.189  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 435s
+07:21.107  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+15:38.005  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 500s
+15:41.898  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+25:15.326  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 577s
+25:17.612  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+34:35.465  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 560s
+34:38.766  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+43:49.657  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 554s
+43:53.193  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+54:00.079  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 610s
+54:03.360  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+01:04:13.399  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 613s
+01:04:16.178  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+01:14:22.811  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 609s
+01:14:26.364  render           | Saved: '/tmp/cat_probe_p2kx2l6x/probe.jpg'
+01:25:15.712  render           | Saved: '/workspace/job/out/esc/heartstream/stencil-gallery/stills_final/s3_stencil_gallery.jpg'
+RENDERED s3_stencil_gallery in 653s
+CAT DONE /workspace/job/out/esc/heartstream/stencil-gallery/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

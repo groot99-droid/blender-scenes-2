@@ -1,0 +1,86 @@
+[
+{
+"path": "out/esc/heartstream/stencil-gallery/logs/sheet.log",
+"size": 185,
+"sha256": "3cb4d4d8d15cf50cc6844b1721e0844932bc19edb755e601fad870d49c9a91aa",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/logs/stills_final.log",
+"size": 2556,
+"sha256": "057724b2a423691cfd1786fc85951dc24d06719f15e78c9aec4a561db63c9cdc",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/sheet.jpg",
+"size": 996812,
+"sha256": "cf017b1f10a5238f18b31f38195c9f58df0cc993188d6c4ca1c4658fb8a74a39",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stencil-gallery.final.ok",
+"size": 69,
+"sha256": "f0f79a264cee66a334b4d2e61ce199882b7517bdcd175207d353ce66dcd1af4d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Detail.jpg",
+"size": 318511,
+"sha256": "a1f45b6f12e3f46b3b949dcad6fe3e68b0a32897134e6e87d2eba9d89e3af339",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Entrance.jpg",
+"size": 429541,
+"sha256": "d76e7857a821a03dece4dfbc7f923bc48f6ed92bb2f73c9dd0de57bed4a26a15",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 413943,
+"sha256": "d0ddb9874fc8e2991c3b2f3c02164c72660220f577437c642e033979b4282f2b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 354469,
+"sha256": "be030c0f793902e447c9072e73c314b72e60c7e42f4012b2c11f30a87112a8fa",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_03_high.jpg",
+"size": 296824,
+"sha256": "e2b138e98ce8ba6f6c06a93aba40d98b1741b3cdcd60de349aa0ff49e2591fd3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_04_silhouette.jpg",
+"size": 359572,
+"sha256": "a5ffc3a0c5ebd63ad5ae8df48fe47dee29d5b84d1302c1109c66b9e5c2b1913c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 278240,
+"sha256": "f1654b231e3cc7f037625bfbc4f3819cc3a246f66a621fa8c6ba479e3138364d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/RF_Cam_Wide.jpg",
+"size": 437702,
+"sha256": "d2d98c7efe6baa582acc361b72e1db1a45f38445054c6feb634a68023756f95b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/s3_stencil_gallery.jpg",
+"size": 356074,
+"sha256": "b70b73d1e8cdabd3d06832fd338c64b9f21ff986ff764066165d04b27cc241c0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/stencil-gallery/stills_final/stills.json",
+"size": 1309,
+"sha256": "4660837ff6d24c48f8f99b05253aeaeb91950c319bfd1e574513256ba1ad55bc",
+"parts": 0
+}
+]
