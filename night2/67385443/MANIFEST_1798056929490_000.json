@@ -1,0 +1,116 @@
+[
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/heartstone-caverns.ok",
+"size": 187,
+"sha256": "7876a3adef419cbc7fa0a6c8bfa1bdcbe7019421330849699cbb95ddd9a785aa",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/logs/refine.log",
+"size": 11657,
+"sha256": "9481089021beaeca9bdd5daf4b4121adcd0264c7080eac9c4f3d581a109a08f5",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/logs/stills_r1.log",
+"size": 2745,
+"sha256": "9c419504c203a1fe9b438737d3d9da8d19dac1ffbd652644f5ee8827cd182055",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/refine.json",
+"size": 28099,
+"sha256": "f93216f827f112904139f516c27735aeb842e7143106df2e4563e49629f0754a",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/refined.blend",
+"size": 237242277,
+"sha256": "0c8fd316c138aae060452b40d9e0db4c68750d149dda873ad6e3d956455aa347",
+"parts": 3
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/sheet_r1.jpg",
+"size": 1635133,
+"sha256": "1a35264c519aa1bd518356a7500d18d205b83dd523e00244d49c35bb0e4dcdc2",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Detail.jpg",
+"size": 635958,
+"sha256": "1838ca6f52a6cd8abee2295628873a45e876ce42783741563b4d53c5a0fb84f4",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Entrance.jpg",
+"size": 567905,
+"sha256": "b3c17e13949cff48f530efe274aa8d1f93e96cf78bfd312e63ccb71c67719e9d",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 570754,
+"sha256": "54b5d59c6ad44c5d762c4b54ae4a11f8b0789e22c9b9db998a7a9ccbb86d76f2",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 557816,
+"sha256": "7c1508760479bca70ef5634cd10dfd63212326db542d62244576f500e65d6bf9",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 544935,
+"sha256": "fcba30eb15d9acd5c0c1836e46baa37cc745e2624a565800df6c65d66e8508cd",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 615981,
+"sha256": "74fa6e4fa5f5f2c567e9f0a430ea7083143ac99be103948f5761dae979e5f5ed",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 685017,
+"sha256": "4f68794915a9d7b56120eea7ec48a6df0bc3f4478a927b15bf38061e4e9e44cf",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/RF_Cam_Wide.jpg",
+"size": 578717,
+"sha256": "4eb66d2c5aab908b567c2f39ac729d8aeefdaf225cd33dd51a2714cac209aa5d",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/s_deep_core.jpg",
+"size": 862392,
+"sha256": "9ff5e8bf4724f23112e02dc094ac977fae666f75fde18aeb4db89b4b70b338eb",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/s_heartstone_hall.jpg",
+"size": 624854,
+"sha256": "d55eeb3448ec1a4895e0303684d8662f23ee3f4c51a9c63a9f179607bb914e29",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/stills_r1/stills.json",
+"size": 1433,
+"sha256": "0723e376d850ca9299500be322f02c12bbb2f978276a9ad6821b6606bdbad5a7",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/heartstone-caverns/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]

@@ -1,0 +1,866 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "wrymwretch",
+ "scene": "wrymwretch/heartstone-caverns",
+ "tag": "heartstone_caverns",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/wrymwretch/heartstone-caverns/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:59:02",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2704.1,
+  "measure_after": 1.1,
+  "checks": 94.8,
+  "patch": 127.7,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 2929.7
+ },
+ "tris_before": {
+  "objects": 29,
+  "tris": 548,
+  "tris_with_instances": 548
+ },
+ "script": "/workspace/job/refine/esc/wrymwretch/refine_wrymwretch.py",
+ "refine": {
+  "fits": {
+   "crystal-core": {
+    "model_dims_m": [
+     1.899,
+     1.112,
+     1.895
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6861,
+    "worst_side_ratio": 2.17
+   },
+   "living-shard": {
+    "model_dims_m": [
+     0.424,
+     0.199,
+     0.25
+    ],
+    "box_m": [
+     0.12,
+     0.08,
+     0.25
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.4846,
+    "worst_side_ratio": 2.06
+   },
+   "heartstone": {
+    "model_dims_m": [
+     3.033,
+     1.904,
+     4.0
+    ],
+    "box_m": [
+     3.0,
+     3.0,
+     4.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.0,
+    "fit_mode": "height"
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, rock",
+   "wall-east -> bevelled solid, rock",
+   "wall-front -> bevelled solid, rock",
+   "wall-back -> bevelled solid, rock",
+   "core-floor -> floor as a dressed solid, rock",
+   "plaza -> floor as a dressed solid, stone",
+   "cavern-roof -> ceiling body, void",
+   "fissure -> bevelled solid, glow",
+   "stair-1 -> family construction",
+   "stair-2 -> family construction",
+   "stair-3 -> family construction",
+   "stair-4 -> family construction",
+   "stair-5 -> family construction",
+   "stair-6 -> family construction",
+   "houses-w-low -> bevelled solid, bone",
+   "houses-w-high -> bevelled solid, bone",
+   "gems-w -> bevelled solid, glow",
+   "houses-e-low -> bevelled solid, bone",
+   "houses-e-high -> bevelled solid, bone",
+   "gems-e -> bevelled solid, glow",
+   "plinth-1 -> bevelled solid, metal",
+   "plinth-2 -> bevelled solid, metal",
+   "plinth-3 -> bevelled solid, metal",
+   "reliquary-frame -> bevelled solid, metal",
+   "wall-crystals-1 -> bevelled solid, crystal",
+   "wall-crystals-2 -> bevelled solid, crystal",
+   "wall-crystals-3 -> bevelled solid, crystal",
+   "wall-crystals-4 -> bevelled solid, crystal",
+   "17 shell solids roughened as bone/crystal/glow/rock/void (610326 points)",
+   "prop crystal-core -> model memory-crystal",
+   "prop living-shard -> model living-shard",
+   "prop heartstone -> model heartstone",
+   "film dressing: boneshards on 8 floor patch(es)",
+   "film dressing: ash on 7 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 3 of 3 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0.002 (metal flecks 0.6%), Material_0.002 (normal map 2.4% steep: strength 1.0 -> 0.3), Material_0.001 (normal map 2.1% steep: strength 1.0 -> 0.3)",
+   "story cameras: 5 placed from 6 beats",
+   "contact fix: RF_heartstone_caverns_PropFit_heartstone lifted 1 mm out of RF_heartstone_caverns_Solid_plinth-3"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -13.0,
+     15.0,
+     14.2
+    ],
+    "look_at": [
+     0.0,
+     36.0,
+     16.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "across the plaza to the Heartstone"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     0.0,
+     13.0,
+     13.8
+    ],
+    "look_at": [
+     0.0,
+     36.0,
+     16.5
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "from the plaza's edge, at eye height"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     6.0,
+     26.0,
+     15.5
+    ],
+    "look_at": [
+     0.0,
+     36.0,
+     17.0
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s_heartstone_hall",
+    "why": "the Heartstone in its reliquary"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s_heartstone_hall",
+    "key": "heartstone-ember",
+    "type": "POINT",
+    "energy": 3000,
+    "world_strength": 0.12,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s_deep_core",
+    "key": "fissure",
+    "type": "AREA",
+    "energy": 9000,
+    "world_strength": 0.1,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "bone, rock, crystal and void pieces roughened; glows keep the build file's emission",
+   "prop 'crystal-core' moved +0.086 m to stand on what is under it",
+   "exposure: every scene +0.0 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "tier 3: surface life left out (REFINE.md section 6)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (high, plaza) not placed: outside the set x35, not high x29",
+   "storycam: shot 6 (leading, plaza) not placed: no candidates",
+   "storycam: shot 7 (insert, shard) not placed: against or inside geometry x121, subject not met by the centre ray x119",
+   "storycam: shot 8 (silhouette, shard) not placed: outside the set x8, against or inside geometry x6, subject blocked x4",
+   "storycam: shot 10 (ots, stair) not placed: against or inside geometry x179, subject blocked x34, outside the set x8",
+   "story contact: ash seated at (slid attempt 32); STILL CROSSES RF_heartstone_caverns_Solid_core-floor; uneven support (58 mm); draped 121 vertices (sunk None mm, gap None mm)"
+  ]
+ },
+ "added_objects": 108,
+ "cameras": {
+  "kept": [
+   "s_deep_core",
+   "s_heartstone_hall"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 62,
+  "tris": 3593590,
+  "tris_with_instances": 7695510
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_heartstone_caverns_Solid_reliquary-frame",
+     "top_share": 0.5,
+     "plane_share": 0.5,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 15.33
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_heartstone_caverns_WallCore_wall-back",
+     "top_share": 0.444,
+     "plane_share": 0.306,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 29.19
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "RF_heartstone_caverns_WallCore_wall-back",
+     "top_share": 0.299,
+     "plane_share": 0.34,
+     "thing_share": 0.292,
+     "one_plane": false,
+     "median_m": 29.33
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "RF_heartstone_caverns_Solid_core-floor",
+     "top_share": 0.389,
+     "plane_share": 0.465,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 46.97
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_heartstone_caverns_WallCore_wall-front",
+     "top_share": 0.361,
+     "plane_share": 0.444,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 58.24
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_heartstone_caverns_Solid_reliquary-frame",
+     "top_share": 0.319,
+     "plane_share": 0.347,
+     "thing_share": 0.319,
+     "one_plane": false,
+     "median_m": 9.55
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_heartstone_caverns_Solid_reliquary-frame",
+     "top_share": 0.389,
+     "plane_share": 0.403,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 12.85
+    },
+    "s_heartstone_hall": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_heartstone_caverns_Solid_plaza",
+     "top_share": 0.597,
+     "plane_share": 0.597,
+     "thing_share": 0.597,
+     "one_plane": false,
+     "median_m": 17.15
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_heartstone_caverns_Solid_core-floor",
+     "top_share": 0.715,
+     "plane_share": 1.0,
+     "thing_share": 0.285,
+     "one_plane": true,
+     "median_m": 4.54
+    },
+    "s_deep_core": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_heartstone_caverns_Solid_core-floor",
+     "top_share": 0.625,
+     "plane_share": 0.681,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 15.91
+    }
+   }
+  },
+  "materials": {
+   "objects": 94,
+   "materials": 33,
+   "fallback_given": {
+    "count": 30,
+    "list": [
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_core-floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_Ash_plaza_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_core-floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_2_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_2_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_heartstone_caverns_BoneShards_plaza_3_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 94.8
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/wrymwretch/heartstone-caverns.json",
+  "ops": 57,
+  "done": 57,
+  "failed": [],
+  "notes": [
+   "op 17: no surface to give a material (empties?), left alone: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3, RF_Fix_CragA_4 and 2 more",
+   "op 21: no surface to give a material (empties?), left alone: RF_Fix_BoulderBig_1, RF_Fix_BoulderBig_2, RF_Fix_BoulderBig_3, RF_Fix_BoulderBig_4 and 24 more",
+   "op 26: no surface to give a material (empties?), left alone: RF_Fix_Crust_1, RF_Fix_Crust_10, RF_Fix_Crust_11, RF_Fix_Crust_12 and 14 more"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide",
+   "s_deep_core",
+   "s_heartstone_hall"
+  ],
+  "seconds": 127.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 237242277,
+ "polyhaven": [
+  {
+   "id": "burned_ground_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/burned_ground_01",
+   "in_catalogue": false,
+   "files": [
+    "burned_ground_01_ao_2k.jpg",
+    "burned_ground_01_arm_2k.jpg",
+    "burned_ground_01_diff_2k.jpg",
+    "burned_ground_01_disp_2k.jpg",
+    "burned_ground_01_nor_gl_2k.jpg",
+    "burned_ground_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "medieval_blocks_05",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/medieval_blocks_05",
+   "in_catalogue": false,
+   "files": [
+    "medieval_blocks_05_ao_2k.jpg",
+    "medieval_blocks_05_arm_2k.jpg",
+    "medieval_blocks_05_diff_2k.jpg",
+    "medieval_blocks_05_disp_2k.jpg",
+    "medieval_blocks_05_nor_gl_2k.jpg",
+    "medieval_blocks_05_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_03",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_03",
+   "in_catalogue": false,
+   "files": [
+    "rock_face_03_ao_2k.jpg",
+    "rock_face_03_arm_2k.jpg",
+    "rock_face_03_diff_2k.jpg",
+    "rock_face_03_disp_2k.jpg",
+    "rock_face_03_nor_gl_2k.jpg",
+    "rock_face_03_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rocks_ground_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rocks_ground_02",
+   "in_catalogue": false,
+   "files": [
+    "rocks_ground_02_ao_2k.jpg",
+    "rocks_ground_02_arm_2k.jpg",
+    "rocks_ground_02_diff_2k.jpg",
+    "rocks_ground_02_disp_2k.jpg",
+    "rocks_ground_02_nor_gl_2k.jpg",
+    "rocks_ground_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "boulder_set",
+   "section": "wdi_meshy",
+   "file": "boulder_set.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 28
+  },
+  {
+   "id": "endless-temple/giant-bone",
+   "section": "esc_comfy",
+   "file": "giant-bone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_crystal_shard",
+   "section": "scp_sets",
+   "file": "esc_crystal_shard.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 32
+  },
+  {
+   "id": "esc_wrymwretch_heartstone",
+   "section": "trellis",
+   "file": "esc_wrymwretch_heartstone.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wrymwretch_lantern_crystal",
+   "section": "trellis",
+   "file": "esc_wrymwretch_lantern_crystal.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "esc_wrymwretch_living_shard",
+   "section": "trellis",
+   "file": "esc_wrymwretch_living_shard.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_wyrm_skull",
+   "section": "scp_sets",
+   "file": "esc_wyrm_skull.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 18
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "wrymwretch/candle-stand",
+   "section": "esc_comfy",
+   "file": "candle-stand.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/crystalline-tree",
+   "section": "esc_comfy",
+   "file": "crystalline-tree.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wrymwretch/moot-fire",
+   "section": "esc_comfy",
+   "file": "moot-fire.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wrymwretch/storm-crystal-pillar",
+   "section": "esc_comfy",
+   "file": "storm-crystal-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wrymwretch/wyrm-rib",
+   "section": "esc_comfy",
+   "file": "wyrm-rib.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 46 objects, 548 triangles, 2 cameras",
+  "0s esc wrymwretch/heartstone-caverns: interior, 28 pieces, 3 props, 2 scenes, tier 3",
+  "196s prop RF_heartstone_caverns_Prop_crystal-core: 1 objects from esc_crystal_shard.glb",
+  "198s prop RF_heartstone_caverns_Prop_living-shard: 1 objects from esc_wrymwretch_living_shard.glb",
+  "198s prop RF_heartstone_caverns_Prop_living-shard: TRELLIS model esc_wrymwretch_living_shard",
+  "200s prop RF_heartstone_caverns_Prop_heartstone: 1 objects from esc_wrymwretch_heartstone.glb",
+  "201s prop RF_heartstone_caverns_Prop_heartstone: TRELLIS model esc_wrymwretch_heartstone",
+  "201s props: 3 swapped, 0 without a usable model",
+  "585s interface: found 0 devices: ",
+  "585s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "588s storycam: set 60.6 x 90.6 x 30.6 m, interior, floor 0.14; 0 doors, 2 entries, 4 lights, 0 lamps, 0 mirrors",
+  "2691s storycam: placed 5 of 17 shots (2372 rays)",
+  "2800s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "2800s checks: 0 images relinked, 0 missing, 30 objects given a fallback material, 0 black materials",
+  "2800s patch 0 hide 7 objects with what hangs on them (7): RF_heartstone_caverns_Solid_reliquary-frame, RF_heartstone_caverns_Solid_gems-w, RF_heartstone_caverns_Solid_gems-e, RF_heartstone_caverns_Solid_houses-e-high and 3 more",
+  "2800s patch 1 hide 6 objects with what hangs on them (6): RF_heartstone_caverns_Solid_wall-crystals-1, RF_heartstone_caverns_Solid_wall-crystals-2, RF_heartstone_caverns_Solid_wall-crystals-3, RF_heartstone_caverns_Solid_wall-crystals-4 and 2 more",
+  "2800s ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough",
+  "2800s patch 2 texture rocks_ground_02, 5 m, on RF_heartstone_caverns_Solid_core-floor",
+  "2800s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "2800s patch 3 texture monastery_stone_floor, 4 m, on RF_heartstone_caverns_Solid_plaza",
+  "2800s ph_texture medieval_blocks_05: ao, arm, diff, disp, nor_gl, rough",
+  "2800s patch 4 texture medieval_blocks_05, 2.5 m, on RF_heartstone_caverns_Solid_plinth-1, RF_heartstone_caverns_Solid_plinth-2, RF_heartstone_caverns_Solid_plinth-3",
+  "2800s patch 5 material_new RF_Fix_Lava on RF_heartstone_caverns_Solid_fissure",
+  "2801s prop RF_Fix_NaveRib_1: 1 objects from wyrm-rib.glb",
+  "2801s patch 6 add_model 6 copies of prop wrymwretch/wyrm-rib, 7.91 x 4.99 x 10.00 m: RF_Fix_NaveRib_1, RF_Fix_NaveRib_2, RF_Fix_NaveRib_3, RF_Fix_NaveRib_4 and 2 more",
+  "2801s patch 7 add_model 2 copies of prop wrymwretch/wyrm-rib, 7.91 x 4.99 x 10.00 m: RF_Fix_ArchRib_1, RF_Fix_ArchRib_2",
+  "2807s prop RF_Fix_Skull_1: 1 objects from esc_wyrm_skull.glb",
+  "2807s patch 8 add_model 1 copies of prop esc_wyrm_skull, 4.84 x 6.33 x 4.26 m: RF_Fix_Skull_1",
+  "2808s prop RF_Fix_CrystalTree_1: 1 objects from crystalline-tree.glb",
+  "2808s patch 9 add_model 1 copies of prop wrymwretch/crystalline-tree, 4.95 x 5.03 x 5.00 m: RF_Fix_CrystalTree_1",
+  "2810s prop RF_Fix_CrystalPillar_1: 1 objects from storm-crystal-pillar.glb",
+  "2810s patch 10 add_model 2 copies of prop wrymwretch/storm-crystal-pillar, 2.20 x 2.20 x 4.50 m: RF_Fix_CrystalPillar_1, RF_Fix_CrystalPillar_2",
+  "2811s prop RF_Fix_Candles_1: 1 objects from candle-stand.glb",
+  "2811s patch 11 add_model 4 copies of prop wrymwretch/candle-stand, 0.86 x 0.79 x 2.00 m: RF_Fix_Candles_1, RF_Fix_Candles_2, RF_Fix_Candles_3, RF_Fix_Candles_4",
+  "2812s prop RF_Fix_Lantern_1: 1 objects from esc_wrymwretch_lantern_crystal.glb",
+  "2812s patch 12 add_model 4 copies of trellis esc_wrymwretch_lantern_crystal, 0.55 x 0.55 x 0.90 m: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4",
+  "2813s prop RF_Fix_BoulderBig_1: 1 objects from boulder_set.glb",
+  "2813s patch 13 add_model 8 copies of prop boulder_set, 8.16 x 7.85 x 3.14 m: RF_Fix_BoulderBig_1, RF_Fix_BoulderBig_2, RF_Fix_BoulderBig_3, RF_Fix_BoulderBig_4 and 4 more",
+  "2814s patch 14 add_model 12 copies of prop boulder_set, 3.32 x 3.13 x 1.40 m: RF_Fix_BoulderRift_1, RF_Fix_BoulderRift_2, RF_Fix_BoulderRift_3, RF_Fix_BoulderRift_4 and 8 more",
+  "2814s patch 15 add_model 2 copies of prop boulder_set, 6.63 x 6.49 x 2.41 m: RF_Fix_BoulderHall_1, RF_Fix_BoulderHall_2",
+  "2814s prop RF_Fix_CragA_1: 1 objects from rock_face_01_1k.gltf",
+  "2815s patch 16 add_model 6 copies of prop rock_face_01, 14.30 x 17.12 x 11.01 m: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3, RF_Fix_CragA_4 and 2 more",
+  "2815s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "2815s patch 17 texture rock_face_03, 8 m, on RF_heartstone_caverns_WallCore_wall-back, RF_heartstone_caverns_WallCore_wall-east, RF_heartstone_caverns_WallCore_wall-front, RF_heartstone_caverns_WallCore_wall-west and 6 more",
+  "2815s patch 18 add_model 6 copies of prop boulder_set, 2.72 x 2.70 x 0.96 m: RF_Fix_Rubble_1, RF_Fix_Rubble_2, RF_Fix_Rubble_3, RF_Fix_Rubble_4 and 2 more",
+  "2817s prop RF_Fix_Brazier_1: 1 objects from moot-fire.glb",
+  "2817s patch 19 add_model 4 copies of prop wrymwretch/moot-fire, 2.00 x 2.00 x 1.71 m: RF_Fix_Brazier_1, RF_Fix_Brazier_2, RF_Fix_Brazier_3, RF_Fix_Brazier_4",
+  "2818s prop RF_Fix_Bone_1: 1 objects from giant-bone.glb",
+  "2818s patch 20 add_model 3 copies of prop endless-temple/giant-bone, 4.35 x 4.31 x 0.99 m: RF_Fix_Bone_1, RF_Fix_Bone_2, RF_Fix_Bone_3",
+  "2818s ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough",
+  "2818s patch 21 texture rock_face_03, 4 m, on RF_Fix_BoulderBig_1_Mesh_0.002, RF_Fix_BoulderBig_2_Mesh_0, RF_Fix_BoulderBig_3_Mesh_0, RF_Fix_BoulderBig_4_Mesh_0 and 25 more",
+  "2818s patch 22 add_model 4 copies of prop esc_crystal_shard, 5.63 x 8.15 x 7.49 m: RF_Fix_ShardBig_1, RF_Fix_ShardBig_2, RF_Fix_ShardBig_3, RF_Fix_ShardBig_4",
+  "2819s patch 23 add_model 8 copies of prop esc_crystal_shard, 5.59 x 4.12 x 4.99 m: RF_Fix_ShardMid_1, RF_Fix_ShardMid_2, RF_Fix_ShardMid_3, RF_Fix_ShardMid_4 and 4 more",
+  "2820s patch 24 add_model 19 copies of prop esc_crystal_shard, 3.37 x 3.70 x 3.19 m: RF_Fix_ShardSmall_1, RF_Fix_ShardSmall_2, RF_Fix_ShardSmall_3, RF_Fix_ShardSmall_4 and 15 more",
+  "2820s prop RF_Fix_Crust_1: 1 objects from rock_07_1k.gltf",
+  "2821s patch 25 add_model 18 copies of prop rock_07, 2.91 x 2.18 x 1.17 m: RF_Fix_Crust_1, RF_Fix_Crust_2, RF_Fix_Crust_3, RF_Fix_Crust_4 and 14 more",
+  "2821s ph_texture burned_ground_01: ao, arm, diff, disp, nor_gl, rough",
+  "2821s patch 26 texture burned_ground_01, 2 m, on RF_Fix_Crust_10_rock_07, RF_Fix_Crust_11_rock_07, RF_Fix_Crust_12_rock_07, RF_Fix_Crust_13_rock_07 and 15 more",
+  "2821s patch 27 light_set lt-s_heartstone_hall-heartstone-ember",
+  "2821s patch 28 light_add RF_Fix_Light_HallTop AREA 3200",
+  "2821s patch 29 light_add RF_Fix_Light_ArchGlow POINT 600",
+  "2821s patch 30 light_add RF_Fix_Light_CandleL POINT 60",
+  "2821s patch 31 light_add RF_Fix_Light_CandleR POINT 60",
+  "2821s patch 32 light_add RF_Fix_Light_Lantern1 POINT 90",
+  "2821s patch 33 light_add RF_Fix_Light_Lantern2 POINT 90",
+  "2821s patch 34 light_add RF_Fix_Light_Lantern3 POINT 90",
+  "2821s patch 35 light_add RF_Fix_Light_Lantern4 POINT 90",
+  "2821s patch 36 light_add RF_Fix_Light_CoreCluster POINT 40",
+  "2821s patch 37 light_add RF_Fix_Light_CoreClusterE POINT 40",
+  "2821s patch 38 light_set lt-s_deep_core-fissure",
+  "2821s patch 39 light_add RF_Fix_Light_CoreTop AREA 1900",
+  "2821s patch 40 light_add RF_Fix_Light_Rift1 POINT 60",
+  "2821s patch 41 light_add RF_Fix_Light_Rift2 POINT 60",
+  "2821s patch 42 light_add RF_Fix_Light_Rift3 POINT 60",
+  "2821s patch 43 light_add RF_Fix_Light_Rift4 POINT 60",
+  "2821s patch 44 light_add RF_Fix_Light_Fire1 POINT 160",
+  "2821s patch 45 light_add RF_Fix_Light_Fire2 POINT 160",
+  "2821s patch 46 light_add RF_Fix_Light_Fire3 POINT 160",
+  "2822s patch 47 light_add RF_Fix_Light_Fire4 POINT 160",
+  "2822s patch 48 move RF_heartstone_caverns_PropFit_crystal-core by [0, 0, -0.3]",
+  "2822s patch 49 move RF_heartstone_caverns_PropFit_living-shard by [0, 0, -3.35]",
+  "2841s patch 50 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "2852s patch 51 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "2866s patch 52 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "2881s patch 53 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "2899s patch 54 camera_pose s_heartstone_hall: position 1 of 3 accepted",
+  "2913s patch 55 camera_pose s_deep_core: position 1 of 3 accepted",
+  "2928s patch 56 camera_pose RF_Cam_Story_05_insert: position 1 of 3 accepted",
+  "2928s patch heartstone-caverns.json: 57 of 57 ops done, 0 failed",
+  "2930s saved refined.blend: 548 -> 3593590 triangles, 108 objects added"
+ ]
+}
