@@ -1,0 +1,59 @@
+00:00.651  blend            | Read blend: "/workspace/job/out/lot/rdwe_attic/refined.blend"
+00:01.441  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.890  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+01:00.049  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 59s
+01:03.866  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+01:47.370  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/2_wide.jpg'
+RENDERED 2_wide in 47s
+01:51.528  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+02:37.013  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/3_detail.jpg'
+RENDERED 3_detail in 50s
+02:40.484  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+03:16.473  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 39s
+03:19.738  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+04:02.016  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 46s
+04:04.568  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+04:48.187  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Fix_SouthEave.jpg'
+RENDERED RF_Cam_Fix_SouthEave in 46s
+04:51.158  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+05:31.264  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 43s
+05:33.932  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+06:14.720  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 43s
+06:17.577  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+06:54.877  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 40s
+06:58.421  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+07:32.803  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 38s
+07:36.863  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+08:20.588  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 48s
+08:24.314  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+08:55.628  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 35s
+08:59.032  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+09:51.594  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 56s
+09:55.145  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+10:50.222  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 59s
+10:54.435  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+11:39.268  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 49s
+11:43.138  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+12:31.655  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 52s
+PLAN plan: floor -0.00, cut at 2.29, near clip 37.71
+12:35.940  render           | Saved: '/tmp/cat_probe_8qiqgri7/probe.jpg'
+13:18.816  render           | Saved: '/workspace/job/out/lot/rdwe_attic/stills_final/plan.jpg'
+RENDERED plan in 47s
+CAT DONE /workspace/job/out/lot/rdwe_attic/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
