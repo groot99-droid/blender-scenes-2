@@ -1,0 +1,68 @@
+[
+{
+"path": "out/wdi/village_east_hills/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/build.json",
+"size": 179,
+"sha256": "fe582c37595888793924257f1eb74385a748b91a9549eccaf53aefb41b496386",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/build.log",
+"size": 1585,
+"sha256": "535641de22d24e13a0c468db0d7a19ff2a468524a03cf728999786649256a785",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/cast.blend",
+"size": 626167080,
+"sha256": "661772513e4c9da66391106cc0ee6af8dc88180dd723dba57aaded53cbef7d34",
+"parts": 7
+},
+{
+"path": "out/wdi/village_east_hills/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/build.log",
+"size": 221,
+"sha256": "cebea540303bffb5c2d7e9552f8eb8f2670466c2db3dae6d89143b9971b92e21",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/cast.log",
+"size": 1401,
+"sha256": "51185e13c3d6b87bc6fb43f1041ebfdeade5c4e1b7fd965f842953a8c3517846",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/refine.log",
+"size": 2807,
+"sha256": "88997eb64db9922e112a575fb0209f6e4ce681a0f03bf58ffccc9411dd28ba2e",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/sheet_r1.log",
+"size": 180,
+"sha256": "af1dc80248f7326bfc574b8cdd77e1684abefabe53d02a8b839908d3b09b28a3",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/stills_r1.log",
+"size": 2602,
+"sha256": "62f8993f6f5d63c66b5c47ac6648d0d77e9ffc78fea532b3203f8741e868ea0a",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/refine.json",
+"size": 13428,
+"sha256": "a9ee6b9b0244ab9eb12c59408efabb4bca4650429bcde6f59aec3831550fd01a",
+"parts": 0
+}
+]

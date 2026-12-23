@@ -1,0 +1,48 @@
+00:01.392  blend            | Read blend: "/workspace/job/out/wdi/village_east_hills/built.blend"
+[rf    1s] built scene: 1460 objects, 6673642 triangles, 1 cameras
+[rf    2s] section village_east_hills: box (56, -40, 206, 142), 202 models near, 2 seams, 8 barriers
+20:34:34 | INFO: Data are loaded, start creating Blender stuff
+20:34:34 | INFO: Blender create Mesh node 0
+20:34:38 | INFO: glTF import finished in 3.97s
+[rf    6s] prop RF_village_east_hills_wdi_drystone_snow: 1 objects from wdi_drystone_snow.glb
+[rf    6s] step ok: wall b13b_hill_wall 0
+[rf    7s] step ok: wall b13c_hill_wall 0
+[rf    7s] step ok: wall b13c_hill_wall 1
+[rf    7s] step ok: wall b13a_hill_wall 0
+[rf    8s] step ok: wall b13a_hill_wall 1
+[rf   11s] step ok: wall b13d_hill_wall 0
+[rf   12s] step ok: wall b12a_hall_yard_wall 0
+[rf   12s] note: barrier b12b_company_wall_north (50 m) left out: the section's dyke allowance (110 m) is used
+[rf   12s] note: barrier b12c_company_wall_north (14 m) left out: the section's dyke allowance (110 m) is used
+[rf   12s] note: barrier b09_cutting_wall (50 m) left out: the section's dyke allowance (110 m) is used
+[rf   13s] step ok: gate outlaws_trail_stile
+[rf   13s] step ok: lamp outlaws_trail_stile
+20:34:44 | INFO: Data are loaded, start creating Blender stuff
+20:34:44 | INFO: Blender create Mesh node Mesh_0
+20:34:45 | INFO: glTF import finished in 0.44s
+[rf   14s] prop RF_village_east_hills_Frostbound_Gate: 1 objects from Frostbound_Gate.glb
+[rf   14s] step ok: gate beck_gate
+[rf   14s] step ok: track outlaws_trail_stile
+[rf   15s] step ok: track beck_gate
+[rf   15s] step ok: dung
+[rf   15s] step ok: straw
+[rf   15s] step ok: dress
+[rf   17s] step ok: icicles
+[rf   17s] step ok: detail bump
+[rf   17s] step ok: mist
+[rf   31s] step ok: cameras
+[rf   34s] interface: found 0 devices: 
+[rf  135s] storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_reveal, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_silhouette, RF_Cam_Wide)
+[rf  135s] storycam: set 508.6 x 289.0 x 62.1 m, exterior, floor 8.40; 19 doors, 0 entries, 54 lights, 40 lamps, 0 mirrors
+[rf  175s] storycam: placed 1 of 2 shots (2731 rays)
+[rf  175s] note: story: not placed: reward (rejected: pen 25.32 mm into Frostbound_Outpost@0.001, gap 0.0 mm); prints (lost)
+[rf  175s] step ok: story
+[rf  206s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf  206s] checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials
+Info: Packed 23 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  208s] saved refined.blend: 6673642 -> 33672246 triangles, 179 objects added
+[rf  208s] REFINE OK village_east_hills in 208s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,37 @@
+00:01.008  blend            | Read blend: "/workspace/job/out/wdi/village_east_hills/refined.blend"
+00:04.430  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:39.614  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+02:50.043  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 166s
+03:14.263  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+06:36.638  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 227s
+07:04.766  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+09:24.841  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 168s
+09:55.321  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+12:29.381  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 185s
+12:54.124  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+15:19.069  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 170s
+15:45.724  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+17:38.787  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 140s
+18:04.753  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+20:46.039  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 187s
+21:11.165  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+23:38.573  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 172s
+23:56.441  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+25:42.197  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Story_05_ots.jpg'
+RENDERED RF_Cam_Story_05_ots in 124s
+25:53.725  render           | Saved: '/tmp/cat_probe_vsqw_8g5/probe.jpg'
+26:21.447  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 39s
+CAT DONE /workspace/job/out/wdi/village_east_hills/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
