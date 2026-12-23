@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.4689,
+   "dark_share": 0.0004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.266,
+   "dark_share": 0.0493,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3112,
+   "dark_share": 0.0319,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2582,
+   "dark_share": 0.0756,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.2014,
+   "dark_share": 0.1369,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.2218,
+   "dark_share": 0.0624,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.3057,
+   "dark_share": 0.0366,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.3319,
+   "dark_share": 0.0014,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.4882,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_ots": {
+   "mean_luma": 0.3132,
+   "dark_share": 0.0313,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_silhouette": {
+   "mean_luma": 0.3454,
+   "dark_share": 0.0282,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2204,
+   "dark_share": 0.0818,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "campfire_night1": {
+   "mean_luma": 0.3269,
+   "dark_share": 0.0023,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "campfire_night2": {
+   "mean_luma": 0.3313,
+   "dark_share": 0.0031,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

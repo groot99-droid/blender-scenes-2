@@ -1,0 +1,49 @@
+00:01.912  blend            | Read blend: "/workspace/job/out/esc/missing-campsites/fire-ring/refined.blend"
+00:04.430  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:23.383  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+11:41.897  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 697s
+11:52.948  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+15:56.350  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 254s
+16:07.873  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+21:49.077  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 352s
+22:00.673  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+25:42.814  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 234s
+25:53.229  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+29:02.246  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 199s
+29:14.575  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+32:58.472  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 236s
+33:10.960  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+37:57.308  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 298s
+38:07.674  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+44:29.077  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 392s
+44:39.134  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+49:46.780  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 317s
+49:55.719  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+54:35.797  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_07_ots.jpg'
+RENDERED RF_Cam_Story_07_ots in 289s
+54:44.454  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+59:46.431  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Story_08_silhouette.jpg'
+RENDERED RF_Cam_Story_08_silhouette in 310s
+59:56.499  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+01:02:59.945  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 193s
+01:03:08.925  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+01:08:11.226  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/campfire_night1.jpg'
+RENDERED campfire_night1 in 311s
+01:08:17.563  render           | Saved: '/tmp/cat_probe_l10ulz5g/probe.jpg'
+01:14:53.917  render           | Saved: '/workspace/job/out/esc/missing-campsites/fire-ring/stills_final/campfire_night2.jpg'
+RENDERED campfire_night2 in 402s
+CAT DONE /workspace/job/out/esc/missing-campsites/fire-ring/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
