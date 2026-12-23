@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.3773,
+   "dark_share": 0.0472,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.3793,
+   "dark_share": 0.0276,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.3426,
+   "dark_share": 0.0604,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3174,
+   "dark_share": 0.0464,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3688,
+   "dark_share": 0.0375,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_LookBack": {
+   "mean_luma": 0.3786,
+   "dark_share": 0.0401,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Selene": {
+   "mean_luma": 0.3497,
+   "dark_share": 0.0327,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.217,
+   "dark_share": 0.1056,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_low": {
+   "mean_luma": 0.3458,
+   "dark_share": 0.0735,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_high": {
+   "mean_luma": 0.2109,
+   "dark_share": 0.0839,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.2909,
+   "dark_share": 0.0679,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_dutch": {
+   "mean_luma": 0.3182,
+   "dark_share": 0.0243,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3243,
+   "dark_share": 0.0576,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: map view through the ceiling, black"
+  }
+ },
+ "warnings": []
+}

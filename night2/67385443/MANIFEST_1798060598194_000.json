@@ -1,0 +1,140 @@
+[
+{
+"path": "out/lot/rdwe_stretching_hall/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/logs/refine.log",
+"size": 15571,
+"sha256": "43e13e36b95196493243b6c507aa65247e9cd839d6312df78ae46ee1c34af91f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/logs/sheet_r1.log",
+"size": 182,
+"sha256": "76d08143f6da817325e8ea6e04ab08e46bef7d52831890c8108f8b8e04fe86ef",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/logs/stills_r1.log",
+"size": 3269,
+"sha256": "923829deea4320acd3c26d92a0b77372d38e8b4476a2f97078fd1d9deece44e3",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/rdwe_stretching_hall.ok",
+"size": 142,
+"sha256": "de8d69e3d6d95e174a72c33908a761c5b27faeb8b0752b11ebbf4704d5890276",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/refine.json",
+"size": 28413,
+"sha256": "45fcad701fcc906e4c0f71f82cb24a36b16e6056c245ae719f7f26baf613b5ea",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/refined.blend",
+"size": 57073573,
+"sha256": "73c99e1c5c136529f004ca0be943ca28dccb4679069db86b2719fd27dbbce8dc",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/sheet_r1.jpg",
+"size": 1363378,
+"sha256": "26952afb74c4f560d6c7cc0592773fe86d1a46a05f7c7d40ad4a2f3f289f14c7",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/1_arrival.jpg",
+"size": 333324,
+"sha256": "da1da0da9af6b210c4ef4f2d8f0ba08582358cb84355b03fde578db1ee101688",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/2_wide.jpg",
+"size": 343434,
+"sha256": "3e3c3cf467fe9e51eecdec18c49e33097644b93494ed947138d940e8313200eb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/3_detail.jpg",
+"size": 425147,
+"sha256": "1fd9fd633214ffe1491b8e8bae4467d9bc39e07472c6c06d4fcc255e6211d650",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Detail.jpg",
+"size": 324250,
+"sha256": "8f98d01ee44a43dc0f7bd5be5c3ec16cd6d1da0036ef785039e0f317bbbccd78",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Entrance.jpg",
+"size": 353257,
+"sha256": "d36360704f8ef6c5e981f8b705bf6d2f1a65945ea40adbbad5f171d39eeecbc4",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Fix_LookBack.jpg",
+"size": 350478,
+"sha256": "fabe39e3a6074287a77d967032a30e9ec0fe19b885d335afe6f57a0d85e0a7ac",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Fix_Selene.jpg",
+"size": 354305,
+"sha256": "57c09cf487881a04aa20833e7e820b426c7f595e77f08edaca4c5e47e4b2a31e",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Group.jpg",
+"size": 301638,
+"sha256": "c84b4c2105026108920d1ff65c53ce3cbe3511507da5f22449bba2cb32c0f6f8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Story_01_low.jpg",
+"size": 438513,
+"sha256": "9f0ed8887687d5b5e08c98d96f7ebf5517484742c43dcb60351ed1de3bbf0063",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Story_02_high.jpg",
+"size": 290639,
+"sha256": "7ff8648eebcd98dd060f4796084caa9cf2f6cf260dff056e960663cf6560d90d",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 468690,
+"sha256": "11e55361f80aa78498532ca9cc5f49e42c9467503e212622f576757c72b6c5e8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 290798,
+"sha256": "576356fc97147c4d34d0a3d853ab7fcd93423148a857110615ab07a38b61d043",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/RF_Cam_Wide.jpg",
+"size": 348267,
+"sha256": "a828e587701f2e25fbf0e852efa9dc4ed149b66fa4f771980e602c253a36c582",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/stills_r1/stills.json",
+"size": 1975,
+"sha256": "836dac51a9938236d901e29b69c5657bec667486856d2a237c4a47c43da72747",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_stretching_hall/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
