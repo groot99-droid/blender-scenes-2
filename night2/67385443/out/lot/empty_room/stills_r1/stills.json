@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.4556,
+   "dark_share": 0.026,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.3981,
+   "dark_share": 0.0283,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.3962,
+   "dark_share": 0.0377,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3597,
+   "dark_share": 0.0277,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3786,
+   "dark_share": 0.0443,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Bed": {
+   "mean_luma": 0.3766,
+   "dark_share": 0.0397,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Dresser": {
+   "mean_luma": 0.4534,
+   "dark_share": 0.0301,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.4295,
+   "dark_share": 0.0179,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.4312,
+   "dark_share": 0.0539,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3794,
+   "dark_share": 0.0394,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.4123,
+   "dark_share": 0.0573,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.4934,
+   "dark_share": 0.0255,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.3063,
+   "dark_share": 0.0002,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_high": {
+   "mean_luma": 0.3439,
+   "dark_share": 0.0235,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4243,
+   "dark_share": 0.0392,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: open-topped plan view of the set, not a film view"
+  }
+ },
+ "warnings": []
+}

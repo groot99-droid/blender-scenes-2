@@ -1,0 +1,216 @@
+00:01.848  blend            | Read blend: "/workspace/job/out/lot/empty_room/built.blend"
+[rf    0s] built scene: 93 objects, 1370 triangles, 4 cameras
+[rf    0s] note: scene read: 47 Art meshes, 13 materials, 9 colliders from COL_ objects (6 wall, 1 floor, 1 ceiling, 0 step, 1 furniture boxes), 1 layout points, 5 lights that render, 4 cameras
+[rf    0s] changed: 1 bake stand-in door leaf (a plain slab) hidden from render
+RF survey: material Wood_Laminate lightness 0.48
+RF survey: not a window at u 0.20-8.20 z 0.00-2.80 (1907 cells, 140 glass/frame): kept as a block
+RF survey: not a window at u 0.20-8.20 z 0.10-2.80 (1864 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.50 z 0.00-2.80 (598 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.47-3.17 z 0.00-2.80 (554 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -0.47-0.43 z 2.16-2.76 (54 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20-3.20 z 0.00-2.80 (1744 cells, 0 glass/frame): kept as a block
+[rf    1s] note: wall survey: 6 runs on 4 faces; -/panel band None holes 0 blocks 3 (8.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (8.0 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (2.7 m, z 0.00-2.80); -/panel band None holes 0 blocks 1 (2.7 m, z 0.00-2.80); -/- band None holes 0 blocks 1 (0.9 m, z 2.16-2.80); -/panel band None holes 0 blocks 1 (6.4 m, z 0.00-2.80)
+[rf    1s] changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 5 wall and table lamps at 320 % and warmer, a warm bounce under the ceiling
+[rf    3s] changed: openings rebuilt: 1 doorways with four-panel mahogany doors (frame, stops, linings, architraves, butts, rim locks, brass knobs; the narrow ones a little ajar), 0 blind doors the same, 0 box-sash windows (ovolo bars, putty, frosted panes, moulded architraves, sills) with the street's sodium glow behind; 4 of the game's door, casing and window meshes to RF_replaced
+[rf    3s] changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 28 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 28 m of plaster cornice; 7 of the game's wall-dressing meshes to RF_replaced
+RF beam scan: []
+[rf    5s] changed: ceiling rebuilt: 1 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 0 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 2 plaster roses with a wreath; 2 of the game's ceiling meshes to RF_replaced
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    5s] ph_texture marble_01: ao, arm, diff, disp, nor_gl, rough
+[rf    5s] changed: 1 bentwood chairs (setkit), 0 tables rebuilt (moulded marble tops on cast-iron stands or turned mahogany frames); 4 game meshes to RF_replaced
+[rf    5s] changed: plaster coving under the ceiling on 4 wall faces (above head height)
+[rf    5s] changed: 1 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf    5s] changed: ceiling services: 2 sprinkler heads, 0 smoke detectors, 0 air diffusers (the scene's own kinds kept)
+[rf    6s] changed: surface life spliced into 8 of the scene's 13 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    6s] changed: 592 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf    6s] changed: arrises rounded on 31 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 16 left: scaled, smooth or soft things)
+[rf    6s] changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier
+[rf    6s] changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 7 brass and gilt materials
+[rf    6s] note: walked-path wear left out: the scene has too few layout points to tell where people walk
+CLOTH RF_EmptyRoom_jacket: cached 7587 verts in 0.0s, stretch p95 5.0%, widest seam 12.2 mm frontP/back, still moving 91 mm/s  RF_EmptyRoom_jacket_aa46213224e6.npz
+CLOTH RF_EmptyRoom_Jacket: 60714 faces, 1163 crossings left [('back/back', 366), ('back/frontP', 355), ('back/frontM', 186), ('frontM/sleeveBM', 102)]
+[rf   17s] changed: left about, built in code: a jacket left over a chair back (setkit.cloth)
+[rf   17s] note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)
+[rf   17s] note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works
+[rf   17s] interface: found 0 devices: 
+[rf   17s] interface: 0 screens rebuilt (0 live feeds)
+[rf   17s] interface: 0 controls rebuilt
+[rf   18s] storycam: plan: 8 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   18s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   18s] storycam: placed 1 of 1 shots (3074 rays)
+[rf   18s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   18s] storycam: placed 1 of 1 shots (268 rays)
+[rf   18s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   18s] storycam: placed 1 of 1 shots (7076 rays)
+[rf   18s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   18s] storycam: placed 0 of 1 shots (511 rays)
+[rf   19s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   19s] storycam: placed 0 of 1 shots (3510 rays)
+[rf   19s] storycam: set 12.0 x 10.4 x 2.8 m, interior, floor 0.00; 1 doors, 0 entries, 6 lights, 5 lamps, 1 mirrors
+[rf   20s] storycam: placed 1 of 1 shots (1790 rays)
+00:22.830  render           | Saved: '/tmp/lotstory_dark_497675.png'
+00:23.441  render           | Saved: '/tmp/lotstory_dark_497675.png'
+00:24.033  render           | Saved: '/tmp/lotstory_dark_497675.png'
+00:24.637  render           | Saved: '/tmp/lotstory_dark_497675.png'
+00:25.227  render           | Saved: '/tmp/lotstory_dark_497675.png'
+00:25.835  render           | Saved: '/tmp/lotstory_dark_497675.png'
+[rf   24s] lotstory: story round 7s: 2 props, 0 devices, 6 cameras
+[rf   29s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   29s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials
+[rf   29s] WARNING checks: 1 materials can only render black, first: Window_Void
+23:01:02 | INFO: Data are loaded, start creating Blender stuff
+23:01:02 | INFO: Blender create Mesh node quilted-bed
+23:01:03 | INFO: glTF import finished in 1.44s
+[rf   31s] prop RF_Fix_Bed_1: 1 objects from quilted-bed.glb
+[rf   31s] patch 0 add_model 1 copies of prop stuffed-ones/quilted-bed, 1.36 x 2.00 x 1.16 m: RF_Fix_Bed_1
+23:01:03 | INFO: Data are loaded, start creating Blender stuff
+23:01:03 | INFO: Blender create Mesh node nightstand.024
+23:01:03 | INFO: Blender create Mesh node nightstand.025
+23:01:03 | INFO: glTF import finished in 0.04s
+[rf   31s] prop RF_Fix_Nightstand_1: 2 objects from painted_wooden_nightstand_1k.gltf
+[rf   31s] patch 1 add_model 1 copies of prop painted_wooden_nightstand, 0.45 x 0.45 x 0.55 m: RF_Fix_Nightstand_1
+23:01:03 | INFO: Data are loaded, start creating Blender stuff
+23:01:03 | INFO: Blender create Mesh node guest-lamp
+23:01:04 | INFO: glTF import finished in 1.08s
+[rf   32s] prop RF_Fix_BedLamp_1: 1 objects from guest-lamp.glb
+[rf   32s] patch 2 add_model 1 copies of prop stuffed-ones/guest-lamp, 0.34 x 0.29 x 0.42 m: RF_Fix_BedLamp_1
+[rf   32s] patch 3 light_add RF_Fix_Light_BedLamp POINT 10
+23:01:05 | INFO: Data are loaded, start creating Blender stuff
+23:01:05 | INFO: Blender create Mesh node jamies-bag
+23:01:06 | INFO: glTF import finished in 1.05s
+[rf   33s] prop RF_Fix_Bag_1: 1 objects from jamies-bag.glb
+[rf   34s] patch 4 add_model 1 copies of prop stuffed-ones/jamies-bag, 0.38 x 0.54 x 0.38 m: RF_Fix_Bag_1
+23:01:06 | INFO: Data are loaded, start creating Blender stuff
+23:01:06 | INFO: Blender create Mesh node Plane.004
+23:01:06 | INFO: Blender create Mesh node Plane.008
+23:01:06 | INFO: Blender create Mesh node Plane.007
+23:01:06 | INFO: Blender create Mesh node Plane.001
+23:01:06 | INFO: Blender create Mesh node Plane.000
+23:01:06 | INFO: glTF import finished in 0.23s
+[rf   34s] prop RF_Fix_Wardrobe_1: 5 objects from GothicCabinet_01_1k.gltf
+[rf   34s] patch 5 add_model 1 copies of prop GothicCabinet_01, 0.96 x 1.46 x 2.00 m: RF_Fix_Wardrobe_1
+23:01:06 | INFO: Data are loaded, start creating Blender stuff
+23:01:06 | INFO: Blender create Mesh node wooden_step_ladder_01
+23:01:06 | INFO: Blender create Mesh node wooden_step_ladder_02
+23:01:06 | INFO: glTF import finished in 0.15s
+[rf   34s] prop RF_Fix_StepLadder_1: 2 objects from wooden_ladder.glb
+[rf   34s] patch 6 add_model 1 copies of library ph/wooden_ladder, 1.11 x 0.68 x 1.45 m: RF_Fix_StepLadder_1
+23:01:06 | INFO: Data are loaded, start creating Blender stuff
+23:01:06 | INFO: Blender create Mesh node painted-steel-radiator
+23:01:08 | INFO: glTF import finished in 1.08s
+[rf   35s] prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb
+[rf   35s] patch 7 add_model 1 copies of prop man-eater/painted-steel-radiator, 0.26 x 0.97 x 0.65 m: RF_Fix_Radiator_1
+23:01:08 | INFO: Data are loaded, start creating Blender stuff
+23:01:08 | INFO: Blender create Mesh node lobby-armchair
+23:01:09 | INFO: glTF import finished in 1.03s
+[rf   37s] prop RF_Fix_Armchair_1: 1 objects from lobby-armchair.glb
+[rf   37s] patch 8 add_model 1 copies of prop behind-the-peephole/lobby-armchair, 1.17 x 1.21 x 0.90 m: RF_Fix_Armchair_1
+23:01:09 | INFO: Data are loaded, start creating Blender stuff
+23:01:09 | INFO: Blender create Mesh node commode.014
+23:01:09 | INFO: Blender create Mesh node commode.015
+23:01:09 | INFO: Blender create Mesh node commode.016
+23:01:09 | INFO: Blender create Mesh node commode.017
+23:01:09 | INFO: Blender create Mesh node commode.018
+23:01:09 | INFO: glTF import finished in 0.09s
+[rf   37s] prop RF_Fix_Dresser_1: 5 objects from painted_wooden_cabinet_1k.gltf
+[rf   37s] patch 9 add_model 1 copies of prop painted_wooden_cabinet, 0.45 x 0.87 x 0.86 m: RF_Fix_Dresser_1
+23:01:09 | INFO: Data are loaded, start creating Blender stuff
+23:01:09 | INFO: Blender create Mesh node telephone
+23:01:11 | INFO: glTF import finished in 1.42s
+[rf   38s] prop RF_Fix_Telephone_1: 1 objects from telephone.glb
+[rf   39s] patch 10 add_model 1 copies of prop behind-the-peephole/telephone, 0.19 x 0.28 x 0.20 m: RF_Fix_Telephone_1
+23:01:11 | INFO: Data are loaded, start creating Blender stuff
+23:01:11 | INFO: Blender create Mesh node Plane.001
+23:01:11 | INFO: glTF import finished in 0.17s
+[rf   39s] prop RF_Fix_Mirror_1: 1 objects from ornate_mirror_01_1k.gltf
+[rf   39s] patch 11 add_model 1 copies of prop ornate_mirror_01, 0.03 x 0.62 x 0.95 m: RF_Fix_Mirror_1
+23:01:11 | INFO: Data are loaded, start creating Blender stuff
+23:01:11 | INFO: Blender create Mesh node luggage-trolley
+23:01:12 | INFO: glTF import finished in 1.11s
+[rf   40s] prop RF_Fix_Trolley_1: 1 objects from luggage-trolley.glb
+[rf   40s] patch 12 add_model 1 copies of prop behind-the-peephole/luggage-trolley, 1.01 x 1.26 x 1.65 m: RF_Fix_Trolley_1
+23:01:12 | INFO: Data are loaded, start creating Blender stuff
+23:01:12 | INFO: Blender create Mesh node cardboard_box_01
+23:01:13 | INFO: glTF import finished in 0.17s
+[rf   40s] prop RF_Fix_TrolleyBox_1: 1 objects from cardboard_box_01.glb
+[rf   40s] patch 13 add_model 1 copies of library ph/cardboard_box_01, 0.51 x 0.56 x 0.30 m: RF_Fix_TrolleyBox_1
+[rf   41s] patch 14 add_model 4 copies of library ph/cardboard_box_01, 0.41 x 0.52 x 0.33 m: RF_Fix_Cartons_1, RF_Fix_Cartons_2, RF_Fix_Cartons_3, RF_Fix_Cartons_4
+[rf   41s] patch 15 add_model 2 copies of library ph/cardboard_box_01, 0.55 x 0.61 x 0.33 m: RF_Fix_FloorCartons_1, RF_Fix_FloorCartons_2
+23:01:13 | INFO: Data are loaded, start creating Blender stuff
+23:01:13 | INFO: Blender create Mesh node Cube.021
+23:01:13 | INFO: glTF import finished in 0.05s
+[rf   41s] prop RF_Fix_Television_1: 1 objects from Television_01.glb
+[rf   41s] patch 16 add_model 1 copies of library ph/Television_01, 0.64 x 0.53 x 0.44 m: RF_Fix_Television_1
+23:01:13 | INFO: Data are loaded, start creating Blender stuff
+23:01:13 | INFO: Blender create Mesh node maids-trolley
+23:01:14 | INFO: glTF import finished in 1.10s
+[rf   42s] prop RF_Fix_MaidsTrolley_1: 1 objects from maids-trolley.glb
+[rf   42s] patch 17 add_model 1 copies of prop behind-the-peephole/maids-trolley, 0.52 x 1.17 x 1.02 m: RF_Fix_MaidsTrolley_1
+23:01:15 | INFO: Data are loaded, start creating Blender stuff
+23:01:15 | INFO: Blender create Mesh node Plane
+23:01:15 | INFO: Blender create Mesh node Plane.003
+23:01:15 | INFO: glTF import finished in 0.18s
+[rf   42s] prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf
+[rf   42s] patch 18 add_model 1 copies of prop fancy_picture_frame_02, 0.08 x 0.60 x 0.70 m: RF_Fix_Painting_1
+23:01:15 | INFO: Data are loaded, start creating Blender stuff
+23:01:15 | INFO: Blender create Mesh node coat-stand
+23:01:15 | INFO: glTF import finished in 0.70s
+[rf   43s] prop RF_Fix_CoatStand_1: 1 objects from coat-stand.glb
+[rf   43s] patch 19 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.65 x 0.65 x 1.75 m: RF_Fix_CoatStand_1
+23:01:16 | INFO: Data are loaded, start creating Blender stuff
+23:01:16 | INFO: Blender create Mesh node Plane.006
+23:01:16 | INFO: glTF import finished in 0.03s
+[rf   43s] prop RF_Fix_Rubbish_1: 1 objects from trashbag.glb
+[rf   43s] patch 20 add_model 2 copies of library ph/trashbag, 0.63 x 0.59 x 0.55 m: RF_Fix_Rubbish_1, RF_Fix_Rubbish_2
+[rf   43s] patch 21 duplicate 1 copies of Skirting_0: RF_Fix_SkirtSW_1
+[rf   43s] patch 22 scale RF_Fix_SkirtSW_1 by [1, 1, 2.7]
+[rf   44s] patch 23 duplicate 1 copies of Skirting_1: RF_Fix_SkirtSE_1
+[rf   44s] patch 24 scale RF_Fix_SkirtSE_1 by [1, 1, 2.7]
+[rf   44s] patch 25 duplicate 3 copies of Skirting_3: RF_Fix_SkirtN_1, RF_Fix_SkirtN_2, RF_Fix_SkirtN_3
+[rf   44s] patch 26 scale RF_Fix_SkirtN_1 by [1, 1, 2.7]
+[rf   44s] patch 27 scale RF_Fix_SkirtN_2 by [1, 1, 2.7]
+[rf   44s] patch 28 scale RF_Fix_SkirtN_3 by [1, 1, 2.7]
+[rf   44s] patch 29 duplicate 1 copies of Skirting_4: RF_Fix_SkirtNE_1
+[rf   44s] patch 30 scale RF_Fix_SkirtNE_1 by [1, 1, 2.7]
+[rf   44s] patch 31 duplicate 2 copies of Skirting_5: RF_Fix_SkirtWN_1, RF_Fix_SkirtWN_2
+[rf   44s] patch 32 scale RF_Fix_SkirtWN_1 by [1, 1, 2.7]
+[rf   44s] patch 33 scale RF_Fix_SkirtWN_2 by [1, 1, 2.7]
+[rf   44s] patch 34 duplicate 1 copies of Skirting_6: RF_Fix_SkirtWS_1
+[rf   44s] patch 35 scale RF_Fix_SkirtWS_1 by [1, 1, 2.7]
+[rf   44s] patch 36 material_assign MAT_vic_mahogany on RF_Fix_SkirtNE_1, RF_Fix_SkirtN_1, RF_Fix_SkirtN_2, RF_Fix_SkirtN_3 and 5 more
+[rf   44s] patch 37 hide 1 objects with what hangs on them (1): RF_EmptyRoom_Beams
+[rf   44s] patch 38 hide 1 objects with what hangs on them (1): decor_ghost_dresser
+[rf   44s] patch 39 duplicate 1 copies of Rose: RF_Fix_CeilingRose_1
+[rf   44s] patch 40 duplicate 1 copies of Smoke: RF_Fix_SmokeDetector_1
+[rf   44s] patch 41 material_new RF_Fix_NightGlass on Win_Void
+[rf   44s] ph_texture beige_wall_001: ao, arm, diff, disp, nor_gl, rough
+[rf   44s] patch 42 texture beige_wall_001, 2 m, on SB_Wall
+[rf   44s] patch 43 material_new RF_Fix_CorridorCarpet on SB_Carpet
+23:01:16 | INFO: Data are loaded, start creating Blender stuff
+23:01:16 | INFO: Blender create Mesh node Plane.000
+23:01:16 | INFO: glTF import finished in 0.06s
+[rf   44s] prop RF_Fix_HallConsole_1: 1 objects from ClassicConsole_01_1k.gltf
+[rf   44s] patch 44 add_model 1 copies of prop ClassicConsole_01, 1.33 x 0.51 x 0.82 m: RF_Fix_HallConsole_1
+[rf   44s] patch 45 add_model 1 copies of prop fancy_picture_frame_02, 0.64 x 0.09 x 0.75 m: RF_Fix_HallPicture_1
+[rf   44s] patch 46 light_set RF_Bounce
+[rf   44s] patch 47 camera_pose 1_arrival: position 1 of 3 accepted
+[rf   45s] patch 48 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   45s] patch 49 camera_pose 2_wide: position 1 of 3 accepted
+[rf   45s] patch 50 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   45s] patch 51 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   46s] patch 52 camera_pose 3_detail: position 1 of 3 accepted
+[rf   46s] patch 53 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   46s] patch 54 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf   46s] patch 55 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf   46s] patch 56 camera_add RF_Cam_Fix_Bed: position 1 of 3 accepted
+[rf   47s] patch 57 camera_add RF_Cam_Fix_Dresser: position 1 of 3 accepted
+[rf   47s] patch 58 camera_skip plan: open-topped plan view of the set, not a film view
+[rf   47s] patch empty_room.json: 59 of 59 ops done, 0 failed
+Info: Packed 59 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   47s] saved refined.blend: 1370 -> 108402 triangles, 27 objects added
+[rf   47s] REFINE OK empty_room in 47s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,158 @@
+[
+{
+"path": "out/lot/empty_room/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/empty_room.ok",
+"size": 142,
+"sha256": "ea140b12e67eca860d23ecd3faae627c70a8d1139417faaae393ae7086135fa7",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/logs/refine.log",
+"size": 17618,
+"sha256": "040f0744ae587ff6f9458702ec145781d85ef39bb94852078a66903ce1ba99bc",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/logs/sheet_r1.log",
+"size": 172,
+"sha256": "c06b3ba325ae6f43b444c5758721d220898d5c77de999356f5dcc61d1480ecb7",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/logs/stills_r1.log",
+"size": 3586,
+"sha256": "5fa9fcbef6efb7f8015c7be0ba536af1098998e81da7b3780ee411cab0918c75",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/refine.json",
+"size": 29875,
+"sha256": "e118a9c2094383aa4e1eb76ec6c8dee187e5c51db50671e4a984bb250b72f2d7",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/refined.blend",
+"size": 166520136,
+"sha256": "ff70761ac4c2ac24709568a74c5ca9d0760b2759dfbbfc75cd62e8c5d06a6534",
+"parts": 2
+},
+{
+"path": "out/lot/empty_room/sheet_r1.jpg",
+"size": 1891206,
+"sha256": "c6ad3fe1274c73b5aa13320135d6c561c2476db12cc91294cddd4bbe8fcb4b48",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/1_arrival.jpg",
+"size": 485929,
+"sha256": "372bd0bfb39851255f9951da7e4f096c403efa8959a76ecb8467d45ea7a5b042",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/2_wide.jpg",
+"size": 535054,
+"sha256": "8c8a618209d6971348373719480cb92e209d12da3e842039f4686ddbfc6d539e",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/3_detail.jpg",
+"size": 446458,
+"sha256": "765abb1b84709fc89d1075b046aeab4d0d6a60744b1cc6793beab535aab95e56",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Detail.jpg",
+"size": 451014,
+"sha256": "a271280faac79d6f235cad4b6082bfe1c69f50f487ad58b1271e4de547ae26a9",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Entrance.jpg",
+"size": 470510,
+"sha256": "3a1f9ced93a73cd71cd9604bc35c2f43bb14846f2208fb529e08c4f4456b9aff",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Fix_Bed.jpg",
+"size": 416155,
+"sha256": "4518fc962a21ab94686a68996c3653225149ecf6af763d4484331a241495b7e2",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Fix_Dresser.jpg",
+"size": 325866,
+"sha256": "981cef04b18254efc3caa53e6d7402f3284f90bd4909dd993ca311c5b9f63b75",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Group.jpg",
+"size": 457607,
+"sha256": "01d0eb1b9d256d01fef238480ea3dda4d4a2bda3ebfe574f84b28d0448ea55ba",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 505810,
+"sha256": "0215a5aa762b383693ebadae754ffe79288f38e3800dd712e02974e6924b36f2",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 475342,
+"sha256": "8859d8007370057fdf41cdc33da555304335c1ff7c105959cce466355138d1ab",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 374323,
+"sha256": "86c46aea92bcb47e2ddc79adba1a6b7510642d3edd247cf4b1b3b838b0757d39",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 202119,
+"sha256": "18eb168ac6bd3d01937ef626e7b9ac07f04e37d4992a0dbb4ecf06f9a4d3988b",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 391180,
+"sha256": "5c0ba9e93409ea3ac34be3ed5c35cd8284d612025819167d4c341be3a7054db2",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 466831,
+"sha256": "dee24d9738d365f691fb5c3d9eccad5949ba716a2d1d0bdcaba2367453a74e98",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/RF_Cam_Wide.jpg",
+"size": 508698,
+"sha256": "24c91c39fbe07d1f23f44282ab29d6905e10f9ae2e7215b48edb671b4c9d202f",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/stills_r1/stills.json",
+"size": 2282,
+"sha256": "4b8fc6b82f1cac766c90c02877dd8374216b90e6592cf58aa436200dc703f911",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/story.json",
+"size": 1599,
+"sha256": "c0dac208b54e7c55022d9ab98251bc08c5a0b1a82349156a7371c039e6bffb40",
+"parts": 0
+},
+{
+"path": "out/lot/empty_room/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
