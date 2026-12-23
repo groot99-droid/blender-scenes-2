@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/sky_hall_04/logs/sheet.log",
+"size": 169,
+"sha256": "4879e9d63aa01fd500bacf7f7c73215cc2e67d792f00b5eaa2a89b3a874608bd",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/logs/stills_final.log",
+"size": 2146,
+"sha256": "5cb6fa386d07defe2e891ea600d2d9ce9ade61acddcd81df7aa6a3b73783ea66",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/sheet.jpg",
+"size": 573120,
+"sha256": "e6fa03df2887e96bb03b3d1a83ef488eea311241e27e1523241dd739051dd472",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/sky_hall_04.final.ok",
+"size": 69,
+"sha256": "a399f3966d0c4bd3be7787ecdad0d2bd25b13a4e8498d42ffb4419de97ee28f3",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Entrance.jpg",
+"size": 236430,
+"sha256": "679d1dcc4c19b45e3c7c5faea8a834e2118be59b1f086638efcdad407c7f37f8",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 390568,
+"sha256": "3dd9ede63c3837539f201a97eeb489b6b0cf48267305736ba8b9b5c778145353",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 237280,
+"sha256": "c257c8da38afd868eb8cc16bf8a710b2bcc48d1c21067f4c37dea3e24757121d",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_03_ots.jpg",
+"size": 215020,
+"sha256": "8c932aed6e08016b35ad6b4b8ea68083b98dfebd1075de0d7f7d7ea1aa7398e4",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 198461,
+"sha256": "2df12d8d58f13ad2d8e3c17068c343f2da1b0bcd6736986f1e912de453b4229b",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 82481,
+"sha256": "74095a359b7fb6357329cd176c09aa2ae8e2578c92b11ace0c1262c7e88c23a4",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 200155,
+"sha256": "1615659deb0a82eeb411e4d5e81d5f3bb8f932f4b3d484c50dd5c47c098d5d63",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/RF_Cam_Wide.jpg",
+"size": 259782,
+"sha256": "859645f5395b78c09f24844d1bc196ade5fc9f78744778725f0b4f3b5a33428b",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_04/stills_final/stills.json",
+"size": 1149,
+"sha256": "189e54b911a789760355eb7012784a211ead76a5d9401803ae1b6ddfe7a3a149",
+"parts": 0
+}
+]

@@ -1,0 +1,31 @@
+00:00.802  blend            | Read blend: "/workspace/job/out/lot/sky_hall_04/refined.blend"
+00:01.083  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.621  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+01:31.664  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Entrance.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Entrance in 91s
+01:33.508  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+03:14.160  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 102s
+03:16.785  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+05:26.470  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 132s
+05:29.100  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+07:38.026  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_03_ots.jpg'
+RENDERED RF_Cam_Story_03_ots in 132s
+07:39.880  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+09:26.697  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 109s
+09:28.623  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+09:42.146  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 15s
+09:44.427  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+11:38.202  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 116s
+11:40.661  render           | Saved: '/tmp/cat_probe_snjb3fr0/probe.jpg'
+13:36.703  render           | Saved: '/workspace/job/out/lot/sky_hall_04/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 118s
+CAT DONE /workspace/job/out/lot/sky_hall_04/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
