@@ -1,0 +1,39 @@
+00:00.606  blend            | Read blend: "/workspace/job/out/lot/maze_02/refined.blend"
+00:01.184  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:12.845  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+01:28.586  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 87s
+SKIPPED 2_wide: cutaway camera above the roof, and the roof is on
+01:35.988  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+02:34.395  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 66s
+02:42.763  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+03:57.062  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 83s
+04:05.278  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+05:23.622  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Fix_NoteRoom.jpg'
+RENDERED RF_Cam_Fix_NoteRoom in 87s
+05:32.604  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+06:46.694  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Story_01_high.jpg'
+RENDERED RF_Cam_Story_01_high in 83s
+06:55.204  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+08:08.253  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 82s
+08:17.186  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+09:41.845  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 94s
+09:50.408  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+10:54.555  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 73s
+11:01.742  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+11:44.479  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Story_05_ots.jpg'
+RENDERED RF_Cam_Story_05_ots in 50s
+11:49.262  render           | Saved: '/tmp/cat_probe_l86pia1q/probe.jpg'
+12:25.529  render           | Saved: '/workspace/job/out/lot/maze_02/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 41s
+SKIPPED plan: fix: map view through the ceiling with void-blue wall tops, not a place
+CAT DONE /workspace/job/out/lot/maze_02/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
