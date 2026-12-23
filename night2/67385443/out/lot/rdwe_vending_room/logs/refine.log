@@ -1,0 +1,207 @@
+00:02.799  blend            | Read blend: "/workspace/job/out/lot/rdwe_vending_room/built.blend"
+[rf    0s] built scene: 112 objects, 5336 triangles, 4 cameras
+[rf    1s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (rdwe_vending_room_atlas): 2 texture slots swapped
+[rf    1s] note: scene read: 47 Art meshes, 21 materials, 22 colliders from COL_ objects (13 wall, 1 floor, 1 ceiling, 7 furniture boxes), 7 layout points, 8 lights that render, 4 cameras
+[rf    1s] changed: 16 faces in 1 of the scene's own meshes set back by 0.4 mm or a little more where two boxes of one prop shared a plane (such patches render black); RF_RDWE_SPLIT=0 leaves them
+[rf    1s] changed: 90 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls
+RF survey: not a window at u -3.60--0.60 z 0.00-0.10 (30 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.58-3.18 z 0.00-0.10 (26 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.45-2.65 z 0.00-0.10 (22 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 3.05-3.95 z 0.00-0.10 (9 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -0.50--0.10 z 0.00-0.10 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 1.12-4.02 z 0.00-0.10 (29 cells, 0 glass/frame): kept as a block
+[rf    6s] note: wall survey: 13 runs on 7 faces; -/- band None holes 0 blocks 1 (1.6 m, z 0.00-2.25); -/- band None holes 0 blocks 2 (3.4 m, z 0.00-3.00); -/- band None holes 0 blocks 2 (3.4 m, z 0.00-3.00); -/- band None holes 0 blocks 0 (1.2 m, z 2.14-3.00); -/- band None holes 0 blocks 1 (8.0 m, z 0.00-3.00); -/- band None holes 0 blocks 1 (1.3 m, z 0.00-2.55); -/- band None holes 0 blocks 2 (3.7 m, z 0.00-3.00); -/- band None holes 0 blocks 3 (3.7 m, z 0.00-3.00); -/- band None holes 0 blocks 0 (0.9 m, z 2.44-3.00); -/- band None holes 0 blocks 1 (4.3 m, z 0.00-3.00); -/- band None holes 0 blocks 1 (3.1 m, z 0.00-3.00); -/- band None holes 0 blocks 0 (1.0 m, z 1.94-3.00); -/- band None holes 0 blocks 1 (1.5 m, z 0.00-2.05)
+[rf    8s] changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 0 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 0 m2 of plaster, picture rails and 0 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced
+[rf    9s] changed: ceiling rebuilt: 3 lath-and-plaster coffers (sagging, cracked, smoked over the lamps, a damp stain or two), 4 + 0 moulded beams (sunk soffit panel, ovolo arrises, bed-mould cove into the plaster), 0 plaster roses with a wreath; 1 of the game's ceiling meshes to RF_replaced
+[rf    9s] changed: 3 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf    9s] changed: ceiling services: 2 sprinkler heads, 1 smoke detectors, 0 air diffusers
+[rf    9s] changed: 6 switch and socket plates on the walls
+[rf    9s] changed: surface life spliced into 15 of the scene's 21 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf    9s] changed: 555 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf    9s] changed: arrises rounded on 23 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 24 left: scaled, smooth or soft things)
+[rf    9s] changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier
+[rf    9s] changed: 13 cardboard cartons against the walls (open or taped, some stacked)
+[rf    9s] changed: walked paths worn into 1 floor materials (a mask image of the shortest ways from the arrival point to every door and spot)
+[rf    9s] changed: film light: the world's fill cut to 35% so the scene's own lamps model the room
+[rf   10s] interface: found 6 devices: control/panel, control/panel, control/panel, control/panel, sign/exit, control/panel
+[rf   10s] note: story devices found: control/panel:decor_Machine_5_Panel, control/panel:decor_Machine_2_Panel, control/panel:decor_Machine_4_Panel, control/panel:decor_Machine_1_Panel, sign/exit:decor_Exit_Sign, control/panel:decor_Machine_3_Panel
+[rf   11s] interface: 3 controls rebuilt
+[rf   11s] changed: story prop ooo (poster) on Beyond_real: OUT OF ORDER, taped by the EXIT. (invented) [0.0 mm into anything, 1 tries]
+[rf   13s] story: camera try place/establishing: 96 candidates, placed, 0.8s
+[rf   13s] story: camera try exit/silhouette: 102 candidates, none, 0.0s
+[rf   14s] story: camera try exit/low: 192 candidates, placed, 1.0s
+[rf   14s] story: camera try middle/reveal: 120 candidates, none, 0.5s
+[rf   15s] story: camera try middle/high: 64 candidates, placed, 0.4s
+[rf   15s] story: camera try keypad/insert: 105 candidates, placed, 0.5s
+[rf   16s] story: camera try sign/insert: 105 candidates, placed, 0.5s
+[rf   16s] story: camera try wrappers/high: 64 candidates, placed, 0.2s
+[rf   16s] story: camera try exit/reveal: 120 candidates, placed, 0.6s
+[rf   17s] story: camera try middle/low: 192 candidates, placed, 0.7s
+[rf   17s] story: cameras: 8 story shots placed (budget 10, 4 kept)
+[rf   17s] changed: story round: 1 lore props, 3 devices, 8 story cameras (12 RF_Cam_* in all) from 5 beats of rdwe/story/rdwe_vending_room.json
+[rf   17s] note: left out: replacing the rest of the rooms' furniture with catalogue models, soft furnishings, lettering (none of the rooms checked uses a pixel font)
+[rf   24s] checks: 16 cameras looked through, 0 re-aimed, 0 left out
+[rf   24s] checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 1 black materials
+[rf   24s] WARNING checks: 1 materials can only render black, first: Void_Black
+[rf   24s] patch 0 material_new RF_Fix_Charcoal on Machine_2
+[rf   24s] patch 1 material_new RF_Fix_Liner on decor_Machine_1_Front, decor_Machine_2_Front, decor_Machine_3_Front, decor_Machine_5_Front
+[rf   24s] patch 2 material_assign RF_Fix_Liner on DoorLeaf_machine
+[rf   24s] patch 3 duplicate 1 copies of Machine_2: RF_Fix_PostT_1
+[rf   24s] patch 4 scale RF_Fix_PostT_1 by [0.065, 0.305, 1.0]
+[rf   24s] patch 5 duplicate 29 copies of RF_Fix_PostT_1: RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3, RF_Fix_Post_4 and 25 more
+[rf   25s] patch 6 duplicate 1 copies of Machine_2: RF_Fix_SillT_1
+[rf   25s] patch 7 scale RF_Fix_SillT_1 by [0.685, 0.305, 0.06316]
+[rf   25s] patch 8 duplicate 24 copies of RF_Fix_SillT_1: RF_Fix_Sill_1, RF_Fix_Sill_2, RF_Fix_Sill_3, RF_Fix_Sill_4 and 20 more
+[rf   25s] patch 9 duplicate 1 copies of Machine_2: RF_Fix_ShelfT_1
+[rf   25s] patch 10 scale RF_Fix_ShelfT_1 by [0.675, 0.2625, 0.01316]
+[rf   25s] patch 11 duplicate 20 copies of RF_Fix_ShelfT_1: RF_Fix_Shelf_1, RF_Fix_Shelf_2, RF_Fix_Shelf_3, RF_Fix_Shelf_4 and 16 more
+[rf   25s] patch 12 duplicate 1 copies of decor_Machine_1_Front: RF_Fix_TopperT_1
+[rf   25s] patch 13 scale RF_Fix_TopperT_1 by [0.88235, 1, 0.048]
+[rf   25s] patch 14 duplicate 5 copies of RF_Fix_TopperT_1: RF_Fix_Topper_1, RF_Fix_Topper_2, RF_Fix_Topper_3, RF_Fix_Topper_4 and 1 more
+[rf   25s] patch 15 scale Machine_5 by [1, 1, 1.0556]
+[rf   25s] patch 16 move decor_Machine_1_Panel, decor_Machine_2_Panel, decor_Machine_3_Panel, RF_rdwe_vending_room_UI_Panel_03 by [0, -0.24, 0]
+[rf   25s] patch 17 move decor_Machine_1_Tray, decor_Machine_2_Tray, decor_Machine_3_Tray by [0, -0.2, 0]
+[rf   25s] patch 18 move decor_Machine_4_Front, decor_Machine_4_Tray by [-0.2, 0, 0]
+[rf   25s] patch 19 move decor_Machine_4_Panel by [-0.24, 0, 0]
+[rf   25s] patch 20 move decor_Machine_5_Front by [0, 0.2, -0.031]
+[rf   25s] patch 21 scale decor_Machine_5_Front by [1, 1, 1.06]
+[rf   25s] patch 22 duplicate 2 copies of decor_Machine_1_Panel: RF_Fix_Panel_1, RF_Fix_Panel_2
+[rf   25s] patch 23 duplicate 2 copies of decor_Machine_1_Tray: RF_Fix_Flap_1, RF_Fix_Flap_2
+[rf   26s] patch 24 duplicate 5 copies of RF_rdwe_vending_room_UI_Panel_03: RF_Fix_Keypad_1, RF_Fix_Keypad_2, RF_Fix_Keypad_3, RF_Fix_Keypad_4 and 1 more
+[rf   26s] patch 25 hide 10 objects with what hangs on them (20): decor_Machine_5_Tray, decor_Machine_5_Panel, RF_rdwe_vending_room_UI_Panel_01, RF_rdwe_vending_room_UI_Panel_02 and 6 more
+[rf   26s] patch 26 move RF_RdweVendingRoom_Litter_066 by [-0.18, 0, 0]
+[rf   26s] patch 27 move RF_RdweVendingRoom_Litter_070 by [0.05, -0.32, 0]
+[rf   26s] patch 28 hide 1 objects with what hangs on them (1): RF_RdweVendingRoom_Litter_072
+[rf   26s] patch 29 duplicate 1 copies of RF_rdwe_vending_room_Story_ooo: RF_Fix_Note_1
+[rf   26s] patch 30 duplicate 1 copies of RF_rdwe_vending_room_Story_ooo_Tape: RF_Fix_NoteTape_1
+18:41:46 | INFO: Data are loaded, start creating Blender stuff
+18:41:46 | INFO: Blender create Mesh node round-table
+18:41:48 | INFO: glTF import finished in 2.11s
+[rf   28s] prop RF_Fix_Table_1: 1 objects from round-table.glb
+[rf   29s] patch 31 add_model 1 copies of prop man-eater/round-table, 1.02 x 1.02 x 0.74 m: RF_Fix_Table_1
+18:41:48 | INFO: Data are loaded, start creating Blender stuff
+18:41:48 | INFO: Blender create Mesh node geometry_0
+18:41:48 | INFO: glTF import finished in 0.21s
+[rf   29s] prop RF_Fix_Mushies_1: 1 objects from munchy_mushies.glb
+[rf   32s] patch 32 add_model 13 copies of library lot_item/munchy_mushies, 0.19 x 0.06 x 0.20 m: RF_Fix_Mushies_1, RF_Fix_Mushies_2, RF_Fix_Mushies_3, RF_Fix_Mushies_4 and 9 more
+18:41:51 | INFO: Data are loaded, start creating Blender stuff
+18:41:51 | INFO: Blender create Mesh node geometry_0
+18:41:51 | INFO: glTF import finished in 0.11s
+[rf   32s] prop RF_Fix_Trippy_1: 1 objects from trippy_paper.glb
+[rf   33s] patch 33 add_model 8 copies of library lot_item/trippy_paper, 0.18 x 0.02 x 0.20 m: RF_Fix_Trippy_1, RF_Fix_Trippy_2, RF_Fix_Trippy_3, RF_Fix_Trippy_4 and 4 more
+18:41:53 | INFO: Data are loaded, start creating Blender stuff
+18:41:53 | INFO: Blender create Mesh node geometry_0
+18:41:53 | INFO: glTF import finished in 0.07s
+[rf   34s] prop RF_Fix_Apple_1: 1 objects from apple_slices.glb
+[rf   34s] patch 34 add_model 5 copies of library lot_item/apple_slices, 0.21 x 0.09 x 0.13 m: RF_Fix_Apple_1, RF_Fix_Apple_2, RF_Fix_Apple_3, RF_Fix_Apple_4 and 1 more
+18:41:54 | INFO: Data are loaded, start creating Blender stuff
+18:41:54 | INFO: Blender create Mesh node geometry_0
+18:41:54 | INFO: glTF import finished in 0.18s
+[rf   35s] prop RF_Fix_Meal_1: 1 objects from ready_meal.glb
+[rf   36s] patch 35 add_model 9 copies of library lot_item/ready_meal, 0.21 x 0.06 x 0.11 m: RF_Fix_Meal_1, RF_Fix_Meal_2, RF_Fix_Meal_3, RF_Fix_Meal_4 and 5 more
+18:41:55 | INFO: Data are loaded, start creating Blender stuff
+18:41:55 | INFO: Blender create Mesh node geometry_0
+18:41:56 | INFO: glTF import finished in 0.20s
+[rf   36s] prop RF_Fix_Soup_1: 1 objects from soup_can.glb
+[rf   38s] patch 36 add_model 11 copies of library lot_item/soup_can, 0.10 x 0.10 x 0.13 m: RF_Fix_Soup_1, RF_Fix_Soup_2, RF_Fix_Soup_3, RF_Fix_Soup_4 and 7 more
+18:41:57 | INFO: Data are loaded, start creating Blender stuff
+18:41:57 | INFO: Blender create Mesh node geometry_0
+18:41:58 | INFO: glTF import finished in 0.21s
+[rf   38s] prop RF_Fix_Spicy_1: 1 objects from spicy_brew.glb
+[rf   41s] patch 37 add_model 18 copies of library lot_item/spicy_brew, 0.10 x 0.10 x 0.20 m: RF_Fix_Spicy_1, RF_Fix_Spicy_2, RF_Fix_Spicy_3, RF_Fix_Spicy_4 and 14 more
+18:42:01 | INFO: Data are loaded, start creating Blender stuff
+18:42:01 | INFO: Blender create Mesh node geometry_0
+18:42:01 | INFO: glTF import finished in 0.19s
+[rf   41s] prop RF_Fix_OldBrew_1: 1 objects from old_brew.glb
+[rf   44s] patch 38 add_model 16 copies of library lot_item/old_brew, 0.11 x 0.10 x 0.20 m: RF_Fix_OldBrew_1, RF_Fix_OldBrew_2, RF_Fix_OldBrew_3, RF_Fix_OldBrew_4 and 12 more
+[rf   44s] patch 39 duplicate 1 copies of RF_RdweVendingRoom_Litter_021: RF_Fix_CanT_1
+[rf   44s] patch 40 rotate RF_Fix_CanT_1 euler [0, -90, 0]
+[rf   44s] patch 41 duplicate 31 copies of RF_Fix_CanT_1: RF_Fix_Can_1, RF_Fix_Can_2, RF_Fix_Can_3, RF_Fix_Can_4 and 27 more
+18:42:04 | INFO: Data are loaded, start creating Blender stuff
+18:42:04 | INFO: Blender create Mesh node coffee-mug
+18:42:05 | INFO: glTF import finished in 1.01s
+[rf   46s] prop RF_Fix_Mug_1: 1 objects from coffee-mug.glb
+[rf   46s] patch 42 add_model 3 copies of prop stuffed-ones/coffee-mug, 0.16 x 0.16 x 0.10 m: RF_Fix_Mug_1, RF_Fix_Mug_2, RF_Fix_Mug_3
+[rf   46s] patch 43 light_add RF_Fix_Light_North AREA 60
+[rf   47s] patch 44 light_add RF_Fix_Light_Corner AREA 60
+[rf   47s] patch 45 light_add RF_Fix_Light_East AREA 60
+[rf   47s] patch 46 light_set Machine_4_Glow
+[rf   47s] patch 47 move RF_RdweVendingRoom_Litter_083 by [0.45, 0.1, 0]
+18:42:06 | INFO: Data are loaded, start creating Blender stuff
+18:42:06 | INFO: Blender create Mesh node Mesh
+18:42:06 | INFO: glTF import finished in 0.06s
+[rf   47s] prop RF_Fix_Chair_1: 1 objects from SchoolChair_01.glb
+[rf   49s] patch 48 add_model 7 copies of library ph/SchoolChair_01, 0.56 x 0.64 x 0.86 m: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3, RF_Fix_Chair_4 and 3 more
+18:42:08 | INFO: Data are loaded, start creating Blender stuff
+18:42:08 | INFO: Blender create Mesh node Cylinder
+18:42:08 | INFO: Blender create Mesh node Cylinder.003
+18:42:08 | INFO: Blender create Mesh node Cylinder.001
+18:42:08 | INFO: Blender create Mesh node Cylinder.002
+18:42:08 | INFO: Blender create Mesh node Cylinder.005
+18:42:08 | INFO: Blender create Mesh node Cylinder.007
+18:42:08 | INFO: Blender create Mesh node Cylinder.008
+18:42:08 | INFO: Blender create Mesh node Cylinder.006
+18:42:08 | INFO: glTF import finished in 0.24s
+[rf   49s] prop RF_Fix_TrashCans_1: 8 objects from metal_trash_can.glb
+[rf   49s] patch 49 add_model 1 copies of library ph/metal_trash_can, 1.70 x 0.51 x 0.83 m: RF_Fix_TrashCans_1
+18:42:09 | INFO: Data are loaded, start creating Blender stuff
+18:42:09 | INFO: Blender create Mesh node Plane.006
+18:42:09 | INFO: glTF import finished in 0.06s
+[rf   49s] prop RF_Fix_Bag_1: 1 objects from trashbag.glb
+[rf   50s] patch 50 add_model 1 copies of library ph/trashbag, 0.78 x 0.75 x 0.65 m: RF_Fix_Bag_1
+18:42:09 | INFO: Data are loaded, start creating Blender stuff
+18:42:09 | INFO: Blender create Mesh node 0
+18:42:14 | INFO: glTF import finished in 4.85s
+[rf   55s] prop RF_Fix_JanitorCart_1: 1 objects from lot_janitor_cart.glb
+[rf   56s] patch 51 add_model 1 copies of prop lot_janitor_cart, 0.82 x 0.41 x 1.10 m: RF_Fix_JanitorCart_1
+18:42:15 | INFO: Data are loaded, start creating Blender stuff
+18:42:15 | INFO: Blender create Mesh node low.008
+18:42:16 | INFO: Blender create Mesh node Circle.001
+18:42:16 | INFO: Blender create Mesh node Circle
+18:42:16 | INFO: glTF import finished in 0.67s
+[rf   57s] prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb
+[rf   57s] patch 52 add_model 2 copies of library ph/potted_plant_02, 1.20 x 1.15 x 1.15 m: RF_Fix_Plant_1, RF_Fix_Plant_2
+18:42:17 | INFO: Data are loaded, start creating Blender stuff
+18:42:17 | INFO: Blender create Mesh node noticeboard
+18:42:18 | INFO: glTF import finished in 1.71s
+[rf   59s] prop RF_Fix_Notices_1: 1 objects from noticeboard.glb
+[rf   59s] patch 53 add_model 2 copies of prop behind-the-peephole/noticeboard, 1.20 x 0.16 x 1.06 m: RF_Fix_Notices_1, RF_Fix_Notices_2
+18:42:19 | INFO: Data are loaded, start creating Blender stuff
+18:42:19 | INFO: Blender create Mesh node frame.001
+18:42:19 | INFO: Blender create Mesh node hours.001
+18:42:19 | INFO: Blender create Mesh node minutes.001
+18:42:19 | INFO: Blender create Mesh node hub.001
+18:42:19 | INFO: glTF import finished in 0.10s
+[rf   60s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf   60s] patch 54 add_model 1 copies of library ph/wall_clock, 0.36 x 0.05 x 0.36 m: RF_Fix_Clock_1
+18:42:19 | INFO: Data are loaded, start creating Blender stuff
+18:42:19 | INFO: Blender create Mesh node 02_low
+18:42:19 | INFO: glTF import finished in 0.15s
+[rf   60s] prop RF_Fix_Extinguisher_1: 1 objects from korean_fire_extinguisher_01.glb
+[rf   60s] patch 55 add_model 1 copies of library ph/korean_fire_extinguisher_01, 0.33 x 0.25 x 0.60 m: RF_Fix_Extinguisher_1
+18:42:20 | INFO: Data are loaded, start creating Blender stuff
+18:42:20 | INFO: Blender create Mesh node 메쉬
+18:42:22 | INFO: glTF import finished in 1.77s
+[rf   62s] prop RF_Fix_Payphone_1: 1 objects from korean_public_payphone_01.glb
+[rf   62s] patch 56 add_model 1 copies of library ph/korean_public_payphone_01, 0.30 x 0.40 x 0.74 m: RF_Fix_Payphone_1
+18:42:22 | INFO: Data are loaded, start creating Blender stuff
+18:42:22 | INFO: Blender create Mesh node Cube.047
+18:42:22 | INFO: glTF import finished in 0.36s
+[rf   63s] prop RF_Fix_Crates_1: 1 objects from plastic_crate_01.glb
+[rf   63s] patch 57 add_model 1 copies of library ph/plastic_crate_01, 0.50 x 0.64 x 0.39 m: RF_Fix_Crates_1
+[rf   64s] patch 58 add_model 1 copies of library ph/plastic_crate_01, 0.47 x 0.62 x 0.39 m: RF_Fix_CrateTop_1
+[rf   64s] patch 59 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   65s] patch 60 camera_pose 2_wide: position 1 of 3 accepted
+[rf   65s] patch 61 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   66s] patch 62 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf   66s] patch 63 camera_pose RF_Cam_Story_05_insert: position 1 of 3 accepted
+[rf   67s] patch 64 camera_pose RF_Cam_Story_07_reveal: position 1 of 3 accepted
+[rf   67s] patch 65 camera_skip RF_Cam_Story_02_low, RF_Cam_Story_03_high, RF_Cam_Story_08_low, plan: tilted bare door; machine tops; shelf undersides; roofless plan
+[rf   67s] patch rdwe_vending_room.json: 66 of 66 ops done, 0 failed
+Info: Packed 7 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   68s] saved refined.blend: 5336 -> 61268 triangles, 153 objects added
+[rf   68s] REFINE OK rdwe_vending_room in 68s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
