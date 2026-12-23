@@ -1,0 +1,158 @@
+[
+{
+"path": "out/lot/labs_b/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/labs_b.ok",
+"size": 142,
+"sha256": "98ef68580067557cb66153c661e2451602f3a914946374c845dc0368cbecc4d5",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/logs/refine.log",
+"size": 19032,
+"sha256": "c131c97155b0466e87cf6625cc082666a4c33b8aed361e7882b82c700cd2d988",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/logs/sheet_r1.log",
+"size": 168,
+"sha256": "2759714721a57c53c64c490e55188c2fe2b2bd4ab87d409238e286aea5173f30",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/logs/stills_r1.log",
+"size": 3692,
+"sha256": "7d1ba6e2acc1af011999dfefc90bb561b7071a783eea3cbd92878b6f2a4e558d",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/refine.json",
+"size": 32180,
+"sha256": "dce5922cb4b0987de1b83561e66dcf34d9d3d4b2174c94fbbb38503909e36283",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/refined.blend",
+"size": 206178614,
+"sha256": "0aabd74ae0d87994e4c4b52d257246b35602b306801d66e38109acd84a03caf8",
+"parts": 3
+},
+{
+"path": "out/lot/labs_b/sheet_r1.jpg",
+"size": 1575955,
+"sha256": "601fe03544fec0949e29a13762bb1bfc6786c0711f9590ce6c9dd16f43d0d17f",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/1_arrival.jpg",
+"size": 350604,
+"sha256": "a6699f33d04fd86f76f3768b5af339ac038cf79fe64221fbc4fc17ad9f0f5d95",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/2_wide.jpg",
+"size": 418892,
+"sha256": "3a881025f560ba2c68830c4912abe5275ed2216c3fd845bcbd59ee4c64afe4d5",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/3_detail.jpg",
+"size": 340982,
+"sha256": "87043e599e317127f9cdb13d6047d1f4b23aec8b66a53818b51f2e8d46fa7233",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/4_alarm.jpg",
+"size": 447955,
+"sha256": "c0aafc3d625e7237118226b9772a982e068b357856d309d370179b7ef0525555",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Detail.jpg",
+"size": 429656,
+"sha256": "b20077b26d99c26a76b333be3afb1dd17e9c015ffe13ee454060634e4a485bfd",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Entrance.jpg",
+"size": 356655,
+"sha256": "09c592064ad4f83e84791b93b977608ccf19f7dc131b18f4d321f3e0c1cc917c",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Fix_Consoles.jpg",
+"size": 439519,
+"sha256": "b1a1aa4a6d5be4c30dfe9037f7735cc173c505788360c1569ca53f43c00d721d",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Fix_Exam.jpg",
+"size": 388769,
+"sha256": "105f68a42af48152b6c0297d5375dc060a5bff932bd4f48c96aef93d18ce9eee",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Fix_Vats.jpg",
+"size": 343966,
+"sha256": "962f72e78da5f6aadeb1f0da2c2fc31ced5e0b4efe83a4be273fb63c92c0dc36",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Group.jpg",
+"size": 323877,
+"sha256": "63ad7b452b7d64986a51b0a85a9f1c4227ba58534de26b01fe745fb3a586fa23",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 417575,
+"sha256": "40c07165fb09abb558801fb20ebf130d8a2f186c86d516dd02216e1394399a0c",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Story_02_reveal.jpg",
+"size": 362848,
+"sha256": "7212ebd934339d0bb98fdaa90ff012ffeb183b0d4d25549fa1177751c53c235b",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 291626,
+"sha256": "158185afa7d7229fc1fbb01833e9ca93fe2800dce0a27db1bf646cae70923b91",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 183836,
+"sha256": "ec254ed31972eed6c9f0a9feb195ea586c9203edd482db664a6a6ed8058f0394",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/RF_Cam_Wide.jpg",
+"size": 416231,
+"sha256": "a8e7baa85f1b4da36c75d8be8426d2c586bddb8d63e1783114eafcf2e58955a2",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/stills_r1/stills.json",
+"size": 2563,
+"sha256": "24180e639fbdb715bba2d22f6c4c6571d32c4b1abab89da2d4a8dd21e47a3bd0",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/story.json",
+"size": 1889,
+"sha256": "0717c9698261792f25a882e4dc5c05a9f4586f840a638191d90b723207892483",
+"parts": 0
+},
+{
+"path": "out/lot/labs_b/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
