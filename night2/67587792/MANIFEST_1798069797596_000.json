@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/wrymwretch/seabed/logs/sheet.log",
+"size": 176,
+"sha256": "483aa11d222c5307b603f685c47fbe2af8ffc4be5d738310df115c5b3619d986",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/logs/stills_final.log",
+"size": 2713,
+"sha256": "2875c1e937d7176853539f2a4b9233122c9c7266ae338a596aa9a7fa5dd2f53f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/seabed.final.ok",
+"size": 70,
+"sha256": "b6d814bbdda23a85a33c2bd7922984c33a7638ce884c719ed623af374477f43c",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/sheet.jpg",
+"size": 1672633,
+"sha256": "bdbfd2cb7679b3c09157a8279b536e6911c3c894d6e93786e222bfa66d08edb0",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Detail.jpg",
+"size": 503135,
+"sha256": "d06e63364269f30726c70a1a77370cca581908ce6400635b3a4832fb610fe582",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Entrance.jpg",
+"size": 621297,
+"sha256": "ca496e8f38aa4427e9b1185f7179a368a46217ecb0bbb21fcc1a74aa74e9d315",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Fix_DeadCoral.jpg",
+"size": 769771,
+"sha256": "fcc0b9c4d06008bae3eb4cba239845ad5752320481294310258860352d7a7d68",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Fix_WyrmBones.jpg",
+"size": 666792,
+"sha256": "cc6bc1586dba4154c6386cb177669bc73c42f9518d16fe55ad78d08c22ded3c7",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Group.jpg",
+"size": 510752,
+"sha256": "1568605dba8c99862d4ba73d31917fc5adb0112b6beabf092445feb180f52385",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 785316,
+"sha256": "dd72bc674c525876e7b4b234a7c396e181533e2421f82f495a65df252a1ec246",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 449895,
+"sha256": "4cfff6c1fe95f9dbd631ed3c0da0cac75a4306b263ce3d9a0cd984bc47bf60d9",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 403617,
+"sha256": "f0627b78daf8388cb5d2f6bd3ff59a7a1f8eb2fbfd9c05a23ec3b0ebd6b2a448",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 846015,
+"sha256": "6ee1bf30f07aa587a3a39eaff1cb67b49f6136ff96ad7e0a7ba008825f3e3215",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/RF_Cam_Wide.jpg",
+"size": 655522,
+"sha256": "3f3e7cd8959c92526805b36d749c53f314933ce417f89d403b059eaed36e89f7",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/seabed/stills_final/stills.json",
+"size": 1628,
+"sha256": "36c9346afa99ec66d0ea7036b34e51289d8b9eb9200a23e22cf369f9f9499a32",
+"parts": 0
+}
+]

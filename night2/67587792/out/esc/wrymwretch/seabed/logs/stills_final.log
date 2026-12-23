@@ -1,0 +1,38 @@
+00:00.641  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/seabed/refined.blend"
+00:01.233  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.076  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+00:58.647  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 57s
+01:02.977  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+01:38.387  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 40s
+01:42.503  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+02:24.803  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Fix_DeadCoral.jpg'
+RENDERED RF_Cam_Fix_DeadCoral in 46s
+02:28.462  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+03:10.526  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Fix_WyrmBones.jpg'
+RENDERED RF_Cam_Fix_WyrmBones in 46s
+03:14.293  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+03:59.436  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 49s
+04:03.585  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+04:38.453  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 39s
+04:42.550  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+05:47.111  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 69s
+05:50.709  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+06:17.667  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 31s
+06:21.113  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+07:07.487  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 50s
+07:11.266  render           | Saved: '/tmp/cat_probe_31id3122/probe.jpg'
+07:54.760  render           | Saved: '/workspace/job/out/esc/wrymwretch/seabed/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 47s
+SKIPPED s_seabed: fix: hangs at 75 m beside the cliff top and shows only empty water
+CAT DONE /workspace/job/out/esc/wrymwretch/seabed/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
