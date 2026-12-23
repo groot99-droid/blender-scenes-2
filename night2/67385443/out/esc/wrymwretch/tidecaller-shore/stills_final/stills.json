@@ -1,0 +1,96 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.244,
+   "dark_share": 0.0096,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3348,
+   "dark_share": 0.0339,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_FromJetty": {
+   "mean_luma": 0.2444,
+   "dark_share": 0.0975,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Village": {
+   "mean_luma": 0.2058,
+   "dark_share": 0.1728,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2235,
+   "dark_share": 0.0743,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3147,
+   "dark_share": 0.0454,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_leading": {
+   "mean_luma": 0.2507,
+   "dark_share": 0.0502,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.2626,
+   "dark_share": 0.1149,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.1761,
+   "dark_share": 0.1042,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2177,
+   "dark_share": 0.1043,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_shore_night": {
+   "mean_luma": 0.4306,
+   "dark_share": 0.0071,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_tide_shore": {
+   "mean_luma": 0.3746,
+   "dark_share": 0.0133,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: macro of a cracked mesh with half-sunk glyphs; Detail shows the same stone well"
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,44 @@
+00:01.280  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/tidecaller-shore/refined.blend"
+00:02.933  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.018  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+01:04.700  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 62s
+01:06.999  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+02:25.710  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 81s
+02:28.469  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+03:54.563  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Fix_FromJetty.jpg'
+RENDERED RF_Cam_Fix_FromJetty in 89s
+03:58.404  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+05:13.290  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Fix_Village.jpg'
+RENDERED RF_Cam_Fix_Village in 79s
+05:16.649  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+06:47.501  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 94s
+06:51.016  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+08:17.003  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 89s
+08:19.934  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+10:03.053  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Story_03_leading.jpg'
+RENDERED RF_Cam_Story_03_leading in 106s
+10:05.741  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+11:06.386  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 63s
+SKIPPED RF_Cam_Story_05_insert: fix: macro of a cracked mesh with half-sunk glyphs; Detail shows the same stone well
+11:10.099  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+12:56.448  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 110s
+12:59.236  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+14:19.009  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 82s
+14:25.807  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+15:31.488  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/s_shore_night.jpg'
+RENDERED s_shore_night in 73s
+15:36.143  render           | Saved: '/tmp/cat_probe_2_v9hsux/probe.jpg'
+17:07.443  render           | Saved: '/workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final/s_tide_shore.jpg'
+RENDERED s_tide_shore in 96s
+CAT DONE /workspace/job/out/esc/wrymwretch/tidecaller-shore/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
