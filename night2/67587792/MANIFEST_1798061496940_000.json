@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/pal_commons/logs/sheet.log",
+"size": 169,
+"sha256": "d3caa97319fd2b65d471a305e58e7eb79c9c8f01ace83df151701baa7b682cd7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/logs/stills_final.log",
+"size": 2904,
+"sha256": "191af5e31b2954c0e03b4280ba120ea52b7015ab4a72588e9290fde1632a90c9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/pal_commons.final.ok",
+"size": 69,
+"sha256": "86d9f0ad73fb394fe65d18c2cd8493a85f4693239c5517594c4f1e1ad3dbc193",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/sheet.jpg",
+"size": 825154,
+"sha256": "2bce21f4f5d6d4c1cf9ebff52e42a2a76fd8b21ab7eb78f3dce3360be4c763f7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_01_the_tavern_door.jpg",
+"size": 329189,
+"sha256": "6ee565d35eac6c62f9ed648c5c201d498b48cab334165ecbf6750271c7c5e821",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_02_pol_s_whistle.jpg",
+"size": 630314,
+"sha256": "d1486cc7954fec291a570c41af35325a6ee7b22479f043b5e2b2742fbc49c86b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_03_rumour_weighed.jpg",
+"size": 282787,
+"sha256": "fd5c70efecad5662bcce9213244209a8c740548fa8dd0deaeb8f46ad259936ec",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_04_the_trap.jpg",
+"size": 209394,
+"sha256": "f4db8e95d7d5e983559842bb87a6c6440265b0d5bd0b24ed9923a99fc8e01403",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_05_the_rum_cellar_is_a_cellar.jpg",
+"size": 494255,
+"sha256": "8ae2796dcbe4f84eea15c437e55bea57ca6c92e568851df4d43b946042d69a33",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_06_the_pillar.jpg",
+"size": 274967,
+"sha256": "4fe083743708035df1d6abe7bc9e6a3c0cd85a6676782132fb13039656cbe3bc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_07_the_fish_lanes.jpg",
+"size": 280782,
+"sha256": "9d7ffab1fff7cad347ba33874e5c3795aee39fdf10a5a4279f7dc46fbd94362c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/RF_Cam_08_the_hearth_warden_s_chair.jpg",
+"size": 359836,
+"sha256": "efc6403d6ba65bb0bf6f563930ea3277742da88fb5959f3cca2aaf986d454327",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_commons/stills_final/stills.json",
+"size": 1218,
+"sha256": "11d33e519e76c895ef7c53955598f084643c3c08ab4eb6f08638aa6c949be57b",
+"parts": 0
+}
+]
