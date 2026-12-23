@@ -1,0 +1,152 @@
+[
+{
+"path": "out/lot/gbi_L2_3/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/gbi_L2_3.ok",
+"size": 142,
+"sha256": "c1250c94f1b23444483ace3c8b5632c4f7584864199be8acc3cf9bc12f0c4a9b",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/logs/refine.log",
+"size": 46518,
+"sha256": "4f254ff3100a543038deffec769b14d752e95c1691b2b202bdc837e2bf94b033",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/logs/sheet_r1.log",
+"size": 170,
+"sha256": "853984bff21cb0a453abf223886d0c377cec32eb3c4214cc42ca84fd5f60d1ff",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/logs/stills_r1.log",
+"size": 3855,
+"sha256": "fcc62ef10b30ce0957ac03499bd463117be3dedf384e22a50fe3d7b5e52fbad7",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/refine.json",
+"size": 34003,
+"sha256": "12c9d8311275882c5e9b780082d19a642f772693707ff5e2b6ad813e0a4e8810",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/refined.blend",
+"size": 109647874,
+"sha256": "fc6d8764715f6a50e2bb6120de5cdbec2b21181659f8cb0fda0e221337d47315",
+"parts": 2
+},
+{
+"path": "out/lot/gbi_L2_3/sheet_r1.jpg",
+"size": 1508711,
+"sha256": "e28d52e203f51556ac44bad5f9fdb735b2102dee2d2e54d2d6c1cfed843bf86a",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/1_arrival.jpg",
+"size": 439434,
+"sha256": "e30dfba943ad8f4714811d752959872db67ed29977b3444f551d3b8ce26cb27f",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/2_wide.jpg",
+"size": 381852,
+"sha256": "b82d3642c20c5db9323637c916f6690e9c47ae3ec2377f244c350fc3dd0258e8",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/3_detail.jpg",
+"size": 369439,
+"sha256": "53cffdef6749f80ddcd086aba2dd152d661fd7228e04a389260f918965012b40",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/4_night.jpg",
+"size": 421851,
+"sha256": "14008e7d5051fa975d317e552ce3a6f012a7a8ea227166ac5362e5c18dff444b",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Detail.jpg",
+"size": 433292,
+"sha256": "ddd47c68dbb935ebcac0a54c129f896e3f4bcc8a1de3fe8901433ae01e3d1dd1",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Entrance.jpg",
+"size": 426399,
+"sha256": "0fe23519f53d939c6d882361428a9db96db101b11610568dd44b3fde4e7bd803",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Group.jpg",
+"size": 350003,
+"sha256": "46fe2ffa77f79507a239a4c1413269b092749f2da5364c56dbb49d9514db1b5c",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_01_high.jpg",
+"size": 249264,
+"sha256": "811ba437554ec4918aa789745678f2a1ec0b5d8f859f579c8846d6cce57da157",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 227622,
+"sha256": "a866634cf6c98e1b804e17c35649f3751cf7545ca80d19d72a82482f115f8142",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 389335,
+"sha256": "2797b84e65a5e4d8d4e3cc33b44fb2827af9eb928ddb6d1c34113bfefad46811",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 443742,
+"sha256": "5198d0b0f9232dea35122084bc78e330a3cb59be332eb93f4cd6c4b61de5802a",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 301576,
+"sha256": "3e47979dd2d713e5e339d3748a6683ad16a2e38103e50797f79913062fbef907",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_07_insert.jpg",
+"size": 281732,
+"sha256": "623f1428cb1c932c0c178fa96c551338cf27d1e84b8db88520d57adece602b06",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Story_08_low.jpg",
+"size": 342345,
+"sha256": "72d535050beb59d35c177905552e77e0b84e7618ac4ee112a7de142f7eb51a21",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/RF_Cam_Wide.jpg",
+"size": 398825,
+"sha256": "6e3afa4b1f0213cc39bc5d7208383c728b44e4dbe70baa59539bad3873b309f8",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/stills_r1/stills.json",
+"size": 2904,
+"sha256": "c0746a05a70cb57d7459be6d845c5caa739cf7b361c36e8b6fcd7b8c308e2999",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_3/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
