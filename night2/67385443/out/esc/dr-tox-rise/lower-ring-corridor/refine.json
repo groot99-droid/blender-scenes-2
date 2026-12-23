@@ -1,0 +1,922 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "dr-tox-rise",
+ "scene": "dr-tox-rise/lower-ring-corridor",
+ "tag": "lower_ring_corridor",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 20:28:14",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 89.0,
+  "measure_after": 0.3,
+  "checks": 90.7,
+  "patch": 67.3,
+  "pack": 0.1,
+  "save": 1.5,
+  "total": 249.2
+ },
+ "tris_before": {
+  "objects": 14,
+  "tris": 168,
+  "tris_with_instances": 168
+ },
+ "script": "/workspace/job/refine/esc/dr_tox_rise/refine_dr_tox_rise.py",
+ "refine": {
+  "fits": {
+   "scaffold": {
+    "model_dims_m": [
+     6.0,
+     6.544,
+     6.916
+    ],
+    "box_m": [
+     6.0,
+     3.0,
+     5.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.723,
+    "worst_side_ratio": 1.58
+   },
+   "crate-1": {
+    "model_dims_m": [
+     1.2,
+     0.77,
+     0.772
+    ],
+    "box_m": [
+     1.2,
+     0.8,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0247,
+    "worst_side_ratio": 1.02
+   },
+   "crate-2": {
+    "model_dims_m": [
+     1.2,
+     0.77,
+     0.772
+    ],
+    "box_m": [
+     1.2,
+     0.8,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0247,
+    "worst_side_ratio": 1.02
+   },
+   "emitter-1": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "emitter-2": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "emitter-3": {
+    "model_dims_m": [
+     0.806,
+     0.972,
+     1.4
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     1.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.62
+   },
+   "transport": {
+    "model_dims_m": [
+     3.795,
+     8.0,
+     3.714
+    ],
+    "box_m": [
+     3.0,
+     8.0,
+     3.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8798,
+    "worst_side_ratio": 1.14
+   }
+  },
+  "changed": [
+   "wall-south -> bevelled solid, stone",
+   "wall-north -> bevelled solid, stone",
+   "floor -> floor as a dressed solid, asphalt",
+   "ceiling -> ceiling body, stone",
+   "ramp -> bevelled solid, stone",
+   "shopfront-row -> bevelled solid, stone",
+   "daylight-slot -> bevelled solid, glass",
+   "cast plinths along 2 concrete wall stretches",
+   "26 cast pilasters along the long concrete walls",
+   "prop scaffold -> model collapsed-scaffold",
+   "prop crate-1 -> model supply-crate",
+   "prop crate-2 -> model supply-crate",
+   "prop emitter-1 -> model barrier-emitter",
+   "prop emitter-2 -> model barrier-emitter",
+   "prop emitter-3 -> model barrier-emitter",
+   "prop transport -> model armoured-transport",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "air: a thin haze, so beams and distance show",
+   "dressing: 16 catalogue models stood along the walls",
+   "dressing: 13 catalogue models set down in the cameras' views",
+   "film-set clutter: 230 pieces lying on the floors",
+   "story: 3 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     38.9,
+     0.0,
+     1.5
+    ],
+    "look_at": [
+     3.893,
+     0.964,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "the whole room from its far corner",
+    "openness": 8.02
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -6.3,
+     4.0,
+     1.88
+    ],
+    "look_at": [
+     -10.0,
+     4.0,
+     0.77
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "close on 'emitter-1' (1 interactions)",
+    "openness": 7.31
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -25.0,
+     0.0,
+     2.6
+    ],
+    "look_at": [
+     7.786,
+     1.929,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 9.78
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     25.454,
+     6.42,
+     1.45
+    ],
+    "look_at": [
+     28.75,
+     5.25,
+     0.5
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_lower_ring",
+    "why": "the largest group of props (2: crate-1, crate-2)",
+    "openness": 6.43
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s3_lower_ring",
+    "key": "daylight-shaft",
+    "type": "AREA",
+    "energy": 4000,
+    "world_strength": 0.5,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s3_lower_ring_after",
+    "key": "daylight-shaft",
+    "type": "AREA",
+    "energy": 3500,
+    "world_strength": 0.45,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "wall-light"
+    ]
+   }
+  ],
+  "notes": [
+   "prop 'emitter-1' moved -0.200 m to stand on what is under it",
+   "prop 'emitter-2' moved -0.200 m to stand on what is under it",
+   "prop 'emitter-3' moved -0.200 m to stand on what is under it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner",
+   "storycam: shot 7 (ots, walls) not placed: subject share 1.00 off x52, subject share 0.00 off x42, a blank wall x15"
+  ]
+ },
+ "added_objects": 149,
+ "cameras": {
+  "kept": [
+   "s3_lower_ring",
+   "s3_lower_ring_after"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 58,
+  "tris": 2892076,
+  "tris_with_instances": 6029196
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 14,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.75,
+     "plane_share": 0.819,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 5.71
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.035,
+     "objects": 11,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.368,
+     "plane_share": 0.431,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 14.79
+    },
+    "RF_Cam_Group": {
+     "miss": 0.215,
+     "objects": 4,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.507,
+     "plane_share": 0.535,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 3.75
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.014,
+     "objects": 12,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.458,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 11.86
+    },
+    "RF_Cam_Story_01_entrance": {
+     "miss": 0.076,
+     "objects": 9,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.417,
+     "plane_share": 0.479,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 13.72
+    },
+    "RF_Cam_Story_02_leading": {
+     "miss": 0.076,
+     "objects": 8,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.431,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 13.96
+    },
+    "RF_Cam_Story_03_establishing": {
+     "miss": 0.132,
+     "objects": 10,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.389,
+     "plane_share": 0.424,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 7.48
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.083,
+     "objects": 10,
+     "top_object": "RF_lower_ring_corridor_Solid_shopfront-row",
+     "top_share": 0.347,
+     "plane_share": 0.368,
+     "thing_share": 0.347,
+     "one_plane": false,
+     "median_m": 10.21
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.035,
+     "objects": 11,
+     "top_object": "RF_lower_ring_corridor_Solid_shopfront-row",
+     "top_share": 0.25,
+     "plane_share": 0.292,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 13.45
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_lower_ring_corridor_WallCore_wall-north",
+     "top_share": 0.236,
+     "plane_share": 0.285,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 8.4
+    },
+    "RF_Cam_Story_08_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.785,
+     "plane_share": 0.785,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 0.6
+    },
+    "s3_lower_ring": {
+     "miss": 0.056,
+     "objects": 12,
+     "top_object": "RF_lower_ring_corridor_Solid_floor",
+     "top_share": 0.361,
+     "plane_share": 0.396,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 17.06
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_lower_ring_corridor_Solid_shopfront-row",
+     "top_share": 0.653,
+     "plane_share": 1.0,
+     "thing_share": 0.653,
+     "one_plane": true,
+     "median_m": 0.42
+    },
+    "s3_lower_ring_after": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_lower_ring_corridor_Solid_shopfront-row",
+     "top_share": 0.431,
+     "plane_share": 0.438,
+     "thing_share": 0.431,
+     "one_plane": false,
+     "median_m": 10.58
+    }
+   }
+  },
+  "materials": {
+   "objects": 62,
+   "materials": 31,
+   "fallback_given": {
+    "count": 4,
+    "list": [
+     {
+      "object": "RF_lower_ring_corridor_Dust_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_lower_ring_corridor_Dust_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_lower_ring_corridor_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_lower_ring_corridor_Grit_0_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 90.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/dr-tox-rise/lower-ring-corridor.json",
+  "ops": 65,
+  "done": 65,
+  "failed": [],
+  "notes": [
+   "op 33: 1 objects that were not named share these meshes and change too: RF_lower_ring_corridor_Floor_road-flare_0_road-flare.001",
+   "op 34: 1 objects that were not named share these meshes and change too: RF_lower_ring_corridor_Floor_road-flare_0_road-flare.001",
+   "op 35: 1 objects that were not named share these meshes and change too: RF_lower_ring_corridor_Floor_road-flare_0_road-flare.001",
+   "op 36: 14 objects that were not named share these meshes and change too: RF_Fix_BeamA_1, RF_Fix_Beam_1, RF_Fix_Beam_10, RF_Fix_Beam_11 and 10 more",
+   "op 40: 8 objects that were not named share these meshes and change too: RF_Fix_Shop_1, RF_Fix_Shop_2, RF_Fix_Shop_3, RF_Fix_Shop_4 and 4 more",
+   "op 64: RF_Cam_Fix_Street films story frame 1, like RF_Cam_Group, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Street",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_leading",
+   "RF_Cam_Story_03_establishing",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide",
+   "s3_lower_ring",
+   "s3_lower_ring_after"
+  ],
+  "seconds": 67.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 224840590,
+ "polyhaven": [
+  {
+   "id": "concrete_floor_damaged_01",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_damaged_01",
+   "in_catalogue": false,
+   "files": [
+    "concrete_floor_damaged_01_ao_2k.jpg",
+    "concrete_floor_damaged_01_arm_2k.jpg",
+    "concrete_floor_damaged_01_diff_2k.jpg",
+    "concrete_floor_damaged_01_disp_2k.jpg",
+    "concrete_floor_damaged_01_nor_gl_2k.jpg",
+    "concrete_floor_damaged_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_wall_006",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_wall_006",
+   "in_catalogue": false,
+   "files": [
+    "concrete_wall_006_ao_2k.jpg",
+    "concrete_wall_006_arm_2k.jpg",
+    "concrete_wall_006_diff_2k.jpg",
+    "concrete_wall_006_disp_2k.jpg",
+    "concrete_wall_006_nor_gl_2k.jpg",
+    "concrete_wall_006_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "factory_brick",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/factory_brick",
+   "in_catalogue": true,
+   "files": [
+    "factory_brick_ao_2k.jpg",
+    "factory_brick_arm_2k.jpg",
+    "factory_brick_diff_2k.jpg",
+    "factory_brick_disp_2k.jpg",
+    "factory_brick_nor_gl_2k.jpg",
+    "factory_brick_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hangar_concrete_floor",
+   "in_catalogue": true,
+   "files": [
+    "hangar_concrete_floor_ao_2k.jpg",
+    "hangar_concrete_floor_arm_2k.jpg",
+    "hangar_concrete_floor_diff_2k.jpg",
+    "hangar_concrete_floor_disp_2k.jpg",
+    "hangar_concrete_floor_nor_gl_2k.jpg",
+    "hangar_concrete_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "hanging_industrial_lamp",
+   "type": "model",
+   "title": "Hanging Industrial Lamp",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/hanging_industrial_lamp",
+   "in_catalogue": true,
+   "files": [
+    "hanging_industrial_lamp_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-fall/dented-bucket",
+   "section": "esc_comfy",
+   "file": "dented-bucket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/generator-cart",
+   "section": "esc_comfy",
+   "file": "generator-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/market-stall",
+   "section": "esc_comfy",
+   "file": "market-stall.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-fall/sandbag-pile",
+   "section": "esc_comfy",
+   "file": "sandbag-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "dr-tox-fall/service-truck",
+   "section": "esc_comfy",
+   "file": "service-truck.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/settlement-shelter",
+   "section": "esc_comfy",
+   "file": "settlement-shelter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-fall/steel-shelving-rack",
+   "section": "esc_comfy",
+   "file": "steel-shelving-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-finale/crt-monitor-cart",
+   "section": "esc_comfy",
+   "file": "crt-monitor-cart.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-finale/shanty-shelter",
+   "section": "esc_comfy",
+   "file": "shanty-shelter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/armoured-transport",
+   "section": "esc_comfy",
+   "file": "armoured-transport.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/barrier-emitter",
+   "section": "esc_comfy",
+   "file": "barrier-emitter.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "dr-tox-rise/broken-barricade",
+   "section": "esc_comfy",
+   "file": "broken-barricade.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/collapsed-scaffold",
+   "section": "esc_comfy",
+   "file": "collapsed-scaffold.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/road-flare",
+   "section": "esc_comfy",
+   "file": "road-flare.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/salvaged-tools-bundle",
+   "section": "esc_comfy",
+   "file": "salvaged-tools-bundle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "dr-tox-rise/supply-crate",
+   "section": "esc_comfy",
+   "file": "supply-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "dr-tox-rise/water-drum",
+   "section": "esc_comfy",
+   "file": "water-drum.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "hanging_industrial_lamp",
+   "section": "polyhaven",
+   "file": "hanging_industrial_lamp_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "lot_forklift",
+   "section": "scp_sets",
+   "file": "lot_forklift.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/street_lamp_01",
+   "section": "library",
+   "file": "street_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 3
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 26 objects, 168 triangles, 2 cameras",
+  "0s esc dr-tox-rise/lower-ring-corridor: interior, 7 pieces, 7 props, 2 scenes, tier 2",
+  "2s prop RF_lower_ring_corridor_Prop_scaffold: 1 objects from collapsed-scaffold.glb",
+  "3s prop RF_lower_ring_corridor_Prop_crate-1: 1 objects from supply-crate.glb",
+  "5s prop RF_lower_ring_corridor_Prop_emitter-1: 1 objects from barrier-emitter.glb",
+  "6s prop RF_lower_ring_corridor_Prop_transport: 1 objects from armoured-transport.glb",
+  "6s props: 7 swapped, 0 without a usable model",
+  "8s prop RF_lower_ring_corridor_Dressing_water-drum_0: 1 objects from water-drum.glb",
+  "9s prop RF_lower_ring_corridor_Dressing_sandbag-pile_0: 1 objects from sandbag-pile.glb",
+  "10s prop RF_lower_ring_corridor_Dressing_steel-shelving-rack_0: 1 objects from steel-shelving-rack.glb",
+  "11s prop RF_lower_ring_corridor_Dressing_broken-barricade_0: 1 objects from broken-barricade.glb",
+  "12s prop RF_lower_ring_corridor_Dressing_crt-monitor-cart_0: 1 objects from crt-monitor-cart.glb",
+  "13s prop RF_lower_ring_corridor_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb",
+  "14s prop RF_lower_ring_corridor_Floor_dented-bucket_0: 1 objects from dented-bucket.glb",
+  "14s prop RF_lower_ring_corridor_Floor_road-flare_0: 1 objects from road-flare.glb",
+  "86s story: PROBLEM lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner",
+  "87s interface: found 0 devices: ",
+  "87s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "87s storycam: set 80.6 x 16.6 x 12.6 m, interior, floor 0.00; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors",
+  "89s storycam: placed 8 of 16 shots (10283 rays)",
+  "180s checks: 14 cameras looked through, 0 re-aimed, 0 left out",
+  "180s checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials",
+  "180s patch 0 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_GateEast_1",
+  "180s patch 1 scale RF_Fix_GateEast_1 by [0.2075, 1, 1]",
+  "180s patch 2 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_GateWest_1",
+  "180s patch 3 scale RF_Fix_GateWest_1 by [0.2075, 1, 1]",
+  "180s patch 4 scale RF_lower_ring_corridor_Solid_ceiling by [1.02, 1.05, 1]",
+  "180s patch 5 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_BeamA_1",
+  "180s patch 6 scale RF_Fix_BeamA_1 by [0.2, 2.0, 0.075]",
+  "180s patch 7 duplicate 11 copies of RF_Fix_BeamA_1: RF_Fix_Beam_1, RF_Fix_Beam_2, RF_Fix_Beam_3, RF_Fix_Beam_4 and 7 more",
+  "180s patch 8 duplicate 1 copies of RF_lower_ring_corridor_Solid_shopfront-row: RF_Fix_ShopA_1",
+  "180s patch 9 scale RF_Fix_ShopA_1 by [0.125, 1, 1]",
+  "180s patch 10 duplicate 7 copies of RF_Fix_ShopA_1: RF_Fix_Shop_1, RF_Fix_Shop_2, RF_Fix_Shop_3, RF_Fix_Shop_4 and 3 more",
+  "180s patch 11 hide 1 objects with what hangs on them (1): RF_lower_ring_corridor_Solid_shopfront-row",
+  "181s ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough",
+  "181s patch 12 texture hangar_concrete_floor, 5 m, on RF_lower_ring_corridor_Solid_floor",
+  "181s ph_texture concrete_floor_damaged_01: ao, arm, diff, disp, nor_gl, rough",
+  "181s patch 13 texture concrete_floor_damaged_01, 3 m, on RF_lower_ring_corridor_Solid_ramp",
+  "181s ph_texture concrete_wall_006: ao, arm, diff, disp, nor_gl, rough",
+  "181s patch 14 texture concrete_wall_006, 4 m, on RF_lower_ring_corridor_Solid_ceiling",
+  "181s patch 15 move RF_lower_ring_corridor_PropFit_transport by [11.064, 0.836, -1.0]",
+  "181s patch 16 move RF_lower_ring_corridor_PropFit_scaffold by [0, 1.3, 0]",
+  "181s patch 17 move RF_lower_ring_corridor_DressingFit_broken-barricade_0, RF_lower_ring_corridor_DressingFit_supply-crate_1, RF_lower_ring_corridor_DressingFit_supply-crate_2, RF_lower_ring_corridor_DressingFit_sandbag-pile_0 and 3 more by [0, 2.2, 0]",
+  "181s patch 18 move RF_lower_ring_corridor_FloorFit_supply-crate_0 by [0, 0.95, 0]",
+  "181s patch 19 move RF_lower_ring_corridor_DressingFit_steel-shelving-rack_0, RF_lower_ring_corridor_DressingFit_steel-shelving-rack_1 by [0, 0, 1.0]",
+  "181s patch 20 move RF_lower_ring_corridor_DressingFit_water-drum_0 by [-0.5, 0, 1.0]",
+  "181s patch 21 move RF_lower_ring_corridor_PropFit_emitter-1, RF_lower_ring_corridor_PropFit_emitter-2, RF_lower_ring_corridor_PropFit_emitter-3 by [0, 0, 0.2]",
+  "181s patch 22 move RF_lower_ring_corridor_FloorFit_dented-bucket_0, RF_lower_ring_corridor_FloorFit_dented-bucket_1, RF_lower_ring_corridor_FloorFit_dented-bucket_2 by [0, 0, 0.1]",
+  "181s patch 23 hide 2 objects with what hangs on them (6): RF_lower_ring_corridor_FloorFit_road-flare_0, RF_lower_ring_corridor_FloorFit_road-flare_1",
+  "181s prop RF_Fix_ServiceTruck_1: 1 objects from service-truck.glb",
+  "181s patch 24 add_model 1 copies of prop dr-tox-fall/service-truck, 6.00 x 2.33 x 3.15 m: RF_Fix_ServiceTruck_1",
+  "182s prop RF_Fix_Stall_1: 1 objects from market-stall.glb",
+  "182s patch 25 add_model 3 copies of prop dr-tox-fall/market-stall, 2.51 x 1.43 x 2.40 m: RF_Fix_Stall_1, RF_Fix_Stall_2, RF_Fix_Stall_3",
+  "183s prop RF_Fix_Shelter_1: 1 objects from settlement-shelter.glb",
+  "183s patch 26 add_model 1 copies of prop dr-tox-fall/settlement-shelter, 2.80 x 3.20 x 2.71 m: RF_Fix_Shelter_1",
+  "183s prop RF_Fix_Shanty_1: 1 objects from shanty-shelter.glb",
+  "183s patch 27 add_model 1 copies of prop dr-tox-finale/shanty-shelter, 2.64 x 2.90 x 2.40 m: RF_Fix_Shanty_1",
+  "184s prop RF_Fix_Generator_1: 1 objects from generator-cart.glb",
+  "184s patch 28 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.23 x 1.23 x 1.20 m: RF_Fix_Generator_1",
+  "190s prop RF_Fix_Forklift_1: 1 objects from lot_forklift.glb",
+  "190s patch 29 add_model 1 copies of prop lot_forklift, 2.80 x 1.29 x 1.83 m: RF_Fix_Forklift_1",
+  "190s patch 30 duplicate 6 copies of RF_lower_ring_corridor_Prop_crate-1: RF_Fix_Cargo_1, RF_Fix_Cargo_2, RF_Fix_Cargo_3, RF_Fix_Cargo_4 and 2 more",
+  "190s prop RF_Fix_StreetLamp_1: 1 objects from street_lamp_01.glb",
+  "190s patch 31 add_model 3 copies of library ph/street_lamp_01, 0.82 x 0.45 x 4.50 m: RF_Fix_StreetLamp_1, RF_Fix_StreetLamp_2, RF_Fix_StreetLamp_3",
+  "190s prop RF_Fix_Pendant_1: 1 objects from hanging_industrial_lamp_1k.gltf",
+  "190s patch 32 add_model 6 copies of prop hanging_industrial_lamp, 0.81 x 0.81 x 2.00 m: RF_Fix_Pendant_1, RF_Fix_Pendant_2, RF_Fix_Pendant_3, RF_Fix_Pendant_4 and 2 more",
+  "190s patch 33 material_new RF_Fix_facade_glass_lit on RF_lower_ring_corridor_Floor_road-flare_0_road-flare",
+  "190s patch 34 material_new RF_Fix_facade_glass_lit_2 on RF_lower_ring_corridor_Floor_road-flare_0_road-flare",
+  "190s patch 35 material_new RF_Fix_facade_glass_lit_3 on RF_lower_ring_corridor_Floor_road-flare_0_road-flare",
+  "190s ph_texture concrete_wall_006: ao, arm, diff, disp, nor_gl, rough",
+  "190s patch 36 facade RF_Fix_Facade_RF_lower_ring_corridor_WallCore_wall-north, wall concrete_wall_006",
+  "190s patch 37 facade RF_Fix_Facade_RF_lower_ring_corridor_WallCore_wall-south, wall concrete_wall_006",
+  "190s patch 38 facade RF_Fix_Facade_RF_Fix_GateEast_1",
+  "190s patch 39 facade RF_Fix_Facade_RF_Fix_GateWest_1",
+  "190s ph_texture factory_brick: ao, arm, diff, disp, nor_gl, rough",
+  "190s patch 40 facade RF_Fix_Facade_RF_Fix_ShopA_1, wall factory_brick",
+  "191s patch 41 facade RF_Fix_Facade_RF_Fix_Shop_1",
+  "191s patch 42 facade RF_Fix_Facade_RF_Fix_Shop_2",
+  "191s patch 43 facade RF_Fix_Facade_RF_Fix_Shop_3",
+  "191s patch 44 facade RF_Fix_Facade_RF_Fix_Shop_4",
+  "191s patch 45 facade RF_Fix_Facade_RF_Fix_Shop_5",
+  "191s patch 46 facade RF_Fix_Facade_RF_Fix_Shop_6",
+  "191s patch 47 facade RF_Fix_Facade_RF_Fix_Shop_7",
+  "191s patch 48 light_add RF_Fix_Light_Pendant1 POINT 900",
+  "191s patch 49 light_add RF_Fix_Light_Pendant2 POINT 900",
+  "191s patch 50 light_add RF_Fix_Light_Pendant3 POINT 900",
+  "191s patch 51 light_add RF_Fix_Light_Pendant4 POINT 900",
+  "191s patch 52 light_add RF_Fix_Light_Pendant5 POINT 900",
+  "191s patch 53 light_add RF_Fix_Light_Pendant6 POINT 900",
+  "191s patch 54 light_add RF_Fix_Light_Street1 POINT 130",
+  "191s patch 55 light_add RF_Fix_Light_Street2 POINT 130",
+  "191s patch 56 light_add RF_Fix_Light_Street3 POINT 130",
+  "191s patch 57 light_set lt-s3_lower_ring-transport-lights",
+  "203s patch 58 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "214s patch 59 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "221s patch 60 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "229s patch 61 camera_pose RF_Cam_Story_03_establishing: position 1 of 3 accepted",
+  "240s patch 62 camera_pose RF_Cam_Story_07_low: position 1 of 3 accepted",
+  "240s patch 63 camera_skip RF_Cam_Story_08_insert: a dark bottle on bare floor",
+  "248s patch 64 camera_add RF_Cam_Fix_Street: position 1 of 3 accepted",
+  "248s patch lower-ring-corridor.json: 65 of 65 ops done, 0 failed",
+  "249s saved refined.blend: 168 -> 2892076 triangles, 149 objects added"
+ ]
+}

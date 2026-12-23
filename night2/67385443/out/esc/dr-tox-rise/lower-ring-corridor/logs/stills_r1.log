@@ -1,0 +1,50 @@
+00:01.659  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/refined.blend"
+00:04.765  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:28.708  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+03:39.204  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 214s
+03:56.968  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+07:21.085  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 222s
+07:42.355  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+10:37.342  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Fix_Street.jpg'
+RENDERED RF_Cam_Fix_Street in 196s
+10:58.280  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+13:28.169  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 171s
+13:43.518  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+16:26.924  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 179s
+16:40.377  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+18:42.982  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_02_leading.jpg'
+RENDERED RF_Cam_Story_02_leading in 136s
+18:55.683  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+21:28.751  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_03_establishing.jpg'
+RENDERED RF_Cam_Story_03_establishing in 166s
+21:44.451  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+24:03.420  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 155s
+24:16.195  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+26:37.617  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 154s
+26:51.921  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+29:18.549  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 161s
+29:30.003  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+32:10.708  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 172s
+SKIPPED RF_Cam_Story_08_insert: fix: a dark bottle on bare floor
+32:24.013  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+34:46.846  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 156s
+35:02.927  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+37:33.334  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/s3_lower_ring.jpg'
+RENDERED s3_lower_ring in 167s
+37:45.777  render           | Saved: '/tmp/cat_probe_npagoz2d/probe.jpg'
+40:19.438  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1/s3_lower_ring_after.jpg'
+RENDERED s3_lower_ring_after in 166s
+CAT DONE /workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

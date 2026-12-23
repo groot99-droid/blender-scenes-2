@@ -1,0 +1,171 @@
+00:01.642  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/lower-ring-corridor/built.blend"
+[rf    0s] built scene: 26 objects, 168 triangles, 2 cameras
+[rf    0s] esc dr-tox-rise/lower-ring-corridor: interior, 7 pieces, 7 props, 2 scenes, tier 2
+20:28:14 | INFO: Data are loaded, start creating Blender stuff
+20:28:14 | INFO: Blender create Mesh node collapsed-scaffold
+20:28:15 | INFO: glTF import finished in 1.34s
+[rf    2s] prop RF_lower_ring_corridor_Prop_scaffold: 1 objects from collapsed-scaffold.glb
+20:28:15 | INFO: Data are loaded, start creating Blender stuff
+20:28:15 | INFO: Blender create Mesh node supply-crate
+20:28:17 | INFO: glTF import finished in 1.52s
+[rf    3s] prop RF_lower_ring_corridor_Prop_crate-1: 1 objects from supply-crate.glb
+20:28:17 | INFO: Data are loaded, start creating Blender stuff
+20:28:17 | INFO: Blender create Mesh node barrier-emitter
+20:28:18 | INFO: glTF import finished in 1.26s
+[rf    5s] prop RF_lower_ring_corridor_Prop_emitter-1: 1 objects from barrier-emitter.glb
+20:28:19 | INFO: Data are loaded, start creating Blender stuff
+20:28:19 | INFO: Blender create Mesh node armoured-transport
+20:28:20 | INFO: glTF import finished in 1.28s
+[rf    6s] prop RF_lower_ring_corridor_Prop_transport: 1 objects from armoured-transport.glb
+[rf    6s] props: 7 swapped, 0 without a usable model
+20:28:20 | INFO: Data are loaded, start creating Blender stuff
+20:28:20 | INFO: Blender create Mesh node water-drum
+20:28:22 | INFO: glTF import finished in 1.20s
+[rf    8s] prop RF_lower_ring_corridor_Dressing_water-drum_0: 1 objects from water-drum.glb
+20:28:22 | INFO: Data are loaded, start creating Blender stuff
+20:28:22 | INFO: Blender create Mesh node sandbag-pile
+20:28:23 | INFO: glTF import finished in 0.84s
+[rf    9s] prop RF_lower_ring_corridor_Dressing_sandbag-pile_0: 1 objects from sandbag-pile.glb
+20:28:23 | INFO: Data are loaded, start creating Blender stuff
+20:28:23 | INFO: Blender create Mesh node steel-shelving-rack
+20:28:24 | INFO: glTF import finished in 0.68s
+[rf   10s] prop RF_lower_ring_corridor_Dressing_steel-shelving-rack_0: 1 objects from steel-shelving-rack.glb
+20:28:24 | INFO: Data are loaded, start creating Blender stuff
+20:28:24 | INFO: Blender create Mesh node broken-barricade
+20:28:25 | INFO: glTF import finished in 0.59s
+[rf   11s] prop RF_lower_ring_corridor_Dressing_broken-barricade_0: 1 objects from broken-barricade.glb
+20:28:25 | INFO: Data are loaded, start creating Blender stuff
+20:28:25 | INFO: Blender create Mesh node crt-monitor-cart
+20:28:25 | INFO: glTF import finished in 0.70s
+[rf   12s] prop RF_lower_ring_corridor_Dressing_crt-monitor-cart_0: 1 objects from crt-monitor-cart.glb
+20:28:26 | INFO: Data are loaded, start creating Blender stuff
+20:28:26 | INFO: Blender create Mesh node salvaged-tools-bundle
+20:28:26 | INFO: glTF import finished in 0.60s
+[rf   13s] prop RF_lower_ring_corridor_Dressing_salvaged-tools-bundle_0: 1 objects from salvaged-tools-bundle.glb
+20:28:27 | INFO: Data are loaded, start creating Blender stuff
+20:28:27 | INFO: Blender create Mesh node dented-bucket
+20:28:27 | INFO: glTF import finished in 0.53s
+[rf   14s] prop RF_lower_ring_corridor_Floor_dented-bucket_0: 1 objects from dented-bucket.glb
+20:28:27 | INFO: Data are loaded, start creating Blender stuff
+20:28:27 | INFO: Blender create Mesh node road-flare
+20:28:28 | INFO: glTF import finished in 0.40s
+[rf   14s] prop RF_lower_ring_corridor_Floor_road-flare_0: 1 objects from road-flare.glb
+[rf   86s] story: PROBLEM lore prop crate_stencil left out: not a wall (normal z 0.39); wall not flat under a corner
+[rf   87s] interface: found 0 devices: 
+[rf   87s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   87s] storycam: set 80.6 x 16.6 x 12.6 m, interior, floor 0.00; 0 doors, 2 entries, 2 lights, 0 lamps, 0 mirrors
+[rf   89s] storycam: placed 8 of 16 shots (10283 rays)
+[rf  180s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  180s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+[rf  180s] patch 0 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_GateEast_1
+[rf  180s] patch 1 scale RF_Fix_GateEast_1 by [0.2075, 1, 1]
+[rf  180s] patch 2 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_GateWest_1
+[rf  180s] patch 3 scale RF_Fix_GateWest_1 by [0.2075, 1, 1]
+[rf  180s] patch 4 scale RF_lower_ring_corridor_Solid_ceiling by [1.02, 1.05, 1]
+[rf  180s] patch 5 duplicate 1 copies of RF_lower_ring_corridor_WallCore_wall-north: RF_Fix_BeamA_1
+[rf  180s] patch 6 scale RF_Fix_BeamA_1 by [0.2, 2.0, 0.075]
+[rf  180s] patch 7 duplicate 11 copies of RF_Fix_BeamA_1: RF_Fix_Beam_1, RF_Fix_Beam_2, RF_Fix_Beam_3, RF_Fix_Beam_4 and 7 more
+[rf  180s] patch 8 duplicate 1 copies of RF_lower_ring_corridor_Solid_shopfront-row: RF_Fix_ShopA_1
+[rf  180s] patch 9 scale RF_Fix_ShopA_1 by [0.125, 1, 1]
+[rf  180s] patch 10 duplicate 7 copies of RF_Fix_ShopA_1: RF_Fix_Shop_1, RF_Fix_Shop_2, RF_Fix_Shop_3, RF_Fix_Shop_4 and 3 more
+[rf  180s] patch 11 hide 1 objects with what hangs on them (1): RF_lower_ring_corridor_Solid_shopfront-row
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  181s] ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  181s] patch 12 texture hangar_concrete_floor, 5 m, on RF_lower_ring_corridor_Solid_floor
+[rf  181s] ph_texture concrete_floor_damaged_01: ao, arm, diff, disp, nor_gl, rough
+[rf  181s] patch 13 texture concrete_floor_damaged_01, 3 m, on RF_lower_ring_corridor_Solid_ramp
+[rf  181s] ph_texture concrete_wall_006: ao, arm, diff, disp, nor_gl, rough
+[rf  181s] patch 14 texture concrete_wall_006, 4 m, on RF_lower_ring_corridor_Solid_ceiling
+[rf  181s] patch 15 move RF_lower_ring_corridor_PropFit_transport by [11.064, 0.836, -1.0]
+[rf  181s] patch 16 move RF_lower_ring_corridor_PropFit_scaffold by [0, 1.3, 0]
+[rf  181s] patch 17 move RF_lower_ring_corridor_DressingFit_broken-barricade_0, RF_lower_ring_corridor_DressingFit_supply-crate_1, RF_lower_ring_corridor_DressingFit_supply-crate_2, RF_lower_ring_corridor_DressingFit_sandbag-pile_0 and 3 more by [0, 2.2, 0]
+[rf  181s] patch 18 move RF_lower_ring_corridor_FloorFit_supply-crate_0 by [0, 0.95, 0]
+[rf  181s] patch 19 move RF_lower_ring_corridor_DressingFit_steel-shelving-rack_0, RF_lower_ring_corridor_DressingFit_steel-shelving-rack_1 by [0, 0, 1.0]
+[rf  181s] patch 20 move RF_lower_ring_corridor_DressingFit_water-drum_0 by [-0.5, 0, 1.0]
+[rf  181s] patch 21 move RF_lower_ring_corridor_PropFit_emitter-1, RF_lower_ring_corridor_PropFit_emitter-2, RF_lower_ring_corridor_PropFit_emitter-3 by [0, 0, 0.2]
+[rf  181s] patch 22 move RF_lower_ring_corridor_FloorFit_dented-bucket_0, RF_lower_ring_corridor_FloorFit_dented-bucket_1, RF_lower_ring_corridor_FloorFit_dented-bucket_2 by [0, 0, 0.1]
+[rf  181s] patch 23 hide 2 objects with what hangs on them (6): RF_lower_ring_corridor_FloorFit_road-flare_0, RF_lower_ring_corridor_FloorFit_road-flare_1
+20:31:14 | INFO: Data are loaded, start creating Blender stuff
+20:31:14 | INFO: Blender create Mesh node service-truck
+20:31:15 | INFO: glTF import finished in 0.62s
+[rf  181s] prop RF_Fix_ServiceTruck_1: 1 objects from service-truck.glb
+[rf  181s] patch 24 add_model 1 copies of prop dr-tox-fall/service-truck, 6.00 x 2.33 x 3.15 m: RF_Fix_ServiceTruck_1
+20:31:15 | INFO: Data are loaded, start creating Blender stuff
+20:31:15 | INFO: Blender create Mesh node market-stall
+20:31:15 | INFO: glTF import finished in 0.69s
+[rf  182s] prop RF_Fix_Stall_1: 1 objects from market-stall.glb
+[rf  182s] patch 25 add_model 3 copies of prop dr-tox-fall/market-stall, 2.51 x 1.43 x 2.40 m: RF_Fix_Stall_1, RF_Fix_Stall_2, RF_Fix_Stall_3
+20:31:16 | INFO: Data are loaded, start creating Blender stuff
+20:31:16 | INFO: Blender create Mesh node settlement-shelter
+20:31:16 | INFO: glTF import finished in 0.68s
+[rf  183s] prop RF_Fix_Shelter_1: 1 objects from settlement-shelter.glb
+[rf  183s] patch 26 add_model 1 copies of prop dr-tox-fall/settlement-shelter, 2.80 x 3.20 x 2.71 m: RF_Fix_Shelter_1
+20:31:16 | INFO: Data are loaded, start creating Blender stuff
+20:31:16 | INFO: Blender create Mesh node shanty-shelter
+20:31:17 | INFO: glTF import finished in 0.64s
+[rf  183s] prop RF_Fix_Shanty_1: 1 objects from shanty-shelter.glb
+[rf  183s] patch 27 add_model 1 copies of prop dr-tox-finale/shanty-shelter, 2.64 x 2.90 x 2.40 m: RF_Fix_Shanty_1
+20:31:17 | INFO: Data are loaded, start creating Blender stuff
+20:31:17 | INFO: Blender create Mesh node generator-cart
+20:31:18 | INFO: glTF import finished in 0.71s
+[rf  184s] prop RF_Fix_Generator_1: 1 objects from generator-cart.glb
+[rf  184s] patch 28 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.23 x 1.23 x 1.20 m: RF_Fix_Generator_1
+20:31:18 | INFO: Data are loaded, start creating Blender stuff
+20:31:18 | INFO: Blender create Mesh node 0
+20:31:23 | INFO: glTF import finished in 5.50s
+[rf  190s] prop RF_Fix_Forklift_1: 1 objects from lot_forklift.glb
+[rf  190s] patch 29 add_model 1 copies of prop lot_forklift, 2.80 x 1.29 x 1.83 m: RF_Fix_Forklift_1
+[rf  190s] patch 30 duplicate 6 copies of RF_lower_ring_corridor_Prop_crate-1: RF_Fix_Cargo_1, RF_Fix_Cargo_2, RF_Fix_Cargo_3, RF_Fix_Cargo_4 and 2 more
+20:31:23 | INFO: Data are loaded, start creating Blender stuff
+20:31:23 | INFO: Blender create Mesh node street_lamp_01_post_mesh
+20:31:23 | INFO: glTF import finished in 0.17s
+[rf  190s] prop RF_Fix_StreetLamp_1: 1 objects from street_lamp_01.glb
+[rf  190s] patch 31 add_model 3 copies of library ph/street_lamp_01, 0.82 x 0.45 x 4.50 m: RF_Fix_StreetLamp_1, RF_Fix_StreetLamp_2, RF_Fix_StreetLamp_3
+20:31:24 | INFO: Data are loaded, start creating Blender stuff
+20:31:24 | INFO: Blender create Mesh node Cylinder
+20:31:24 | INFO: glTF import finished in 0.08s
+[rf  190s] prop RF_Fix_Pendant_1: 1 objects from hanging_industrial_lamp_1k.gltf
+[rf  190s] patch 32 add_model 6 copies of prop hanging_industrial_lamp, 0.81 x 0.81 x 2.00 m: RF_Fix_Pendant_1, RF_Fix_Pendant_2, RF_Fix_Pendant_3, RF_Fix_Pendant_4 and 2 more
+[rf  190s] patch 33 material_new RF_Fix_facade_glass_lit on RF_lower_ring_corridor_Floor_road-flare_0_road-flare
+[rf  190s] patch 34 material_new RF_Fix_facade_glass_lit_2 on RF_lower_ring_corridor_Floor_road-flare_0_road-flare
+[rf  190s] patch 35 material_new RF_Fix_facade_glass_lit_3 on RF_lower_ring_corridor_Floor_road-flare_0_road-flare
+[rf  190s] ph_texture concrete_wall_006: ao, arm, diff, disp, nor_gl, rough
+[rf  190s] patch 36 facade RF_Fix_Facade_RF_lower_ring_corridor_WallCore_wall-north, wall concrete_wall_006
+[rf  190s] patch 37 facade RF_Fix_Facade_RF_lower_ring_corridor_WallCore_wall-south, wall concrete_wall_006
+[rf  190s] patch 38 facade RF_Fix_Facade_RF_Fix_GateEast_1
+[rf  190s] patch 39 facade RF_Fix_Facade_RF_Fix_GateWest_1
+[rf  190s] ph_texture factory_brick: ao, arm, diff, disp, nor_gl, rough
+[rf  190s] patch 40 facade RF_Fix_Facade_RF_Fix_ShopA_1, wall factory_brick
+[rf  191s] patch 41 facade RF_Fix_Facade_RF_Fix_Shop_1
+[rf  191s] patch 42 facade RF_Fix_Facade_RF_Fix_Shop_2
+[rf  191s] patch 43 facade RF_Fix_Facade_RF_Fix_Shop_3
+[rf  191s] patch 44 facade RF_Fix_Facade_RF_Fix_Shop_4
+[rf  191s] patch 45 facade RF_Fix_Facade_RF_Fix_Shop_5
+[rf  191s] patch 46 facade RF_Fix_Facade_RF_Fix_Shop_6
+[rf  191s] patch 47 facade RF_Fix_Facade_RF_Fix_Shop_7
+[rf  191s] patch 48 light_add RF_Fix_Light_Pendant1 POINT 900
+[rf  191s] patch 49 light_add RF_Fix_Light_Pendant2 POINT 900
+[rf  191s] patch 50 light_add RF_Fix_Light_Pendant3 POINT 900
+[rf  191s] patch 51 light_add RF_Fix_Light_Pendant4 POINT 900
+[rf  191s] patch 52 light_add RF_Fix_Light_Pendant5 POINT 900
+[rf  191s] patch 53 light_add RF_Fix_Light_Pendant6 POINT 900
+[rf  191s] patch 54 light_add RF_Fix_Light_Street1 POINT 130
+[rf  191s] patch 55 light_add RF_Fix_Light_Street2 POINT 130
+[rf  191s] patch 56 light_add RF_Fix_Light_Street3 POINT 130
+[rf  191s] patch 57 light_set lt-s3_lower_ring-transport-lights
+[rf  203s] patch 58 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  214s] patch 59 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  221s] patch 60 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  229s] patch 61 camera_pose RF_Cam_Story_03_establishing: position 1 of 3 accepted
+[rf  240s] patch 62 camera_pose RF_Cam_Story_07_low: position 1 of 3 accepted
+[rf  240s] patch 63 camera_skip RF_Cam_Story_08_insert: a dark bottle on bare floor
+[rf  248s] patch 64 camera_add RF_Cam_Fix_Street: position 1 of 3 accepted
+[rf  248s] patch lower-ring-corridor.json: 65 of 65 ops done, 0 failed
+Info: Packed 18 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  249s] saved refined.blend: 168 -> 2892076 triangles, 149 objects added
+[rf  249s] REFINE OK dr-tox-rise/lower-ring-corridor in 249s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
