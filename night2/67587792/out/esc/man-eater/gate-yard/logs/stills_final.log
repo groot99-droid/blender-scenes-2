@@ -1,0 +1,50 @@
+00:00.599  blend            | Read blend: "/workspace/job/out/esc/man-eater/gate-yard/refined.blend"
+00:02.818  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:15.212  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+02:12.196  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 131s
+02:21.690  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+04:14.636  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 121s
+04:24.019  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+05:58.463  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 104s
+06:07.215  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+07:33.200  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 95s
+07:40.473  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+09:18.931  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 106s
+09:28.299  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+10:49.706  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 91s
+10:57.354  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+12:24.836  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 95s
+12:31.263  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+13:55.826  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_05_reveal.jpg'
+RENDERED RF_Cam_Story_05_reveal in 91s
+14:04.290  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+16:27.465  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 152s
+SKIPPED RF_Cam_Story_07_insert: fix: a small tally on a blank wall
+16:35.936  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+17:56.132  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 89s
+18:03.526  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+19:20.226  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/c1_truck_gate.jpg'
+RENDERED c1_truck_gate in 84s
+19:28.624  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+21:29.769  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/d3_duty_shovel.jpg'
+RENDERED d3_duty_shovel in 130s
+21:36.978  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+23:25.087  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/e_new_recruit.jpg'
+RENDERED e_new_recruit in 115s
+23:33.602  render           | Saved: '/tmp/cat_probe_4vpw85ij/probe.jpg'
+25:31.178  render           | Saved: '/workspace/job/out/esc/man-eater/gate-yard/stills_final/e_transfer_truck.jpg'
+RENDERED e_transfer_truck in 126s
+CAT DONE /workspace/job/out/esc/man-eater/gate-yard/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
