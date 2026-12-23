@@ -1,0 +1,49 @@
+00:00.655  blend            | Read blend: "/workspace/job/out/esc/heartstream/shedding-gallery/refined.blend"
+00:01.743  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.066  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+03:24.534  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 203s
+03:27.461  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+06:13.033  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 168s
+06:15.922  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+08:45.584  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Fix_NorthPassage.jpg'
+RENDERED RF_Cam_Fix_NorthPassage in 153s
+08:47.914  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+11:34.045  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Fix_Racks.jpg'
+RENDERED RF_Cam_Fix_Racks in 168s
+11:36.384  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+14:31.665  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 178s
+14:34.401  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+17:25.900  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 174s
+17:28.783  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+20:26.465  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 181s
+20:29.026  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+23:30.799  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 184s
+23:33.301  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+26:57.633  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 207s
+27:00.445  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+30:26.701  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 209s
+30:29.089  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+33:27.000  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Story_06_leading.jpg'
+RENDERED RF_Cam_Story_06_leading in 180s
+SKIPPED RF_Cam_Story_07_insert: fix: a blank tipped on a bare ledge top; the ledge fills the frame
+SKIPPED RF_Cam_Story_08_low: fix: a blank tipped on a bare ledge top; the ledge fills the frame
+SKIPPED RF_Cam_Story_09_high: view: one flat surface (RF_shedding_gallery_Solid_floor) fills 97% of the frame
+33:29.546  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+36:26.699  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 180s
+36:29.381  render           | Saved: '/tmp/cat_probe_8zga3305/probe.jpg'
+39:24.759  render           | Saved: '/workspace/job/out/esc/heartstream/shedding-gallery/stills_final/s3_gallery.jpg'
+RENDERED s3_gallery in 178s
+CAT DONE /workspace/job/out/esc/heartstream/shedding-gallery/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
