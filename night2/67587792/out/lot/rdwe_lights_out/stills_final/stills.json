@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.3769,
+   "dark_share": 0.043,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.3486,
+   "dark_share": 0.0411,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.3651,
+   "dark_share": 0.0342,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.4174,
+   "dark_share": 0.0146,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3708,
+   "dark_share": 0.0374,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_WestWall": {
+   "mean_luma": 0.1422,
+   "dark_share": 0.228,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2269,
+   "dark_share": 0.0821,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3157,
+   "dark_share": 0.0466,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_high": {
+   "mean_luma": 0.4588,
+   "dark_share": 0.0255,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.2154,
+   "dark_share": 0.1191,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_low": {
+   "mean_luma": 0.1939,
+   "dark_share": 0.0946,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.4717,
+   "dark_share": 0.0421,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_low": {
+   "mean_luma": 0.2924,
+   "dark_share": 0.0422,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3086,
+   "dark_share": 0.0301,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: macro of a crude faceted button; roofless plan view"
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: macro of a crude faceted button; roofless plan view"
+  }
+ },
+ "warnings": []
+}

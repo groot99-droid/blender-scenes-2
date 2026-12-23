@@ -1,0 +1,51 @@
+00:00.672  blend            | Read blend: "/workspace/job/out/lot/rdwe_lights_out/refined.blend"
+00:01.382  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.647  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+01:03.781  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 62s
+01:07.628  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+02:05.467  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/2_wide.jpg'
+RENDERED 2_wide in 62s
+02:09.908  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+03:28.465  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/3_detail.jpg'
+RENDERED 3_detail in 83s
+03:33.335  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+05:51.428  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 143s
+05:56.889  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+07:06.633  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 75s
+07:10.267  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+07:52.280  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Fix_WestWall.jpg'
+RENDERED RF_Cam_Fix_WestWall in 46s
+07:56.460  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+08:43.496  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 51s
+08:48.744  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+09:53.557  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 70s
+SKIPPED RF_Cam_Story_02_insert: fix: macro of a crude faceted button; roofless plan view
+09:57.863  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+12:04.177  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 131s
+12:08.104  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+13:03.890  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 60s
+13:08.189  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+13:52.203  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 48s
+13:57.367  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+14:55.749  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 64s
+15:00.552  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+16:22.289  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 87s
+16:26.478  render           | Saved: '/tmp/cat_probe_6h4vzl1f/probe.jpg'
+17:32.351  render           | Saved: '/workspace/job/out/lot/rdwe_lights_out/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 70s
+SKIPPED plan: fix: macro of a crude faceted button; roofless plan view
+CAT DONE /workspace/job/out/lot/rdwe_lights_out/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
