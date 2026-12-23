@@ -1,0 +1,35 @@
+00:02.200  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/continuum-outpost/refined.blend"
+00:05.209  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:31.504  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+01:55.038  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 110s
+02:17.559  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+03:34.137  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 99s
+03:50.985  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+05:27.522  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Fix_Yard.jpg'
+RENDERED RF_Cam_Fix_Yard in 113s
+05:38.947  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+06:21.479  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 54s
+06:39.856  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+08:10.710  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 109s
+SKIPPED RF_Cam_Story_03_low: fix: looks at bare sky; the mast is in the detail view
+08:26.236  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+09:43.675  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 93s
+09:59.060  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+11:37.509  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 114s
+11:52.530  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+13:13.970  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 96s
+13:28.133  render           | Saved: '/tmp/cat_probe_s2etabow/probe.jpg'
+14:44.151  render           | Saved: '/workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1/b3-outpost.jpg'
+RENDERED b3-outpost in 90s
+CAT DONE /workspace/job/out/esc/lira-calyx/continuum-outpost/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

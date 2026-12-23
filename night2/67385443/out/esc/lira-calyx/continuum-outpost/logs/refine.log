@@ -1,0 +1,139 @@
+00:02.292  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/continuum-outpost/built.blend"
+[rf    0s] built scene: 50 objects, 2888 triangles, 1 cameras
+[rf    0s] esc lira-calyx/continuum-outpost: exterior, 33 pieces, 4 props, 1 scenes, tier 2
+[rf    3s] ground: 403 x 289 lines, 115087 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+17:44:28 | INFO: Data are loaded, start creating Blender stuff
+17:44:28 | INFO: Blender create Mesh node log-cabinet
+17:44:30 | INFO: glTF import finished in 2.08s
+[rf    6s] prop RF_continuum_outpost_Prop_cabinet-1: 1 objects from log-cabinet.glb
+17:44:31 | INFO: Data are loaded, start creating Blender stuff
+17:44:31 | INFO: Blender create Mesh node relay-beacon
+17:44:32 | INFO: glTF import finished in 1.45s
+[rf    8s] prop RF_continuum_outpost_Prop_relay: 1 objects from relay-beacon.glb
+[rf    8s] props: 4 swapped, 0 without a usable model
+[rf  243s] interface: found 0 devices: 
+[rf  243s] storycam: plan: 14 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  243s] storycam: set 80.6 x 60.6 x 20.6 m, exterior, floor 0.01; 0 doors, 1 entries, 8 lights, 3 lamps, 0 mirrors
+[rf  318s] storycam: placed 5 of 14 shots (19821 rays)
+[rf  327s] checks: 9 cameras looked through, 0 re-aimed, 1 left out
+[rf  327s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  327s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_05_high
+[rf  327s] patch 0 material_new RF_Fix_Galv on RF_continuum_outpost_Solid_gate
+[rf  327s] patch 1 scale RF_continuum_outpost_Solid_gate by [0.25, 0.3, 0.258333]
+[rf  327s] patch 2 duplicate 3 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Plate_1, RF_Fix_Plate_2, RF_Fix_Plate_3
+[rf  327s] patch 3 duplicate 3 copies of RF_continuum_outpost_Story_seal-1: RF_Fix_Seal_1, RF_Fix_Seal_2, RF_Fix_Seal_3
+[rf  327s] patch 4 scale RF_continuum_outpost_Solid_gate by [0.1, 5.0, 5.0]
+[rf  327s] patch 5 duplicate 16 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Post_1, RF_Fix_Post_2, RF_Fix_Post_3, RF_Fix_Post_4 and 12 more
+[rf  327s] patch 6 scale RF_continuum_outpost_Solid_gate by [0.666667, 0.666667, 5.806452]
+[rf  327s] patch 7 duplicate 4 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Leg_1, RF_Fix_Leg_2, RF_Fix_Leg_3, RF_Fix_Leg_4
+[rf  327s] patch 8 scale RF_continuum_outpost_Solid_gate by [0.5, 0.5, 0.127778]
+[rf  327s] patch 9 duplicate 60 copies of RF_continuum_outpost_Solid_gate: RF_Fix_BarsA_1, RF_Fix_BarsA_2, RF_Fix_BarsA_3, RF_Fix_BarsA_4 and 56 more
+[rf  327s] patch 10 duplicate 60 copies of RF_continuum_outpost_Solid_gate: RF_Fix_BarsB_1, RF_Fix_BarsB_2, RF_Fix_BarsB_3, RF_Fix_BarsB_4 and 56 more
+[rf  327s] patch 11 duplicate 50 copies of RF_continuum_outpost_Solid_gate: RF_Fix_BarsC_1, RF_Fix_BarsC_2, RF_Fix_BarsC_3, RF_Fix_BarsC_4 and 46 more
+[rf  327s] patch 12 scale RF_continuum_outpost_Solid_gate by [50.0, 0.36, 0.017391]
+[rf  327s] patch 13 duplicate 36 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Wire_1, RF_Fix_Wire_2, RF_Fix_Wire_3, RF_Fix_Wire_4 and 32 more
+[rf  327s] patch 14 scale RF_continuum_outpost_Solid_gate by [1.0, 3.333333, 1.5]
+[rf  327s] patch 15 duplicate 31 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Rail_1, RF_Fix_Rail_2, RF_Fix_Rail_3, RF_Fix_Rail_4 and 27 more
+[rf  327s] patch 16 duplicate 60 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Brace_1, RF_Fix_Brace_2, RF_Fix_Brace_3, RF_Fix_Brace_4 and 56 more
+[rf  327s] patch 17 rotate RF_continuum_outpost_Solid_gate euler [0, 45, 0]
+[rf  327s] patch 18 duplicate 60 copies of RF_continuum_outpost_Solid_gate: RF_Fix_Diag_1, RF_Fix_Diag_2, RF_Fix_Diag_3, RF_Fix_Diag_4 and 56 more
+[rf  327s] patch 19 hide 11 objects with what hangs on them (11): RF_continuum_outpost_Solid_gate, RF_continuum_outpost_Solid_fence-east, RF_continuum_outpost_Solid_fence-west, RF_continuum_outpost_Solid_flood-head-1 and 7 more
+[rf  327s] patch 20 material_new RF_Fix_RoofSnow on RF_continuum_outpost_Solid_east-block-roof
+[rf  327s] patch 21 duplicate 1 copies of RF_continuum_outpost_Solid_east-block-roof: RF_Fix_SnowLayer_1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  327s] ph_texture box_profile_metal_sheet: ao, arm, diff, disp, nor_gl, rough
+[rf  327s] patch 22 texture box_profile_metal_sheet, 2.5 m, on RF_continuum_outpost_WallCore_east-block-back, RF_continuum_outpost_WallCore_east-block-front-e, RF_continuum_outpost_WallCore_east-block-front-w, RF_continuum_outpost_WallCore_east-block-lintel and 8 more
+[rf  327s] ph_texture hangar_concrete_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  327s] patch 23 texture hangar_concrete_floor, 4 m, on RF_continuum_outpost_Solid_west-block-roof
+[rf  327s] patch 24 duplicate 2 copies of RF_continuum_outpost_Solid_west-block-roof: RF_Fix_Floor_1, RF_Fix_Floor_2
+[rf  327s] patch 25 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_west-block-front-w
+[rf  328s] patch 26 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_west-block-front-e
+[rf  328s] patch 27 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_west-block-side-e
+[rf  328s] patch 28 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_east-block-front-e
+[rf  328s] patch 29 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_east-block-front-w
+[rf  328s] patch 30 facade RF_Fix_Facade_RF_continuum_outpost_WallCore_east-block-side-w
+[rf  328s] patch 31 light_set lt-b3-outpost-flood-1, lt-b3-outpost-flood-2, lt-b3-outpost-flood-3, lt-b3-outpost-flood-4
+[rf  328s] patch 32 light_add RF_Fix_Light_FloodSW SPOT 3800
+[rf  328s] patch 33 light_add RF_Fix_Light_FloodSE SPOT 3800
+[rf  328s] patch 34 light_add RF_Fix_Light_FloodNW SPOT 3500
+[rf  328s] patch 35 light_add RF_Fix_Light_FloodNE SPOT 3500
+[rf  328s] patch 36 light_add RF_Fix_Light_LampW SPOT 550
+[rf  328s] patch 37 light_add RF_Fix_Light_LampE SPOT 550
+[rf  328s] patch 38 light_add RF_Fix_Light_LogRoom AREA 260
+17:49:52 | INFO: Data are loaded, start creating Blender stuff
+17:49:52 | INFO: Blender create Mesh node floodlight-mast
+17:49:53 | INFO: glTF import finished in 0.72s
+[rf  329s] prop RF_Fix_Mast_1: 1 objects from floodlight-mast.glb
+[rf  329s] patch 39 add_model 4 copies of prop dr-tox-finale/floodlight-mast, 4.31 x 4.31 x 8.60 m: RF_Fix_Mast_1, RF_Fix_Mast_2, RF_Fix_Mast_3, RF_Fix_Mast_4
+17:49:54 | INFO: Data are loaded, start creating Blender stuff
+17:49:54 | INFO: Blender create Mesh node yard-lamp
+17:49:54 | INFO: glTF import finished in 0.55s
+[rf  330s] prop RF_Fix_YardLamp_1: 1 objects from yard-lamp.glb
+[rf  330s] patch 40 add_model 2 copies of prop man-eater/yard-lamp, 2.20 x 1.09 x 5.00 m: RF_Fix_YardLamp_1, RF_Fix_YardLamp_2
+17:49:55 | INFO: Data are loaded, start creating Blender stuff
+17:49:55 | INFO: Blender create Mesh node army-truck
+17:49:55 | INFO: glTF import finished in 0.70s
+[rf  331s] prop RF_Fix_Truck_1: 1 objects from army-truck.glb
+[rf  331s] patch 41 add_model 2 copies of prop man-eater/army-truck, 6.14 x 6.58 x 3.45 m: RF_Fix_Truck_1, RF_Fix_Truck_2
+17:49:56 | INFO: Data are loaded, start creating Blender stuff
+17:49:56 | INFO: Blender create Mesh node 0
+17:50:00 | INFO: glTF import finished in 4.16s
+[rf  336s] prop RF_Fix_Jeep_1: 1 objects from esc_gaz_jeep.glb
+[rf  337s] patch 42 add_model 1 copies of prop esc_gaz_jeep, 4.18 x 3.71 x 1.89 m: RF_Fix_Jeep_1
+17:50:01 | INFO: Data are loaded, start creating Blender stuff
+17:50:01 | INFO: Blender create Mesh node supply-crate
+17:50:02 | INFO: glTF import finished in 1.06s
+[rf  338s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf  343s] patch 43 add_model 14 copies of prop dr-tox-rise/supply-crate, 0.77 x 1.20 x 0.77 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3, RF_Fix_Crate_4 and 10 more
+17:50:07 | INFO: Data are loaded, start creating Blender stuff
+17:50:07 | INFO: Blender create Mesh node 0
+17:50:19 | INFO: glTF import finished in 11.16s
+[rf  354s] prop RF_Fix_Drums_1: 1 objects from esc_oil_drums.glb
+[rf  359s] patch 44 add_model 4 copies of prop esc_oil_drums, 1.20 x 1.12 x 1.20 m: RF_Fix_Drums_1, RF_Fix_Drums_2, RF_Fix_Drums_3, RF_Fix_Drums_4
+17:50:23 | INFO: Data are loaded, start creating Blender stuff
+17:50:23 | INFO: Blender create Mesh node generator-cart
+17:50:25 | INFO: glTF import finished in 1.81s
+[rf  361s] prop RF_Fix_Gen_1: 1 objects from generator-cart.glb
+[rf  362s] patch 45 add_model 2 copies of prop dr-tox-fall/generator-cart, 1.33 x 1.33 x 1.30 m: RF_Fix_Gen_1, RF_Fix_Gen_2
+17:50:27 | INFO: Data are loaded, start creating Blender stuff
+17:50:27 | INFO: Blender create Mesh node 0
+17:50:28 | INFO: glTF import finished in 0.88s
+[rf  364s] prop RF_Fix_Pine_1: 1 objects from pine_tall.glb
+[rf  373s] patch 46 add_model 60 copies of prop pine_tall, 8.72 x 8.16 x 14.00 m: RF_Fix_Pine_1, RF_Fix_Pine_2, RF_Fix_Pine_3, RF_Fix_Pine_4 and 56 more
+17:50:37 | INFO: Data are loaded, start creating Blender stuff
+17:50:37 | INFO: Blender create Mesh node archive-cabinet
+17:50:39 | INFO: glTF import finished in 1.43s
+[rf  374s] prop RF_Fix_Cab_1: 1 objects from archive-cabinet.glb
+[rf  375s] patch 47 add_model 6 copies of prop dr-tox-rise/archive-cabinet, 0.90 x 0.74 x 1.90 m: RF_Fix_Cab_1, RF_Fix_Cab_2, RF_Fix_Cab_3, RF_Fix_Cab_4 and 2 more
+17:50:40 | INFO: Data are loaded, start creating Blender stuff
+17:50:40 | INFO: Blender create Mesh node steel-shelving-rack
+17:50:40 | INFO: glTF import finished in 0.75s
+[rf  376s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf  377s] patch 48 add_model 3 copies of prop dr-tox-fall/steel-shelving-rack, 1.12 x 1.39 x 2.20 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3
+17:50:41 | INFO: Data are loaded, start creating Blender stuff
+17:50:41 | INFO: Blender create Mesh node lab-console
+17:50:42 | INFO: glTF import finished in 1.07s
+[rf  378s] prop RF_Fix_Console_1: 1 objects from lab-console.glb
+[rf  378s] patch 49 add_model 2 copies of prop lira-calyx/lab-console, 1.80 x 1.07 x 1.55 m: RF_Fix_Console_1, RF_Fix_Console_2
+17:50:43 | INFO: Data are loaded, start creating Blender stuff
+17:50:43 | INFO: Blender create Mesh node vent-stack
+17:50:43 | INFO: glTF import finished in 0.81s
+[rf  379s] prop RF_Fix_RoofStack_1: 1 objects from vent-stack.glb
+[rf  380s] patch 50 add_model 4 copies of prop dr-tox-fall/vent-stack, 1.58 x 2.31 x 4.00 m: RF_Fix_RoofStack_1, RF_Fix_RoofStack_2, RF_Fix_RoofStack_3, RF_Fix_RoofStack_4
+[rf  382s] patch 51 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  384s] patch 52 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  386s] patch 53 camera_pose b3-outpost: position 1 of 3 accepted
+[rf  386s] patch 54 camera_skip RF_Cam_Story_03_low: looks at bare sky; the mast is in the detail view
+[rf  388s] patch 55 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf  389s] patch 56 camera_pose RF_Cam_Story_05_high: position 1 of 3 accepted
+[rf  391s] patch 57 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  392s] patch 58 camera_add RF_Cam_Fix_Yard: position 1 of 3 accepted
+[rf  392s] patch continuum-outpost.json: 59 of 59 ops done, 0 failed
+Info: Packed 9 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  395s] saved refined.blend: 2888 -> 572546 triangles, 69 objects added
+[rf  395s] REFINE OK lira-calyx/continuum-outpost in 395s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

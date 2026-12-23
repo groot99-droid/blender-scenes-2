@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/lira-calyx/continuum-outpost/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/continuum-outpost.ok",
+"size": 141,
+"sha256": "96227e36623901906fec0b7fc5b1b2a9b8cdb97f8611d35fb08a2025ec4f86db",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/logs/refine.log",
+"size": 11524,
+"sha256": "e989a888065be3c2af6afdbfe506fc64f46c369508cb01b0214c326122cf49d9",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/logs/stills_r1.log",
+"size": 2569,
+"sha256": "9cd959495cb97f8de409f3ac41080ed7c5cb117dcb374069b32b76f8cb61e16b",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/refine.json",
+"size": 23871,
+"sha256": "9a0eac5d61093e87151c0ebd2ee63c8e8a816201292d93b88183ca0ec222c69f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/refined.blend",
+"size": 224442527,
+"sha256": "6edffaa85070649455e217f36c2c3c3d8d31a59abca2a42cf1852733c124091d",
+"parts": 3
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/sheet_r1.jpg",
+"size": 1119817,
+"sha256": "c974ee764073ee9cdda9e5778ae89218bbde1f2b9c94ce7bd55933ca3b8147d0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Detail.jpg",
+"size": 425501,
+"sha256": "dceb648eade05bcac71c2d1f41277578878c233ae3d8347e35497b198b738bd7",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Entrance.jpg",
+"size": 430217,
+"sha256": "8bdedfc0df1f350f974607f9d130c69b77d6fb4632214841718a91f2e525b53f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Fix_Yard.jpg",
+"size": 370719,
+"sha256": "938fdeb1098537159f0ab0f3601140173b4e7ec195f8738a41be7da5f0f65660",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 443704,
+"sha256": "4471982be0d8faf8558755373e3f55a10f33ac52b039625b0364d97cd8885acb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 406579,
+"sha256": "79553db441a23a04ffadaeeec38fc503665f695c59a8115754f5930f869e8763",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 516035,
+"sha256": "2b1d9d476e31743415024b96855f7c057fd28c8a1238b6b3b3385d82b5b648e2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 351618,
+"sha256": "618b36081dfcca1b6bd5d591c76c881e94831b7486adeb1842d66c3f4cbc339d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/RF_Cam_Wide.jpg",
+"size": 445220,
+"sha256": "c1dc9ba4cb6d627080708bef3bec2df523b2693acb8bf6db193ca1b4a437302d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/b3-outpost.jpg",
+"size": 435308,
+"sha256": "54d0597b829d11c86cc38ae068eeb41beee75a94138534ca91ecf5342108a7c8",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/stills_r1/stills.json",
+"size": 1481,
+"sha256": "6b077e39156161504066347ef66515f119f32eef3d721041da29a99f67205d5f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/continuum-outpost/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
