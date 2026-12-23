@@ -1,0 +1,628 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "village",
+ "scene": "village_east_hills",
+ "tag": "village_east_hills",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/village_east_hills/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 21:42:31",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 126.0,
+  "measure_after": 0.3,
+  "checks": 26.8,
+  "patch": 18.3,
+  "pack": 0.0,
+  "save": 1.2,
+  "total": 172.9
+ },
+ "tris_before": {
+  "objects": 1281,
+  "tris": 6673642,
+  "tris_with_instances": 6745642
+ },
+ "script": "/workspace/job/refine/wdi/village/refine_village.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "seam b13b_hill_wall: dry-stone wall, snow on its top, 5 of 5 m (wdi_drystone_snow sections)",
+    "objects": 2
+   },
+   {
+    "what": "seam b13c_hill_wall: dry-stone wall, snow on its top, 18 of 21 m (wdi_drystone_snow sections)",
+    "objects": 10
+   },
+   {
+    "what": "seam b13a_hill_wall: dry-stone wall, snow on its top, 15 of 30 m (wdi_drystone_snow sections)",
+    "objects": 10
+   },
+   {
+    "what": "seam b13d_hill_wall: dry-stone wall, snow on its top, 39 of 39 m (wdi_drystone_snow sections)",
+    "objects": 26
+   },
+   {
+    "what": "seam b12a_hall_yard_wall: dry-stone wall, snow on its top, 21 of 21 m (wdi_drystone_snow sections)",
+    "objects": 14
+   },
+   {
+    "what": "seam outlaws_trail_stile: an oak step stile",
+    "objects": 1
+   },
+   {
+    "what": "seam outlaws_trail_stile: a cast-iron gas lamp beside the gate",
+    "objects": 2
+   },
+   {
+    "what": "seam beck_gate: the Frostbound gate (Meshy model, its own textures, uniform scale 2.320)",
+    "objects": 2
+   },
+   {
+    "what": "gate outlaws_trail_stile: a rutted cart track 28 m with standing water and verges",
+    "objects": 21
+   },
+   {
+    "what": "gate beck_gate: a rutted cart track 28 m with standing water and verges",
+    "objects": 17
+   },
+   {
+    "what": "horse dung with straw, 1 places",
+    "objects": 1
+   },
+   {
+    "what": "straw trodden about the carts and stalls",
+    "objects": 58
+   },
+   {
+    "what": "2264 icicles along the eaves of Frostbound_Outpost",
+    "objects": 2
+   },
+   {
+    "what": "2796 icicles along the eaves of broken_trestle",
+    "objects": 2
+   },
+   {
+    "what": "close-up relief on the section's models (a bump from each material's own image plus fine grain)",
+    "materials": 41
+   },
+   {
+    "what": "a torn ground mist over the section (the look's fog box is kept)",
+    "objects": 1
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 5 story cameras",
+    "objects": 0
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     133.0,
+     19.6,
+     10.626
+    ],
+    "target": [
+     153.0,
+     19.6,
+     10.826
+    ],
+    "lens": 24.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     135.0,
+     11.0,
+     10.836
+    ],
+    "target": [
+     130.0,
+     11.0,
+     9.331
+    ],
+    "lens": 40.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     137.69,
+     60.301,
+     15.835
+    ],
+    "target": [
+     165.973,
+     32.016,
+     18.502
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     178.719,
+     32.742,
+     21.917
+    ],
+    "target": [
+     165.719,
+     32.742,
+     18.101
+    ],
+    "lens": 22.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Villageeasthills_L_Lamp_Lamp_outlaws_trail_stile",
+    "watts": 260.0,
+    "at": [
+     132.2,
+     21.7,
+     12.215
+    ]
+   }
+  ],
+  "notes": [
+   "barrier b12b_company_wall_north (50 m) left out: the section's dyke allowance (110 m) is used",
+   "barrier b12c_company_wall_north (14 m) left out: the section's dyke allowance (110 m) is used",
+   "barrier b09_cutting_wall (50 m) left out: the section's dyke allowance (110 m) is used",
+   "storycam: shot 2 (entrance, arrival) not placed: foreground covers 42% of the frame x4, foreground covers 40% of the frame x3, foreground covers 56% of the frame x1",
+   "story: not placed: reward (rejected: pen 25.32 mm into Frostbound_Outpost@0.001, gap 0.0 mm); prints (lost)",
+   "the section's walk GLB (portals, spawns, seam walls, collision) is written by the project's meshy_walk_export.py --cut from its own export blend, not from this file: nothing here can move them",
+   "snow: setkit's stone, timber and turf carry no snow; judge the dykes, the track and the setts against the snow on the first stills"
+  ]
+ },
+ "added_objects": 179,
+ "cameras": {
+  "kept": [
+   "HM_StillCam"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1375,
+  "tris": 33672246,
+  "tris_with_instances": 34238812
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 25,
+     "top_object": "HM_Ground",
+     "top_share": 0.333,
+     "plane_share": 0.625,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 5.75
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.097,
+     "objects": 22,
+     "top_object": "HM_Ground",
+     "top_share": 0.285,
+     "plane_share": 0.75,
+     "thing_share": 0.215,
+     "one_plane": false,
+     "median_m": 7.69
+    },
+    "RF_Cam_Group": {
+     "miss": 0.028,
+     "objects": 15,
+     "top_object": "Frostbound_Outpost@0.001",
+     "top_share": 0.694,
+     "plane_share": 0.201,
+     "thing_share": 0.694,
+     "one_plane": false,
+     "median_m": 7.57
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.319,
+     "objects": 13,
+     "top_object": "HM_Ground",
+     "top_share": 0.403,
+     "plane_share": 0.444,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 23.84
+    },
+    "HM_StillCam": {
+     "miss": 0.417,
+     "objects": 44,
+     "top_object": "HM_Mere",
+     "top_share": 0.139,
+     "plane_share": 0.264,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 86.91
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.34,
+     "objects": 37,
+     "top_object": "HM_Ground",
+     "top_share": 0.222,
+     "plane_share": 0.222,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 59.32
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.25,
+     "objects": 9,
+     "top_object": "broken_trestle@0.001",
+     "top_share": 0.382,
+     "plane_share": 0.229,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 3.73
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.326,
+     "objects": 13,
+     "top_object": "HM_Ground",
+     "top_share": 0.493,
+     "plane_share": 0.285,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 70.31
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.215,
+     "objects": 24,
+     "top_object": "HM_Ground",
+     "top_share": 0.403,
+     "plane_share": 0.375,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 35.07
+    },
+    "RF_Cam_Story_05_ots": {
+     "miss": 0.438,
+     "objects": 23,
+     "top_object": "pine_tall@0.394",
+     "top_share": 0.076,
+     "plane_share": 0.319,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 15.84
+    }
+   }
+  },
+  "materials": {
+   "objects": 1417,
+   "materials": 94,
+   "fallback_given": {
+    "count": 29,
+    "list": [
+     {
+      "object": "RF_Villageeasthills_Straw_00",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_01",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_02",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_03",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_04",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_05",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_06",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_07",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_08",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_09",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_10",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_11",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_12",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_13",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_14",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_15",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_16",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_17",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_18",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_19",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_20",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_21",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_22",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_23",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_24",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_25",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_26",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_27",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villageeasthills_Straw_28",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.3,
+   "cameras": 26.5
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/village_east_hills.json",
+  "ops": 23,
+  "done": 23,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "HM_StillCam",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 18.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 659236527,
+ "polyhaven": [
+  {
+   "id": "snow_02",
+   "type": "texture",
+   "title": "Snow 02",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/snow_02",
+   "in_catalogue": true,
+   "files": [
+    "snow_02_ao_2k.jpg",
+    "snow_02_arm_2k.jpg",
+    "snow_02_diff_2k.jpg",
+    "snow_02_disp_2k.jpg",
+    "snow_02_nor_gl_2k.jpg",
+    "snow_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "Frostbound_Gate",
+   "section": "wdi_meshy",
+   "file": "Frostbound_Gate.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "Frostbound_Outpost",
+   "section": "wdi_meshy",
+   "file": "Frostbound_Outpost.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "broken_trestle",
+   "section": "wdi_meshy",
+   "file": "broken_trestle.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "cliff_section",
+   "section": "wdi_meshy",
+   "file": "cliff_section.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "wdi_drystone_snow",
+   "section": "scp_sets",
+   "file": "wdi_drystone_snow.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 31
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 1460 objects, 6673642 triangles, 1 cameras",
+  "1s section village_east_hills: box (56, -40, 206, 142), 202 models near, 2 seams, 8 barriers",
+  "3s prop RF_village_east_hills_wdi_drystone_snow: 1 objects from wdi_drystone_snow.glb",
+  "3s step ok: wall b13b_hill_wall 0",
+  "4s step ok: wall b13c_hill_wall 0",
+  "4s step ok: wall b13c_hill_wall 1",
+  "4s step ok: wall b13a_hill_wall 0",
+  "4s step ok: wall b13a_hill_wall 1",
+  "5s step ok: wall b13d_hill_wall 0",
+  "6s step ok: wall b12a_hall_yard_wall 0",
+  "6s note: barrier b12b_company_wall_north (50 m) left out: the section's dyke allowance (110 m) is used",
+  "6s note: barrier b12c_company_wall_north (14 m) left out: the section's dyke allowance (110 m) is used",
+  "6s note: barrier b09_cutting_wall (50 m) left out: the section's dyke allowance (110 m) is used",
+  "6s step ok: gate outlaws_trail_stile",
+  "6s step ok: lamp outlaws_trail_stile",
+  "7s prop RF_village_east_hills_Frostbound_Gate: 1 objects from Frostbound_Gate.glb",
+  "7s step ok: gate beck_gate",
+  "7s step ok: track outlaws_trail_stile",
+  "8s step ok: track beck_gate",
+  "8s step ok: dung",
+  "8s step ok: straw",
+  "8s step ok: dress",
+  "9s step ok: icicles",
+  "9s step ok: detail bump",
+  "9s step ok: mist",
+  "17s step ok: cameras",
+  "19s interface: found 0 devices: ",
+  "90s storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_reveal, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_silhouette, RF_Cam_Wide)",
+  "91s storycam: set 508.6 x 289.0 x 62.1 m, exterior, floor 8.40; 19 doors, 0 entries, 54 lights, 40 lamps, 0 mirrors",
+  "126s storycam: placed 1 of 2 shots (2848 rays)",
+  "126s note: story: not placed: reward (rejected: pen 25.32 mm into Frostbound_Outpost@0.001, gap 0.0 mm); prints (lost)",
+  "126s step ok: story",
+  "153s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "153s checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials",
+  "154s prop RF_Fix_Outpost_1: 1 objects from Frostbound_Outpost.glb",
+  "154s patch 0 add_model 1 copies of prop Frostbound_Outpost, 21.32 x 20.49 x 11.64 m: RF_Fix_Outpost_1",
+  "155s prop RF_Fix_Trestle_1: 1 objects from broken_trestle.glb",
+  "155s patch 1 add_model 1 copies of prop broken_trestle, 15.25 x 32.83 x 16.33 m: RF_Fix_Trestle_1",
+  "155s prop RF_Fix_Headwall_1: 1 objects from cliff_section.glb",
+  "155s patch 2 add_model 1 copies of prop cliff_section, 3.31 x 14.13 x 8.88 m: RF_Fix_Headwall_1",
+  "155s patch 3 add_model 2 copies of prop cliff_section, 3.07 x 13.12 x 8.25 m: RF_Fix_HeadwallWing_1, RF_Fix_HeadwallWing_2",
+  "155s patch 4 add_model 1 copies of prop cliff_section, 1.50 x 9.00 x 5.71 m: RF_Fix_Crag_1",
+  "155s patch 5 hide 6 objects with what hangs on them (6): Frostbound_Outpost@0.001, broken_trestle@0.001, cliff_section@0.002, cliff_section@0.005 and 2 more",
+  "155s patch 6 hide 2 objects with what hangs on them (4): RF_Villageeasthills_Icicles0, RF_Villageeasthills_Icicles1",
+  "156s patch 7 duplicate 60 copies of pine_tall@0.069: RF_Fix_PineTalla_1, RF_Fix_PineTalla_2, RF_Fix_PineTalla_3, RF_Fix_PineTalla_4 and 56 more",
+  "156s patch 8 duplicate 24 copies of pine_tall@0.069: RF_Fix_PineTallb_1, RF_Fix_PineTallb_2, RF_Fix_PineTallb_3, RF_Fix_PineTallb_4 and 20 more",
+  "156s patch 9 duplicate 22 copies of pine_short@0.037: RF_Fix_PineShorta_1, RF_Fix_PineShorta_2, RF_Fix_PineShorta_3, RF_Fix_PineShorta_4 and 18 more",
+  "156s patch 10 duplicate 13 copies of dead_tree@0.046: RF_Fix_DeadTreea_1, RF_Fix_DeadTreea_2, RF_Fix_DeadTreea_3, RF_Fix_DeadTreea_4 and 9 more",
+  "156s patch 11 hide 123 objects with what hangs on them (123): dead_tree@0.020, dead_tree@0.022, dead_tree@0.024, dead_tree@0.028 and 119 more",
+  "156s ph_texture snow_02: ao, arm, diff, disp, nor_gl, rough",
+  "156s patch 12 texture snow_02, 2 m, on RF_Villageeasthills_Track_beck_gate, RF_Villageeasthills_Track_outlaws_trail_stile",
+  "156s patch 13 duplicate 2 copies of Frozen_Lantern_Post@0.001: RF_Fix_LanternPost_1, RF_Fix_LanternPost_2",
+  "157s patch 14 drop 2 of 2 objects stand: RF_Fix_LanternPost_1, RF_Fix_LanternPost_2",
+  "157s patch 15 light_add RF_Fix_Light_Post1 POINT 220",
+  "157s patch 16 light_add RF_Fix_Light_Post2 POINT 220",
+  "157s patch 17 light_add RF_Fix_Light_OutpostFire POINT 150",
+  "157s patch 18 light_set L_lamp.020",
+  "162s patch 19 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "165s patch 20 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted",
+  "168s patch 21 camera_pose RF_Cam_Story_03_silhouette: position 1 of 3 accepted",
+  "172s patch 22 camera_pose RF_Cam_Entrance: position 1 of 2 accepted",
+  "172s patch village_east_hills.json: 23 of 23 ops done, 0 failed",
+  "173s saved refined.blend: 6673642 -> 33672246 triangles, 179 objects added"
+ ]
+}
