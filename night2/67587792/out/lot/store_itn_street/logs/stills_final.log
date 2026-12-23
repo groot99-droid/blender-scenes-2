@@ -1,0 +1,32 @@
+00:00.621  blend            | Read blend: "/workspace/job/out/lot/store_itn_street/refined.blend"
+00:01.844  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.527  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+01:59.997  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Beat_lights.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Beat_lights in 118s
+02:04.331  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+03:58.737  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Beat_street.jpg'
+RENDERED RF_Cam_Beat_street in 119s
+04:02.990  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+05:59.703  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Set_00.jpg'
+RENDERED RF_Cam_Set_00 in 121s
+06:03.811  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+08:04.416  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 125s
+SKIPPED RF_Cam_Story_02_insert: fix: close-up of the box that is gone
+08:10.246  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+10:08.834  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 124s
+10:12.830  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+12:13.203  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 124s
+12:17.465  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+14:18.954  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Story_05_dutch.jpg'
+RENDERED RF_Cam_Story_05_dutch in 126s
+14:22.658  render           | Saved: '/tmp/cat_probe_osar7gjf/probe.jpg'
+16:19.457  render           | Saved: '/workspace/job/out/lot/store_itn_street/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 121s
+CAT DONE /workspace/job/out/lot/store_itn_street/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

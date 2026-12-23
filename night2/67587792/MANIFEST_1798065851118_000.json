@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/store_itn_street/logs/sheet.log",
+"size": 174,
+"sha256": "d4b604125d5f2be5a2029ed8d219e8412dc88ec1473a04737b7589711c7a337b",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/logs/stills_final.log",
+"size": 2276,
+"sha256": "08ecf96c197d12658988f35cd04aa2c2940a2019f0beb9cc3e0dddacdb38e17c",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/sheet.jpg",
+"size": 1028587,
+"sha256": "5e0254cc086d3922eb5ad1d89d9f7df90d9e937781b1d55a9b182f005121162b",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Beat_lights.jpg",
+"size": 318594,
+"sha256": "8d1dd1e460e39b55a2aa6ef3da382d4363ec49797ae522a5197a52f617b8112f",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Beat_street.jpg",
+"size": 429563,
+"sha256": "094e183557b678984c8bf12f3223ef284e5ba71a936e85e80928d631b29c42ef",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Set_00.jpg",
+"size": 543818,
+"sha256": "54655c832de2a1baa721bab82aecf354abbc9c5db51b7716edb13cbe01b808e6",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 566344,
+"sha256": "85e9327c0bd6f569415f145afa577628c5b6f21b208cf8c4f4aea069aa353324",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 464264,
+"sha256": "52b689fd6c1f91df5cce0ada5f280102b5017a6bd9ef40179e68e58bbaffee87",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 455977,
+"sha256": "b23e7ab48ea921766efc49d5c739474baafd52fcc7d85cbe2340e7a45d184fc3",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Story_05_dutch.jpg",
+"size": 356008,
+"sha256": "84c042adddd2be921ddbcc359b65f3fe4454315f3aef8526e57efbac65849879",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/RF_Cam_Story_06_reveal.jpg",
+"size": 367928,
+"sha256": "78107cea98e594ad22de34ef9719f8cf9d1a2a8272c9200c577d6b4fcf5ca7ea",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/stills_final/stills.json",
+"size": 1350,
+"sha256": "1f70cef390b5b805b87a1c2ec8c5796216b840adab8d0ac32fad7114836113b2",
+"parts": 0
+},
+{
+"path": "out/lot/store_itn_street/store_itn_street.final.ok",
+"size": 69,
+"sha256": "354836550081314664a5768a12f317197b6087c904718f9ad03e0174e19b4bd2",
+"parts": 0
+}
+]
