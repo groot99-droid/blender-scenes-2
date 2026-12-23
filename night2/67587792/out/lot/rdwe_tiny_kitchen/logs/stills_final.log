@@ -1,0 +1,50 @@
+00:00.677  blend            | Read blend: "/workspace/job/out/lot/rdwe_tiny_kitchen/refined.blend"
+00:00.972  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.803  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+02:30.086  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 149s
+02:32.799  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+04:48.460  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/2_wide.jpg'
+RENDERED 2_wide in 138s
+04:50.954  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+06:56.814  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/3_detail.jpg'
+RENDERED 3_detail in 128s
+07:00.413  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+09:20.367  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 144s
+09:23.421  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+11:50.839  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 150s
+11:53.922  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+13:57.287  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 126s
+14:00.435  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+16:15.980  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 139s
+16:19.076  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+18:16.310  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_02_high.jpg'
+RENDERED RF_Cam_Story_02_high in 120s
+18:18.863  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+20:23.461  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 127s
+20:26.748  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+22:31.220  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 128s
+22:34.813  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+24:13.735  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 102s
+24:17.519  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+26:08.388  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 115s
+26:11.008  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+28:22.870  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 134s
+PLAN plan: floor 0.00, cut at 1.70, near clip 38.30
+28:25.097  render           | Saved: '/tmp/cat_probe_ck48owfk/probe.jpg'
+30:16.760  render           | Saved: '/workspace/job/out/lot/rdwe_tiny_kitchen/stills_final/plan.jpg'
+RENDERED plan in 114s
+CAT DONE /workspace/job/out/lot/rdwe_tiny_kitchen/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,116 @@
+[
+{
+"path": "out/lot/rdwe_tiny_kitchen/logs/sheet.log",
+"size": 176,
+"sha256": "d927a867c87e630768eb30be6bb194f31726a1dfe53f485cd7087930f07f5eb4",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/logs/stills_final.log",
+"size": 3498,
+"sha256": "40d4506570576c7fc888aeebdbc874d6df19db3cbd39c794a43de0ef08a684a8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/rdwe_tiny_kitchen.final.ok",
+"size": 70,
+"sha256": "650ac79b0c367814490fb0ea858ebe0be213417899324eda56dc3fc7e522f6ce",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/sheet.jpg",
+"size": 1667892,
+"sha256": "b710b4a8db4adbc6c2b99bbe176ad4427e4562b64f7fb1270f1a3cfbe21e6ab4",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/1_arrival.jpg",
+"size": 378578,
+"sha256": "92f17a1d1ebc960e4fde0a84e52c5038e138699bc112772c9de0dd8561534f90",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/2_wide.jpg",
+"size": 400357,
+"sha256": "2924648608bff06e7395e12df141ed680378950501759c1ad79ea9cd26f48f31",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/3_detail.jpg",
+"size": 420518,
+"sha256": "4581771810a7f026f33103bc469db7145268c50112d445951a1cb01657158eb8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Detail.jpg",
+"size": 278911,
+"sha256": "212679fc2f7ace4299275422212c36b20c83ff7351203f140a2d429463e56aaf",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Entrance.jpg",
+"size": 319715,
+"sha256": "499c397beaedf2c718b5c5c19eb965c722b16f23c03c3140e92f9a6dc683d4d8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Group.jpg",
+"size": 410714,
+"sha256": "0235e4e8613088a96e539410874cfc71f79a936448ea614af47447e221d7bb30",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 428258,
+"sha256": "d71f43beaff64a186d6aae9a0d8ea18f23dd4259fa92ed828e3175c5ffe17e29",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 540962,
+"sha256": "1238b1f06f60afa4b77d9838565fc6a268166e4d9f00c2a9636579ca1c107518",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 241150,
+"sha256": "64a9216a08177202c02963b9f8af1ba2f4d88b3ea7cc4721b3fed54b230db83b",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 300922,
+"sha256": "5bc356e46188871ba3e4c00574684a999be058a63663bedae987ff08696b4d60",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 205971,
+"sha256": "59d447320cf2a036bf00e19145f04e0277d7281bf75546244bcadf2fdff4483f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 354469,
+"sha256": "b8a1d61c220b821291fe7923f31e5b6cb64a5342c79bb426d135490dfb985d6f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/RF_Cam_Wide.jpg",
+"size": 432719,
+"sha256": "4c7d21856c11d2ca972f256ffe95f8c8ddfbc78725f2cf5dd9d73bab5822f3ab",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/plan.jpg",
+"size": 382409,
+"sha256": "29925af40d60b1ed2c46c3e34fdfda53ecbe6a19c80ba5c92a97b4ca07472f84",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_tiny_kitchen/stills_final/stills.json",
+"size": 1952,
+"sha256": "5490082e375c72fb45adff6eed2b3892e94bfa11c8b90378708734284df51312",
+"parts": 0
+}
+]
