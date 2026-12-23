@@ -1,0 +1,415 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "hotel",
+ "scene": "maze_04",
+ "tag": "maze_04",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/maze_04/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:09:27",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 702.0,
+  "measure_after": 1.7,
+  "checks": 70.4,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 774.8
+ },
+ "tris_before": {
+  "objects": 5047,
+  "tris": 82048,
+  "tris_with_instances": 82048
+ },
+ "script": "/workspace/job/refine/lot/hotel/refine_hotel.py",
+ "refine": {
+  "changed": [
+   "film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 45 ceiling panels left at their own power and colour",
+   "plaster coving under the ceiling on 28 wall faces (above head height)",
+   "2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+   "ceiling services: 8 sprinkler heads, 1 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+   "14 switch and socket plates on the walls",
+   "surface life spliced into 8 of the scene's 13 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "4932 grains of grit and fluff along the foot of the walls, bunched in the corners",
+   "arrises rounded on 4439 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 600 left: scaled, smooth or soft things)",
+   "dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+   "tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials",
+   "Washer_21_26_+00_Dial: knob rebuilt (knob)",
+   "Washer_53_73_+00_Dial: knob rebuilt (knob)",
+   "Washer_21_26_-60_Dial: knob rebuilt (knob)",
+   "Washer_53_73_-60_Dial: knob rebuilt (knob)",
+   "Washer_21_26_+60_Dial: knob rebuilt (knob)",
+   "Washer_53_73_+60_Dial: knob rebuilt (knob)",
+   "Washer_22_30_+00_Dial: knob rebuilt (knob)",
+   "Washer_50_68_+00_Dial: knob rebuilt (knob)",
+   "Washer_22_30_-60_Dial: knob rebuilt (knob)",
+   "Washer_50_68_-60_Dial: knob rebuilt (knob)",
+   "Washer_22_30_+60_Dial: knob rebuilt (knob)",
+   "Washer_50_68_+60_Dial: knob rebuilt (knob)",
+   "Washer_21_26_+01_Dial: knob rebuilt (knob)",
+   "Washer_53_73_+01_Dial: knob rebuilt (knob)",
+   "Washer_20_25_+60_Dial: knob rebuilt (knob)",
+   "Washer_53_72_+60_Dial: knob rebuilt (knob)",
+   "Washer_55_75_+60_Dial: knob rebuilt (knob)",
+   "Washer_21_26_-61_Dial: knob rebuilt (knob)",
+   "Washer_53_73_-61_Dial: knob rebuilt (knob)",
+   "Washer_21_26_+61_Dial: knob rebuilt (knob)",
+   "Washer_53_73_+61_Dial: knob rebuilt (knob)",
+   "Washer_22_30_+01_Dial: knob rebuilt (knob)",
+   "Washer_50_68_+01_Dial: knob rebuilt (knob)",
+   "Washer_22_29_+60_Dial: knob rebuilt (knob)",
+   "Washer_50_67_+60_Dial: knob rebuilt (knob)",
+   "Washer_58_77_+60_Dial: knob rebuilt (knob)",
+   "Washer_22_30_-61_Dial: knob rebuilt (knob)",
+   "Washer_50_68_-61_Dial: knob rebuilt (knob)",
+   "Washer_18_22_-60_Dial: knob rebuilt (knob)",
+   "Washer_21_27_-60_Dial: knob rebuilt (knob)",
+   "Washer_56_76_-60_Dial: knob rebuilt (knob)",
+   "Washer_22_30_+61_Dial: knob rebuilt (knob)",
+   "Washer_50_68_+61_Dial: knob rebuilt (knob)",
+   "Washer_16_19_-60_Dial: knob rebuilt (knob)",
+   "Washer_23_31_-60_Dial: knob rebuilt (knob)",
+   "Washer_59_78_-60_Dial: knob rebuilt (knob)",
+   "Washer_20_25_+61_Dial: knob rebuilt (knob)",
+   "Washer_53_72_+61_Dial: knob rebuilt (knob)",
+   "Washer_55_75_+61_Dial: knob rebuilt (knob)",
+   "Washer_20_25_+00_Dial: knob rebuilt (knob)",
+   "Washer_53_72_+00_Dial: knob rebuilt (knob)",
+   "Washer_55_75_+00_Dial: knob rebuilt (knob)",
+   "Washer_22_29_+61_Dial: knob rebuilt (knob)",
+   "Washer_50_67_+61_Dial: knob rebuilt (knob)",
+   "Washer_58_77_+61_Dial: knob rebuilt (knob)",
+   "Washer_22_29_+00_Dial: knob rebuilt (knob)",
+   "Washer_50_67_+00_Dial: knob rebuilt (knob)",
+   "Washer_58_77_+00_Dial: knob rebuilt (knob)",
+   "Washer_18_22_-61_Dial: knob rebuilt (knob)",
+   "Washer_21_27_-61_Dial: knob rebuilt (knob)",
+   "Washer_56_76_-61_Dial: knob rebuilt (knob)",
+   "Washer_18_22_+00_Dial: knob rebuilt (knob)",
+   "Washer_21_27_+00_Dial: knob rebuilt (knob)",
+   "Washer_56_76_+00_Dial: knob rebuilt (knob)",
+   "Washer_16_19_-61_Dial: knob rebuilt (knob)",
+   "Washer_23_31_-61_Dial: knob rebuilt (knob)",
+   "Washer_59_78_-61_Dial: knob rebuilt (knob)",
+   "Washer_20_25_+01_Dial: knob rebuilt (knob)",
+   "Washer_53_72_+01_Dial: knob rebuilt (knob)",
+   "Washer_55_75_+01_Dial: knob rebuilt (knob)",
+   "Washer_16_19_+00_Dial: knob rebuilt (knob)",
+   "Washer_23_31_+00_Dial: knob rebuilt (knob)",
+   "Washer_59_78_+00_Dial: knob rebuilt (knob)",
+   "Washer_22_29_+01_Dial: knob rebuilt (knob)",
+   "Washer_50_67_+01_Dial: knob rebuilt (knob)",
+   "Washer_58_77_+01_Dial: knob rebuilt (knob)",
+   "Washer_20_25_-60_Dial: knob rebuilt (knob)",
+   "Washer_53_72_-60_Dial: knob rebuilt (knob)",
+   "Washer_55_75_-60_Dial: knob rebuilt (knob)",
+   "Washer_18_22_+01_Dial: knob rebuilt (knob)",
+   "Washer_21_27_+01_Dial: knob rebuilt (knob)",
+   "Washer_56_76_+01_Dial: knob rebuilt (knob)",
+   "Washer_22_29_-60_Dial: knob rebuilt (knob)",
+   "Washer_50_67_-60_Dial: knob rebuilt (knob)",
+   "Washer_58_77_-60_Dial: knob rebuilt (knob)",
+   "Washer_16_19_+01_Dial: knob rebuilt (knob)",
+   "Washer_23_31_+01_Dial: knob rebuilt (knob)",
+   "Washer_59_78_+01_Dial: knob rebuilt (knob)",
+   "Washer_18_22_+60_Dial: knob rebuilt (knob)",
+   "Washer_21_27_+60_Dial: knob rebuilt (knob)",
+   "story: receipt note: a note on the floor"
+  ],
+  "kept": [
+   "camera 1_arrival",
+   "camera 2_wide",
+   "camera 3_detail",
+   "camera plan",
+   "skirting: the scene has its own",
+   "door casings: the scene has its own",
+   "45 lights of the scene (its own light set, as saved)",
+   "32 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Art, Doors, Layout and Export collections: unmoved"
+  ],
+  "cameras": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Detail",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_01_high",
+   "RF_Cam_Story_01_ots"
+  ],
+  "lights": [
+   {
+    "role": "fill: a white bounce under the ceiling, about a tenth of the key",
+    "kind": "AREA"
+   },
+   {
+    "role": "key: the wall lights and table lamps (the scene's own practicals)",
+    "kind": "POINT"
+   },
+   {
+    "name": "L_tube_0",
+    "kind": "AREA",
+    "role": "key (the scene's own)",
+    "watts": 60.0
+   }
+  ],
+  "notes": [
+   "scene read: 5039 Art meshes, 13 materials, 32 colliders from COL_ objects (30 wall, 1 floor, 1 ceiling, 0 step, 0 furniture boxes), 6 layout points, 45 lights that render, 4 cameras",
+   "cameras not placed (no clear spot found): RF_Cam_Group",
+   "camera 2_wide: no still (cutaway camera above the roof, and the roof is on)",
+   "no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+   "left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+   "storycam: shot 1 (establishing, place) not placed: closed frame x38, against or inside geometry x22, a blank wall x21",
+   "storycam: shot 2 (entrance, arrival) not placed: against or inside geometry x17, closed frame x13",
+   "storycam: shot 3 (reveal, wrong) not placed: outside the set x76, against or inside geometry x22, subject blocked x9",
+   "storycam: shot 8 (leading, walls) not placed: subject blocked x53, against or inside geometry x6, closed frame x1"
+  ],
+  "checks": {
+   "story_prop_penetration_mm_max": 0.0
+  }
+ },
+ "added_objects": 458,
+ "cameras": {
+  "kept": [
+   "1_arrival",
+   "2_wide",
+   "3_detail",
+   "plan"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 5335,
+  "tris": 561172,
+  "tris_with_instances": 659812
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.278,
+     "objects": 18,
+     "top_object": "DoorLeaf_entry",
+     "top_share": 0.174,
+     "plane_share": 0.34,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 2.7
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.257,
+     "objects": 41,
+     "top_object": "Skin_Paint_Upper",
+     "top_share": 0.104,
+     "plane_share": 0.417,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 3.52
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.208,
+     "objects": 41,
+     "top_object": "Skin_Paint_Upper",
+     "top_share": 0.222,
+     "plane_share": 0.34,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 3.03
+    },
+    "1_arrival": {
+     "miss": 0.417,
+     "objects": 40,
+     "top_object": "Skin_Paint_Upper",
+     "top_share": 0.132,
+     "plane_share": 0.139,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 3.34
+    },
+    "2_wide": {
+     "note": "the family script leaves it out"
+    },
+    "3_detail": {
+     "miss": 0.292,
+     "objects": 41,
+     "top_object": "Washer_0_0_+61_Front",
+     "top_share": 0.049,
+     "plane_share": 0.59,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 1.82
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.16,
+     "objects": 28,
+     "top_object": "Washer_0_0_+00_Front",
+     "top_share": 0.229,
+     "plane_share": 0.653,
+     "thing_share": 0.229,
+     "one_plane": false,
+     "median_m": 0.57
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.778,
+     "objects": 11,
+     "top_object": "Skin_Vinyl_Floor",
+     "top_share": 0.118,
+     "plane_share": 0.132,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 3.93
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.576,
+     "objects": 7,
+     "top_object": "Skin_Vinyl_Floor",
+     "top_share": 0.257,
+     "plane_share": 0.34,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 1.03
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.722,
+     "objects": 2,
+     "top_object": "Skin_Vinyl_Floor",
+     "top_share": 0.194,
+     "plane_share": 0.278,
+     "thing_share": 0.083,
+     "one_plane": true,
+     "median_m": 0.29
+    },
+    "RF_Cam_Story_05_ots": {
+     "miss": 0.174,
+     "objects": 18,
+     "top_object": "Washer_2_3_-61_Front",
+     "top_share": 0.285,
+     "plane_share": 0.646,
+     "thing_share": 0.285,
+     "one_plane": false,
+     "median_m": 1.14
+    },
+    "plan": {
+     "miss": 0.688,
+     "objects": 13,
+     "top_object": "Skin_Vinyl_Floor",
+     "top_share": 0.125,
+     "plane_share": 0.181,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 27.0
+    }
+   }
+  },
+  "materials": {
+   "objects": 5304,
+   "materials": 33,
+   "fallback_given": {
+    "count": 1,
+    "list": [
+     {
+      "object": "RF_Maze04_Grit",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 5.7,
+   "cameras": 64.6
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 7111486,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 5153 objects, 82048 triangles, 4 cameras",
+  "1s note: scene read: 5039 Art meshes, 13 materials, 32 colliders from COL_ objects (30 wall, 1 floor, 1 ceiling, 0 step, 0 furniture boxes), 6 layout points, 45 lights that render, 4 cameras",
+  "2s note: cameras not placed (no clear spot found): RF_Cam_Group",
+  "2s changed: film light: evening. Daylight off, the street's sodium glow on; 0 ceiling cans at 60 %, the chandelier at 90 %, 0 wall and table lamps at 320 % and warmer, a white bounce under the ceiling; 45 ceiling panels left at their own power and colour",
+  "2s changed: plaster coving under the ceiling on 28 wall faces (above head height)",
+  "2s changed: 2 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)",
+  "2s changed: ceiling services: 8 sprinkler heads, 1 smoke detectors, 0 air diffusers (the scene's own kinds kept)",
+  "3s changed: 14 switch and socket plates on the walls",
+  "3s changed: surface life spliced into 8 of the scene's 13 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "4s changed: 4932 grains of grit and fluff along the foot of the walls, bunched in the corners",
+  "4s changed: arrises rounded on 4439 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 600 left: scaled, smooth or soft things)",
+  "4s changed: dust laid on 0 light-fitting materials (grey on every upward surface, broken by noise) and 0 strands of old cobweb on the chandelier",
+  "4s changed: tarnish in the hollows and fingerprints (greasy smudges in the roughness) on 1 brass and gilt materials",
+  "7s note: camera 2_wide: no still (cutaway camera above the roof, and the roof is on)",
+  "7s note: no Poly Haven asset was added by this script (the scene's own are listed in its docs/renders/<scene>/README.md)",
+  "7s note: left out, still to do for the film standard: glazing in the shop fronts, the newsstand's papers, a fire exit sign that works",
+  "68s interface: found 588 devices: control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob, control/knob",
+  "71s interface: 0 screens rebuilt (0 live feeds)",
+  "240s interface: 80 controls rebuilt",
+  "263s storycam: plan: 9 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "273s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "331s storycam: placed 0 of 1 shots (3602 rays)",
+  "343s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "355s storycam: placed 0 of 1 shots (668 rays)",
+  "368s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "415s storycam: placed 0 of 1 shots (1427 rays)",
+  "438s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "495s storycam: placed 1 of 1 shots (3407 rays)",
+  "506s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "520s storycam: placed 1 of 1 shots (1281 rays)",
+  "594s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "628s storycam: placed 0 of 1 shots (3036 rays)",
+  "633s storycam: set 16.4 x 16.0 x 3.0 m, interior, floor 0.00; 5 doors, 8 entries, 46 lights, 46 lamps, 0 mirrors",
+  "673s storycam: placed 1 of 1 shots (2793 rays)",
+  "702s lotstory: story round 695s: 1 props, 80 devices, 5 cameras",
+  "774s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "774s checks: 0 images relinked, 0 missing, 1 objects given a fallback material, 0 black materials",
+  "775s saved refined.blend: 82048 -> 561172 triangles, 458 objects added"
+ ]
+}
