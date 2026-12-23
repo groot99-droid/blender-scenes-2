@@ -1,0 +1,98 @@
+[
+{
+"path": "out/esc/man-eater/laundry/laundry.final.ok",
+"size": 70,
+"sha256": "7a12bb4d9c3e848f854630ddcbe98bfaf94b62d904d4e1c0d02523534e2fd4d3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/logs/sheet.log",
+"size": 176,
+"sha256": "0a2b86e9fa7cf1387e185acd4a551a86781742da91e6b2de94c19f7f1e0d0cc8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/logs/stills_final.log",
+"size": 2904,
+"sha256": "3064765d05a30bc8e952d2984591ef849fa79190d1c87d368266a4a7b1e32d6d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/sheet.jpg",
+"size": 1101574,
+"sha256": "c55b5c532e4305ba784f1c051797c1a3793acf90f72e204b42cafcd2c6194820",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Detail.jpg",
+"size": 248384,
+"sha256": "32b1ac49b80ea17a98871e9ae512b92af636a238680b71151aaad27367de5902",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Entrance.jpg",
+"size": 354968,
+"sha256": "91e06ee3c16598746ea1198f2219e38744d1d42083a05c730fab7bc577aa3d0e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Fix_Machines.jpg",
+"size": 331959,
+"sha256": "106d8bcbc5c3b95c126266582d7f2842fe0580f3ce75734949623818c4c2175e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Fix_SouthWall.jpg",
+"size": 384941,
+"sha256": "108139712c49ef9a95e8b7125e0fd758c4762aa04c396201b9cbe9b1bbb1d2a9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Group.jpg",
+"size": 265574,
+"sha256": "c766752a6d698acf629301b5d1cc2432bef43fcaed8ce636226aaf7619efb1d4",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 403215,
+"sha256": "a5778bf66b25ddeaf017b9d685398e120bf9aacd7d2186e3b362982c42d5da16",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 353191,
+"sha256": "49b8d6726c0ecd364d709217014790f6ea0e11d4a9d579e4443ddbc5ac0902b4",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 333173,
+"sha256": "a034ab99e07d3e2273092be39fb8bc8f1cb2b3cfcc413cad322af70b23f20ee9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 395617,
+"sha256": "64d2560bb3220432f3e4998b86f095d074f5b32f491620ae91cfc17319bf0bd6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/RF_Cam_Wide.jpg",
+"size": 371832,
+"sha256": "b1109a7cf1809f96751d70634363149f34e79f588aae83c92ee897ef31cece7b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/d5_duty_laundry.jpg",
+"size": 363589,
+"sha256": "032eb16449e8c03faaf3e884d185cf34769d7bcb7f7407946a95a34ca8e036d6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/laundry/stills_final/stills.json",
+"size": 1731,
+"sha256": "245c13b133870a67d91b80630473609bb0d744726612d5e296d9978bf54c7350",
+"parts": 0
+}
+]
