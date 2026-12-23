@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/lira-calyx/storm-outpost/logs/sheet.log",
+"size": 183,
+"sha256": "ab6d8b6502d8e7eb425a691f8d845515c05c8c90f97207f47607764a19638e52",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/logs/stills_final.log",
+"size": 3683,
+"sha256": "122550fcba5e46467a2ceee4504d584311bef27531f02502a485fb4b944d0c05",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/sheet.jpg",
+"size": 1476582,
+"sha256": "796c06ce36b5e13b7a3f4d3a4bacbb3f5b98205c9f0438c1d679730f8dfaa6f0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Detail.jpg",
+"size": 490884,
+"sha256": "1d2132623c2ccbbe69d4e18b35bff58ae4ea5f4c4d21b85f97b19c1dc63a1a84",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Entrance.jpg",
+"size": 436709,
+"sha256": "c8d0ebc546703dd2672d429750df5cf84e6170d46f693b487c962682aa1b3053",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Fix_HutInside.jpg",
+"size": 524996,
+"sha256": "68a9e3475845a781cce7fecee6ebbf1274bddbbc6811696cf3bc9c2a3509d247",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Group.jpg",
+"size": 441958,
+"sha256": "389af02f6344c30ce8717c7df52a5eb88b903394930bf10f3d494cefbed24edf",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 485452,
+"sha256": "131f45bbb03f3de25044eeec489eb6966b7c4b39ec568c4768b3d1409eb91179",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 419658,
+"sha256": "345f788f7c3a80c6d2cd2773cf9a7dc2335d2e600a6808e119626b6d12eeb9ee",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 139548,
+"sha256": "1d56a9d67ba9603eddba44855a292102d055317cfa7fab0493226336156fdc02",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 382785,
+"sha256": "9ceb8750610946f23b7e07218cc7fda1ae4538c30f43738a9685160f913392fb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 295681,
+"sha256": "073e7ac2a8cbe0186eeafaf9f702d724127fe21e0fbc5d2689abc0ed0c858e67",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 262702,
+"sha256": "69d0ec99aa492137cec41e197a1f2d506c2bce263bf0a9370e488fb41703b191",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_07_high.jpg",
+"size": 650049,
+"sha256": "5184c6ff44b83f2687cc014971f3631791661421451b7f29db3d3dc602978b38",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Wide.jpg",
+"size": 508346,
+"sha256": "d604a6870dacb8030e0bbd0012393f63c48ee506c6e3e579443f7257fac5bd4f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/b1-outpost.jpg",
+"size": 610952,
+"sha256": "3e7b0da9f881179ef65d69d8e1559696131243469fc11d58c8b1e2528776c88a",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/stills_final/stills.json",
+"size": 1861,
+"sha256": "1b2051ed01b29449f6587495b6717d326796d61925f9dd1a75679b7b7b40a4dc",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/storm-outpost/storm-outpost.final.ok",
+"size": 70,
+"sha256": "ca6f94a873694d5daedae98c3ab0d7e2a2f61c324baad34cbfeeae18c4ebd50f",
+"parts": 0
+}
+]

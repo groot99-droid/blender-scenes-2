@@ -1,0 +1,50 @@
+00:00.828  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/storm-outpost/refined.blend"
+00:01.896  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.199  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+01:16.059  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 74s
+01:20.167  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+02:06.568  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 51s
+02:10.600  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+02:13.937  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+EXPOSURE RF_Cam_Fix_HutInside: mean 0.074, +2.07 EV gives 0.202
+03:41.104  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Fix_HutInside.jpg'
+RENDERED RF_Cam_Fix_HutInside in 95s
+03:44.622  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+04:38.268  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 57s
+04:42.608  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+05:32.191  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 54s
+05:35.706  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+06:31.726  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 60s
+06:34.825  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+07:32.334  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 61s
+07:34.925  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+08:22.404  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 50s
+08:25.300  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+09:18.271  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 56s
+09:21.543  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+09:24.414  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+EXPOSURE RF_Cam_Story_06_insert: mean 0.093, +1.60 EV gives 0.176
+10:37.593  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 79s
+10:40.809  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+11:16.278  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 39s
+11:18.974  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+11:57.628  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 41s
+12:00.478  render           | Saved: '/tmp/cat_probe_luhqhoe5/probe.jpg'
+12:42.317  render           | Saved: '/workspace/job/out/esc/lira-calyx/storm-outpost/stills_final/b1-outpost.jpg'
+RENDERED b1-outpost in 45s
+CAT DONE /workspace/job/out/esc/lira-calyx/storm-outpost/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
