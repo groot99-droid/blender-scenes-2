@@ -1,0 +1,78 @@
+00:01.680  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/knotholm-walk/built.blend"
+[rf    0s] built scene: 32 objects, 2248 triangles, 1 cameras
+[rf    0s] esc people-of-the-bark/knotholm-walk: exterior, 12 pieces, 8 props, 1 scenes, tier 3
+19:26:35 | INFO: Data are loaded, start creating Blender stuff
+19:26:35 | INFO: Blender create Mesh node dwelling
+19:26:36 | INFO: glTF import finished in 0.71s
+[rf   37s] prop RF_knotholm_walk_Prop_home-mid: 1 objects from dwelling.glb
+19:26:36 | INFO: Data are loaded, start creating Blender stuff
+19:26:36 | INFO: Blender create Mesh node lichen-lantern
+19:26:37 | INFO: glTF import finished in 0.75s
+[rf   38s] prop RF_knotholm_walk_Prop_lantern-1: 1 objects from lichen-lantern.glb
+19:26:37 | INFO: Data are loaded, start creating Blender stuff
+19:26:37 | INFO: Blender create Mesh node pells-lantern
+19:26:38 | INFO: glTF import finished in 0.55s
+[rf   38s] prop RF_knotholm_walk_Prop_pells-lantern: 1 objects from pells-lantern.glb
+[rf   38s] props: 8 swapped, 0 without a usable model
+[rf   72s] interface: found 0 devices: 
+[rf   72s] storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   72s] storycam: set 60.6 x 60.6 x 30.6 m, exterior, floor -0.30; 1 doors, 1 entries, 6 lights, 0 lamps, 0 mirrors
+[rf   73s] storycam: placed 4 of 14 shots (22718 rays)
+[rf   81s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf   81s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   81s] patch 0 hide 2 objects with what hangs on them (2): RF_knotholm_walk_Solid_groove-frost-1, RF_knotholm_walk_Solid_groove-frost-2
+[rf   81s] patch 1 hide 2 objects with what hangs on them (2): RF_knotholm_walk_Solid_temple-knot, RF_knotholm_walk_Solid_knot-doorway
+19:27:21 | INFO: Data are loaded, start creating Blender stuff
+19:27:21 | INFO: Blender create Mesh node knot-sanctum
+19:27:22 | INFO: glTF import finished in 0.64s
+[rf   82s] prop RF_Fix_Temple_1: 1 objects from knot-sanctum.glb
+[rf   82s] patch 2 add_model 1 copies of prop people-of-the-bark/knot-sanctum, 12.34 x 7.58 x 12.60 m: RF_Fix_Temple_1
+[rf   82s] patch 3 move RF_knotholm_walk_PropFit_pells-lantern to [-19.5, 5.5, 8.0]
+[rf   82s] patch 4 move RF_knotholm_walk_PropFit_lantern-1 to [-8.8, 5.0, 10.15]
+[rf   82s] patch 5 light_set lt-c5_temple-glow-lantern-1
+[rf   82s] patch 6 light_add RF_Fix_Light_Lantern1 POINT 4000
+[rf   82s] patch 7 duplicate 1 copies of RF_knotholm_walk_PropFit_home-mid: RF_Fix_Home_1
+19:27:22 | INFO: Data are loaded, start creating Blender stuff
+19:27:22 | INFO: Blender create Mesh node sap-jar
+19:27:22 | INFO: glTF import finished in 0.61s
+[rf   83s] prop RF_Fix_SapJar_1: 1 objects from sap-jar.glb
+[rf   83s] patch 8 add_model 1 copies of prop people-of-the-bark/sap-jar, 3.79 x 3.74 x 3.40 m: RF_Fix_SapJar_1
+[rf   83s] patch 9 add_model 1 copies of prop people-of-the-bark/sap-jar, 2.58 x 2.59 x 2.20 m: RF_Fix_SapJarSmall_1
+19:27:22 | INFO: Data are loaded, start creating Blender stuff
+19:27:22 | INFO: Blender create Mesh node ladder
+19:27:23 | INFO: glTF import finished in 0.48s
+[rf   83s] prop RF_Fix_StepLadder_1: 1 objects from ladder.glb
+[rf   83s] patch 10 add_model 2 copies of prop man-eater/ladder, 0.13 x 0.63 x 3.30 m: RF_Fix_StepLadder_1, RF_Fix_StepLadder_2
+[rf   83s] patch 11 rotate RF_Fix_StepLadder_1 euler [10, 0, 90]
+[rf   83s] patch 12 rotate RF_Fix_StepLadder_2 euler [10, 0, 90]
+[rf   83s] patch 13 light_add RF_Fix_Light_PellGlow POINT 500
+[rf   83s] patch 14 light_set lt-c5_temple-pells-lantern
+[rf   83s] patch 15 light_add RF_Fix_Light_PellKey POINT 2500
+[rf   83s] patch 16 light_add RF_Fix_Light_Lichen1 POINT 500
+[rf   83s] patch 17 light_add RF_Fix_Light_Lichen2 POINT 500
+[rf   83s] patch 18 light_add RF_Fix_Light_Lichen3 POINT 500
+[rf   83s] patch 19 light_add RF_Fix_Light_Lichen4 POINT 500
+[rf   83s] patch 20 light_add RF_Fix_Light_Door1 POINT 250
+[rf   83s] patch 21 light_add RF_Fix_Light_Door2 POINT 250
+[rf   83s] patch 22 light_add RF_Fix_Light_Door3 POINT 250
+[rf   83s] patch 23 light_add RF_Fix_Light_Door4 POINT 250
+[rf   83s] patch 24 light_add RF_Fix_Light_TempleGlow POINT 1500
+[rf   83s] patch 25 exposure -2.10 -> -1.60
+[rf   83s] patch 26 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   84s] patch 27 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   84s] patch 28 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf   84s] patch 29 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf   84s] patch 30 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf   84s] patch 31 camera_pose RF_Cam_Story_02_low: position 1 of 3 accepted
+[rf   84s] patch 32 camera_pose RF_Cam_Story_04_dutch: position 1 of 3 accepted
+[rf   84s] patch 33 camera_pose c5_temple: position 1 of 3 accepted
+[rf   84s] patch 34 camera_add RF_Cam_Fix_Temple: position 1 of 3 accepted
+[rf   84s] patch 35 camera_skip RF_Cam_Story_03_insert: a lantern cap fills the frame, the painted saying does not read
+[rf   84s] patch knotholm-walk.json: 36 of 36 ops done, 0 failed
+Info: Packed 3 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   84s] saved refined.blend: 2248 -> 1220968 triangles, 47 objects added
+[rf   84s] REFINE OK people-of-the-bark/knotholm-walk in 84s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
