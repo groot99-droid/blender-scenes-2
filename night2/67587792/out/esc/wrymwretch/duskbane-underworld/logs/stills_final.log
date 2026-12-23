@@ -1,0 +1,49 @@
+00:00.704  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/duskbane-underworld/refined.blend"
+00:03.385  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:20.283  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+02:21.802  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 138s
+02:28.537  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+04:06.298  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 104s
+04:12.838  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+06:05.315  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 119s
+06:12.375  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+07:50.118  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 105s
+07:56.804  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+09:48.581  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 118s
+09:55.009  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+11:47.904  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 119s
+11:55.132  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+13:49.512  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 122s
+14:00.163  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+16:26.718  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 157s
+16:37.851  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+18:42.109  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 135s
+18:49.030  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+20:28.255  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_07_leading.jpg'
+RENDERED RF_Cam_Story_07_leading in 106s
+20:34.825  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+22:08.030  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 100s
+22:14.161  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+23:21.613  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/s_duskbane_halls.jpg'
+RENDERED s_duskbane_halls in 74s
+23:28.049  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+25:00.622  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/s_forbidden_chamber.jpg'
+RENDERED s_forbidden_chamber in 99s
+25:10.211  render           | Saved: '/tmp/cat_probe_j03f5cw9/probe.jpg'
+27:53.513  render           | Saved: '/workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final/s_underworld_tunnels.jpg'
+RENDERED s_underworld_tunnels in 173s
+CAT DONE /workspace/job/out/esc/wrymwretch/duskbane-underworld/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

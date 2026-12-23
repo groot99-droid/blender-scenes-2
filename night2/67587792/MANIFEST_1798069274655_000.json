@@ -1,0 +1,116 @@
+[
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/duskbane-underworld.final.ok",
+"size": 70,
+"sha256": "34cc92857074004ceeaffb1d82d01c83dd8027aeb2e4780d4819ecc22223cb74",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/logs/sheet.log",
+"size": 189,
+"sha256": "af57ab8c813775f97a3ff28e36f1742da231aee76eb95b0bfb09917fc854baad",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/logs/stills_final.log",
+"size": 3750,
+"sha256": "e6d9a510b79c1b22cf18cee8c2ea61c3d8c7f544823b042545c843b53c401834",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/sheet.jpg",
+"size": 2273151,
+"sha256": "5289d25ce0bd774126a6c63102a8921fd99121316340814045f8879e0737692f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Detail.jpg",
+"size": 508051,
+"sha256": "610ef3452554482dfd215e4601d2f5f7b9c95027a0a4cc3fcbe6cb5cf4343663",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Entrance.jpg",
+"size": 681778,
+"sha256": "5af7e592e3472a618e266e667d4fc87c3584a35122ee1c8d6e49f29c47de7bc3",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Group.jpg",
+"size": 656640,
+"sha256": "b8effa6c21a73f7dad1a72d819e307e723effe7588c020634d2ceb781b87e9e5",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 696401,
+"sha256": "f0de9efb79064157bdad3868e0ea61c3cc7a5d7a38f89e6df373c6865cfa2f63",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 438781,
+"sha256": "4b8a44a6002107a8f0c2da50069c59b9f33640664f9242784766b07112be9bfc",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 681671,
+"sha256": "7864adea1b91f8cfdd07624e5d1b812645eadc13401b6bc35e238f660bd66239",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 540260,
+"sha256": "3db9c026033a29c46989517bd65c9603d1d4adc866777dc2e3b84de3e3989692",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 314032,
+"sha256": "bea266e3df0aa0d581b963659c7f681031f582899a291e22629981e83aaeb318",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 338295,
+"sha256": "da5319cfede64a383ddf4bd2739f19a93e208579cd693e3a6166bdee561c8579",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Story_07_leading.jpg",
+"size": 652076,
+"sha256": "599dc618d0e6e4e9a77cc38a3a8a4f896a1ff3b434b95ba4b3c52052dbe1ad85",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/RF_Cam_Wide.jpg",
+"size": 698180,
+"sha256": "e90a7f966f7d9c98131ab0f0e8cf69416806f9250b03e3d5a1aa463c3c1027ea",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/s_duskbane_halls.jpg",
+"size": 726296,
+"sha256": "496345923939a209718214bfa37ac4e7b39677965d248900cf7bd1f5cf32ffa0",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/s_forbidden_chamber.jpg",
+"size": 703654,
+"sha256": "dba5f9305e5cb139fe2368f103ba32bd7f62659900c3c811d46d24b4ddbc0f6e",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/s_underworld_tunnels.jpg",
+"size": 711467,
+"sha256": "7fa9175144aa9dfbd3bb03425fe5b652c911bbb63201ac289a77624ac8160bcc",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/duskbane-underworld/stills_final/stills.json",
+"size": 1998,
+"sha256": "96603298d36b7083fa944692d8f8d0e5c0f049ac38fec5a3862fcd8db81f8d9a",
+"parts": 0
+}
+]
