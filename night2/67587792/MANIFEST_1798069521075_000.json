@@ -1,0 +1,152 @@
+[
+{
+"path": "out/wdi/outskirts_trapper/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/build.json",
+"size": 180,
+"sha256": "6e01ad2e24ded13fb5b803495832f108d3f9c912e4751ac6b9897f22fef1db80",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/build.log",
+"size": 1883,
+"sha256": "5d5f4f7840aaa2f733f803b80466ba7946b1c07a1109af9c70f1a43fa28010a4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/logs/build.log",
+"size": 221,
+"sha256": "1df0b4319ea774578d9404b43cb1f7ab0fea45eabf0197a4ca5e49fd0d6d6069",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/logs/refine.log",
+"size": 2941,
+"sha256": "c14204b25bf024146fdd4b9868471dd29de5dacdb422d806187e9c2f41ef1ba2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/logs/sheet_r1.log",
+"size": 179,
+"sha256": "166cb6251db96734e23e49eb99b5ebf9d50b078fe37d529e211001266841b013",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/logs/stills_r1.log",
+"size": 3874,
+"sha256": "1c7cd740856c8ddccfd55b644e5186613466ef16f059901aa57f43b36c5d83aa",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/outskirts_trapper.ok",
+"size": 142,
+"sha256": "13a36716a8458553c025bd45fc2eb88c1912cbb1d05fb0558575861ac1fd823a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/refine.json",
+"size": 46040,
+"sha256": "cf6619f3faff3fd86054965353b6e84476ad88b56368e6df41e909499846fb42",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/refined.blend",
+"size": 621039051,
+"sha256": "14f81e12fbd2a2f683cfe539a041a3fbd1c2a638c2e889035a402cf90d24ba04",
+"parts": 7
+},
+{
+"path": "out/wdi/outskirts_trapper/sheet_r1.jpg",
+"size": 1073822,
+"sha256": "a86791c3785751be9cdaee991d5c14c4ed92fd892f26ca0ac697d102eaece028",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/shotlist.json",
+"size": 4933,
+"sha256": "aaa3b977b7f599c5ae5b20d29a410fd4bbc63bc413f4a98786967ac7e87a6caa",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Approach.jpg",
+"size": 351729,
+"sha256": "dd71223409f1487f1a07e826fbb508ca568d7618c42c99631f3f5d9b61cd8a9c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Door.jpg",
+"size": 520822,
+"sha256": "6559106e7886e700576155f7856a6b12a0ad00439a50df0c4d5b831157c57a3c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Hero.jpg",
+"size": 377163,
+"sha256": "bce199f613679e0981739c745809903decfabda8c261e6d2dcd8054d6b9a9c75",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Reverse.jpg",
+"size": 512803,
+"sha256": "cca3eba71590e369d9eb0702d1ac33466e4ba1b40078507820d8ded3a83c40ae",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 535400,
+"sha256": "a89e61588fe8d7fd70ec6ca7ee13ffdf1f876aa2058672d6b294e0e2445cf77f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 408208,
+"sha256": "6d8d923fe1483dcdea2920eb328cbfa3ab5160f54d66cc912b8b143ff9419367",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 299117,
+"sha256": "149cd596c50651b7a7bedfa6825760fd639f0241aba00686d0120cf2e0164cf4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_04_leading.jpg",
+"size": 284149,
+"sha256": "a9c1e7f1016a30f5e048cd1a371cf70e0de357737ecf2e8f7c8dff3e6b881650",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_05_silhouette.jpg",
+"size": 200292,
+"sha256": "66605454e7062e247f230030d1a339f9f3aa3106230072234f59a8a051144f5a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/RF_Cam_Wide.jpg",
+"size": 369602,
+"sha256": "36f6a576d8153d6d88bbd06a375ffb60071dddef08e14c8144654cfacc559374",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_r1/stills.json",
+"size": 4392,
+"sha256": "dc2033dd98955007815e162616589f921a6f84c892e996bfe54a376b099e9133",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

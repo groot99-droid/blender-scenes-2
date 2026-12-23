@@ -1,0 +1,53 @@
+00:00.737  blend            | Read blend: "/workspace/job/out/wdi/outskirts_trapper/refined.blend"
+00:04.940  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+SKIPPED HM_StillCam: a village camera that frames another outskirts site
+00:10.309  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+01:40.606  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Approach.jpg'
+RENDERED RF_Cam_Approach in 96s
+01:43.944  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+03:58.472  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Door.jpg'
+RENDERED RF_Cam_Door in 138s
+04:02.573  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+06:46.588  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Hero.jpg'
+RENDERED RF_Cam_Hero in 168s
+06:52.998  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+09:45.763  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Reverse.jpg'
+RENDERED RF_Cam_Reverse in 179s
+09:52.358  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+12:39.415  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 174s
+12:46.263  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+15:54.910  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 195s
+15:59.619  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+18:47.377  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 172s
+18:51.765  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+20:09.614  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_04_leading.jpg'
+RENDERED RF_Cam_Story_04_leading in 82s
+20:14.292  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+22:02.772  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Story_05_silhouette.jpg'
+RENDERED RF_Cam_Story_05_silhouette in 113s
+22:08.330  render           | Saved: '/tmp/cat_probe_83_xp0vq/probe.jpg'
+24:30.203  render           | Saved: '/workspace/job/out/wdi/outskirts_trapper/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 147s
+SKIPPED WDI_Cam_aerial_east: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_aerial_west: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_crypt: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_dark_mass_chapel: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hermit: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hideout_close: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hideout_far: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_mill_front: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_mill_wide: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_railyard: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_station_street: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_trapper: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_trestle: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_union_hall: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_waystation: a village camera that frames another outskirts site
+CAT DONE /workspace/job/out/wdi/outskirts_trapper/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
