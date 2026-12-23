@@ -1,0 +1,57 @@
+00:01.799  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/heart-of-wound/refined.blend"
+00:04.419  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:26.884  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+01:31.758  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 87s
+01:44.717  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+03:10.648  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 99s
+03:22.993  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+05:16.477  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 126s
+05:27.761  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+06:38.648  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 82s
+06:50.417  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+07:00.162  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+EXPOSURE RF_Cam_Story_03_low: mean 0.062, +2.41 EV gives 0.183
+07:59.927  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 81s
+08:10.455  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+08:22.990  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+EXPOSURE RF_Cam_Story_04_insert: mean 0.079, +1.96 EV gives 0.196
+09:16.008  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 76s
+09:27.933  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+10:41.583  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 86s
+SKIPPED RF_Cam_Story_06_dutch: fix: headless king and bare floor; other views show him whole
+10:54.986  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+12:00.478  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 79s
+12:13.584  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+13:52.845  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_battle_echo.jpg'
+RENDERED s_battle_echo in 112s
+14:03.340  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+15:06.291  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_choice.jpg'
+RENDERED s_choice in 73s
+15:19.836  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+16:57.199  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_end_rememberer.jpg'
+RENDERED s_end_rememberer in 111s
+17:09.142  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+18:50.572  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_end_saddle.jpg'
+RENDERED s_end_saddle in 113s
+19:03.937  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+20:44.491  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_end_whole.jpg'
+RENDERED s_end_whole in 114s
+20:57.735  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+22:19.474  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_heart_of_wound.jpg'
+RENDERED s_heart_of_wound in 95s
+22:29.178  render           | Saved: '/tmp/cat_probe_if1biqsk/probe.jpg'
+23:35.650  render           | Saved: '/workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final/s_last_witness.jpg'
+RENDERED s_last_witness in 76s
+CAT DONE /workspace/job/out/esc/wrymwretch/heart-of-wound/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
