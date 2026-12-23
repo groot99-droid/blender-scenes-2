@@ -1,0 +1,40 @@
+00:00.674  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/ranger-outpost/refined.blend"
+00:01.713  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.498  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+01:27.583  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 86s
+01:33.351  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+02:48.548  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 81s
+02:54.466  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+04:17.966  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Fix_Porch.jpg'
+RENDERED RF_Cam_Fix_Porch in 89s
+04:25.418  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+05:48.929  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 91s
+05:56.819  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+07:24.624  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_02_ots.jpg'
+RENDERED RF_Cam_Story_02_ots in 96s
+07:29.604  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+08:13.694  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 49s
+08:19.567  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+09:26.746  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 73s
+09:31.935  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+11:01.056  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 94s
+11:06.826  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+11:50.148  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 49s
+11:55.248  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+12:46.134  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 56s
+12:51.519  render           | Saved: '/tmp/cat_probe_mwqr9ht1/probe.jpg'
+13:53.933  render           | Saved: '/workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final/s_cedar_outpost.jpg'
+RENDERED s_cedar_outpost in 68s
+CAT DONE /workspace/job/out/esc/wrymwretch/ranger-outpost/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
