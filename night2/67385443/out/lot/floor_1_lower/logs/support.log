@@ -1,0 +1,14 @@
+00:00.926  blend            | Read blend: "/workspace/job/out/lot/floor_1_lower/refined.blend"
+[sc 0s] instancers: 1 instances: 1905
+[sc 1s] gathered 462 objects, 1537 islands, 225696 tris; skipped hang/scatter/hidden: 1 7 236
+[sc 1s] BVH built over 225696 tris
+[sc 13s] contacts done in 12s
+[sc 17s] rigid bodies: 420 from 942 islands
+[sc 17s] support resolved in 3 rounds; 3 unsupported bodies of 420
+[sc 17s] supported-only BVH built
+[sc 18s] findings: 674 {'floating': 3, 'leaning on air': 0, 'overlapping': 671}
+[sc 18s] wrote /workspace/job/out/lot/floor_1_lower/support.json
+[sc 18s] wrote /workspace/job/out/lot/floor_1_lower/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
