@@ -1,0 +1,821 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lira-calyx",
+ "scene": "lira-calyx/spore-weaver-valley",
+ "tag": "spore_weaver_valley",
+ "tier": 3,
+ "built": "/workspace/job/out/esc/lira-calyx/spore-weaver-valley/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:33:36",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1196.6,
+  "measure_after": 0.5,
+  "checks": 23.3,
+  "patch": 165.3,
+  "pack": 0.1,
+  "save": 1.3,
+  "total": 1387.1
+ },
+ "tris_before": {
+  "objects": 32,
+  "tris": 4184,
+  "tris_with_instances": 4184
+ },
+ "script": "/workspace/job/refine/esc/lira_calyx/refine_lira_calyx.py",
+ "refine": {
+  "fits": {
+   "relay": {
+    "model_dims_m": [
+     0.764,
+     0.7,
+     1.6
+    ],
+    "box_m": [
+     0.4,
+     0.4,
+     1.6
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.91
+   },
+   "dial": {
+    "model_dims_m": [
+     0.2,
+     0.164,
+     0.193
+    ],
+    "box_m": [
+     0.2,
+     0.12,
+     0.15
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8282,
+    "worst_side_ratio": 1.21
+   },
+   "post-1": {
+    "model_dims_m": [
+     0.268,
+     0.347,
+     1.3
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.31
+   },
+   "post-2": {
+    "model_dims_m": [
+     0.268,
+     0.347,
+     1.3
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.31
+   },
+   "post-3": {
+    "model_dims_m": [
+     0.268,
+     0.347,
+     1.3
+    ],
+    "box_m": [
+     0.15,
+     0.15,
+     1.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.31
+   }
+  },
+  "changed": [
+   "valley-floor -> part of the ground sheet (grass)",
+   "slope-north -> part of the ground sheet (soil)",
+   "slope-south -> part of the ground sheet (soil)",
+   "river -> water surface over a lowered bed",
+   "web-tree-1 -> instanced pine",
+   "web-tree-2 -> instanced pine",
+   "web-tree-3 -> instanced pine",
+   "web-tree-4 -> instanced pine",
+   "web-tree-5 -> instanced pine",
+   "web-tree-6 -> instanced pine",
+   "web-tree-7 -> instanced pine",
+   "web-tree-8 -> instanced pine",
+   "outcrop-1 -> bevelled solid, rock",
+   "outcrop-2 -> bevelled solid, rock",
+   "socket-1 -> family construction",
+   "socket-2 -> family construction",
+   "socket-3 -> family construction",
+   "socket-4 -> family construction",
+   "socket-5 -> family construction",
+   "socket-6 -> family construction",
+   "socket-7 -> family construction",
+   "socket-8 -> family construction",
+   "socket-9 -> family construction",
+   "web-1 -> web sheet removed (a blank glowing screen); its lights stay",
+   "web-2 -> web sheet removed (a blank glowing screen); its lights stay",
+   "web-3 -> web sheet removed (a blank glowing screen); its lights stay",
+   "web-4 -> web sheet removed (a blank glowing screen); its lights stay",
+   "2 shell solids roughened as bark/bench/crust/crystal/rock/snow (24580 points)",
+   "prop relay -> model relay-beacon",
+   "prop dial -> model sampling-dial",
+   "prop post-1 -> model photodiode-post",
+   "prop post-2 -> model photodiode-post",
+   "prop post-3 -> model photodiode-post",
+   "film light: 1 practical(s) in lamp/bulb/beacon props",
+   "film dressing: scree on 2 floor patch(es)",
+   "film dressing: pebbles on 2 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 1 of 1 things the story leaves behind built and seated",
+   "story: black flecks lifted in 5 baked textures: Material_0.001 (unwelded bake: inside shown in its own colour), Material_0.002 (normal map 0.7% steep: strength 1.0 -> 0.3), Material_0 (metal flecks 1.6%), Material_0 (normal map 0.9% steep: strength 1.0 -> 0.3), Material_0 (9.9% black)",
+   "story cameras: 6 placed from 5 beats",
+   "contact fix: RF_spore_weaver_valley_PropFit_post-2 lifted 1 mm out of RF_spore_weaver_valley_Stone_socket-5",
+   "contact fix: RF_spore_weaver_valley_PropFit_post-3 lifted 1 mm out of RF_spore_weaver_valley_Stone_socket-8"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -178.252,
+     -11.383,
+     3.2
+    ],
+    "look_at": [
+     -168.0,
+     -3.0,
+     1.0
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "b1-valley",
+    "why": "the place from a little above head height",
+    "openness": 9.62,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -178.918,
+     11.671,
+     2.165
+    ],
+    "look_at": [
+     -180.0,
+     15.0,
+     1.115
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "b1-valley",
+    "why": "close on 'post-1' (1 interactions)",
+    "openness": 7.53,
+    "lifted": true
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -170.0,
+     -5.0,
+     1.6
+    ],
+    "look_at": [
+     -166.0,
+     -5.0,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "b1-valley",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 8.94,
+    "lifted": true
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high"
+  ],
+  "lights": [
+   {
+    "scene": "b1-valley",
+    "key": "web-glow-1",
+    "type": "POINT",
+    "energy": 30000,
+    "world_strength": 0.05,
+    "lights": 7,
+    "fills_above_a_tenth_of_the_key": [
+     "web-glow-2",
+     "web-glow-3",
+     "web-glow-4",
+     "web-glow-5",
+     "web-glow-6"
+    ]
+   }
+  ],
+  "notes": [
+   "rock masses (cliffs and crags, not ground): outcrop-1, outcrop-2",
+   "exposure: every scene +0.5 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (leading, webs) not placed: too few things in frame x2",
+   "storycam: shot 7 (silhouette, webs) not placed: subject blocked x6"
+  ]
+ },
+ "added_objects": 78,
+ "cameras": {
+  "kept": [
+   "b1-valley"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 39,
+  "tris": 3248626,
+  "tris_with_instances": 7643996
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.59,
+     "plane_share": 0.785,
+     "thing_share": 0.34,
+     "one_plane": false,
+     "median_m": 7.59
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.292,
+     "objects": 12,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.562,
+     "plane_share": 0.59,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 12.41
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.097,
+     "objects": 14,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.722,
+     "plane_share": 0.708,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 19.34
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.347,
+     "objects": 14,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.493,
+     "plane_share": 0.556,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 25.98
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.347,
+     "objects": 12,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.486,
+     "plane_share": 0.549,
+     "thing_share": 0.021,
+     "one_plane": false,
+     "median_m": 11.05
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.521,
+     "objects": 8,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.285,
+     "plane_share": 0.271,
+     "thing_share": 0.028,
+     "one_plane": false,
+     "median_m": 15.0
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.451,
+     "plane_share": 0.674,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 3.8
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.646,
+     "plane_share": 0.75,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 0.75
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.736,
+     "plane_share": 0.743,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 7.76
+    },
+    "b1-valley": {
+     "miss": 0.104,
+     "objects": 17,
+     "top_object": "RF_spore_weaver_valley_Ground",
+     "top_share": 0.694,
+     "plane_share": 0.778,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 15.35
+    }
+   }
+  },
+  "materials": {
+   "objects": 58,
+   "materials": 18,
+   "fallback_given": {
+    "count": 8,
+    "list": [
+     {
+      "object": "RF_spore_weaver_valley_Pebbles_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Pebbles_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Pebbles_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Pebbles_land_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Scree_land_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Scree_land_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Scree_land_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_spore_weaver_valley_Scree_land_1_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 23.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lira-calyx/spore-weaver-valley.json",
+  "ops": 60,
+  "done": 60,
+  "failed": [],
+  "notes": [
+   "op 18: 79 objects that were not named share these meshes and change too: RF_Fix_Silk12_1, RF_Fix_Silk23_1, RF_Fix_Silk90_1, RF_Fix_Web0_1 and 75 more",
+   "op 20: no surface to give a material (empties?), left alone: RF_Fix_WebTree_1, RF_Fix_WebTree_10, RF_Fix_WebTree_11, RF_Fix_WebTree_12 and 19 more",
+   "op 57: RF_Cam_Fix_River films story frame 1, like RF_Cam_Story_03_low, the nearest camera",
+   "op 58: RF_Cam_Fix_Relay films story frame 1, like RF_Cam_Detail, the nearest camera",
+   "op 59: RF_Cam_Fix_Web films story frame 1, like RF_Cam_Fix_River, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Relay",
+   "RF_Cam_Fix_River",
+   "RF_Cam_Fix_Web",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide",
+   "b1-valley"
+  ],
+  "seconds": 165.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 168134436,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "fern_02",
+   "type": "model",
+   "title": "Fern 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fern_02",
+   "in_catalogue": true,
+   "files": [
+    "fern_02_1k.blend"
+   ]
+  },
+  {
+   "id": "gravel",
+   "type": "texture",
+   "title": "Gravel",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/gravel",
+   "in_catalogue": true,
+   "files": [
+    "gravel_diff_2k.jpg",
+    "gravel_disp_2k.jpg",
+    "gravel_nor_gl_2k.jpg",
+    "gravel_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "lichen_rock",
+   "type": "texture",
+   "title": "Lichen Rock",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/lichen_rock",
+   "in_catalogue": true,
+   "files": [
+    "lichen_rock_ao_2k.jpg",
+    "lichen_rock_arm_2k.jpg",
+    "lichen_rock_diff_2k.jpg",
+    "lichen_rock_disp_2k.jpg",
+    "lichen_rock_nor_gl_2k.jpg",
+    "lichen_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_face_01",
+   "type": "model",
+   "title": "Rock Face 01",
+   "authors": "Dario Barresi",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_face_02",
+   "type": "model",
+   "title": "Rock Face 02",
+   "authors": "Dario Barresi, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_face_02",
+   "in_catalogue": true,
+   "files": [
+    "rock_face_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_moss_set_01",
+   "type": "model",
+   "title": "Rock Moss Set 01",
+   "authors": "Kless Gyzen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_moss_set_01",
+   "in_catalogue": true,
+   "files": [
+    "rock_moss_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "rock_moss_set_02",
+   "type": "model",
+   "title": "Rock Moss Set 02",
+   "authors": "Kless Gyzen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_moss_set_02",
+   "in_catalogue": true,
+   "files": [
+    "rock_moss_set_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dead_tree",
+   "section": "scp_sets",
+   "file": "dead_tree.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 23
+  },
+  {
+   "id": "fern_02",
+   "section": "polyhaven",
+   "file": "fern_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 60
+  },
+  {
+   "id": "hollow_log",
+   "section": "wdi_meshy",
+   "file": "hollow_log.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "lira-calyx/photodiode-post",
+   "section": "esc_comfy",
+   "file": "photodiode-post.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "lira-calyx/relay-beacon",
+   "section": "esc_comfy",
+   "file": "relay-beacon.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lira-calyx/sampling-dial",
+   "section": "esc_comfy",
+   "file": "sampling-dial.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 15
+  },
+  {
+   "id": "rock_face_01",
+   "section": "polyhaven",
+   "file": "rock_face_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 42
+  },
+  {
+   "id": "rock_face_02",
+   "section": "polyhaven",
+   "file": "rock_face_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 42
+  },
+  {
+   "id": "rock_moss_set_01",
+   "section": "polyhaven",
+   "file": "rock_moss_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "rock_moss_set_02",
+   "section": "polyhaven",
+   "file": "rock_moss_set_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 24
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 38
+  }
+ ],
+ "warnings": [
+  "the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 46 objects, 4184 triangles, 1 cameras",
+  "0s esc lira-calyx/spore-weaver-valley: exterior, 27 pieces, 5 props, 1 scenes, tier 2",
+  "7s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "7s ph_texture gravel: diff, disp, nor_gl, rough",
+  "9s ground: 858 x 590 lines, 503328 quads, fine 0.10 m within 9 m of the cameras, coarse 0.63 m",
+  "13s trees: 8 instances in 1 groups",
+  "18s prop RF_spore_weaver_valley_Prop_relay: 1 objects from relay-beacon.glb",
+  "21s prop RF_spore_weaver_valley_Prop_dial: 1 objects from sampling-dial.glb",
+  "22s prop RF_spore_weaver_valley_Prop_post-1: 1 objects from photodiode-post.glb",
+  "23s props: 5 swapped, 0 without a usable model",
+  "351s interface: found 0 devices: ",
+  "351s storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "353s storycam: set 400.6 x 200.6 x 60.6 m, exterior, floor -0.00; 0 doors, 1 entries, 8 lights, 1 lamps, 0 mirrors",
+  "1188s storycam: placed 6 of 15 shots (27312 rays)",
+  "1220s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "1220s checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials",
+  "1220s patch 0 move RF_spore_weaver_valley_Water_river by [0, 0, -0.17]",
+  "1220s patch 1 move RF_spore_weaver_valley_Stone_socket-1, RF_spore_weaver_valley_Stone_socket-2, RF_spore_weaver_valley_Stone_socket-3, RF_spore_weaver_valley_Stone_socket-4 and 5 more by [0, 0, -0.2]",
+  "1220s patch 2 move RF_spore_weaver_valley_PropFit_post-1, RF_spore_weaver_valley_PropFit_post-2, RF_spore_weaver_valley_PropFit_post-3 by [0, 0, -0.2]",
+  "1220s ph_texture lichen_rock: ao, arm, diff, disp, nor_gl, rough",
+  "1220s patch 3 texture lichen_rock, 1.6 m, on RF_spore_weaver_valley_Stone_socket-1, RF_spore_weaver_valley_Stone_socket-2, RF_spore_weaver_valley_Stone_socket-3, RF_spore_weaver_valley_Stone_socket-4 and 5 more",
+  "1221s patch 4 duplicate 1 copies of RF_spore_weaver_valley_Solid_outcrop-1: RF_Fix_Silk0_1",
+  "1221s patch 5 scale RF_Fix_Silk0_1 by [0.4051, 0.05, 0.05]",
+  "1221s patch 6 scale RF_Fix_Silk0_1 by [1, 0.05198, 0.03942]",
+  "1221s patch 7 duplicate 8 copies of RF_Fix_Silk0_1: RF_Fix_Web0_1, RF_Fix_Web0_2, RF_Fix_Web0_3, RF_Fix_Web0_4 and 4 more",
+  "1221s patch 8 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk12_1",
+  "1221s patch 9 rotate RF_Fix_Silk12_1 euler [0, -12, 90]",
+  "1221s patch 10 duplicate 9 copies of RF_Fix_Silk12_1: RF_Fix_Web12_1, RF_Fix_Web12_2, RF_Fix_Web12_3, RF_Fix_Web12_4 and 5 more",
+  "1221s patch 11 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk23_1",
+  "1221s patch 12 rotate RF_Fix_Silk23_1 euler [0, -23, 90]",
+  "1221s patch 13 duplicate 9 copies of RF_Fix_Silk23_1: RF_Fix_Web23_1, RF_Fix_Web23_2, RF_Fix_Web23_3, RF_Fix_Web23_4 and 5 more",
+  "1221s patch 14 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk90_1",
+  "1221s patch 15 rotate RF_Fix_Silk90_1 euler [0, -90, 90]",
+  "1221s patch 16 duplicate 49 copies of RF_Fix_Silk90_1: RF_Fix_Web90_1, RF_Fix_Web90_2, RF_Fix_Web90_3, RF_Fix_Web90_4 and 45 more",
+  "1221s patch 17 hide 2 objects with what hangs on them (2): RF_spore_weaver_valley_Solid_outcrop-1, RF_spore_weaver_valley_Solid_outcrop-2",
+  "1221s patch 18 material_new RF_Fix_Silk on RF_Fix_Silk0_1",
+  "1222s prop RF_Fix_WebTree_1: 1 objects from dead_tree.glb",
+  "1223s patch 19 add_model 23 copies of prop dead_tree, 9.41 x 13.51 x 13.50 m: RF_Fix_WebTree_1, RF_Fix_WebTree_2, RF_Fix_WebTree_3, RF_Fix_WebTree_4 and 19 more",
+  "1223s patch 20 material_new RF_Fix_WebBark on RF_Fix_WebTree_10_Mesh_0, RF_Fix_WebTree_11_Mesh_0, RF_Fix_WebTree_12_Mesh_0, RF_Fix_WebTree_13_Mesh_0 and 20 more",
+  "1223s prop RF_Fix_CragA_1: 1 objects from rock_face_01_1k.gltf",
+  "1227s patch 21 add_model 42 copies of prop rock_face_01, 14.67 x 11.58 x 10.22 m: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3, RF_Fix_CragA_4 and 38 more",
+  "1227s prop RF_Fix_CragB_1: 1 objects from rock_face_02_1k.gltf",
+  "1230s patch 22 add_model 42 copies of prop rock_face_02, 13.16 x 10.50 x 11.67 m: RF_Fix_CragB_1, RF_Fix_CragB_2, RF_Fix_CragB_3, RF_Fix_CragB_4 and 38 more",
+  "1230s patch 23 material_new RF_Fix_Spruce on RF_spore_weaver_valley_Pine_webbark_2_piece, RF_spore_weaver_valley_Pine_webbark_3_piece",
+  "1230s patch 24 material_assign MAT_sk_land_bark on RF_spore_weaver_valley_Pine_webbark_2_piece, RF_spore_weaver_valley_Pine_webbark_3_piece",
+  "1230s patch 25 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceA_1, RF_Fix_SpruceA_2, RF_Fix_SpruceA_3, RF_Fix_SpruceA_4 and 56 more",
+  "1230s patch 26 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceB_1, RF_Fix_SpruceB_2, RF_Fix_SpruceB_3, RF_Fix_SpruceB_4 and 56 more",
+  "1230s patch 27 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceC_1, RF_Fix_SpruceC_2, RF_Fix_SpruceC_3, RF_Fix_SpruceC_4 and 56 more",
+  "1230s patch 28 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceD_1, RF_Fix_SpruceD_2, RF_Fix_SpruceD_3, RF_Fix_SpruceD_4 and 56 more",
+  "1230s patch 29 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceE_1, RF_Fix_SpruceE_2, RF_Fix_SpruceE_3, RF_Fix_SpruceE_4 and 56 more",
+  "1230s patch 30 duplicate 47 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceF_1, RF_Fix_SpruceF_2, RF_Fix_SpruceF_3, RF_Fix_SpruceF_4 and 43 more",
+  "1230s patch 31 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_0_piece: RF_Fix_WebPineA_1, RF_Fix_WebPineA_2, RF_Fix_WebPineA_3, RF_Fix_WebPineA_4 and 56 more",
+  "1230s patch 32 duplicate 27 copies of RF_spore_weaver_valley_Pine_webbark_1_piece: RF_Fix_WebPineB_1, RF_Fix_WebPineB_2, RF_Fix_WebPineB_3, RF_Fix_WebPineB_4 and 23 more",
+  "1231s prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb",
+  "1233s patch 33 add_model 15 copies of prop missing-campsites/split-boulder, 4.15 x 4.10 x 1.18 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 11 more",
+  "1233s prop RF_Fix_MossRock_1: 6 objects from rock_moss_set_01_1k.gltf",
+  "1234s patch 34 add_model 8 copies of prop rock_moss_set_01, 6.90 x 5.78 x 1.44 m: RF_Fix_MossRock_1, RF_Fix_MossRock_2, RF_Fix_MossRock_3, RF_Fix_MossRock_4 and 4 more",
+  "1235s prop RF_Fix_BankRock_1: 7 objects from rock_moss_set_02_1k.gltf",
+  "1239s patch 35 add_model 24 copies of prop rock_moss_set_02, 7.10 x 3.80 x 1.16 m: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 20 more",
+  "1240s prop RF_Fix_Log_1: 1 objects from hollow_log.glb",
+  "1242s patch 36 add_model 4 copies of prop hollow_log, 5.31 x 4.83 x 2.36 m: RF_Fix_Log_1, RF_Fix_Log_2, RF_Fix_Log_3, RF_Fix_Log_4",
+  "1242s prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend",
+  "1259s patch 37 add_model 38 copies of prop shrub_02, 0.97 x 2.58 x 1.00 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 34 more",
+  "1259s prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend",
+  "1280s patch 38 add_model 60 copies of prop fern_02, 3.21 x 3.03 x 0.65 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 56 more",
+  "1281s patch 39 duplicate 60 copies of RF_spore_weaver_valley_Undergrowth_Rushes_Grass2_piece: RF_Fix_Reed_1, RF_Fix_Reed_2, RF_Fix_Reed_3, RF_Fix_Reed_4 and 56 more",
+  "1281s patch 40 duplicate 60 copies of RF_spore_weaver_valley_Undergrowth_Rushes_Grass0_piece: RF_Fix_Turf_1, RF_Fix_Turf_2, RF_Fix_Turf_3, RF_Fix_Turf_4 and 56 more",
+  "1281s patch 41 light_add RF_Fix_Light_Web1 POINT 1800",
+  "1281s patch 42 light_add RF_Fix_Light_Web2 POINT 1600",
+  "1282s patch 43 light_add RF_Fix_Light_Web3 POINT 1300",
+  "1282s patch 44 light_add RF_Fix_Light_Web4 POINT 1600",
+  "1282s patch 45 light_add RF_Fix_Light_Web5 POINT 1600",
+  "1283s patch 46 light_add RF_Fix_Light_Web6 POINT 1000",
+  "1283s patch 47 light_set lt-b1-valley-night-sky",
+  "1292s patch 48 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1305s patch 49 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1313s patch 50 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1322s patch 51 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "1327s patch 52 camera_pose b1-valley: position 1 of 3 accepted",
+  "1332s patch 53 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted",
+  "1341s patch 54 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "1350s patch 55 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted",
+  "1358s patch 56 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted",
+  "1369s patch 57 camera_add RF_Cam_Fix_River: position 1 of 3 accepted",
+  "1377s patch 58 camera_add RF_Cam_Fix_Relay: position 1 of 3 accepted",
+  "1386s patch 59 camera_add RF_Cam_Fix_Web: position 1 of 3 accepted",
+  "1386s patch spore-weaver-valley.json: 60 of 60 ops done, 0 failed",
+  "1386s WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "1387s saved refined.blend: 4184 -> 3248626 triangles, 78 objects added"
+ ]
+}

@@ -1,0 +1,139 @@
+00:03.079  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/spore-weaver-valley/built.blend"
+[rf    0s] built scene: 46 objects, 4184 triangles, 1 cameras
+[rf    0s] esc lira-calyx/spore-weaver-valley: exterior, 27 pieces, 5 props, 1 scenes, tier 2
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    7s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] ph_texture gravel: diff, disp, nor_gl, rough
+[rf    9s] ground: 858 x 590 lines, 503328 quads, fine 0.10 m within 9 m of the cameras, coarse 0.63 m
+[rf   13s] trees: 8 instances in 1 groups
+18:33:52 | INFO: Data are loaded, start creating Blender stuff
+18:33:52 | INFO: Blender create Mesh node relay-beacon
+18:33:53 | INFO: glTF import finished in 1.46s
+[rf   18s] prop RF_spore_weaver_valley_Prop_relay: 1 objects from relay-beacon.glb
+18:33:55 | INFO: Data are loaded, start creating Blender stuff
+18:33:55 | INFO: Blender create Mesh node sampling-dial
+18:33:57 | INFO: glTF import finished in 1.84s
+[rf   21s] prop RF_spore_weaver_valley_Prop_dial: 1 objects from sampling-dial.glb
+18:33:57 | INFO: Data are loaded, start creating Blender stuff
+18:33:57 | INFO: Blender create Mesh node photodiode-post
+18:33:58 | INFO: glTF import finished in 1.17s
+[rf   22s] prop RF_spore_weaver_valley_Prop_post-1: 1 objects from photodiode-post.glb
+[rf   23s] props: 5 swapped, 0 without a usable model
+[rf  351s] interface: found 0 devices: 
+[rf  351s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  353s] storycam: set 400.6 x 200.6 x 60.6 m, exterior, floor -0.00; 0 doors, 1 entries, 8 lights, 1 lamps, 0 mirrors
+[rf 1188s] storycam: placed 6 of 15 shots (27312 rays)
+[rf 1220s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf 1220s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf 1220s] patch 0 move RF_spore_weaver_valley_Water_river by [0, 0, -0.17]
+[rf 1220s] patch 1 move RF_spore_weaver_valley_Stone_socket-1, RF_spore_weaver_valley_Stone_socket-2, RF_spore_weaver_valley_Stone_socket-3, RF_spore_weaver_valley_Stone_socket-4 and 5 more by [0, 0, -0.2]
+[rf 1220s] patch 2 move RF_spore_weaver_valley_PropFit_post-1, RF_spore_weaver_valley_PropFit_post-2, RF_spore_weaver_valley_PropFit_post-3 by [0, 0, -0.2]
+[rf 1220s] ph_texture lichen_rock: ao, arm, diff, disp, nor_gl, rough
+[rf 1220s] patch 3 texture lichen_rock, 1.6 m, on RF_spore_weaver_valley_Stone_socket-1, RF_spore_weaver_valley_Stone_socket-2, RF_spore_weaver_valley_Stone_socket-3, RF_spore_weaver_valley_Stone_socket-4 and 5 more
+[rf 1221s] patch 4 duplicate 1 copies of RF_spore_weaver_valley_Solid_outcrop-1: RF_Fix_Silk0_1
+[rf 1221s] patch 5 scale RF_Fix_Silk0_1 by [0.4051, 0.05, 0.05]
+[rf 1221s] patch 6 scale RF_Fix_Silk0_1 by [1, 0.05198, 0.03942]
+[rf 1221s] patch 7 duplicate 8 copies of RF_Fix_Silk0_1: RF_Fix_Web0_1, RF_Fix_Web0_2, RF_Fix_Web0_3, RF_Fix_Web0_4 and 4 more
+[rf 1221s] patch 8 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk12_1
+[rf 1221s] patch 9 rotate RF_Fix_Silk12_1 euler [0, -12, 90]
+[rf 1221s] patch 10 duplicate 9 copies of RF_Fix_Silk12_1: RF_Fix_Web12_1, RF_Fix_Web12_2, RF_Fix_Web12_3, RF_Fix_Web12_4 and 5 more
+[rf 1221s] patch 11 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk23_1
+[rf 1221s] patch 12 rotate RF_Fix_Silk23_1 euler [0, -23, 90]
+[rf 1221s] patch 13 duplicate 9 copies of RF_Fix_Silk23_1: RF_Fix_Web23_1, RF_Fix_Web23_2, RF_Fix_Web23_3, RF_Fix_Web23_4 and 5 more
+[rf 1221s] patch 14 duplicate 1 copies of RF_Fix_Silk0_1: RF_Fix_Silk90_1
+[rf 1221s] patch 15 rotate RF_Fix_Silk90_1 euler [0, -90, 90]
+[rf 1221s] patch 16 duplicate 49 copies of RF_Fix_Silk90_1: RF_Fix_Web90_1, RF_Fix_Web90_2, RF_Fix_Web90_3, RF_Fix_Web90_4 and 45 more
+[rf 1221s] patch 17 hide 2 objects with what hangs on them (2): RF_spore_weaver_valley_Solid_outcrop-1, RF_spore_weaver_valley_Solid_outcrop-2
+[rf 1221s] patch 18 material_new RF_Fix_Silk on RF_Fix_Silk0_1
+18:53:57 | INFO: Data are loaded, start creating Blender stuff
+18:53:57 | INFO: Blender create Mesh node 0
+18:53:57 | INFO: glTF import finished in 0.58s
+[rf 1222s] prop RF_Fix_WebTree_1: 1 objects from dead_tree.glb
+[rf 1223s] patch 19 add_model 23 copies of prop dead_tree, 9.41 x 13.51 x 13.50 m: RF_Fix_WebTree_1, RF_Fix_WebTree_2, RF_Fix_WebTree_3, RF_Fix_WebTree_4 and 19 more
+[rf 1223s] patch 20 material_new RF_Fix_WebBark on RF_Fix_WebTree_10_Mesh_0, RF_Fix_WebTree_11_Mesh_0, RF_Fix_WebTree_12_Mesh_0, RF_Fix_WebTree_13_Mesh_0 and 20 more
+18:53:59 | INFO: Data are loaded, start creating Blender stuff
+18:53:59 | INFO: Blender create Mesh node rock_face_section_1_proxy
+18:53:59 | INFO: glTF import finished in 0.20s
+[rf 1223s] prop RF_Fix_CragA_1: 1 objects from rock_face_01_1k.gltf
+[rf 1227s] patch 21 add_model 42 copies of prop rock_face_01, 14.67 x 11.58 x 10.22 m: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3, RF_Fix_CragA_4 and 38 more
+18:54:03 | INFO: Data are loaded, start creating Blender stuff
+18:54:03 | INFO: Blender create Mesh node rock_face_section_2_proxy
+18:54:03 | INFO: glTF import finished in 0.22s
+[rf 1227s] prop RF_Fix_CragB_1: 1 objects from rock_face_02_1k.gltf
+[rf 1230s] patch 22 add_model 42 copies of prop rock_face_02, 13.16 x 10.50 x 11.67 m: RF_Fix_CragB_1, RF_Fix_CragB_2, RF_Fix_CragB_3, RF_Fix_CragB_4 and 38 more
+[rf 1230s] patch 23 material_new RF_Fix_Spruce on RF_spore_weaver_valley_Pine_webbark_2_piece, RF_spore_weaver_valley_Pine_webbark_3_piece
+[rf 1230s] patch 24 material_assign MAT_sk_land_bark on RF_spore_weaver_valley_Pine_webbark_2_piece, RF_spore_weaver_valley_Pine_webbark_3_piece
+[rf 1230s] patch 25 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceA_1, RF_Fix_SpruceA_2, RF_Fix_SpruceA_3, RF_Fix_SpruceA_4 and 56 more
+[rf 1230s] patch 26 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceB_1, RF_Fix_SpruceB_2, RF_Fix_SpruceB_3, RF_Fix_SpruceB_4 and 56 more
+[rf 1230s] patch 27 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceC_1, RF_Fix_SpruceC_2, RF_Fix_SpruceC_3, RF_Fix_SpruceC_4 and 56 more
+[rf 1230s] patch 28 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceD_1, RF_Fix_SpruceD_2, RF_Fix_SpruceD_3, RF_Fix_SpruceD_4 and 56 more
+[rf 1230s] patch 29 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_2_piece: RF_Fix_SpruceE_1, RF_Fix_SpruceE_2, RF_Fix_SpruceE_3, RF_Fix_SpruceE_4 and 56 more
+[rf 1230s] patch 30 duplicate 47 copies of RF_spore_weaver_valley_Pine_webbark_3_piece: RF_Fix_SpruceF_1, RF_Fix_SpruceF_2, RF_Fix_SpruceF_3, RF_Fix_SpruceF_4 and 43 more
+[rf 1230s] patch 31 duplicate 60 copies of RF_spore_weaver_valley_Pine_webbark_0_piece: RF_Fix_WebPineA_1, RF_Fix_WebPineA_2, RF_Fix_WebPineA_3, RF_Fix_WebPineA_4 and 56 more
+[rf 1230s] patch 32 duplicate 27 copies of RF_spore_weaver_valley_Pine_webbark_1_piece: RF_Fix_WebPineB_1, RF_Fix_WebPineB_2, RF_Fix_WebPineB_3, RF_Fix_WebPineB_4 and 23 more
+18:54:06 | INFO: Data are loaded, start creating Blender stuff
+18:54:06 | INFO: Blender create Mesh node split-boulder
+18:54:06 | INFO: glTF import finished in 0.56s
+[rf 1231s] prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb
+[rf 1233s] patch 33 add_model 15 copies of prop missing-campsites/split-boulder, 4.15 x 4.10 x 1.18 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 11 more
+18:54:08 | INFO: Data are loaded, start creating Blender stuff
+18:54:08 | INFO: Blender create Mesh node modelShape.005
+18:54:09 | INFO: Blender create Mesh node modelShape.002
+18:54:09 | INFO: Blender create Mesh node modelShape
+18:54:09 | INFO: Blender create Mesh node medium.001
+18:54:09 | INFO: Blender create Mesh node modelShape.003
+18:54:09 | INFO: Blender create Mesh node mesh1-geometry.003
+18:54:09 | INFO: glTF import finished in 0.34s
+[rf 1233s] prop RF_Fix_MossRock_1: 6 objects from rock_moss_set_01_1k.gltf
+[rf 1234s] patch 34 add_model 8 copies of prop rock_moss_set_01, 6.90 x 5.78 x 1.44 m: RF_Fix_MossRock_1, RF_Fix_MossRock_2, RF_Fix_MossRock_3, RF_Fix_MossRock_4 and 4 more
+18:54:10 | INFO: Data are loaded, start creating Blender stuff
+18:54:10 | INFO: Blender create Mesh node low.001
+18:54:10 | INFO: Blender create Mesh node moss rock 10.001
+18:54:10 | INFO: Blender create Mesh node moss rock 13
+18:54:10 | INFO: Blender create Mesh node moss rock 14.001
+18:54:10 | INFO: Blender create Mesh node moss rock 11.001
+18:54:10 | INFO: Blender create Mesh node moss rock 12
+18:54:10 | INFO: Blender create Mesh node low.004
+18:54:10 | INFO: glTF import finished in 0.31s
+[rf 1235s] prop RF_Fix_BankRock_1: 7 objects from rock_moss_set_02_1k.gltf
+[rf 1239s] patch 35 add_model 24 copies of prop rock_moss_set_02, 7.10 x 3.80 x 1.16 m: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 20 more
+18:54:15 | INFO: Data are loaded, start creating Blender stuff
+18:54:15 | INFO: Blender create Mesh node 0
+18:54:15 | INFO: glTF import finished in 0.22s
+[rf 1240s] prop RF_Fix_Log_1: 1 objects from hollow_log.glb
+[rf 1242s] patch 36 add_model 4 copies of prop hollow_log, 5.31 x 4.83 x 2.36 m: RF_Fix_Log_1, RF_Fix_Log_2, RF_Fix_Log_3, RF_Fix_Log_4
+[rf 1242s] prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend
+[rf 1259s] patch 37 add_model 38 copies of prop shrub_02, 0.97 x 2.58 x 1.00 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 34 more
+[rf 1259s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf 1280s] patch 38 add_model 60 copies of prop fern_02, 3.21 x 3.03 x 0.65 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 56 more
+[rf 1281s] patch 39 duplicate 60 copies of RF_spore_weaver_valley_Undergrowth_Rushes_Grass2_piece: RF_Fix_Reed_1, RF_Fix_Reed_2, RF_Fix_Reed_3, RF_Fix_Reed_4 and 56 more
+[rf 1281s] patch 40 duplicate 60 copies of RF_spore_weaver_valley_Undergrowth_Rushes_Grass0_piece: RF_Fix_Turf_1, RF_Fix_Turf_2, RF_Fix_Turf_3, RF_Fix_Turf_4 and 56 more
+[rf 1281s] patch 41 light_add RF_Fix_Light_Web1 POINT 1800
+[rf 1281s] patch 42 light_add RF_Fix_Light_Web2 POINT 1600
+[rf 1282s] patch 43 light_add RF_Fix_Light_Web3 POINT 1300
+[rf 1282s] patch 44 light_add RF_Fix_Light_Web4 POINT 1600
+[rf 1282s] patch 45 light_add RF_Fix_Light_Web5 POINT 1600
+[rf 1283s] patch 46 light_add RF_Fix_Light_Web6 POINT 1000
+[rf 1283s] patch 47 light_set lt-b1-valley-night-sky
+[rf 1292s] patch 48 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf 1305s] patch 49 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf 1313s] patch 50 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf 1322s] patch 51 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf 1327s] patch 52 camera_pose b1-valley: position 1 of 3 accepted
+[rf 1332s] patch 53 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf 1341s] patch 54 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf 1350s] patch 55 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf 1358s] patch 56 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf 1369s] patch 57 camera_add RF_Cam_Fix_River: position 1 of 3 accepted
+[rf 1377s] patch 58 camera_add RF_Cam_Fix_Relay: position 1 of 3 accepted
+[rf 1386s] patch 59 camera_add RF_Cam_Fix_Web: position 1 of 3 accepted
+[rf 1386s] patch spore-weaver-valley.json: 60 of 60 ops done, 0 failed
+Info: Packed 21 file(s)
+[rf 1386s] WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf 1387s] saved refined.blend: 4184 -> 3248626 triangles, 78 objects added
+[rf 1387s] REFINE OK lira-calyx/spore-weaver-valley in 1387s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

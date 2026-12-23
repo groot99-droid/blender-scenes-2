@@ -1,0 +1,140 @@
+[
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/logs/refine.log",
+"size": 12096,
+"sha256": "7c94de65d4f1424453e673aa3fdbabb04617a2ca89ce1cdcb6e4268b2aaada06",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/logs/sheet_r1.log",
+"size": 192,
+"sha256": "1fdb689533ff3c1ebf08df5e648863b1a906fe2b3494651d004bfb88b9b121c1",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/logs/stills_r1.log",
+"size": 3439,
+"sha256": "d1657f8a7872d161ad6aa3beae6b43dfed1abafe8e5f8788c12075df3ca7b522",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/refine.json",
+"size": 26676,
+"sha256": "453d5a2ffaa64335b829c9edeb27b8ff828f67192601868d7be57b3297ff050b",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/refined.blend",
+"size": 168134436,
+"sha256": "b4f9fbfa00303e4cafea1015ad9631074145bb972ed438b42c3d0f2e21f81a7d",
+"parts": 2
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/sheet_r1.jpg",
+"size": 2035613,
+"sha256": "b8818524083b206777982aac2f9f6d75c9cd2fbeea1cda012cdfc18ce21c3d99",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/spore-weaver-valley.ok",
+"size": 142,
+"sha256": "1b98b47aadf8932c3092798bbee898728106e4e7248bff653414876b03bd3c38",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Detail.jpg",
+"size": 578072,
+"sha256": "4fc27fa03e3623cd8cf36a64f35052e4c026b8973e0c5b217eac7f03260cf008",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Entrance.jpg",
+"size": 530667,
+"sha256": "39fa2400973420c23de8f055b8e1a6f72f436f8479ebcf051e97991b1f4143ca",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Fix_Relay.jpg",
+"size": 741998,
+"sha256": "872fb6b14e9ee2a834b25c03307dd570ff0d01d5c29655738b8a55e0a1b33988",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Fix_River.jpg",
+"size": 634043,
+"sha256": "9525fd400435d8511113c8856dfcbd0e8dc4691407e19d45b613317ee78dc2d1",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Fix_Web.jpg",
+"size": 640648,
+"sha256": "954b4a05ca3e4030c58506ed43e86dad3163fac5ccb18982aeebe7f458142abb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 514109,
+"sha256": "029a9028783b686e31d78075ce2564e6c2b0305ed9d8e8410096f22ec3535aaf",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 598092,
+"sha256": "d52231071f16174aefca51487222902111d4421f61af43c950031f296b4e8e1b",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 490650,
+"sha256": "c5fd5db03a354bbcbc6ae1f757f61c3dd8d58b39d2083abe98ae3754eb576bc0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 591294,
+"sha256": "5388505b232e5402a7229c7e76015d5c3f8c18d9fe1b5288331ce6bb46032f38",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 305061,
+"sha256": "d81ac5c8e7aae138fcca881b3c90ba4d61e36d7c0b17fdf9d88c1c05d1432efd",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 621595,
+"sha256": "889fa08c5ce58d62e2d3ac74fe6c289e3bcd7db950211f5e20dd8a9a66bf19bb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/RF_Cam_Wide.jpg",
+"size": 565859,
+"sha256": "c90bc4a67da54df8261c3283cfdcd311d9b61906230b45c50a992d3c3c2a7abb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/b1-valley.jpg",
+"size": 704560,
+"sha256": "229f0d3023486ef2b6694d6f02948961f210368d804a811f0b181c52ef41a60f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/stills_r1/stills.json",
+"size": 1849,
+"sha256": "5f44f9eff5c970bc55a4a0a424c8e88028fde261fdca2191a4abaf8f9387d16e",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/spore-weaver-valley/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
