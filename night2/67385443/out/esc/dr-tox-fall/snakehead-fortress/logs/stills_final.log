@@ -1,0 +1,61 @@
+00:01.718  blend            | Read blend: "/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/refined.blend"
+00:04.422  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:20.483  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+06:07.070  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 363s
+06:18.422  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+14:20.499  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 493s
+14:30.189  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+21:12.118  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 412s
+21:21.204  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+25:55.692  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 284s
+26:03.559  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+31:00.410  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 305s
+31:08.581  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+36:02.183  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 302s
+36:09.779  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+42:03.601  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 361s
+42:11.314  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+47:33.850  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 330s
+47:41.475  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+52:45.395  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 312s
+52:54.967  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+58:31.107  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 346s
+58:39.197  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:02:32.336  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Story_08_leading.jpg'
+RENDERED RF_Cam_Story_08_leading in 241s
+01:02:39.512  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:07:53.893  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 321s
+01:08:00.747  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:12:05.967  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_bench.jpg'
+RENDERED s3_fortress_bench in 252s
+01:12:10.736  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:17:20.784  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_clinic.jpg'
+RENDERED s3_fortress_clinic in 315s
+01:17:30.655  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:22:39.842  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_following.jpg'
+RENDERED s3_fortress_following in 319s
+01:22:46.869  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:29:24.018  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_lamp.jpg'
+RENDERED s3_fortress_lamp in 404s
+01:29:34.610  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:35:26.760  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_rite.jpg'
+RENDERED s3_fortress_rite in 363s
+01:35:33.616  render           | Saved: '/tmp/cat_probe_7je64si5/probe.jpg'
+01:40:38.642  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final/s3_fortress_workshop.jpg'
+RENDERED s3_fortress_workshop in 312s
+CAT DONE /workspace/job/out/esc/dr-tox-fall/snakehead-fortress/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
