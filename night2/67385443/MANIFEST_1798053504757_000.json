@@ -1,0 +1,146 @@
+[
+{
+"path": "out/esc/man-eater/mail-room/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/logs/refine.log",
+"size": 7396,
+"sha256": "fd7b1b6b1d865fcc8a98339fcd43e8765f33311d3458f571f6bab71faf9d4bd1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/logs/sheet_r1.log",
+"size": 181,
+"sha256": "de0a638ae7078984e64acb7e6101a9b59fdc3939c36fde2a6122b65abae1ced4",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/logs/stills_r1.log",
+"size": 3084,
+"sha256": "52b26b9db31e64747ba6e21d73c56003ccfdf0894e61d9d723cd452119485cbe",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/mail-room.ok",
+"size": 142,
+"sha256": "4bfa79a777e010af5bbc2882dc86f017b25135d960292fe0c061b08bc4f06d5c",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/refine.json",
+"size": 21614,
+"sha256": "027072f3239497cb28fe819858c1e5c889897941c75fec58e9134533fbaac379",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/refined.blend",
+"size": 115202328,
+"sha256": "b4c5877ede03d06d6485909d5791e02f8717520de3b63c0138dea7dcbef4fef2",
+"parts": 2
+},
+{
+"path": "out/esc/man-eater/mail-room/sheet_r1.jpg",
+"size": 1190895,
+"sha256": "05572a63fca2430cacaf7de424a153dc6a7fc9202a066639392285d3a675b033",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/shotlist.json",
+"size": 5935,
+"sha256": "1df946c8962afc41e9412059107a14a834d4bdcfa4197c36ad9e9f5fd4c66317",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Detail.jpg",
+"size": 296931,
+"sha256": "e0f4836539771ceaf81c51ba93c0ad4a651c2045f9a0d682599f5eedf5cbf575",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Entrance.jpg",
+"size": 372553,
+"sha256": "9264803e606280c6064db1aaffe8c7450e8a4dfe8d08215732b8d8fb174d847b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Fix_Room.jpg",
+"size": 379174,
+"sha256": "87e15adfe60ebcf7859def34eb38af4c30dce79592646d7e247a882eedba07d3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 407630,
+"sha256": "0a783991c28a0cfb7b3237f4510a6d15968b6c43c1e93ddfcf892cd48d63ac7d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 366347,
+"sha256": "8b6c8deaedf99e89b745c2074a64fe010e6e83e63916fd40268e12cb51bf92a3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 248838,
+"sha256": "b730237bd7822ac94ad958000ee1796d50148c64797610c302be3c6239fb8180",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 220119,
+"sha256": "530e8f1e0ee0bf5f44dcbaa3106ea1034949071ab4b3ef2d9f3a244269bf601a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 299934,
+"sha256": "b2c14a08dc6b99387700f7dca3e4a3d4f4942389aef834d485d7f781697d6584",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 229456,
+"sha256": "1d751df786b3a536bd2deb2805840dd819e2aeabbd16f137bef6d01b19f54607",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Story_07_high.jpg",
+"size": 356875,
+"sha256": "b53e75143a04a3f37b3a8819585f60de23700a2ac7f5d81a9c27850edea33e56",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/RF_Cam_Wide.jpg",
+"size": 384612,
+"sha256": "4d4ef7e367cb709b2d7fda4bfb606f53342e068e3dcc954dcd3e7240535cb513",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/d3_mail_room.jpg",
+"size": 370555,
+"sha256": "f06a89905beabeaafbd0296b9b6b621063570546adf2ac1ce6adde442850c9fb",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/stills_r1/stills.json",
+"size": 1724,
+"sha256": "5eb1d671ae7d57cef34be87b7abfd71655c0c8c6445166dbc4bb44a63267f4de",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/story.json",
+"size": 3830,
+"sha256": "de01d95ca9e5ee2855eb64b0195b0551f2d5ae3009052f88927d3bba440d0d44",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/mail-room/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

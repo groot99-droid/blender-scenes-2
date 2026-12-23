@@ -1,0 +1,103 @@
+00:02.016  blend            | Read blend: "/workspace/job/out/esc/man-eater/mail-room/built.blend"
+[rf    0s] built scene: 28 objects, 276 triangles, 1 cameras
+[rf    0s] esc man-eater/mail-room: interior, 15 pieces, 8 props, 1 scenes, tier 3
+18:33:56 | INFO: Data are loaded, start creating Blender stuff
+18:33:56 | INFO: Blender create Mesh node sorting-counter
+18:33:57 | INFO: glTF import finished in 1.10s
+[rf    1s] prop RF_mail_room_Model_counter: 1 objects from sorting-counter.glb
+18:33:57 | INFO: Data are loaded, start creating Blender stuff
+18:33:57 | INFO: Blender create Mesh node pigeonhole-shelves
+18:33:58 | INFO: glTF import finished in 0.92s
+[rf    2s] prop RF_mail_room_Model_pigeonholes: 1 objects from pigeonhole-shelves.glb
+18:34:01 | INFO: Data are loaded, start creating Blender stuff
+18:34:01 | INFO: Blender create Mesh node mail-sack
+18:34:02 | INFO: glTF import finished in 0.63s
+[rf    7s] prop RF_mail_room_Prop_sack-counter-a: 1 objects from mail-sack.glb
+[rf    7s] props: 8 swapped, 0 without a usable model
+[rf  194s] interface: found 0 devices: 
+[rf  194s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  195s] storycam: set 4.6 x 3.6 x 5.2 m, interior, floor -0.00; 1 doors, 1 entries, 1 lights, 2 lamps, 0 mirrors
+[rf  197s] storycam: placed 7 of 15 shots (22336 rays)
+[rf  213s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  213s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  213s] patch 0 hide 1 objects with what hangs on them (1): RF_mail_room_Solid_letters
+[rf  213s] patch 1 hide 1 objects with what hangs on them (3): RF_mail_room_ModelFit_counter
+[rf  213s] patch 2 hide 1 objects with what hangs on them (1): RF_mail_room_Solid_east-door
+[rf  213s] patch 3 move RF_mail_room_PropFit_sack-counter-a to [1.42, -0.4, 0]
+[rf  213s] patch 4 rotate RF_mail_room_PropFit_sack-counter-a yaw 200
+[rf  213s] patch 5 move RF_mail_room_PropFit_sack-counter-b to [0.86, 1.14, 0]
+[rf  213s] patch 6 rotate RF_mail_room_PropFit_sack-counter-b yaw 10
+[rf  213s] patch 7 move RF_mail_room_PropFit_sack-pile to [1.55, 1.12, 0.001]
+[rf  213s] patch 8 drop 3 of 3 objects stand: RF_mail_room_PropFit_sack-counter-a, RF_mail_room_PropFit_sack-counter-b, RF_mail_room_PropFit_sack-pile
+[rf  213s] patch 9 move RF_mail_room_PropFit_sack-hold-new, RF_mail_room_Story_hold-new, RF_mail_room_Story_duarte-letter by [0, 0, -0.22]
+[rf  213s] patch 10 move RF_mail_room_Story_spilled-2 by [-0.25, 0.25, 0]
+18:37:29 | INFO: Data are loaded, start creating Blender stuff
+18:37:29 | INFO: Blender create Mesh node heavy-wooden-desk
+18:37:31 | INFO: glTF import finished in 2.55s
+[rf  216s] prop RF_Fix_SortDesk_1: 1 objects from heavy-wooden-desk.glb
+[rf  216s] patch 11 add_model 1 copies of prop man-eater/heavy-wooden-desk, 1.70 x 1.00 x 0.79 m: RF_Fix_SortDesk_1
+[rf  216s] patch 12 drop 1 of 1 objects stand: RF_mail_room_ModelFit_pigeonholes
+[rf  216s] patch 13 move RF_mail_room_PropFit_sack-shelf-1 by [0.03, 0, 0]
+[rf  216s] patch 14 drop 2 of 2 objects stand: RF_mail_room_PropFit_sack-shelf-1, RF_mail_room_PropFit_sack-shelf-2
+18:37:31 | INFO: Data are loaded, start creating Blender stuff
+18:37:31 | INFO: Blender create Mesh node wicker-laundry-basket
+18:37:34 | INFO: glTF import finished in 2.36s
+[rf  219s] prop RF_Fix_Hamper_1: 1 objects from wicker-laundry-basket.glb
+[rf  219s] patch 15 add_model 1 copies of prop man-eater/wicker-laundry-basket, 0.65 x 0.66 x 0.52 m: RF_Fix_Hamper_1
+18:37:34 | INFO: Data are loaded, start creating Blender stuff
+18:37:34 | INFO: Blender create Mesh node envelope-bundle
+18:37:38 | INFO: glTF import finished in 3.82s
+[rf  223s] prop RF_Fix_Letters_1: 1 objects from envelope-bundle.glb
+[rf  225s] patch 16 add_model 23 copies of prop man-eater/envelope-bundle, 0.20 x 0.07 x 0.11 m: RF_Fix_Letters_1, RF_Fix_Letters_2, RF_Fix_Letters_3, RF_Fix_Letters_4 and 19 more
+18:37:41 | INFO: Data are loaded, start creating Blender stuff
+18:37:41 | INFO: Blender create Mesh node two-handle-door
+18:37:42 | INFO: glTF import finished in 1.16s
+[rf  226s] prop RF_Fix_EastDoor_1: 1 objects from two-handle-door.glb
+[rf  226s] patch 17 add_model 1 copies of prop man-eater/two-handle-door, 0.73 x 1.21 x 4.20 m: RF_Fix_EastDoor_1
+[rf  226s] patch 18 add_model 1 copies of prop man-eater/two-handle-door, 1.21 x 0.73 x 4.20 m: RF_Fix_SouthDoor_1
+18:37:42 | INFO: Data are loaded, start creating Blender stuff
+18:37:42 | INFO: Blender create Mesh node wooden-chair
+18:37:42 | INFO: glTF import finished in 0.76s
+[rf  227s] prop RF_Fix_Chair_1: 1 objects from wooden-chair.glb
+[rf  227s] patch 19 add_model 1 copies of prop man-eater/wooden-chair, 0.85 x 0.82 x 0.85 m: RF_Fix_Chair_1
+18:37:43 | INFO: Data are loaded, start creating Blender stuff
+18:37:43 | INFO: Blender create Mesh node green-desk-lamp
+18:37:43 | INFO: glTF import finished in 0.53s
+[rf  228s] prop RF_Fix_DeskLamp_1: 1 objects from green-desk-lamp.glb
+[rf  228s] patch 20 add_model 1 copies of prop man-eater/green-desk-lamp, 0.25 x 0.23 x 0.40 m: RF_Fix_DeskLamp_1
+18:37:43 | INFO: Data are loaded, start creating Blender stuff
+18:37:43 | INFO: Blender create Mesh node wall-clock
+18:37:44 | INFO: glTF import finished in 1.12s
+[rf  229s] prop RF_Fix_Clock_1: 1 objects from wall-clock.glb
+[rf  229s] patch 21 add_model 1 copies of prop man-eater/wall-clock, 0.33 x 0.05 x 0.33 m: RF_Fix_Clock_1
+18:37:44 | INFO: Data are loaded, start creating Blender stuff
+18:37:44 | INFO: Blender create Mesh node cork-board
+18:37:47 | INFO: glTF import finished in 3.08s
+[rf  232s] prop RF_Fix_CorkBoard_1: 1 objects from cork-board.glb
+[rf  232s] patch 22 add_model 1 copies of prop behind-the-peephole/cork-board, 0.10 x 0.90 x 0.68 m: RF_Fix_CorkBoard_1
+18:37:48 | INFO: Data are loaded, start creating Blender stuff
+18:37:48 | INFO: Blender create Mesh node hanging-bare-bulb
+18:37:49 | INFO: glTF import finished in 1.20s
+[rf  233s] prop RF_Fix_Bulb_1: 1 objects from hanging-bare-bulb.glb
+[rf  234s] patch 23 add_model 1 copies of prop lira-calyx/hanging-bare-bulb, 0.19 x 0.19 x 0.50 m: RF_Fix_Bulb_1
+[rf  234s] patch 24 light_add RF_Fix_Light_Bulb POINT 110
+[rf  234s] patch 25 light_set lt-d3_mail_room-bulb
+[rf  234s] patch 26 light_add RF_Fix_Light_DeskLamp POINT 7
+[rf  234s] patch 27 light_add RF_Fix_Light_SackFill AREA 22
+[rf  235s] patch 28 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  235s] patch 29 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  235s] patch 30 camera_pose RF_Cam_Detail: position 2 of 3 accepted
+[rf  236s] patch 31 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  236s] patch 32 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  236s] patch 33 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted
+[rf  236s] patch 34 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf  237s] patch 35 camera_pose RF_Cam_Story_06_insert: position 1 of 3 accepted
+[rf  237s] patch 36 camera_add RF_Cam_Fix_Room: position 1 of 3 accepted
+[rf  237s] patch mail-room.json: 37 of 37 ops done, 0 failed
+Info: Packed 40 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  238s] saved refined.blend: 276 -> 951750 triangles, 84 objects added
+[rf  238s] REFINE OK man-eater/mail-room in 238s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
