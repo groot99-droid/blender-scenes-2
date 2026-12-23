@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/pal_guild/logs/sheet.log",
+"size": 167,
+"sha256": "bc94d3d4c0e43e7628167b852868d74efb6d4cd53eb119c2fe742018ee59bb25",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/logs/stills_final.log",
+"size": 2267,
+"sha256": "3f1ea23b0d8fdc9dfccf434641f361c2c47d12ab418335da7d225475ada5b9e5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/pal_guild.final.ok",
+"size": 69,
+"sha256": "872c36869a7deea597946e0adcff7af021b0bcc72238b6232f30a790e837769e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/sheet.jpg",
+"size": 880324,
+"sha256": "a4c35449e1a4c9199f026c7cc6f219daf285f3d8f9ab802005cc0f91ccc021e3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_01_the_counting_house_at_night.jpg",
+"size": 433805,
+"sha256": "7021f39c5a40f3e91ad1df9d4d2f3376b2be5599e7ce3f04f073bb18491b4259",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_02_the_debtor_s_place.jpg",
+"size": 386862,
+"sha256": "569ab1372559e28d592c105575feba91cd51ff7ca97e47dbb4e0772369f855d3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_03_both_hands_moving.jpg",
+"size": 318627,
+"sha256": "c1b8bb8113249b76658f13a24fc9960ab52b66daa914ddaadc5d755bb23ecf4f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_04_unregistered.jpg",
+"size": 346172,
+"sha256": "3dcf6c7e73fff1fafeb0558d7b8df064905d312606b20e63214696107f753b06",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_05_the_archive.jpg",
+"size": 456401,
+"sha256": "1cb6eea5ef69053585b29b21a562ef3ff79cb4e195d763876c127f9725288011",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_06_a_bird_after_the_seating.jpg",
+"size": 472383,
+"sha256": "5413ad6ec5945816c3fe150e3c0308f2a60551a5513e5c3158479647fe776d23",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_07_steam_taken_in_iron.jpg",
+"size": 434410,
+"sha256": "4e2df6e7e566fe03766baf1d8ecdb5588ec12ac3eb4020e06e8faa3ffaaec634",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/RF_Cam_08_the_inspector_s_scales.jpg",
+"size": 304693,
+"sha256": "c482768bc59ddc1db48680b581c39508e35a3fcc839149dafcc910e946dbc289",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_guild/stills_final/stills.json",
+"size": 1237,
+"sha256": "e750c08022e4dd2846d06100d4dcf98ae0eeaa1a723d5bbb356132b92d3220c0",
+"parts": 0
+}
+]

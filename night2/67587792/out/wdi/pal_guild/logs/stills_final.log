@@ -1,0 +1,31 @@
+00:00.566  blend            | Read blend: "/workspace/job/out/wdi/pal_guild/refined.blend"
+00:01.490  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.109  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+01:56.979  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_01_the_counting_house_at_night.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_01_the_counting_house_at_night in 116s
+02:01.792  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+03:25.266  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_02_the_debtor_s_place.jpg'
+RENDERED RF_Cam_02_the_debtor_s_place in 88s
+03:28.067  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+05:00.275  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_03_both_hands_moving.jpg'
+RENDERED RF_Cam_03_both_hands_moving in 95s
+05:05.302  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+06:26.534  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_04_unregistered.jpg'
+RENDERED RF_Cam_04_unregistered in 86s
+06:29.967  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+07:36.064  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_05_the_archive.jpg'
+RENDERED RF_Cam_05_the_archive in 69s
+07:40.622  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+08:33.195  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_06_a_bird_after_the_seating.jpg'
+RENDERED RF_Cam_06_a_bird_after_the_seating in 57s
+08:36.079  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+09:32.004  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_07_steam_taken_in_iron.jpg'
+RENDERED RF_Cam_07_steam_taken_in_iron in 59s
+09:37.804  render           | Saved: '/tmp/cat_probe_upmbz2xd/probe.jpg'
+11:09.765  render           | Saved: '/workspace/job/out/wdi/pal_guild/stills_final/RF_Cam_08_the_inspector_s_scales.jpg'
+RENDERED RF_Cam_08_the_inspector_s_scales in 98s
+CAT DONE /workspace/job/out/wdi/pal_guild/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
