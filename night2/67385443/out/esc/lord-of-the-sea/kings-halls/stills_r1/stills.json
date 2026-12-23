@@ -1,0 +1,101 @@
+{
+ "cameras": {
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: macro of an unreadable dark photograph on a blank board"
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3281,
+   "dark_share": 0.016,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.273,
+   "dark_share": 0.0672,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Mirrors": {
+   "mean_luma": 0.2486,
+   "dark_share": 0.0447,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2896,
+   "dark_share": 0.0437,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.2288,
+   "dark_share": 0.0378,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.2181,
+   "dark_share": 0.1271,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.1686,
+   "dark_share": 0.0564,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2402,
+   "dark_share": 0.043,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-kings-halls": {
+   "mean_luma": 0.2956,
+   "dark_share": 0.059,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-second-collision": {
+   "mean_luma": 0.229,
+   "dark_share": 0.0285,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-the-oars": {
+   "mean_luma": 0.3086,
+   "dark_share": 0.0131,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": [
+  "RF_Cam_Detail: exposure check failed: Error: Out of memory in CUDA queue enqueue (integrator_shade_surface)\nError: Out of memory in CUDA queue enqueue (integrator_shade_surface)\n",
+  "RF_Cam_Entrance: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Fix_Mirrors: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_01_establishing: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_02_entrance: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_03_low: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_04_insert: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Wide: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "s-kings-halls: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "s-second-collision: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "s-the-oars: still dark (mean 0.000) with +0.00 EV, limit 3"
+ ]
+}

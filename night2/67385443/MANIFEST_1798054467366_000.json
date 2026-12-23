@@ -1,0 +1,128 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/kings-halls.ok",
+"size": 187,
+"sha256": "61c02909168559c6c979810b4c7bc4bb9e625889d8640ef0cd57694a6b273b1d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/logs/refine.log",
+"size": 15609,
+"sha256": "c200db351b924b2e74380d3770fbec708f81f300c6ffbb11606a3e78c5240f28",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/logs/stills_r1.log",
+"size": 3026,
+"sha256": "a217c4e8526f275f920edd3db04a395c95f7b826c2ea768cdee0edaec48446db",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/refine.json",
+"size": 33247,
+"sha256": "7a8bb872117b457c30b002b90915fe61aea8580b9ee0759f5f25eb518a9f1dc5",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/refined.blend",
+"size": 287031256,
+"sha256": "86dfa1d221b9e91e4393421ffe89afd73b64db6489980d9212ec2f847d064dcb",
+"parts": 4
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/sheet_r1.jpg",
+"size": 1176015,
+"sha256": "dfd09c2a39788d7749830c568a20f14d121b98d45230e5ec82efee703824f957",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/shotlist.json",
+"size": 5667,
+"sha256": "3c47b82275c71b3e3355910febfbdb045a0c92f57316102e75b0b1cb9d5fb8fb",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Detail.jpg",
+"size": 330798,
+"sha256": "5020d8b427be0a8df439446f2ab404b1b8f3a2ab69f6e53edd3d86af70924ab9",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Entrance.jpg",
+"size": 382427,
+"sha256": "b66361345fbcc2cb4a19b780b82bb6c534730dda77e803fab5a138c1c404d761",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Fix_Mirrors.jpg",
+"size": 392698,
+"sha256": "4ec1ae946431884960a2f87c557e8404ed2cb4b97353e2cbb42d833e000e2669",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 394763,
+"sha256": "8987189f528ac8b8d29c5ca6f8eefba57f0089968ea66d622d7f142c6dcd062c",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 372361,
+"sha256": "ba769214b85bfba1b782e724423bc78ddf977a00e84d32955117b136e68f2d83",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 452811,
+"sha256": "88e500a4d6794bad4488ddfa90dc3281a37eebab444f0215c8355c0ebc42f728",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 242396,
+"sha256": "770daf298228ab6f19d76fb7ffc0c1713c6aa378eb8a4b404f5f6648664a6660",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Wide.jpg",
+"size": 401432,
+"sha256": "13a115593c0fc905cf9341066b79bc1017f267fb31ffa368352e20f4c3f93a36",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/s-kings-halls.jpg",
+"size": 487597,
+"sha256": "3254fb1edf8430aa48101ea117c64f8aed6d9f680599811d5d88799debfde328",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/s-second-collision.jpg",
+"size": 375774,
+"sha256": "4f5b60f397fcadc271697c9c9791152ee8a794bf9edb530a3c2d66c6038e6465",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/s-the-oars.jpg",
+"size": 358677,
+"sha256": "68c41aba1ea3399cccd5c49af3ee4a508fab8944390ad81c33cda82b87b3dde1",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/stills_r1/stills.json",
+"size": 2669,
+"sha256": "2ea4d0bf99a67a94a56f9a4c2d8f1b7a6624eeeb59e4cbccf9aadda9bd7dfd26",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/kings-halls/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

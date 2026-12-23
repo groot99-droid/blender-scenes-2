@@ -1,0 +1,930 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/kings-halls",
+ "tag": "kings_halls",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/kings-halls/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:57:04",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 315.6,
+  "measure_after": 1.4,
+  "checks": 91.3,
+  "patch": 110.0,
+  "pack": 0.2,
+  "save": 2.9,
+  "total": 521.8
+ },
+ "tris_before": {
+  "objects": 38,
+  "tris": 456,
+  "tris_with_instances": 456
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "coin-chest": {
+    "model_dims_m": [
+     1.899,
+     1.805,
+     1.453
+    ],
+    "box_m": [
+     0.6,
+     0.4,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.2681,
+    "worst_side_ratio": 1.21
+   },
+   "throne": {
+    "model_dims_m": [
+     1.255,
+     1.372,
+     2.2
+    ],
+    "box_m": [
+     1.2,
+     1.0,
+     2.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.37
+   }
+  },
+  "changed": [
+   "gallery-wall-west -> wall core under plaster",
+   "gallery-wall-east-south -> wall core under plaster",
+   "gallery-wall-east-lintel -> wall core under plaster",
+   "gallery-wall-east-north -> wall core under plaster",
+   "throne-wall-east -> wall core under plaster",
+   "gallery-wall-south -> wall core under plaster",
+   "throne-wall-south -> bevelled solid, plaster",
+   "seagate-west -> wall core under plaster",
+   "seagate-lintel -> wall core under plaster",
+   "seagate-east -> wall core under plaster",
+   "throne-wall-north -> wall core under plaster",
+   "gallery-floor -> floor as a dressed solid, marble",
+   "throne-floor -> floor as a dressed solid, marble",
+   "gallery-ceiling -> ceiling body, plaster",
+   "gallery-ceiling: sagging lath-and-plaster skin under it",
+   "throne-ceiling -> ceiling body, plaster",
+   "throne-ceiling: sagging lath-and-plaster skin under it",
+   "cornice -> bevelled solid, paint",
+   "dais-lower -> bevelled solid, wood",
+   "dais-upper -> bevelled solid, wood",
+   "inventory-table -> bevelled solid, wood",
+   "terrace -> bevelled solid, plaster",
+   "parapet -> bevelled solid, plaster",
+   "sea -> open water, 462 x 565 lines, swell 0.05 m",
+   "sea -> family construction",
+   "jetty -> bevelled solid, wood",
+   "prop coin-chest -> model coin-chest",
+   "prop ledger-throne -> bevelled stand-in",
+   "prop throne -> model throne",
+   "prop ledger-gallery -> bevelled stand-in",
+   "prop mirror-east-1 -> bevelled stand-in",
+   "prop mirror-east-2 -> bevelled stand-in",
+   "prop mirror-east-3 -> bevelled stand-in",
+   "prop mirror-west-1 -> bevelled stand-in",
+   "prop mirror-west-2 -> bevelled stand-in",
+   "prop mirror-west-3 -> bevelled stand-in",
+   "prop mirror-west-4 -> bevelled stand-in",
+   "prop mirror-west-5 -> bevelled stand-in",
+   "prop mirror-west-6 -> bevelled stand-in",
+   "prop mirror-west-7 -> bevelled stand-in",
+   "film dressing: grit on 6 floor patch(es)",
+   "film dressing: shavings on 6 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 5 of 5 things the story leaves behind built and seated",
+   "story: black flecks lifted in 3 baked textures: Material_0 (metal flecks 27.9%), Material_0.001 (metal flecks 16.1%), Material_0.001 (normal map 0.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 5 placed from 7 beats",
+   "contact fix: RF_kings_halls_PropFit_coin-chest lifted 1 mm out of RF_kings_halls_Solid_jetty",
+   "contact fix: RF_kings_halls_PropFit_throne lifted 1 mm out of RF_kings_halls_Solid_dais-upper"
+  ],
+  "kept": [
+   "wall run Run_x-1025_-4000: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x1025_-4000: 3 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x4025_-1000: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-4025_-1000: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y2025_-1000: 4 boxes kept as dressed cores behind the new faces",
+   "sea-gate: kept as built (it lights the scene)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -6.0,
+     -37.0,
+     1.7
+    ],
+    "look_at": [
+     2.0,
+     8.0,
+     2.5
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-kings-halls",
+    "why": "the gallery of mirrors to the sea gate"
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     13.0,
+     -2.0,
+     1.7
+    ],
+    "look_at": [
+     30.0,
+     17.0,
+     1.4
+    ],
+    "lens_mm": 28,
+    "lit_as_scene": "s-kings-halls",
+    "why": "into the throne room from the gallery, at eye height"
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     27.5,
+     11.5,
+     1.6
+    ],
+    "look_at": [
+     30.0,
+     17.0,
+     1.6
+    ],
+    "lens_mm": 40,
+    "lit_as_scene": "s-kings-halls",
+    "why": "the throne on its dais"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s-kings-halls",
+    "key": "sea-light",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.4,
+    "lights": 4,
+    "fills_above_a_tenth_of_the_key": [
+     "gallery-glow",
+     "throne-glow"
+    ]
+   },
+   {
+    "scene": "s-second-collision",
+    "key": "sun-outside",
+    "type": "SUN",
+    "energy": 5.0,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-the-oars",
+    "key": "sea-light",
+    "type": "AREA",
+    "energy": 3000,
+    "world_strength": 0.3,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": [
+     "throne-glow"
+    ]
+   }
+  ],
+  "notes": [
+   "1 water piece(s) as open water with swell and chop",
+   "exposure: every scene +0.4 stops on the project's rig value, and s-kings-halls +1.5, s-second-collision +1.5, s-the-oars +1.5 (the rig was matched to white proxies)",
+   "no model: ledger-throne (ledger): no model: prop 'lord-of-the-sea/ledger' is not in props.json; ledger-gallery (ledger): no model: prop 'lord-of-the-sea/ledger' is not in props.json; mirror-east-1 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-east-2 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-east-3 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-1 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-2 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-3 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-4 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-5 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-6 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit; mirror-west-7 (gallery-mirror): model rejected by the fit: proportions: a side is off by x3.2 after the best fit",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 5 (reflection, gallery) not placed: foreground covers 100% of the frame x7, a blank wall x3, foreground covers 98% of the frame x1",
+   "storycam: shot 6 (leading, gallery) not placed: no candidates",
+   "storycam: shot 7 (insert, writ) not placed: subject not met by the centre ray x65, against or inside geometry x40, in the floor x25",
+   "storycam: shot 8 (reveal, throne) not placed: subject blocked x15, subject share 0.81 off x8, subject share 0.65 off x8",
+   "storycam: shot 9 (silhouette, throne) not placed: against or inside geometry x2, subject blocked x2, subject share 0.79 off x1",
+   "storycam: shot 10 (insert, tags) not placed: subject not met by the centre ray x140",
+   "story contact: tag-table seated on piece:inventory-table (slid no) (sunk 0.0 mm, gap 800.4 mm)",
+   "contact audit: tag-table sunk 0.0 mm, gap 800.4 mm"
+  ]
+ },
+ "added_objects": 130,
+ "cameras": {
+  "kept": [
+   "s-kings-halls",
+   "s-second-collision",
+   "s-the-oars"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 91,
+  "tris": 2274528,
+  "tris_with_instances": 3891168
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_kings_halls_Wall_y2025_-1000_n_Plaster",
+     "top_share": 0.667,
+     "plane_share": 0.667,
+     "thing_share": 0.222,
+     "one_plane": false,
+     "median_m": 8.65
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_kings_halls_Solid_throne-floor",
+     "top_share": 0.444,
+     "plane_share": 0.444,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 23.1
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_kings_halls_Solid_gallery-floor",
+     "top_share": 0.375,
+     "plane_share": 0.417,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 18.49
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.333,
+     "objects": 9,
+     "top_object": "RF_kings_halls_Sea_sea",
+     "top_share": 0.306,
+     "plane_share": 0.424,
+     "thing_share": 0.306,
+     "one_plane": false,
+     "median_m": 20.46
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_kings_halls_Solid_gallery-floor",
+     "top_share": 0.417,
+     "plane_share": 0.493,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 19.6
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.049,
+     "objects": 9,
+     "top_object": "RF_kings_halls_WallCore_throne-wall-north",
+     "top_share": 0.292,
+     "plane_share": 0.403,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 6.04
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_kings_halls_Solid_jetty",
+     "top_share": 0.389,
+     "plane_share": 0.75,
+     "thing_share": 0.389,
+     "one_plane": false,
+     "median_m": 1.6
+    },
+    "s-kings-halls": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_kings_halls_WallCore_throne-wall-north",
+     "top_share": 0.556,
+     "plane_share": 0.556,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 17.18
+    },
+    "s-second-collision": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_kings_halls_Solid_gallery-floor",
+     "top_share": 0.431,
+     "plane_share": 0.486,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 18.1
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_kings_halls_Solid_dais-upper",
+     "top_share": 0.861,
+     "plane_share": 1.0,
+     "thing_share": 0.861,
+     "one_plane": true,
+     "median_m": 1.25,
+     "nearly_blank": "one object (RF_kings_halls_Solid_dais-upper) fills 86% of the frame"
+    },
+    "s-the-oars": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_kings_halls_Wall_y2025_-1000_n_Plaster",
+     "top_share": 0.528,
+     "plane_share": 0.583,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 16.2
+    }
+   }
+  },
+  "materials": {
+   "objects": 119,
+   "materials": 40,
+   "fallback_given": {
+    "count": 28,
+    "list": [
+     {
+      "object": "RF_kings_halls_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_1_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_1_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_gallery-floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_gallery-floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_gallery-floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_gallery-floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_terrace_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_terrace_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_terrace_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_terrace_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Grit_throne-floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_throne-floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_throne-floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Grit_throne-floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_gallery-floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_gallery-floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_gallery-floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_gallery-floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_terrace_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_terrace_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_terrace_3_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_terrace_3_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_throne-floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_throne-floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_throne-floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_kings_halls_Shavings_throne-floor_5_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.2,
+   "cameras": 91.1
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lord-of-the-sea/kings-halls.json",
+  "ops": 62,
+  "done": 62,
+  "failed": [],
+  "notes": [
+   "op 61: RF_Cam_Fix_Mirrors films story frame 1, like RF_Cam_Story_02_entrance, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Mirrors",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Wide",
+   "s-kings-halls",
+   "s-second-collision",
+   "s-the-oars"
+  ],
+  "seconds": 110.0
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 287031256,
+ "polyhaven": [
+  {
+   "id": "brass_candleholders",
+   "type": "model",
+   "title": "Brass Candleholders",
+   "authors": "Tina",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brass_candleholders",
+   "in_catalogue": true,
+   "files": [
+    "brass_candleholders_1k.gltf"
+   ]
+  },
+  {
+   "id": "brass_vase_01",
+   "type": "model",
+   "title": "Brass Vase 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brass_vase_01",
+   "in_catalogue": true,
+   "files": [
+    "brass_vase_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "type": "model",
+   "title": "Fancy Picture Frame 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fancy_picture_frame_02",
+   "in_catalogue": true,
+   "files": [
+    "fancy_picture_frame_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "herringbone_parquet",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/herringbone_parquet",
+   "in_catalogue": true,
+   "files": [
+    "herringbone_parquet_ao_2k.jpg",
+    "herringbone_parquet_arm_2k.jpg",
+    "herringbone_parquet_diff_2k.jpg",
+    "herringbone_parquet_disp_2k.jpg",
+    "herringbone_parquet_nor_gl_2k.jpg",
+    "herringbone_parquet_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "marble_01",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/marble_01",
+   "in_catalogue": true,
+   "files": [
+    "marble_01_ao_2k.jpg",
+    "marble_01_arm_2k.jpg",
+    "marble_01_diff_2k.jpg",
+    "marble_01_disp_2k.jpg",
+    "marble_01_nor_gl_2k.jpg",
+    "marble_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "monastery_stone_floor",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/monastery_stone_floor",
+   "in_catalogue": false,
+   "files": [
+    "monastery_stone_floor_ao_2k.jpg",
+    "monastery_stone_floor_arm_2k.jpg",
+    "monastery_stone_floor_diff_2k.jpg",
+    "monastery_stone_floor_disp_2k.jpg",
+    "monastery_stone_floor_nor_gl_2k.jpg",
+    "monastery_stone_floor_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "weathered_planks",
+   "type": "texture",
+   "title": "Weathered Planks",
+   "authors": "Dario Barresi, Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/weathered_planks",
+   "in_catalogue": true,
+   "files": [
+    "weathered_planks_ao_2k.jpg",
+    "weathered_planks_arm_2k.jpg",
+    "weathered_planks_diff_2k.jpg",
+    "weathered_planks_disp_2k.jpg",
+    "weathered_planks_nor_gl_2k.jpg",
+    "weathered_planks_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_plaster_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_plaster_02",
+   "in_catalogue": true,
+   "files": [
+    "white_plaster_02_ao_2k.jpg",
+    "white_plaster_02_arm_2k.jpg",
+    "white_plaster_02_diff_2k.jpg",
+    "white_plaster_02_disp_2k.jpg",
+    "white_plaster_02_nor_gl_2k.jpg",
+    "white_plaster_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "white_sandstone_blocks_02",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/white_sandstone_blocks_02",
+   "in_catalogue": false,
+   "files": [
+    "white_sandstone_blocks_02_ao_2k.jpg",
+    "white_sandstone_blocks_02_arm_2k.jpg",
+    "white_sandstone_blocks_02_diff_2k.jpg",
+    "white_sandstone_blocks_02_disp_2k.jpg",
+    "white_sandstone_blocks_02_nor_gl_2k.jpg",
+    "white_sandstone_blocks_02_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/chandelier",
+   "section": "esc_comfy",
+   "file": "chandelier.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "brass_candleholders",
+   "section": "polyhaven",
+   "file": "brass_candleholders_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "brass_vase_01",
+   "section": "polyhaven",
+   "file": "brass_vase_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 8
+  },
+  {
+   "id": "esc_coin_chest",
+   "section": "scp_sets",
+   "file": "esc_coin_chest.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "esc_king_statue",
+   "section": "scp_sets",
+   "file": "esc_king_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_queen_statue",
+   "section": "scp_sets",
+   "file": "esc_queen_statue.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "esc_sunburst_relief",
+   "section": "scp_sets",
+   "file": "esc_sunburst_relief.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "fancy_picture_frame_02",
+   "section": "polyhaven",
+   "file": "fancy_picture_frame_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 10
+  },
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/gallery-mirror",
+   "section": "esc_comfy",
+   "file": "gallery-mirror.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 20
+  },
+  {
+   "id": "lord-of-the-sea/tea-chest",
+   "section": "esc_comfy",
+   "file": "tea-chest.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 12
+  },
+  {
+   "id": "lord-of-the-sea/throne",
+   "section": "esc_comfy",
+   "file": "throne.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/dining_table",
+   "section": "library",
+   "file": "dining_table.glb",
+   "source": "Khronos glTF Blender I/O v5.1.20",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 8
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 9
+  },
+  {
+   "id": "wdi_item/company_ledger",
+   "section": "library",
+   "file": "company_ledger.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 61 objects, 456 triangles, 3 cameras",
+  "0s esc lord-of-the-sea/kings-halls: interior, 24 pieces, 14 props, 3 scenes, tier 2",
+  "23s prop RF_kings_halls_Prop_coin-chest: 1 objects from esc_coin_chest.glb",
+  "27s prop RF_kings_halls_Prop_throne: 1 objects from throne.glb",
+  "28s prop RF_kings_halls_Prop_mirror-east-1: 1 objects from gallery-mirror.glb",
+  "30s prop RF_kings_halls_Prop_mirror-east-2: 1 objects from gallery-mirror.glb",
+  "31s prop RF_kings_halls_Prop_mirror-east-3: 1 objects from gallery-mirror.glb",
+  "32s prop RF_kings_halls_Prop_mirror-west-1: 1 objects from gallery-mirror.glb",
+  "34s prop RF_kings_halls_Prop_mirror-west-2: 1 objects from gallery-mirror.glb",
+  "35s prop RF_kings_halls_Prop_mirror-west-3: 1 objects from gallery-mirror.glb",
+  "36s prop RF_kings_halls_Prop_mirror-west-4: 1 objects from gallery-mirror.glb",
+  "38s prop RF_kings_halls_Prop_mirror-west-5: 1 objects from gallery-mirror.glb",
+  "39s prop RF_kings_halls_Prop_mirror-west-6: 1 objects from gallery-mirror.glb",
+  "40s prop RF_kings_halls_Prop_mirror-west-7: 1 objects from gallery-mirror.glb",
+  "40s props: 2 swapped, 12 without a usable model",
+  "145s interface: found 0 devices: ",
+  "145s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "145s storycam: set 120.6 x 80.6 x 20.6 m, exterior, floor -0.49; 0 doors, 3 entries, 4 lights, 1 lamps, 10 mirrors",
+  "298s storycam: placed 5 of 17 shots (6554 rays)",
+  "409s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "409s checks: 0 images relinked, 0 missing, 28 objects given a fallback material, 0 black materials",
+  "409s patch 0 scale RF_kings_halls_PropSolid_mirror-west-1 by [2.0, 0.75, 2.9808]",
+  "409s patch 1 scale RF_kings_halls_PropSolid_mirror-west-2 by [2.8, 0.9167, 0.2692]",
+  "409s patch 2 scale RF_kings_halls_PropSolid_mirror-west-3 by [2.9333, 0.9583, 0.1923]",
+  "409s patch 3 scale RF_kings_halls_PropSolid_mirror-west-4 by [0.4, 4.4167, 2.5385]",
+  "409s patch 4 scale RF_kings_halls_PropSolid_mirror-west-5 by [0.4, 4.1667, 2.4231]",
+  "409s patch 5 scale RF_kings_halls_PropSolid_mirror-west-7 by [8.6667, 1.0833, 0.3462]",
+  "409s patch 6 scale RF_kings_halls_PropSolid_mirror-east-1 by [2.6667, 8.3333, 0.1154]",
+  "409s patch 7 scale RF_kings_halls_PropSolid_mirror-east-2 by [3.3333, 8.3333, 0.1346]",
+  "409s patch 8 scale RF_kings_halls_PropSolid_ledger-gallery by [0.2, 1.1905, 100.0]",
+  "409s patch 9 scale RF_kings_halls_Solid_inventory-table by [1.5, 14.0, 0.0175]",
+  "409s patch 10 exposure -1.80 -> -1.80",
+  "409s ph_texture marble_01: ao, arm, diff, disp, nor_gl, rough",
+  "409s patch 11 texture marble_01, 2 m, on RF_kings_halls_PropSolid_mirror-west-1, RF_kings_halls_Solid_dais-lower, RF_kings_halls_Solid_dais-upper",
+  "409s patch 12 material_new RF_Fix_Gilt on RF_kings_halls_PropSolid_mirror-west-3, RF_kings_halls_PropSolid_mirror-west-4, RF_kings_halls_PropSolid_mirror-east-1",
+  "409s patch 13 material_new RF_Fix_Verde on RF_kings_halls_PropSolid_mirror-west-2, RF_kings_halls_PropSolid_ledger-gallery, RF_kings_halls_PropSolid_mirror-west-7",
+  "409s ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough",
+  "409s patch 14 texture white_plaster_02, 2.5 m, on RF_kings_halls_PropSolid_mirror-east-2",
+  "409s patch 15 material_new RF_Fix_SeaSilk on RF_kings_halls_PropSolid_mirror-west-5",
+  "409s patch 16 material_new RF_Fix_Carpet on RF_kings_halls_Solid_inventory-table",
+  "409s patch 17 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-west-1: RF_Fix_Pilaster_1, RF_Fix_Pilaster_2, RF_Fix_Pilaster_3, RF_Fix_Pilaster_4 and 22 more",
+  "409s patch 18 duplicate 26 copies of RF_kings_halls_PropSolid_ledger-gallery: RF_Fix_PilasterInset_1, RF_Fix_PilasterInset_2, RF_Fix_PilasterInset_3, RF_Fix_PilasterInset_4 and 22 more",
+  "409s patch 19 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-west-2: RF_Fix_PilasterBase_1, RF_Fix_PilasterBase_2, RF_Fix_PilasterBase_3, RF_Fix_PilasterBase_4 and 22 more",
+  "409s patch 20 duplicate 52 copies of RF_kings_halls_PropSolid_mirror-west-3: RF_Fix_Capital_1, RF_Fix_Capital_2, RF_Fix_Capital_3, RF_Fix_Capital_4 and 48 more",
+  "409s patch 21 duplicate 27 copies of RF_kings_halls_PropSolid_mirror-west-4: RF_Fix_SilkFrame_1, RF_Fix_SilkFrame_2, RF_Fix_SilkFrame_3, RF_Fix_SilkFrame_4 and 23 more",
+  "409s patch 22 duplicate 27 copies of RF_kings_halls_PropSolid_mirror-west-5: RF_Fix_SilkPanel_1, RF_Fix_SilkPanel_2, RF_Fix_SilkPanel_3, RF_Fix_SilkPanel_4 and 23 more",
+  "409s patch 23 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-east-1: RF_Fix_Entablature_1, RF_Fix_Entablature_2, RF_Fix_Entablature_3, RF_Fix_Entablature_4 and 22 more",
+  "409s patch 24 duplicate 46 copies of RF_kings_halls_PropSolid_mirror-east-2: RF_Fix_CeilingBeam_1, RF_Fix_CeilingBeam_2, RF_Fix_CeilingBeam_3, RF_Fix_CeilingBeam_4 and 42 more",
+  "409s patch 25 duplicate 7 copies of RF_kings_halls_Solid_inventory-table: RF_Fix_Carpet_1, RF_Fix_Carpet_2, RF_Fix_Carpet_3, RF_Fix_Carpet_4 and 3 more",
+  "409s patch 26 duplicate 12 copies of RF_kings_halls_PropSolid_mirror-west-7: RF_Fix_Plinth_1, RF_Fix_Plinth_2, RF_Fix_Plinth_3, RF_Fix_Plinth_4 and 8 more",
+  "409s patch 27 hide 35 objects with what hangs on them (55): RF_kings_halls_PropSolid_ledger-gallery, RF_kings_halls_PropSolid_ledger-throne, RF_kings_halls_PropSolid_mirror-east-1, RF_kings_halls_PropSolid_mirror-east-2 and 31 more",
+  "409s patch 28 move RF_kings_halls_Story_writ to [0, -18, 0.019]",
+  "409s ph_texture herringbone_parquet: ao, arm, diff, disp, nor_gl, rough",
+  "409s patch 29 texture herringbone_parquet, 2.5 m, on RF_kings_halls_Solid_gallery-floor, RF_kings_halls_Solid_throne-floor",
+  "409s ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough",
+  "409s patch 30 texture monastery_stone_floor, 2.5 m, on RF_kings_halls_Solid_terrace, RF_kings_halls_Solid_parapet",
+  "409s ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough",
+  "409s patch 31 texture weathered_planks, 2 m, on RF_kings_halls_Solid_jetty",
+  "410s prop RF_Fix_Mirror_1: 1 objects from gallery-mirror.glb",
+  "417s patch 32 add_model 10 copies of prop lord-of-the-sea/gallery-mirror, 0.95 x 1.35 x 2.80 m: RF_Fix_Mirror_1, RF_Fix_Mirror_2, RF_Fix_Mirror_3, RF_Fix_Mirror_4 and 6 more",
+  "418s prop RF_Fix_Chandelier_1: 1 objects from chandelier.glb",
+  "418s patch 33 add_model 4 copies of prop behind-the-peephole/chandelier, 3.00 x 3.00 x 3.20 m: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3, RF_Fix_Chandelier_4",
+  "422s prop RF_Fix_King_1: 1 objects from esc_king_statue.glb",
+  "422s patch 34 add_model 3 copies of prop esc_king_statue, 1.11 x 1.08 x 3.40 m: RF_Fix_King_1, RF_Fix_King_2, RF_Fix_King_3",
+  "426s prop RF_Fix_Queen_1: 1 objects from esc_queen_statue.glb",
+  "426s patch 35 add_model 3 copies of prop esc_queen_statue, 0.90 x 0.90 x 3.40 m: RF_Fix_Queen_1, RF_Fix_Queen_2, RF_Fix_Queen_3",
+  "427s prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf",
+  "428s patch 36 add_model 10 copies of prop fancy_picture_frame_02, 0.25 x 1.88 x 2.20 m: RF_Fix_Painting_1, RF_Fix_Painting_2, RF_Fix_Painting_3, RF_Fix_Painting_4 and 6 more",
+  "429s prop RF_Fix_Table_1: 2 objects from dining_table.glb",
+  "430s patch 37 add_model 8 copies of library ph/dining_table, 2.06 x 1.27 x 0.80 m: RF_Fix_Table_1, RF_Fix_Table_2, RF_Fix_Table_3, RF_Fix_Table_4 and 4 more",
+  "431s prop RF_Fix_Ledger_1: 1 objects from company_ledger.glb",
+  "431s patch 38 add_model 1 copies of library wdi_item/company_ledger, 0.37 x 0.45 x 0.03 m: RF_Fix_Ledger_1",
+  "432s prop RF_Fix_Vase_1: 1 objects from brass_vase_01_1k.gltf",
+  "439s patch 39 add_model 8 copies of prop brass_vase_01, 0.14 x 0.14 x 0.42 m: RF_Fix_Vase_1, RF_Fix_Vase_2, RF_Fix_Vase_3, RF_Fix_Vase_4 and 4 more",
+  "439s prop RF_Fix_Candles_1: 3 objects from brass_candleholders_1k.gltf",
+  "442s patch 40 add_model 8 copies of prop brass_candleholders, 0.76 x 0.26 x 0.60 m: RF_Fix_Candles_1, RF_Fix_Candles_2, RF_Fix_Candles_3, RF_Fix_Candles_4 and 4 more",
+  "443s prop RF_Fix_Chest_1: 1 objects from tea-chest.glb",
+  "448s patch 41 add_model 12 copies of prop lord-of-the-sea/tea-chest, 0.94 x 0.70 x 0.63 m: RF_Fix_Chest_1, RF_Fix_Chest_2, RF_Fix_Chest_3, RF_Fix_Chest_4 and 8 more",
+  "456s prop RF_Fix_Sunburst_1: 1 objects from esc_sunburst_relief.glb",
+  "456s patch 42 add_model 1 copies of prop esc_sunburst_relief, 3.00 x 0.85 x 2.29 m: RF_Fix_Sunburst_1",
+  "457s prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb",
+  "462s patch 43 add_model 9 copies of library ph/potted_plant_02, 1.08 x 1.02 x 1.30 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4 and 5 more",
+  "464s prop RF_Fix_Dinghy_1: 1 objects from dinghy.glb",
+  "465s patch 44 add_model 1 copies of prop lord-of-the-sea/dinghy, 2.37 x 4.14 x 1.73 m: RF_Fix_Dinghy_1",
+  "465s ph_texture white_sandstone_blocks_02: ao, arm, diff, disp, nor_gl, rough",
+  "465s patch 45 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-west, wall white_sandstone_blocks_02",
+  "466s patch 46 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-east, wall white_sandstone_blocks_02",
+  "466s patch 47 facade RF_Fix_Facade_RF_kings_halls_WallCore_throne-wall-north, wall white_sandstone_blocks_02",
+  "467s patch 48 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-lintel, wall white_sandstone_blocks_02",
+  "467s patch 49 light_set lt-s-kings-halls-gallery-glow, lt-s-kings-halls-sea-light, lt-s-kings-halls-throne-glow, lt-s-second-collision-gallery-glow and 2 more",
+  "467s patch 50 light_add RF_Fix_Light_GallerySouth AREA 2900",
+  "467s patch 51 light_add RF_Fix_Light_GalleryNorth AREA 2900",
+  "467s patch 52 light_add RF_Fix_Light_ThroneRoom AREA 6000",
+  "468s patch 53 light_add RF_Fix_Light_ThroneKey AREA 450",
+  "468s patch 54 light_add RF_Fix_Light_ChandelierA POINT 280",
+  "468s patch 55 light_add RF_Fix_Light_ChandelierB POINT 280",
+  "468s patch 56 light_add RF_Fix_Light_ChandelierC POINT 280",
+  "469s patch 57 light_add RF_Fix_Light_ChandelierD POINT 280",
+  "469s patch 58 camera_skip RF_Cam_Story_05_insert: macro of an unreadable dark photograph on a blank board",
+  "489s patch 59 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "503s patch 60 camera_pose s-kings-halls: position 1 of 3 accepted",
+  "519s patch 61 camera_add RF_Cam_Fix_Mirrors: position 1 of 3 accepted",
+  "519s patch kings-halls.json: 62 of 62 ops done, 0 failed",
+  "522s saved refined.blend: 456 -> 2274528 triangles, 130 objects added"
+ ]
+}

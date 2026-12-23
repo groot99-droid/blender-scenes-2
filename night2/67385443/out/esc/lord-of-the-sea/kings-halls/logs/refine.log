@@ -1,0 +1,194 @@
+00:01.899  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/kings-halls/built.blend"
+[rf    0s] built scene: 61 objects, 456 triangles, 3 cameras
+[rf    0s] esc lord-of-the-sea/kings-halls: interior, 24 pieces, 14 props, 3 scenes, tier 2
+16:57:14 | INFO: Data are loaded, start creating Blender stuff
+16:57:14 | INFO: Blender create Mesh node 0
+16:57:26 | INFO: glTF import finished in 12.08s
+[rf   23s] prop RF_kings_halls_Prop_coin-chest: 1 objects from esc_coin_chest.glb
+16:57:29 | INFO: Data are loaded, start creating Blender stuff
+16:57:29 | INFO: Blender create Mesh node throne
+16:57:30 | INFO: glTF import finished in 1.26s
+[rf   27s] prop RF_kings_halls_Prop_throne: 1 objects from throne.glb
+16:57:31 | INFO: Data are loaded, start creating Blender stuff
+16:57:31 | INFO: Blender create Mesh node gallery-mirror
+16:57:32 | INFO: glTF import finished in 1.23s
+[rf   28s] prop RF_kings_halls_Prop_mirror-east-1: 1 objects from gallery-mirror.glb
+16:57:32 | INFO: Data are loaded, start creating Blender stuff
+16:57:32 | INFO: Blender create Mesh node gallery-mirror
+16:57:33 | INFO: glTF import finished in 1.45s
+[rf   30s] prop RF_kings_halls_Prop_mirror-east-2: 1 objects from gallery-mirror.glb
+16:57:34 | INFO: Data are loaded, start creating Blender stuff
+16:57:34 | INFO: Blender create Mesh node gallery-mirror
+16:57:35 | INFO: glTF import finished in 1.35s
+[rf   31s] prop RF_kings_halls_Prop_mirror-east-3: 1 objects from gallery-mirror.glb
+16:57:35 | INFO: Data are loaded, start creating Blender stuff
+16:57:35 | INFO: Blender create Mesh node gallery-mirror
+16:57:36 | INFO: glTF import finished in 1.20s
+[rf   32s] prop RF_kings_halls_Prop_mirror-west-1: 1 objects from gallery-mirror.glb
+16:57:36 | INFO: Data are loaded, start creating Blender stuff
+16:57:36 | INFO: Blender create Mesh node gallery-mirror
+16:57:37 | INFO: glTF import finished in 1.18s
+[rf   34s] prop RF_kings_halls_Prop_mirror-west-2: 1 objects from gallery-mirror.glb
+16:57:38 | INFO: Data are loaded, start creating Blender stuff
+16:57:38 | INFO: Blender create Mesh node gallery-mirror
+16:57:39 | INFO: glTF import finished in 1.20s
+[rf   35s] prop RF_kings_halls_Prop_mirror-west-3: 1 objects from gallery-mirror.glb
+16:57:39 | INFO: Data are loaded, start creating Blender stuff
+16:57:39 | INFO: Blender create Mesh node gallery-mirror
+16:57:40 | INFO: glTF import finished in 1.21s
+[rf   36s] prop RF_kings_halls_Prop_mirror-west-4: 1 objects from gallery-mirror.glb
+16:57:40 | INFO: Data are loaded, start creating Blender stuff
+16:57:40 | INFO: Blender create Mesh node gallery-mirror
+16:57:41 | INFO: glTF import finished in 1.23s
+[rf   38s] prop RF_kings_halls_Prop_mirror-west-5: 1 objects from gallery-mirror.glb
+16:57:41 | INFO: Data are loaded, start creating Blender stuff
+16:57:41 | INFO: Blender create Mesh node gallery-mirror
+16:57:43 | INFO: glTF import finished in 1.21s
+[rf   39s] prop RF_kings_halls_Prop_mirror-west-6: 1 objects from gallery-mirror.glb
+16:57:43 | INFO: Data are loaded, start creating Blender stuff
+16:57:43 | INFO: Blender create Mesh node gallery-mirror
+16:57:44 | INFO: glTF import finished in 1.20s
+[rf   40s] prop RF_kings_halls_Prop_mirror-west-7: 1 objects from gallery-mirror.glb
+[rf   40s] props: 2 swapped, 12 without a usable model
+[rf  145s] interface: found 0 devices: 
+[rf  145s] storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  145s] storycam: set 120.6 x 80.6 x 20.6 m, exterior, floor -0.49; 0 doors, 3 entries, 4 lights, 1 lamps, 10 mirrors
+[rf  298s] storycam: placed 5 of 17 shots (6554 rays)
+[rf  409s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  409s] checks: 0 images relinked, 0 missing, 28 objects given a fallback material, 0 black materials
+[rf  409s] patch 0 scale RF_kings_halls_PropSolid_mirror-west-1 by [2.0, 0.75, 2.9808]
+[rf  409s] patch 1 scale RF_kings_halls_PropSolid_mirror-west-2 by [2.8, 0.9167, 0.2692]
+[rf  409s] patch 2 scale RF_kings_halls_PropSolid_mirror-west-3 by [2.9333, 0.9583, 0.1923]
+[rf  409s] patch 3 scale RF_kings_halls_PropSolid_mirror-west-4 by [0.4, 4.4167, 2.5385]
+[rf  409s] patch 4 scale RF_kings_halls_PropSolid_mirror-west-5 by [0.4, 4.1667, 2.4231]
+[rf  409s] patch 5 scale RF_kings_halls_PropSolid_mirror-west-7 by [8.6667, 1.0833, 0.3462]
+[rf  409s] patch 6 scale RF_kings_halls_PropSolid_mirror-east-1 by [2.6667, 8.3333, 0.1154]
+[rf  409s] patch 7 scale RF_kings_halls_PropSolid_mirror-east-2 by [3.3333, 8.3333, 0.1346]
+[rf  409s] patch 8 scale RF_kings_halls_PropSolid_ledger-gallery by [0.2, 1.1905, 100.0]
+[rf  409s] patch 9 scale RF_kings_halls_Solid_inventory-table by [1.5, 14.0, 0.0175]
+[rf  409s] patch 10 exposure -1.80 -> -1.80
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  409s] ph_texture marble_01: ao, arm, diff, disp, nor_gl, rough
+[rf  409s] patch 11 texture marble_01, 2 m, on RF_kings_halls_PropSolid_mirror-west-1, RF_kings_halls_Solid_dais-lower, RF_kings_halls_Solid_dais-upper
+[rf  409s] patch 12 material_new RF_Fix_Gilt on RF_kings_halls_PropSolid_mirror-west-3, RF_kings_halls_PropSolid_mirror-west-4, RF_kings_halls_PropSolid_mirror-east-1
+[rf  409s] patch 13 material_new RF_Fix_Verde on RF_kings_halls_PropSolid_mirror-west-2, RF_kings_halls_PropSolid_ledger-gallery, RF_kings_halls_PropSolid_mirror-west-7
+[rf  409s] ph_texture white_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf  409s] patch 14 texture white_plaster_02, 2.5 m, on RF_kings_halls_PropSolid_mirror-east-2
+[rf  409s] patch 15 material_new RF_Fix_SeaSilk on RF_kings_halls_PropSolid_mirror-west-5
+[rf  409s] patch 16 material_new RF_Fix_Carpet on RF_kings_halls_Solid_inventory-table
+[rf  409s] patch 17 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-west-1: RF_Fix_Pilaster_1, RF_Fix_Pilaster_2, RF_Fix_Pilaster_3, RF_Fix_Pilaster_4 and 22 more
+[rf  409s] patch 18 duplicate 26 copies of RF_kings_halls_PropSolid_ledger-gallery: RF_Fix_PilasterInset_1, RF_Fix_PilasterInset_2, RF_Fix_PilasterInset_3, RF_Fix_PilasterInset_4 and 22 more
+[rf  409s] patch 19 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-west-2: RF_Fix_PilasterBase_1, RF_Fix_PilasterBase_2, RF_Fix_PilasterBase_3, RF_Fix_PilasterBase_4 and 22 more
+[rf  409s] patch 20 duplicate 52 copies of RF_kings_halls_PropSolid_mirror-west-3: RF_Fix_Capital_1, RF_Fix_Capital_2, RF_Fix_Capital_3, RF_Fix_Capital_4 and 48 more
+[rf  409s] patch 21 duplicate 27 copies of RF_kings_halls_PropSolid_mirror-west-4: RF_Fix_SilkFrame_1, RF_Fix_SilkFrame_2, RF_Fix_SilkFrame_3, RF_Fix_SilkFrame_4 and 23 more
+[rf  409s] patch 22 duplicate 27 copies of RF_kings_halls_PropSolid_mirror-west-5: RF_Fix_SilkPanel_1, RF_Fix_SilkPanel_2, RF_Fix_SilkPanel_3, RF_Fix_SilkPanel_4 and 23 more
+[rf  409s] patch 23 duplicate 26 copies of RF_kings_halls_PropSolid_mirror-east-1: RF_Fix_Entablature_1, RF_Fix_Entablature_2, RF_Fix_Entablature_3, RF_Fix_Entablature_4 and 22 more
+[rf  409s] patch 24 duplicate 46 copies of RF_kings_halls_PropSolid_mirror-east-2: RF_Fix_CeilingBeam_1, RF_Fix_CeilingBeam_2, RF_Fix_CeilingBeam_3, RF_Fix_CeilingBeam_4 and 42 more
+[rf  409s] patch 25 duplicate 7 copies of RF_kings_halls_Solid_inventory-table: RF_Fix_Carpet_1, RF_Fix_Carpet_2, RF_Fix_Carpet_3, RF_Fix_Carpet_4 and 3 more
+[rf  409s] patch 26 duplicate 12 copies of RF_kings_halls_PropSolid_mirror-west-7: RF_Fix_Plinth_1, RF_Fix_Plinth_2, RF_Fix_Plinth_3, RF_Fix_Plinth_4 and 8 more
+[rf  409s] patch 27 hide 35 objects with what hangs on them (55): RF_kings_halls_PropSolid_ledger-gallery, RF_kings_halls_PropSolid_ledger-throne, RF_kings_halls_PropSolid_mirror-east-1, RF_kings_halls_PropSolid_mirror-east-2 and 31 more
+[rf  409s] patch 28 move RF_kings_halls_Story_writ to [0, -18, 0.019]
+[rf  409s] ph_texture herringbone_parquet: ao, arm, diff, disp, nor_gl, rough
+[rf  409s] patch 29 texture herringbone_parquet, 2.5 m, on RF_kings_halls_Solid_gallery-floor, RF_kings_halls_Solid_throne-floor
+[rf  409s] ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  409s] patch 30 texture monastery_stone_floor, 2.5 m, on RF_kings_halls_Solid_terrace, RF_kings_halls_Solid_parapet
+[rf  409s] ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough
+[rf  409s] patch 31 texture weathered_planks, 2 m, on RF_kings_halls_Solid_jetty
+17:03:53 | INFO: Data are loaded, start creating Blender stuff
+17:03:53 | INFO: Blender create Mesh node gallery-mirror
+17:03:54 | INFO: glTF import finished in 0.65s
+[rf  410s] prop RF_Fix_Mirror_1: 1 objects from gallery-mirror.glb
+[rf  417s] patch 32 add_model 10 copies of prop lord-of-the-sea/gallery-mirror, 0.95 x 1.35 x 2.80 m: RF_Fix_Mirror_1, RF_Fix_Mirror_2, RF_Fix_Mirror_3, RF_Fix_Mirror_4 and 6 more
+17:04:00 | INFO: Data are loaded, start creating Blender stuff
+17:04:00 | INFO: Blender create Mesh node chandelier
+17:04:01 | INFO: glTF import finished in 1.01s
+[rf  418s] prop RF_Fix_Chandelier_1: 1 objects from chandelier.glb
+[rf  418s] patch 33 add_model 4 copies of prop behind-the-peephole/chandelier, 3.00 x 3.00 x 3.20 m: RF_Fix_Chandelier_1, RF_Fix_Chandelier_2, RF_Fix_Chandelier_3, RF_Fix_Chandelier_4
+17:04:02 | INFO: Data are loaded, start creating Blender stuff
+17:04:02 | INFO: Blender create Mesh node 0
+17:04:06 | INFO: glTF import finished in 3.68s
+[rf  422s] prop RF_Fix_King_1: 1 objects from esc_king_statue.glb
+[rf  422s] patch 34 add_model 3 copies of prop esc_king_statue, 1.11 x 1.08 x 3.40 m: RF_Fix_King_1, RF_Fix_King_2, RF_Fix_King_3
+17:04:06 | INFO: Data are loaded, start creating Blender stuff
+17:04:06 | INFO: Blender create Mesh node 0
+17:04:09 | INFO: glTF import finished in 3.16s
+[rf  426s] prop RF_Fix_Queen_1: 1 objects from esc_queen_statue.glb
+[rf  426s] patch 35 add_model 3 copies of prop esc_queen_statue, 0.90 x 0.90 x 3.40 m: RF_Fix_Queen_1, RF_Fix_Queen_2, RF_Fix_Queen_3
+17:04:10 | INFO: Data are loaded, start creating Blender stuff
+17:04:10 | INFO: Blender create Mesh node Plane
+17:04:10 | INFO: Blender create Mesh node Plane.003
+17:04:10 | INFO: glTF import finished in 0.40s
+[rf  427s] prop RF_Fix_Painting_1: 2 objects from fancy_picture_frame_02_1k.gltf
+[rf  428s] patch 36 add_model 10 copies of prop fancy_picture_frame_02, 0.25 x 1.88 x 2.20 m: RF_Fix_Painting_1, RF_Fix_Painting_2, RF_Fix_Painting_3, RF_Fix_Painting_4 and 6 more
+17:04:12 | INFO: Data are loaded, start creating Blender stuff
+17:04:12 | INFO: Blender create Mesh node table1.001
+17:04:12 | INFO: Blender create Mesh node table1_cloth.001
+17:04:12 | INFO: glTF import finished in 0.04s
+[rf  429s] prop RF_Fix_Table_1: 2 objects from dining_table.glb
+[rf  430s] patch 37 add_model 8 copies of library ph/dining_table, 2.06 x 1.27 x 0.80 m: RF_Fix_Table_1, RF_Fix_Table_2, RF_Fix_Table_3, RF_Fix_Table_4 and 4 more
+17:04:14 | INFO: Data are loaded, start creating Blender stuff
+17:04:14 | INFO: Blender create Mesh node Mesh_0
+17:04:14 | INFO: glTF import finished in 0.03s
+[rf  431s] prop RF_Fix_Ledger_1: 1 objects from company_ledger.glb
+[rf  431s] patch 38 add_model 1 copies of library wdi_item/company_ledger, 0.37 x 0.45 x 0.03 m: RF_Fix_Ledger_1
+17:04:15 | INFO: Data are loaded, start creating Blender stuff
+17:04:15 | INFO: Blender create Mesh node Circle.001
+17:04:16 | INFO: glTF import finished in 0.35s
+[rf  432s] prop RF_Fix_Vase_1: 1 objects from brass_vase_01_1k.gltf
+[rf  439s] patch 39 add_model 8 copies of prop brass_vase_01, 0.14 x 0.14 x 0.42 m: RF_Fix_Vase_1, RF_Fix_Vase_2, RF_Fix_Vase_3, RF_Fix_Vase_4 and 4 more
+17:04:23 | INFO: Data are loaded, start creating Blender stuff
+17:04:23 | INFO: Blender create Mesh node Circle.022
+17:04:23 | INFO: Blender create Mesh node Vert.008
+17:04:23 | INFO: Blender create Mesh node Vert.005
+17:04:23 | INFO: glTF import finished in 0.29s
+[rf  439s] prop RF_Fix_Candles_1: 3 objects from brass_candleholders_1k.gltf
+[rf  442s] patch 40 add_model 8 copies of prop brass_candleholders, 0.76 x 0.26 x 0.60 m: RF_Fix_Candles_1, RF_Fix_Candles_2, RF_Fix_Candles_3, RF_Fix_Candles_4 and 4 more
+17:04:26 | INFO: Data are loaded, start creating Blender stuff
+17:04:26 | INFO: Blender create Mesh node tea-chest
+17:04:27 | INFO: glTF import finished in 1.00s
+[rf  443s] prop RF_Fix_Chest_1: 1 objects from tea-chest.glb
+[rf  448s] patch 41 add_model 12 copies of prop lord-of-the-sea/tea-chest, 0.94 x 0.70 x 0.63 m: RF_Fix_Chest_1, RF_Fix_Chest_2, RF_Fix_Chest_3, RF_Fix_Chest_4 and 8 more
+17:04:32 | INFO: Data are loaded, start creating Blender stuff
+17:04:32 | INFO: Blender create Mesh node 0
+17:04:39 | INFO: glTF import finished in 7.34s
+[rf  456s] prop RF_Fix_Sunburst_1: 1 objects from esc_sunburst_relief.glb
+[rf  456s] patch 42 add_model 1 copies of prop esc_sunburst_relief, 3.00 x 0.85 x 2.29 m: RF_Fix_Sunburst_1
+17:04:40 | INFO: Data are loaded, start creating Blender stuff
+17:04:40 | INFO: Blender create Mesh node low.008
+17:04:41 | INFO: Blender create Mesh node Circle.001
+17:04:41 | INFO: Blender create Mesh node Circle
+17:04:41 | INFO: glTF import finished in 1.37s
+[rf  457s] prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb
+[rf  462s] patch 43 add_model 9 copies of library ph/potted_plant_02, 1.08 x 1.02 x 1.30 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4 and 5 more
+17:04:45 | INFO: Data are loaded, start creating Blender stuff
+17:04:45 | INFO: Blender create Mesh node dinghy
+17:04:48 | INFO: glTF import finished in 2.45s
+[rf  464s] prop RF_Fix_Dinghy_1: 1 objects from dinghy.glb
+[rf  465s] patch 44 add_model 1 copies of prop lord-of-the-sea/dinghy, 2.37 x 4.14 x 1.73 m: RF_Fix_Dinghy_1
+[rf  465s] ph_texture white_sandstone_blocks_02: ao, arm, diff, disp, nor_gl, rough
+[rf  465s] patch 45 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-west, wall white_sandstone_blocks_02
+[rf  466s] patch 46 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-east, wall white_sandstone_blocks_02
+[rf  466s] patch 47 facade RF_Fix_Facade_RF_kings_halls_WallCore_throne-wall-north, wall white_sandstone_blocks_02
+[rf  467s] patch 48 facade RF_Fix_Facade_RF_kings_halls_WallCore_seagate-lintel, wall white_sandstone_blocks_02
+[rf  467s] patch 49 light_set lt-s-kings-halls-gallery-glow, lt-s-kings-halls-sea-light, lt-s-kings-halls-throne-glow, lt-s-second-collision-gallery-glow and 2 more
+[rf  467s] patch 50 light_add RF_Fix_Light_GallerySouth AREA 2900
+[rf  467s] patch 51 light_add RF_Fix_Light_GalleryNorth AREA 2900
+[rf  467s] patch 52 light_add RF_Fix_Light_ThroneRoom AREA 6000
+[rf  468s] patch 53 light_add RF_Fix_Light_ThroneKey AREA 450
+[rf  468s] patch 54 light_add RF_Fix_Light_ChandelierA POINT 280
+[rf  468s] patch 55 light_add RF_Fix_Light_ChandelierB POINT 280
+[rf  468s] patch 56 light_add RF_Fix_Light_ChandelierC POINT 280
+[rf  469s] patch 57 light_add RF_Fix_Light_ChandelierD POINT 280
+[rf  469s] patch 58 camera_skip RF_Cam_Story_05_insert: macro of an unreadable dark photograph on a blank board
+[rf  489s] patch 59 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  503s] patch 60 camera_pose s-kings-halls: position 1 of 3 accepted
+[rf  519s] patch 61 camera_add RF_Cam_Fix_Mirrors: position 1 of 3 accepted
+[rf  519s] patch kings-halls.json: 62 of 62 ops done, 0 failed
+Info: Packed 34 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  522s] saved refined.blend: 456 -> 2274528 triangles, 130 objects added
+[rf  522s] REFINE OK lord-of-the-sea/kings-halls in 522s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
