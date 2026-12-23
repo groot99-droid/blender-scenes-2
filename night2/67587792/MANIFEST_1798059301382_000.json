@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/pal_gallery/logs/sheet.log",
+"size": 169,
+"sha256": "faea7576f8a57c078cb28261171baaa05e5bf8f621dcb6a95473885b38263d7a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/logs/stills_final.log",
+"size": 2381,
+"sha256": "544191a1b50fc4fb3487759795e615d45d8b5aa033e485df83e85ab5e840946f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/pal_gallery.final.ok",
+"size": 69,
+"sha256": "eedb4159530877e41287c46405df06404567aece2513d66d973c11d699c64125",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/sheet.jpg",
+"size": 726574,
+"sha256": "b8edd55a2f79f57eca943fe0e9f66f22c2ffc0ee70100d89457f45001fa5c8af",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_01_the_cliff_road.jpg",
+"size": 326310,
+"sha256": "e46707b004bda0a3b0d04bfdb6991383b37a6b3084dc92e42579823032d8b621",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_02_the_dipped_beam.jpg",
+"size": 352229,
+"sha256": "6b8829205d44b68be8ffbf5ff1dca8e10ef054e1a136d2757eb108a209cc3842",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_03_the_house_of_vane.jpg",
+"size": 335250,
+"sha256": "2dac4c5a43cb95c9fa007e98cf6b843f2cdbee6674d144c14effcaa90b4be1ea",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_04_a_candle_behind_the_shutter.jpg",
+"size": 286375,
+"sha256": "ee8ed432156cd1fc931a264b55a43b1a4f89eaae093298ff89d4f5bbb49be4f4",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_05_the_kettle_in_the_window.jpg",
+"size": 289169,
+"sha256": "d0d986da43c4fa00b575707a5db5798d953c26fc249d9879ccdb91b4c16f7525",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_06_bitter_citron.jpg",
+"size": 287914,
+"sha256": "b3cf361cd7cb3f0937fd3a600ac076d26000af9711353bd404618e6cdc53ff2a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_07_the_register.jpg",
+"size": 150309,
+"sha256": "fcb525b573809fef3c2286a313e4d3e9a15752946203021633c9dffb0f5c6f31",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/RF_Cam_Story_08_the_livery_at_the_side_door.jpg",
+"size": 305603,
+"sha256": "ac35d6209d6e80abcfa40108d9791818bfd6608354d649032a6baf7ca3080fc6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_final/stills.json",
+"size": 1283,
+"sha256": "95956f9ef08941d05f081d4d61f61e8767833c687d02f13212164b7a7fb60864",
+"parts": 0
+}
+]
