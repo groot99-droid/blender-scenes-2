@@ -1,0 +1,140 @@
+[
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/logs/refine.log",
+"size": 12264,
+"sha256": "b8c4bf6d4675937a944a3c67e98161324e9789235fe0eee1e9e1fccee5fbdd18",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/logs/stills_r1.log",
+"size": 3701,
+"sha256": "db4c810f9cd6e66e71efa6d6bc216a24454b0b4cdd208db6705e502dceb402b8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/pulse-wall-chamber.ok",
+"size": 142,
+"sha256": "88ac8f52d08137184a13af3ae5f6d04e82f4e844bba3337c5e2c743f67522521",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/refine.json",
+"size": 26759,
+"sha256": "e263f35b64500fc74044772a3257dca5c710f6f1a0914dc06bb456a06a18c74b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/refined.blend",
+"size": 111948815,
+"sha256": "55b48adb434311efe6809b216eef67071ab6b12a3e88c33d2f2f387f74a1b071",
+"parts": 2
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/sheet_r1.jpg",
+"size": 1454618,
+"sha256": "2bebeecc4b9cebfdcae009685554f383e7e67afb494a48725d3f8a14e26bf117",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Detail.jpg",
+"size": 246961,
+"sha256": "b761c64c3e9bedaa31c2a32cfa6ab2bbf5b235226f3fda456680569011354bda",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Entrance.jpg",
+"size": 392166,
+"sha256": "b49c8ab88c94caef51de07644c36729e8b83a48a91e7452519b0d42643fa6a6a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Fix_Table.jpg",
+"size": 302864,
+"sha256": "ab4af0ee90b0012e1a59357183232103c528a165071f6cb8e2299b73b94c5a52",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Group.jpg",
+"size": 332955,
+"sha256": "5bc1a68a94a1d38e703f4847632b5ac12190e30ba259e63b711cdf284633dbf9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 384347,
+"sha256": "33c15b898e07007bb7184133c2ff38ed47a7e060d5b13cf38d5e7731a9335293",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 324910,
+"sha256": "4ac90330d709023c684d6561008e480da4fac12c3a8081f2dc5780fd2539552b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 382979,
+"sha256": "4e91bef776e25c176fd64a6dace311c78211495690dce65282d35f3e804dd434",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 235465,
+"sha256": "db87c775adca96820fa426c5dcda85ff359054c8ba0d814cadc8ea6d1bc8e0f8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_05_dutch.jpg",
+"size": 302878,
+"sha256": "7db8d0eeaf7517f5d721e526e68b9b22d4a07c898054f4ea7e959460ee237c71",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_06_leading.jpg",
+"size": 388387,
+"sha256": "7685a0104c1f4d3f89b609cb1a20377e2bae72ced7af310cb65f8e46a8da2cf1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Story_07_high.jpg",
+"size": 304175,
+"sha256": "7be26b77439eb131d00382bea2b22c547f921c7f80f6929014038e6f91c33149",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/RF_Cam_Wide.jpg",
+"size": 428823,
+"sha256": "43f70b4f9703207da9888a18f02c638ebbf661a12d90c86c0143a624a682fc3b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/s3_marrow_pulse.jpg",
+"size": 380717,
+"sha256": "5990c146b287e31885e06f0e8bca892f9bb59b4f777f40e7af0c88861b0ee74b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/s3_wall_at_night.jpg",
+"size": 380691,
+"sha256": "8b005a3c6eb13503bdde6f8d045c99933de3de01bc1984621f27b0b8e5baada4",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/stills_r1/stills.json",
+"size": 2000,
+"sha256": "51ceca71bcf7ef9714ea3d9d1f197bd7a2bee2425220a4a9ff3aa1dd73713bcd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/pulse-wall-chamber/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
