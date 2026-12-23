@@ -1,0 +1,41 @@
+00:00.573  blend            | Read blend: "/workspace/job/out/lot/hidden_entry/refined.blend"
+00:00.812  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.229  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+00:42.132  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 41s
+00:44.347  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+01:56.370  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/2_wide.jpg'
+RENDERED 2_wide in 74s
+02:00.709  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+03:20.133  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/3_detail.jpg'
+RENDERED 3_detail in 84s
+03:23.169  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+04:48.060  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/4_alarm.jpg'
+RENDERED 4_alarm in 88s
+04:51.890  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+06:13.865  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 87s
+06:19.780  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+07:21.975  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 67s
+07:25.217  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+08:48.184  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 86s
+08:52.314  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+09:56.286  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 68s
+10:00.089  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+11:02.329  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Story_02_ots.jpg'
+RENDERED RF_Cam_Story_02_ots in 66s
+11:03.462  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+12:19.472  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 77s
+PLAN plan: floor 0.00, cut at 2.30, near clip 37.70
+12:23.078  render           | Saved: '/tmp/cat_probe_511tf37l/probe.jpg'
+13:08.522  render           | Saved: '/workspace/job/out/lot/hidden_entry/stills_final/plan.jpg'
+RENDERED plan in 49s
+CAT DONE /workspace/job/out/lot/hidden_entry/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
