@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/knotholm-walk.ok",
+"size": 142,
+"sha256": "57561bc157aa7ad4ce3f98ef068b1b7327a13a93ebc0296fc25f792351401743",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/logs/refine.log",
+"size": 8850,
+"sha256": "828aa8b3821bdac2267c7fa4f0d068cb58d47a59a2e90ab377976a834bf9bea8",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/logs/sheet_r1.log",
+"size": 194,
+"sha256": "b8878b079a73d9afaa5a1e53f41791371616302b11fdc55b7d648feadffdccbd",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/logs/stills_r1.log",
+"size": 2844,
+"sha256": "14ed03a6ced4cef6b7d9a332abb2d4d04674f91cb177474c9c01b55dca2fe757",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/refine.json",
+"size": 20432,
+"sha256": "eec77b03fc1a2daf662a51e203d039e911663d0c8478ed33005b48682ba02f25",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/refined.blend",
+"size": 72398299,
+"sha256": "22f26cf68b3c0f4ddff3d48fb40bfd423f65301fe2fb7f3b5fa9966150d581e4",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/sheet_r1.jpg",
+"size": 2084317,
+"sha256": "c2657ad47570ad4497338665f3998c49ce9f9c3665025105a65c6e75cccbf24d",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Detail.jpg",
+"size": 697629,
+"sha256": "67cf20eda694bcf88696fede992d1772b2cd40a8a9f6687481d82ad5a50e9d42",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Entrance.jpg",
+"size": 762899,
+"sha256": "d290d40f86632cf7b221c4055af5d52653fdde3449d641952cf0ac04723ec2e8",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Fix_LowerStreet.jpg",
+"size": 732471,
+"sha256": "478958fc88cd975dee529e78782b1e64c66c1d33c4e38a82c078256f2fc944ec",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Fix_Temple.jpg",
+"size": 711050,
+"sha256": "8cda79f5af7e4822d94a7b44d66cacca075568e860bdb6b29cbc88c6278707a1",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Group.jpg",
+"size": 726436,
+"sha256": "4cd8b17cd46d52b6585cc9763bd3c8b6a4b24a019f520d34dc68e7ba8a70771c",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 812078,
+"sha256": "271bfe5b1da23b5add06be646dfb850ebf00444ea70a53a3c9df4e469bfbef30",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Story_02_low.jpg",
+"size": 679058,
+"sha256": "c4d53321ae4b95f64cbb4d0304fd73740446166a9a5589a90934f164578a494b",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 709401,
+"sha256": "4dde1602aca1df0c89edd46144bd32bcb709ad93efcb5b36f21e57f89a1156c1",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/RF_Cam_Wide.jpg",
+"size": 837049,
+"sha256": "0887f6a2a247f7f69638f428dcc58bc9d8d2cd12461e83af088a43731263b737",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/c5_temple.jpg",
+"size": 756693,
+"sha256": "a2cc9c9356d8d6f58f81182253aa3569240e79a293f3712f0a3e05ced2363c4b",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/stills_r1/stills.json",
+"size": 1629,
+"sha256": "45bd61df25786ea8e60d90312598e7f479b627d644bb8641025494988565fe47",
+"parts": 0
+},
+{
+"path": "out/esc/people-of-the-bark/knotholm-walk/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
