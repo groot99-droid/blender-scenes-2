@@ -1,0 +1,51 @@
+00:01.880  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/corporate-lab/refined.blend"
+00:05.233  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:20.101  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+06:17.247  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 372s
+06:27.528  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+13:26.484  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 429s
+13:35.923  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+19:44.318  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Fix_Columns.jpg'
+RENDERED RF_Cam_Fix_Columns in 378s
+19:53.888  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+26:19.262  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Fix_Stair.jpg'
+RENDERED RF_Cam_Fix_Stair in 395s
+26:28.489  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+32:53.271  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 394s
+33:01.964  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+39:56.383  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 423s
+40:04.338  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+46:26.223  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 390s
+46:35.241  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+46:44.378  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+EXPOSURE RF_Cam_Story_04_insert: mean 0.063, +2.38 EV gives 0.193
+50:56.946  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 271s
+51:03.518  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+56:26.711  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 330s
+56:34.271  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+01:01:18.200  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_06_leading.jpg'
+RENDERED RF_Cam_Story_06_leading in 291s
+01:01:26.550  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+01:06:53.534  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_07_reveal.jpg'
+RENDERED RF_Cam_Story_07_reveal in 335s
+01:06:59.768  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+01:12:34.915  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 341s
+01:12:42.054  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+01:17:40.077  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 305s
+01:17:49.071  render           | Saved: '/tmp/cat_probe_wfwvovce/probe.jpg'
+01:21:37.846  render           | Saved: '/workspace/job/out/esc/lira-calyx/corporate-lab/stills_final/b2-lab.jpg'
+RENDERED b2-lab in 237s
+CAT DONE /workspace/job/out/esc/lira-calyx/corporate-lab/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
