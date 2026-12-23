@@ -1,0 +1,37 @@
+00:00.784  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/harvester-ridge/refined.blend"
+00:02.058  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.171  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+00:54.127  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 52s
+00:57.010  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+01:35.643  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 41s
+01:38.682  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+02:36.976  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Fix_Camp.jpg'
+RENDERED RF_Cam_Fix_Camp in 61s
+02:39.883  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+03:29.593  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 53s
+03:32.429  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+04:26.023  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 56s
+04:28.967  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+05:08.586  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 43s
+05:11.059  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+05:48.073  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 39s
+05:50.845  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+06:36.273  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 48s
+06:39.151  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+07:24.086  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 48s
+07:26.868  render           | Saved: '/tmp/cat_probe_j080ptac/probe.jpg'
+08:13.205  render           | Saved: '/workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final/b2-hearing.jpg'
+RENDERED b2-hearing in 49s
+CAT DONE /workspace/job/out/esc/lira-calyx/harvester-ridge/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

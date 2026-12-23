@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/lira-calyx/harvester-ridge/harvester-ridge.final.ok",
+"size": 70,
+"sha256": "f5c25996f10b1a27d4d140903469f52b681bab4657b0e3bd3581dd8ceb48d5c3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/logs/sheet.log",
+"size": 185,
+"sha256": "4a52eecb83ff05e5cc7d73dfb826b5475022d6154940755433c16ac8e3fb2f5f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/logs/stills_final.log",
+"size": 2722,
+"sha256": "79870923601fce0f11c84ecba4b6789390c40184fd7189b04a49237d3f2d4eb1",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/sheet.jpg",
+"size": 1718727,
+"sha256": "9ee0b20103c13b9fedc12894d0ea3157cddd3ff7acdfbd893817637f2a569d5f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Detail.jpg",
+"size": 790458,
+"sha256": "be6c476977dbce9a046e027c41de65833a4a546b81a12c736199eb6c77041523",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Entrance.jpg",
+"size": 794044,
+"sha256": "0f66eeef5099f5e65fd07632a96be7d6a40351c89d33cc8299f4f5f694b754ac",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Fix_Camp.jpg",
+"size": 707139,
+"sha256": "b5cad540fabc6f2470be30b53f23c8d25b681ee0df95738d78ba966e8be02f6b",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 780207,
+"sha256": "813102cac41fa2c21c55fd24d22aaaa10fe7de739a5f5ce0fa19f99d4d00ea7d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 778537,
+"sha256": "78cbc98a7cb405092f5bfc08389cd7434e72488ed10264ce74fcf50b9067752d",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 389458,
+"sha256": "7a52cbcc76a98470bba8d467bb78725f51023989a2bf5ec40beac396c4a98b02",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 320442,
+"sha256": "785b9d93d307f1d4ebce3e7994149458b47729a3e3b6f8d3ebe5de94abbb481e",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 681074,
+"sha256": "626be3784de51cf949078b8d1db2780ffe66411bdac35b000c9a53d2cac713fc",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/RF_Cam_Wide.jpg",
+"size": 699777,
+"sha256": "2076c0bfe3fcaff03453bef6865af93d37fc32829f270c4fd07e4794eb8eb329",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/b2-hearing.jpg",
+"size": 723153,
+"sha256": "de8cd9c3c61b0cbe6ffde14956a03b3f70ca13de1ac391276079943fced14355",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvester-ridge/stills_final/stills.json",
+"size": 1430,
+"sha256": "928135bf7f44c1b86704b1b6cb1390df0c33cc1a026a6f644e4b8bc7b943b05a",
+"parts": 0
+}
+]
