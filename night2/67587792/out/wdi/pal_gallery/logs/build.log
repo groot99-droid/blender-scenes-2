@@ -1,0 +1,26 @@
+00:01.414  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+PAL [    0.6s] start pal_gallery
+PAL [    0.7s] road
+PAL [    1.6s] hotel H1
+PAL [    2.0s] hotel H2
+PAL [    2.4s] hotel HV
+PAL [    2.8s] hotel H4
+PAL [    3.3s] hotel H5
+PAL [    3.7s] salon
+00:05.313  reports          | ERROR Unable to pack file, source path '/workspace/job/fonts/EBGaramond-Italic[wght].ttf' not found
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+00:12.849  reports          | ERROR Unable to pack file, source path '/workspace/job/fonts/LibreCaslonText[wght].ttf' not found
+PAL font missing /workspace/job/fonts/EBGaramond-Italic[wght].ttf Error: Cannot read '/workspace/job/fonts/EBGaramond-Italic[wght].ttf': No such file or directory
+
+PAL font missing /workspace/job/fonts/LibreCaslonText[wght].ttf Error: Cannot read '/workspace/job/fonts/LibreCaslonText[wght].ttf': No such file or directory
+
+PAL [   12.4s] apothecary
+00:13.711  reports          | ERROR Unable to pack file, source path '/workspace/job/fonts/Cinzel[wght].ttf' not found
+PAL font missing /workspace/job/fonts/Cinzel[wght].ttf Error: Cannot read '/workspace/job/fonts/Cinzel[wght].ttf': No such file or directory
+
+PAL [   13.6s] built 1332 objects, 999,201 tris in 14s
+Info: Saved as "refined.blend"
+PAL [   13.8s] saved /workspace/job/out/wdi/pal_gallery/refined.blend
+PAL [   13.8s] done
+
+Blender quit

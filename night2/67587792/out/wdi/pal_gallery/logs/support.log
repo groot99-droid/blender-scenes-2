@@ -1,0 +1,73 @@
+00:00.549  blend            | Read blend: "/workspace/job/out/wdi/pal_gallery/refined.blend"
+[sc 0s] instancers: 0 instances: 0
+[sc 3s] gathered 1298 objects, 12974 islands, 776632 tris; skipped hang/scatter/hidden: 5 1 0
+[sc 4s] BVH built over 776632 tris
+[sc 7s] contacts 2000 / 10297
+[sc 12s] contacts 4000 / 10297
+[sc 20s] contacts 6000 / 10297
+[sc 39s] contacts 8000 / 10297
+[sc 49s] contacts 10000 / 10297
+[sc 49s] contacts done in 46s
+[sc 57s] rigid bodies: 2003 from 10297 islands
+[sc 57s] support resolved in 9 rounds; 334 unsupported bodies of 2003
+[sc 57s] supported-only BVH built
+[sc 58s] findings: 448 {'floating': 311, 'leaning on air': 20, 'overlapping': 117}
+[sc 58s] wrote /workspace/job/out/wdi/pal_gallery/support.json
+00:59.167  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/workspace/job/sets/box/support_check.py:676: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/workspace/job/sets/box/support_check.py:681: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+01:02.506  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s00.png'
+[sc 61s] rendered 1/24  3.3s  PAL_Gallery_Drop
+01:05.484  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s01.png'
+[sc 64s] rendered 2/24  3.0s  PAL_Gallery_FarSea
+01:08.750  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s02.png'
+[sc 68s] rendered 3/24  3.3s  PAL_Gallery_Fascia
+01:11.250  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s03.png'
+[sc 70s] rendered 4/24  2.5s  PAL_Gallery_Curtain41
+01:13.978  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s04.png'
+[sc 73s] rendered 5/24  2.7s  PAL_Gallery_Curtain45
+01:16.664  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s05.png'
+[sc 76s] rendered 6/24  2.7s  PAL_Gallery_Curtain48
+01:20.241  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s06.png'
+[sc 79s] rendered 7/24  3.6s  PAL_Gallery_TownMass
+01:22.766  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s07.png'
+[sc 82s] rendered 8/24  2.5s  PAL_Gallery_HV_Win01_Dark
+01:26.111  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s08.png'
+[sc 85s] rendered 9/24  3.3s  PAL_Gallery_TownMass
+01:29.345  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s09.png'
+[sc 88s] rendered 10/24  3.2s  PAL_Gallery_TownMass
+01:31.992  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s10.png'
+[sc 91s] rendered 11/24  2.6s  PAL_Gallery_Apo_WinE0_Dark
+01:34.716  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s11.png'
+[sc 94s] rendered 12/24  2.7s  PAL_Gallery_Apo_WinE1_Room
+01:37.659  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s12.png'
+[sc 97s] rendered 13/24  2.9s  PAL_Gallery_Apo_WinE2_Dark
+01:40.205  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s13.png'
+[sc 99s] rendered 14/24  2.5s  PAL_Gallery_CoachBody
+01:42.928  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s14.png'
+[sc 102s] rendered 15/24  2.7s  PAL_Gallery_Apo_WinN0_Dark
+01:45.234  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s15.png'
+[sc 104s] rendered 16/24  2.3s  PAL_Gallery_H2_Win11_Dark
+01:48.030  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s16.png'
+[sc 107s] rendered 17/24  2.8s  PAL_Gallery_CoachGilt
+01:50.558  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s17.png'
+[sc 110s] rendered 18/24  2.5s  PAL_Gallery_H2_Win10_Dark
+01:53.558  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s18.png'
+[sc 113s] rendered 19/24  3.0s  PAL_Gallery_TownMass
+01:56.059  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s19.png'
+[sc 115s] rendered 20/24  2.5s  PAL_Gallery_TownMass
+01:58.444  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s20.png'
+[sc 117s] rendered 21/24  2.4s  PAL_Gallery_CoachGilt
+02:01.048  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s21.png'
+[sc 120s] rendered 22/24  2.6s  PAL_Gallery_HV_Win21_Dark
+02:03.591  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s22.png'
+[sc 123s] rendered 23/24  2.5s  PAL_Gallery_H1_Win10_Dark
+02:06.738  render           | Saved: '/workspace/job/out/wdi/pal_gallery/support_stills/s23.png'
+[sc 126s] rendered 24/24  3.1s  PAL_Gallery_HV_Win20_Dark
+[sc 127s] contact sheet /workspace/job/out/wdi/pal_gallery/support_sheet.png
+[sc 127s] wrote /workspace/job/out/wdi/pal_gallery/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

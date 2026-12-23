@@ -1,0 +1,31 @@
+00:01.180  blend            | Read blend: "/workspace/job/out/wdi/pal_gallery/refined.blend"
+00:02.240  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.400  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+00:51.379  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_01_the_cliff_road.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Story_01_the_cliff_road in 49s
+00:55.003  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+01:32.772  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_02_the_dipped_beam.jpg'
+RENDERED RF_Cam_Story_02_the_dipped_beam in 41s
+01:36.116  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+02:17.215  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_03_the_house_of_vane.jpg'
+RENDERED RF_Cam_Story_03_the_house_of_vane in 44s
+02:20.366  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+02:51.068  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_04_a_candle_behind_the_shutter.jpg'
+RENDERED RF_Cam_Story_04_a_candle_behind_the_shutter in 34s
+02:54.181  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+03:52.108  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_05_the_kettle_in_the_window.jpg'
+RENDERED RF_Cam_Story_05_the_kettle_in_the_window in 61s
+03:55.942  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+04:20.149  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_06_bitter_citron.jpg'
+RENDERED RF_Cam_Story_06_bitter_citron in 28s
+04:24.014  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+04:45.921  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_07_the_register.jpg'
+RENDERED RF_Cam_Story_07_the_register in 26s
+04:49.973  render           | Saved: '/tmp/cat_probe__p7jq5on/probe.jpg'
+05:20.417  render           | Saved: '/workspace/job/out/wdi/pal_gallery/stills_r1/RF_Cam_Story_08_the_livery_at_the_side_door.jpg'
+RENDERED RF_Cam_Story_08_the_livery_at_the_side_door in 34s
+CAT DONE /workspace/job/out/wdi/pal_gallery/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

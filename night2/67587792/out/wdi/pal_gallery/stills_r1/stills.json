@@ -1,0 +1,61 @@
+{
+ "cameras": {
+  "RF_Cam_Story_01_the_cliff_road": {
+   "mean_luma": 0.1795,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_the_dipped_beam": {
+   "mean_luma": 0.1631,
+   "dark_share": 0.1665,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_the_house_of_vane": {
+   "mean_luma": 0.1728,
+   "dark_share": 0.0017,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_a_candle_behind_the_shutter": {
+   "mean_luma": 0.2534,
+   "dark_share": 0.004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_the_kettle_in_the_window": {
+   "mean_luma": 0.3302,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_bitter_citron": {
+   "mean_luma": 0.2564,
+   "dark_share": 0.0404,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_the_register": {
+   "mean_luma": 0.1271,
+   "dark_share": 0.1927,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_the_livery_at_the_side_door": {
+   "mean_luma": 0.1074,
+   "dark_share": 0.4075,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

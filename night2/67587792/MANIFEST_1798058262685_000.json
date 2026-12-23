@@ -1,0 +1,266 @@
+[
+{
+"path": "out/wdi/pal_gallery/logs/build.log",
+"size": 1418,
+"sha256": "771e47581ca55395f747012328ec2f9340b590ee2d91ed3fc176469baefe0ca7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/logs/sheet_r1.log",
+"size": 172,
+"sha256": "529270acc6439021e6b827e3db6246c628f8827476bf3c6cb83f9720d1d1b57a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/logs/stills_r1.log",
+"size": 2353,
+"sha256": "8dadf6cefdb98b1c2366a4dc81536c3c214cc8917c8bdc7afcc9a5c9b02b8de5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/logs/support.log",
+"size": 4985,
+"sha256": "ee6b68895f39feb8d53f9a0afed2e8607c26972361a26fc32dee6826c6ed8543",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/pal_gallery.ok",
+"size": 100,
+"sha256": "3ae8df8a2aa778953b8708778576ec2509a8e0a01de5dbf4875626ff63ba1b90",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/pal_report.json",
+"size": 94,
+"sha256": "7f33c737b33a46dcff42071b9db24fd2872427f703d7266afc8eda31e1be08a6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/refine.json",
+"size": 161,
+"sha256": "dda403838e51c176f8015912eb2ecb796bc7291302fef9cc7706124999e40826",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/refined.blend",
+"size": 14057739,
+"sha256": "7b0db65f5ed737c030eb84424438b236207896779b88d54b11dc1457b10a6a71",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/sheet_r1.jpg",
+"size": 740799,
+"sha256": "c0aaffc88957d18b09116aa7a1078cb630fef7fa0c8bab4745753171d2c2eaf3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_01_the_cliff_road.jpg",
+"size": 325305,
+"sha256": "a6935ef9067ec1fab2e3862bde4de0403adf594e8ad3be0fdbcc404e560eca15",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_02_the_dipped_beam.jpg",
+"size": 350471,
+"sha256": "bd7775b563020696e00f5e835102055b47a55664fe41addf06a2f8fd038e56d3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_03_the_house_of_vane.jpg",
+"size": 340228,
+"sha256": "ca9906c819b02a58e1ecbef68ff2bc325b656227e4f97a0c3c4d5736fcf1c802",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_04_a_candle_behind_the_shutter.jpg",
+"size": 314105,
+"sha256": "967e6d8ab838c58b14ead66ca33caf729674d202b181fb751f1561f5316dfee2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_05_the_kettle_in_the_window.jpg",
+"size": 296618,
+"sha256": "eae57f8b1ac55e9fb3bd5c52159f6adf0cb9335746c4a2b01a696f42a8f5d91b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_06_bitter_citron.jpg",
+"size": 291076,
+"sha256": "38a8e3f8d18c15e956aa0c74feb5c7e32b186cd9cd077cbcd2719debf5f6db39",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_07_the_register.jpg",
+"size": 150921,
+"sha256": "f6891f2ca2caef8bfb59b99fbdd3a761cdc3d308ddfa8d1d1a74f7d9e1c6ac29",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/RF_Cam_Story_08_the_livery_at_the_side_door.jpg",
+"size": 304403,
+"sha256": "c46042885cc80916d18b7b160fbab904ad8c9d7aadb65c19741af899176c76cf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/stills_r1/stills.json",
+"size": 1283,
+"sha256": "6a0fd2f306da14762c6536577f6696fc7c6f712eaa5a2cee4c41a2082ce07414",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support.json",
+"size": 253235,
+"sha256": "6837e06e3792c92aa1d138fcc5dc31c3aa1b1d4eb0b418dd315795a60e5be269",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_sheet.png",
+"size": 1946145,
+"sha256": "6011020e07ad9161dbc5db0ce5ac93031709c88ae90b0b1d86b297bdbe20864d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s00.png",
+"size": 89083,
+"sha256": "e34cda0a7f31edf2856374778363fc906951dd13b1fc54cc6ae1bd93a20d7b78",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s01.png",
+"size": 102149,
+"sha256": "9db785904e169f698be8a17b9c5abcb8cd77a8c579f3dd5fc71704a252a5862b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s02.png",
+"size": 149745,
+"sha256": "89d5ad73838264395f96ba733f4055fb8576bab3f8d1e166ad2bc456dd367191",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s03.png",
+"size": 84756,
+"sha256": "01720669d988517502277f1c99d12f25fcae983c2d8e3b7c66c10bdfc7702003",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s04.png",
+"size": 122493,
+"sha256": "9cc4b3d979f7b4f00708d1e8bf9317b8e4d7f167c989b8627570dabe836b9784",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s05.png",
+"size": 79158,
+"sha256": "9ba85483a47742da10c6f41dcd5d0ddd7ecc9e43570b08f9915c0e30169c31da",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s06.png",
+"size": 136319,
+"sha256": "7de7e5636eddbccd1ae54cb460cf831a1163d8f6fe26611e9dae6e54615ab9ad",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s07.png",
+"size": 85804,
+"sha256": "9f7b2ee3ea876c6532507504bd453035c5b0c931b74bf025eacbd9588556ce41",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s08.png",
+"size": 4668,
+"sha256": "2df5c9f6470875c87c11c07149894a82331bdfa459a68c27565dfea621e6f221",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s09.png",
+"size": 39897,
+"sha256": "3cae41343fc7d512ca16e219d1887f7cb273f03122b0fd533891f1267554384b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s10.png",
+"size": 42968,
+"sha256": "e3d2b59b64759893da994b2b7c51b2100c5601822dc8c165aa9f2cfb6693216a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s11.png",
+"size": 47678,
+"sha256": "4d7bd76566e2dd14eefa36c947c9581841f3e1152c4ce539ef31f9bd2db76570",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s12.png",
+"size": 45549,
+"sha256": "adab3a45a17de1b43f654b0a1b78eba9442f472341bc4c224a1e659544602ba8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s13.png",
+"size": 209521,
+"sha256": "13ec8ddcf0ebde493383e97fe11ed4ed9705d8454cd04588457db9443fe3b0d6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s14.png",
+"size": 51785,
+"sha256": "ef9af612e06ba75725a1ee66725643d3e55aa548cd03d67fc2fbb88416703541",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s15.png",
+"size": 76160,
+"sha256": "710a69277f9a88377a8bfaf250a4c389476108afef2403dabe43c2131a04a7ba",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s16.png",
+"size": 13238,
+"sha256": "c830e65afe30b67c7d52ca5fcd0bacd018192906333392568e1f2f0fb5922622",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s17.png",
+"size": 67369,
+"sha256": "8616a0c536a35bf63bc5c9d9cd69d5daf3cf2e89a0df5f5bfbbcdf2ddf67159d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s18.png",
+"size": 9853,
+"sha256": "b7c07dfff0fbdc8916ed60f4424713262f9cf3f44c556679b8327718a80573b2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s19.png",
+"size": 138619,
+"sha256": "ba48e8e5cc57e0b9ead4023333f337635c9ac056f8323acaddfe507c251c7ede",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s20.png",
+"size": 42566,
+"sha256": "a8e5e4f47785b3ec8a13a6d86e366f674ea04ad6fe61d9c85bf0d56ea50d1271",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s21.png",
+"size": 46797,
+"sha256": "246c6558e3cb38ca9e6c34454d1e7393e1fc570abb9ebdc408cf15d8b2f9660e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s22.png",
+"size": 71379,
+"sha256": "7a3d27ecf11711b0b839525aed77ad06756948dc6510bdda20b79cf1a2e8eee5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallery/support_stills/s23.png",
+"size": 46509,
+"sha256": "0b61ea136bbc801ddaf91d5f4f1182b8856f0a7ffe24829dc503e46fb49850ac",
+"parts": 0
+}
+]
