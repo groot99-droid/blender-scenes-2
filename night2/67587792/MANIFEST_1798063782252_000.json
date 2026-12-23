@@ -1,0 +1,86 @@
+[
+{
+"path": "out/lot/sky_hall_02/logs/sheet.log",
+"size": 169,
+"sha256": "67b776659f12b2f57dc071e2f2d436b81a4fe86b3140197d6cbea817133a17a1",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/logs/stills_final.log",
+"size": 2381,
+"sha256": "7b71b407f73e47411be71d68968a931cd54adb23e8347ff2dbbe94490324dbb5",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/sheet.jpg",
+"size": 624514,
+"sha256": "073e3f521729932422d7df40c790321fa67b09889e39798a161c81111ed6dafb",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/sky_hall_02.final.ok",
+"size": 69,
+"sha256": "575e20c373c0b48c7af777ae2e940786473aecf702767dfeebab3a72f518c0ea",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Entrance.jpg",
+"size": 229757,
+"sha256": "0b2d299d9ff2df34d2528c11451f31ab4d0fbd2859211b42ccfabd6fe4c4ac58",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 361102,
+"sha256": "8869c4bd8bb202691fded5e1e320e308730d513140c792e70e21fa10a8517b61",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 246095,
+"sha256": "61529e10094ea47330069e3236a7e3e1785cfed8f04bb336be1390d4b6bc978e",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_03_ots.jpg",
+"size": 179597,
+"sha256": "cc043183677352b36c9c27d4c1650a84e2951c46da4983cfd93094f7d192d3ef",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 199266,
+"sha256": "eb40ccb540bb3c0f239fc71faa4fcd9e40c27e1beea260390e36ef670c0a2520",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 82581,
+"sha256": "8add358d84d1734bfbb6df79f965f01cf5d70e2c2adb4449070239ef981540ff",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 214719,
+"sha256": "172b6b47210035aeeab54513e3979b61509cfed1008eedafe40a5f2ecd816a44",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Story_07_silhouette.jpg",
+"size": 237575,
+"sha256": "342e872586b9e0a52826d13cf79151c429524b4ceec47489a19b25cf2767670c",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/RF_Cam_Wide.jpg",
+"size": 235083,
+"sha256": "2b90300af7ffea70d208465b2683cfd75f53716fb2ed6f67dc71ae4e1f936d47",
+"parts": 0
+},
+{
+"path": "out/lot/sky_hall_02/stills_final/stills.json",
+"size": 1297,
+"sha256": "1b0b1be7150a3d39bf2762c66d7c107a8ef781639bf928d0d0ea0c3dd21be837",
+"parts": 0
+}
+]
