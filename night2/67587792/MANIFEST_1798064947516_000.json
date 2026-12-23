@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/under_gallery/logs/sheet.log",
+"size": 171,
+"sha256": "b3e42b38d4badb11eaa495ed989ee4019f2144b2aca0122a83dab29ed3f6ff31",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/logs/stills_final.log",
+"size": 2351,
+"sha256": "59ea091f682c7aec10d252edfdf827274067f6aaf359b4eff0bfc0a68e45cfd1",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/sheet.jpg",
+"size": 1087850,
+"sha256": "3f3bbc98a759e6214d1e994c1eafd4b0b9452ce273aa784e03789814188cda91",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Detail.jpg",
+"size": 508330,
+"sha256": "9d38a58e5b54c32b73d5e1759f05d86b8bde5243d37876bc64bbdf6ed04e4218",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Entrance.jpg",
+"size": 471074,
+"sha256": "bb42c2d7c580e0f44acb58c665b211318065fa6877d99d573120b08b911cbc73",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 517290,
+"sha256": "a5f0a8eee1af96e5df81568cc7fffb76c0054d20706b0816222a7483ceeb37a5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Group.jpg",
+"size": 650130,
+"sha256": "bde202ca64566df2d0d0cb389bf79b5cd99fb0d906188227b78083966a5f07ac",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 538012,
+"sha256": "7e7210fcd3f671cbe6a15c08b079ddb332802dc1dc87eadb2dffe2a1bc7455f0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 579196,
+"sha256": "c475c98d24b0e0ace4dc36b88318eef4d06d639c1003c5fc3bd9b7178f456475",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_03_leading.jpg",
+"size": 440430,
+"sha256": "8a6398ea77b0faf0c8bbdd5bf74c2745e20e9745828ebdfe648dfd84277206be",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_04_ots.jpg",
+"size": 281056,
+"sha256": "4f2020a067f577b9801415730707698b98870a09958d82e26dc0aea6bba6db92",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Wide.jpg",
+"size": 498749,
+"sha256": "3d1b269ff241a51ea17aae2b2623787c7bfaff5c200eaccb0fad2d08b9702e34",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/stills.json",
+"size": 1292,
+"sha256": "caa1a84212f4956f9060f818a08191639cfa9ec16dc444a4f871543cf46d2f5b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/under_gallery.final.ok",
+"size": 69,
+"sha256": "112b0e7c5c58a2259f4eaebc082d32a7da18b11d1911419b94c364527112344f",
+"parts": 0
+}
+]
