@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/wrymwretch/western-groves/logs/sheet.log",
+"size": 184,
+"sha256": "a0e2614f85c34c03a748688a0eb49bf29f57115dd4e4266d3325aec0910ce6a6",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/logs/stills_final.log",
+"size": 3690,
+"sha256": "736814fc46a132327b91da22c3f87ff42bd0b722dd03b9865fd4a756ef1b77f8",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/sheet.jpg",
+"size": 2013491,
+"sha256": "8be04a684c32d8befb38abab82145c48bc2fec1d473d468266aeb528d40ba91d",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Detail.jpg",
+"size": 721923,
+"sha256": "d94b5cc4e44e1248613ac7e7845b2b938383d4de705d4dbf3ede720fe9fa5e4b",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Entrance.jpg",
+"size": 641071,
+"sha256": "448f1aa2b148d055f09be806a2641a033e7fc65a55807ce6acf170b7ebc0e212",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Fix_ElderSide.jpg",
+"size": 468795,
+"sha256": "1bf6bf972d11a54ea037a9949199e375f71f976111468ca70cf43e5ec7a07767",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Group.jpg",
+"size": 550448,
+"sha256": "5cd3f7c89cb5898a3d260abfd8fdd8320ee50ca5e68e534c17c4eb9300ec18c5",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 525575,
+"sha256": "308281e876f4b32e56730b888fcf0cf0bff9c1a57843694abf456360e120c6d4",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 476226,
+"sha256": "9388ba93ef3f19aee29bc60dcd3ddd146b4e68696906363190ecaef69f06f5bf",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 571278,
+"sha256": "8334d9917378602d410a854bf55b02b68196e65a816b1415b228246d180bb391",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 532399,
+"sha256": "4050d67c721976cc8d7c74b535860b8e926f7f98d842dcd23fa70349d79482fe",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_05_leading.jpg",
+"size": 564615,
+"sha256": "2fcc9921458fb98c324831851cfcbf691f1ca82f2320ddb61c7be2f21b1d0d85",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 504556,
+"sha256": "2124674ff84830297770e2e0ccdad875c91c3c43d8879657938f90d6eb5a6b8b",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Wide.jpg",
+"size": 570189,
+"sha256": "38cb0bb5678a9d6618fb9091406f6d2e9af7fffde7ee694d91c354db85387690",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/s_cedar_grove.jpg",
+"size": 638510,
+"sha256": "6fff6dc764adf9a6b7c80e0b8acba77859e8a5cb70430082ef536a554c376799",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/s_elder_tree.jpg",
+"size": 579092,
+"sha256": "460971ff665fd66922563581d1882741040e23217f01c731b013f41574d6e457",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/stills_final/stills.json",
+"size": 1856,
+"sha256": "1fd4d16aa7dd865e70db4a9a1582e3398029442b5306d15c251ce64e540dad88",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/western-groves/western-groves.final.ok",
+"size": 70,
+"sha256": "88c31d0e984368524193339d9fb2da5f0a7aab958d6dbf21094bd353ecd8fa47",
+"parts": 0
+}
+]

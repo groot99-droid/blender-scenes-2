@@ -1,0 +1,50 @@
+00:01.768  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/western-groves/refined.blend"
+00:04.960  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:18.339  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+02:44.693  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 159s
+02:50.803  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+04:55.209  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 130s
+04:59.892  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+06:23.806  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Fix_ElderSide.jpg'
+RENDERED RF_Cam_Fix_ElderSide in 89s
+06:29.698  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+08:32.507  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 128s
+08:38.822  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+10:40.826  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 128s
+10:46.617  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+12:35.455  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 114s
+12:42.167  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+12:48.125  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+EXPOSURE RF_Cam_Story_03_low: mean 0.099, +1.46 EV gives 0.195
+14:26.953  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 111s
+14:32.357  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+16:36.361  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 129s
+16:41.571  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+18:32.052  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_05_leading.jpg'
+RENDERED RF_Cam_Story_05_leading in 116s
+18:39.093  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+21:03.263  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 151s
+21:08.305  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+22:55.109  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 112s
+23:00.510  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+25:06.912  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/s_cedar_grove.jpg'
+RENDERED s_cedar_grove in 132s
+25:16.804  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+25:24.748  render           | Saved: '/tmp/cat_probe_z1y9p6dv/probe.jpg'
+EXPOSURE s_elder_tree: mean 0.055, +2.64 EV gives 0.198
+26:34.407  render           | Saved: '/workspace/job/out/esc/wrymwretch/western-groves/stills_final/s_elder_tree.jpg'
+RENDERED s_elder_tree in 87s
+CAT DONE /workspace/job/out/esc/wrymwretch/western-groves/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
