@@ -1,0 +1,42 @@
+00:01.366  blend            | Read blend: "/workspace/job/out/wdi/outskirts_hermit/built.blend"
+[rf    0s] built scene: 1475 objects, 6673642 triangles, 16 cameras
+[rf    2s] site outskirts_hermit: the hermit's cabin, centre (np.float64(-84.0), np.float64(59.0)), radius 32.0, 1 hero objects, front (np.float64(0.0), np.float64(-1.0))
+[rf    3s] step ok: isolate
+[rf    4s] step ok: trees
+[rf    4s] step ok: night sky
+[rf    4s] step ok: still cam
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    4s] ph_texture rock_boulder_dry: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] ph_texture lichen_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] ph_texture grey_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] ph_texture rough_wood: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] ph_texture bark_brown_02: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] step ok: rebuild
+[rf    8s] step ok: detail bump
+20:33:58 | INFO: Data are loaded, start creating Blender stuff
+20:33:58 | INFO: Blender create Mesh node PRL_CERAMIC_POT_COMBINED
+20:33:58 | INFO: glTF import finished in 0.05s
+[rf    8s] prop RF_outskirts_hermit_ceramic_pot: 1 objects from ceramic_pot_1k.gltf
+20:33:58 | INFO: Data are loaded, start creating Blender stuff
+20:33:58 | INFO: Blender create Mesh node Vert.001
+20:33:58 | INFO: glTF import finished in 0.42s
+[rf    9s] prop RF_outskirts_hermit_wicker_basket_01: 1 objects from wicker_basket_01_1k.gltf
+[rf   11s] step ok: dress
+[rf   11s] step ok: film light
+[rf   11s] step ok: mist
+[rf   13s] storycam: plan: 11 shots (5 cameras kept: RF_Cam_Approach, RF_Cam_Door, RF_Cam_Hero, RF_Cam_Reverse, RF_Cam_Wide)
+[rf   13s] storycam: set 200.9 x 182.1 x 38.0 m, exterior, floor 7.87; 0 doors, 0 entries, 4 lights, 2 lamps, 0 mirrors
+[rf   29s] storycam: placed 4 of 11 shots (33415 rays)
+[rf   31s] note: storycam placed 4 story cameras (9 RF_Cam_* in all)
+[rf   31s] step ok: cameras
+[rf   33s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf   33s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   33s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_02_dutch
+Info: Packed 42 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   36s] saved refined.blend: 6673642 -> 3932558 triangles, 194 objects added
+[rf   36s] REFINE OK outskirts_hermit in 36s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

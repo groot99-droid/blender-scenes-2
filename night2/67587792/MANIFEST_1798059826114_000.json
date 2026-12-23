@@ -1,0 +1,146 @@
+[
+{
+"path": "out/wdi/outskirts_hermit/build.json",
+"size": 179,
+"sha256": "f56a43622ce01cc3973bc59bc533fcbb74490ced599f99345360b92ecd4217bf",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/build.log",
+"size": 1876,
+"sha256": "06d80a0a981ad56830720b00795c9a4923fdb2632a6db03ee43ba1a678c7d97a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/build.log",
+"size": 219,
+"sha256": "155e0783cf8522667749cdf3d465913afc1c197df8fac35277ece385ceb73606",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/refine.log",
+"size": 2648,
+"sha256": "8b1a9203d1c1eb856a7fc20d409e492c104d57fb988dcca4bc5294d8c8cf4724",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/sheet_r1.log",
+"size": 177,
+"sha256": "6eb6ddca44d3dc6a4af460c3de96da172a5ab863707123e04a1e54ee5f5df840",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/stills_r1.log",
+"size": 3615,
+"sha256": "8e0f01e5588e2ec9bc3e89bad5726e1bd94e3432cc31d6b6a86761597221a7cc",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/logs/support.log",
+"size": 1514,
+"sha256": "d5eead955a88485c3d58d3bc6b6d3b8a31016f86fffcde44d91f22dd4b6320a9",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/outskirts_hermit.ok",
+"size": 159,
+"sha256": "7bb57e3aac87593b5ef6b7df43f61e3ac7fde3610d8afe306feae14fb805ff2e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/refine.json",
+"size": 45324,
+"sha256": "c5bbc1b1acde646cab0e0a8b25ee3de874ab6e480eb1302f12100e85fd469865",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/refined.blend",
+"size": 613810237,
+"sha256": "734e5c0ad9da4fe23659ddd8ad443a56a00c1939da8526a014976d1f35db4a5e",
+"parts": 7
+},
+{
+"path": "out/wdi/outskirts_hermit/sheet_r1.jpg",
+"size": 1107325,
+"sha256": "68509af6a7180bc58004297c8fba465b081cafbc0469b91c7f094337c2aa1fa4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/shotlist.json",
+"size": 5338,
+"sha256": "01a62afb6327b11aa1a4358324de7a65a8f505d452550d99be82afb29acf5f34",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Approach.jpg",
+"size": 477674,
+"sha256": "2f83d6521a3236fa28a2b8f13508d7bc71daa87bb60141c335646e3de89fe75b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Door.jpg",
+"size": 518119,
+"sha256": "5ecafdea86a2426de53f0f54ec0e64a159bfd081bc2e666d76aaad13cc37c086",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Hero.jpg",
+"size": 502813,
+"sha256": "e6c7a016a33800b5b734ace85db98ea3ed84581fdb41063503bba31e831392f4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Reverse.jpg",
+"size": 396488,
+"sha256": "5f1e3db4b1f2fc56b2ee9b20975f98677077544a25e8cfb6d37188969448ea99",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Story_01_insert.jpg",
+"size": 364098,
+"sha256": "d57220750435a3cf205d5090babdbc6c2dcb9b29404bbc9308fba906a7f68861",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Story_02_dutch.jpg",
+"size": 487816,
+"sha256": "5198ff52e5c0dfb5897854abed0e6f8621fe81b7a9b45924cfb93668fa0d5b2e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Story_03_silhouette.jpg",
+"size": 308809,
+"sha256": "650652a3e7d6581581ded637b5100803ba8806f385ba7afacc95997fe522919c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 480900,
+"sha256": "8afbc49b046d8b67f9cf4de2ed901499307b86cc539a9e030e7cad2889ffbb3b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/RF_Cam_Wide.jpg",
+"size": 454748,
+"sha256": "f8942bc0a0b5c497614a4c896d3e5500302f0771c33f438356fb3eb1cf6618ec",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/stills_r1/stills.json",
+"size": 4236,
+"sha256": "d9bcb5e76701676dc951a73806736c496190f4463157acaa5a9ff96f9d819991",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hermit/support.json",
+"size": 3490978,
+"sha256": "1ddd6abbfa9a38df1bd6f6bf4cae0a83ab244978e3b842dc0556ff5b01a015ac",
+"parts": 0
+}
+]

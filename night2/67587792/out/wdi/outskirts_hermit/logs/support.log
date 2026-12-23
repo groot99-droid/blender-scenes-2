@@ -1,0 +1,38 @@
+00:01.060  blend            | Read blend: "/workspace/job/out/wdi/outskirts_hermit/refined.blend"
+[sc 0s] instancers: 1 instances: 66
+[sc 15s] gathered 342 objects, 84192 islands, 3862826 tris; skipped hang/scatter/hidden: 5 0 0
+[sc 22s] BVH built over 3862826 tris
+[sc 26s] contacts 2000 / 49075
+[sc 31s] contacts 4000 / 49075
+[sc 35s] contacts 6000 / 49075
+[sc 37s] contacts 8000 / 49075
+[sc 40s] contacts 10000 / 49075
+[sc 43s] contacts 12000 / 49075
+[sc 45s] contacts 14000 / 49075
+[sc 48s] contacts 16000 / 49075
+[sc 51s] contacts 18000 / 49075
+[sc 53s] contacts 20000 / 49075
+[sc 56s] contacts 22000 / 49075
+[sc 58s] contacts 24000 / 49075
+[sc 59s] contacts 26000 / 49075
+[sc 61s] contacts 28000 / 49075
+[sc 63s] contacts 30000 / 49075
+[sc 64s] contacts 32000 / 49075
+[sc 66s] contacts 34000 / 49075
+[sc 67s] contacts 36000 / 49075
+[sc 69s] contacts 38000 / 49075
+[sc 71s] contacts 40000 / 49075
+[sc 73s] contacts 42000 / 49075
+[sc 75s] contacts 44000 / 49075
+[sc 77s] contacts 46000 / 49075
+[sc 81s] contacts 48000 / 49075
+[sc 84s] contacts done in 61s
+[sc 87s] rigid bodies: 29477 from 49075 islands
+[sc 88s] support resolved in 15 rounds; 28543 unsupported bodies of 29477
+[sc 91s] supported-only BVH built
+[sc 95s] findings: 6670 {'floating': 6489, 'leaning on air': 181, 'overlapping': 0}
+[sc 95s] wrote /workspace/job/out/wdi/outskirts_hermit/support.json
+[sc 96s] wrote /workspace/job/out/wdi/outskirts_hermit/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
