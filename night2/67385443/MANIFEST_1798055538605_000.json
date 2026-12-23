@@ -1,0 +1,116 @@
+[
+{
+"path": "out/esc/wrymwretch/bone-choir/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/bone-choir.ok",
+"size": 142,
+"sha256": "effd16e1fa32c653b557db22cb7fac31a2e777530bb230ac5f46e73278c02873",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/logs/refine.log",
+"size": 8289,
+"sha256": "9d9121a5fc5cf1808498a74f3983ed198e0ee44b86cff78d213289558c16dc5f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/logs/stills_r1.log",
+"size": 2861,
+"sha256": "db43f790b95b2e9f5ab89b697b9e8bf8ba47d62797b2d44e5dbada71bb645d6f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/refine.json",
+"size": 24313,
+"sha256": "7540b0d9afb5156cc0250e570345e838d1a82dd3b740f5eaa3f23409e1126d4e",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/refined.blend",
+"size": 143181259,
+"sha256": "faa004294cf4090c28aa4db0bcc999f9a2ccb0880737014f6f8732e53d28df7d",
+"parts": 2
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/sheet_r1.jpg",
+"size": 1713231,
+"sha256": "85d6b4acf55fc4de3fc225b15008fb31b54b5b84e8191cccd751da805afa6303",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Detail.jpg",
+"size": 563909,
+"sha256": "1c079be5b3106b66c728ccf0de42f8c7d5d6819500b5f3da0fa7c95c70c0ba9e",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Entrance.jpg",
+"size": 721212,
+"sha256": "f8d9f341995b7148c8886f65eadcd6a0d1887eb6ba096639b7086c4462c8cc54",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Fix_FireBowl.jpg",
+"size": 816480,
+"sha256": "b2e1e25ebe6bfc5e9d31511ba14d290f43134d73b8bcdf85bee55fe6401a2b28",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Fix_TunedRib.jpg",
+"size": 584380,
+"sha256": "9abc3e62aa276a88ea7707905740c525eeadaa3d543c7a87657ddcb6e03fd411",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 704406,
+"sha256": "6cf4102cf2dc7602be414f9fd225b8160c2b485dbd09ce38d6837f4052e9dd3f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 619174,
+"sha256": "8a01db9f5416d752ed5400e2e22bf2586d7f9fcb33d017644d47a890e665464c",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 594824,
+"sha256": "301d829db386a1eefd90f11ee13205b021b9ac5c50a8bfaf1d66661c5321b1e6",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Story_04_leading.jpg",
+"size": 671402,
+"sha256": "371214298f2bf659ab1b7d080ab43e30051a82b55394e197abfa01fd1bc1760a",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/RF_Cam_Wide.jpg",
+"size": 715763,
+"sha256": "904923aa2ec017e5b478ca064d3b5bdce5d2fb340023127c7de0c6927fbf7756",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/s_bone_choir.jpg",
+"size": 668412,
+"sha256": "858295330566220105babec43401069b736a91d6709f6f0eaa3613f20417eb3f",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/stills_r1/stills.json",
+"size": 1861,
+"sha256": "51e19dd84e635adf77bc2109fbec52df4637e3c3ade832def340ea680ac6d663",
+"parts": 0
+},
+{
+"path": "out/esc/wrymwretch/bone-choir/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

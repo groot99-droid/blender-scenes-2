@@ -1,0 +1,106 @@
+00:01.774  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/bone-choir/built.blend"
+[rf    0s] built scene: 62 objects, 1616 triangles, 2 cameras
+[rf    0s] esc wrymwretch/bone-choir: interior, 18 pieces, 14 props, 2 scenes, tier 2
+18:38:12 | INFO: Data are loaded, start creating Blender stuff
+18:38:12 | INFO: Blender create Mesh node wyrm-rib
+18:38:13 | INFO: glTF import finished in 0.74s
+[rf   77s] prop RF_bone_choir_Prop_bone-e1: 1 objects from wyrm-rib.glb
+18:38:14 | INFO: Data are loaded, start creating Blender stuff
+18:38:14 | INFO: Blender create Mesh node 0
+18:38:18 | INFO: glTF import finished in 3.79s
+[rf   82s] prop RF_bone_choir_Prop_crystal-choir: 1 objects from esc_crystal_shard.glb
+18:38:19 | INFO: Data are loaded, start creating Blender stuff
+18:38:19 | INFO: Blender create Mesh node 0
+18:38:30 | INFO: glTF import finished in 10.81s
+[rf   94s] prop RF_bone_choir_Prop_wyrm-skull: 1 objects from esc_wyrm_skull.glb
+[rf   96s] props: 14 swapped, 0 without a usable model
+[rf  398s] interface: found 0 devices: 
+[rf  398s] storycam: plan: 15 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf  402s] storycam: set 24.6 x 60.6 x 25.6 m, exterior, floor -0.00; 0 doors, 2 entries, 5 lights, 1 lamps, 0 mirrors
+[rf 1689s] storycam: placed 5 of 15 shots (5657 rays)
+[rf 1836s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf 1836s] checks: 0 images relinked, 0 missing, 18 objects given a fallback material, 0 black materials
+[rf 1836s] patch 0 camera_skip s_empty_saddle, RF_Cam_Story_05_insert: both film a plain box that stands for the saddle; no saddle model exists
+[rf 1836s] patch 1 hide 10 objects with what hangs on them (10): RF_bone_choir_Solid_vertebra-e1, RF_bone_choir_Solid_vertebra-e2, RF_bone_choir_Solid_vertebra-e3, RF_bone_choir_Solid_vertebra-e4 and 6 more
+[rf 1836s] patch 2 hide 1 objects with what hangs on them (1): RF_bone_choir_Solid_spine
+[rf 1836s] patch 3 hide 2 objects with what hangs on them (2): RF_bone_choir_Solid_empty-saddle, RF_bone_choir_Story_dust
+19:07:32 | INFO: Data are loaded, start creating Blender stuff
+19:07:32 | INFO: Blender create Mesh node rock_face_section_1_proxy
+19:07:32 | INFO: glTF import finished in 0.33s
+[rf 1836s] prop RF_Fix_RockN_1: 1 objects from rock_face_01_1k.gltf
+[rf 1836s] patch 4 add_model 1 copies of prop rock_face_01, 27.80 x 21.48 x 20.00 m: RF_Fix_RockN_1
+[rf 1836s] patch 5 scale RF_Fix_RockN_1 by [1, 0.5, 1]
+[rf 1836s] patch 6 duplicate 12 copies of RF_Fix_RockN_1: RF_Fix_RockShell_1, RF_Fix_RockShell_2, RF_Fix_RockShell_3, RF_Fix_RockShell_4 and 8 more
+[rf 1836s] patch 7 add_model 1 copies of prop rock_face_01, 38.92 x 30.07 x 28.00 m: RF_Fix_Roof_1
+[rf 1836s] patch 8 rotate RF_Fix_Roof_1 euler [90, 0, 0]
+[rf 1836s] patch 9 scale RF_Fix_Roof_1 by [1, 0.3, 1]
+[rf 1836s] patch 10 move RF_Fix_Roof_1 to [-2.6, 37, 17.2]
+[rf 1837s] patch 11 duplicate 2 copies of RF_Fix_Roof_1: RF_Fix_RoofMore_1, RF_Fix_RoofMore_2
+[rf 1837s] patch 12 move RF_bone_choir_WallCore_wall-east by [0.3, 0, -0.4]
+[rf 1837s] patch 13 move RF_bone_choir_WallCore_wall-west, RF_bone_choir_Solid_silver-crack-west by [-0.3, 0, -0.4]
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf 1837s] ph_texture rock_ground: ao, arm, diff, disp, nor_gl, rough
+[rf 1837s] patch 14 texture rock_ground, 3.5 m, on RF_bone_choir_Solid_floor
+[rf 1837s] ph_texture medieval_blocks_05: ao, arm, diff, disp, nor_gl, rough
+[rf 1837s] patch 15 texture medieval_blocks_05, 2.5 m, on RF_bone_choir_Solid_skull-plinth
+[rf 1837s] patch 16 scale RF_bone_choir_Solid_hum-crack-floor by [0.3, 1, 1]
+[rf 1837s] patch 17 scale RF_bone_choir_Solid_silver-crack-west by [1, 1, 0.3]
+[rf 1837s] patch 18 duplicate 1 copies of RF_bone_choir_PropFit_bone-w2: RF_Fix_RibE_1
+[rf 1837s] patch 19 scale RF_Fix_RibE_1 by [0.65, 1, 1.12]
+[rf 1837s] patch 20 duplicate 4 copies of RF_Fix_RibE_1: RF_Fix_RibEMore_1, RF_Fix_RibEMore_2, RF_Fix_RibEMore_3, RF_Fix_RibEMore_4
+[rf 1837s] patch 21 duplicate 1 copies of RF_bone_choir_PropFit_bone-e2: RF_Fix_RibW_1
+[rf 1837s] patch 22 scale RF_Fix_RibW_1 by [0.65, 1, 1.12]
+[rf 1837s] patch 23 duplicate 4 copies of RF_Fix_RibW_1: RF_Fix_RibWMore_1, RF_Fix_RibWMore_2, RF_Fix_RibWMore_3, RF_Fix_RibWMore_4
+[rf 1837s] patch 24 move RF_bone_choir_PropFit_bone-e1, RF_bone_choir_PropFit_bone-e2, RF_bone_choir_PropFit_bone-e3, RF_bone_choir_PropFit_bone-e4 and 9 more by [0, 0, -0.5]
+[rf 1837s] patch 25 move RF_bone_choir_PropFit_wyrm-skull to [0.005, 24.996, 3.99]
+19:07:34 | INFO: Data are loaded, start creating Blender stuff
+19:07:34 | INFO: Blender create Mesh node 0
+19:07:34 | INFO: glTF import finished in 0.69s
+[rf 1838s] prop RF_Fix_SkullRock_1: 1 objects from boulder_set.glb
+[rf 1838s] patch 26 add_model 1 copies of prop boulder_set, 4.80 x 4.42 x 2.32 m: RF_Fix_SkullRock_1
+[rf 1839s] patch 27 add_model 9 copies of prop boulder_set, 3.64 x 3.50 x 1.40 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 5 more
+[rf 1840s] patch 28 add_model 7 copies of prop boulder_set, 1.90 x 1.89 x 0.68 m: RF_Fix_Rubble_1, RF_Fix_Rubble_2, RF_Fix_Rubble_3, RF_Fix_Rubble_4 and 3 more
+[rf 1840s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf 1840s] patch 29 texture rock_face_03, 4 m, on RF_Fix_Boulder_1_Mesh_0, RF_Fix_Boulder_2_Mesh_0, RF_Fix_Boulder_3_Mesh_0, RF_Fix_Boulder_4_Mesh_0 and 31 more
+19:07:36 | INFO: Data are loaded, start creating Blender stuff
+19:07:36 | INFO: Blender create Mesh node giant-bone
+19:07:37 | INFO: glTF import finished in 1.24s
+[rf 1841s] prop RF_Fix_FallenBone_1: 1 objects from giant-bone.glb
+[rf 1846s] patch 30 add_model 5 copies of prop endless-temple/giant-bone, 4.62 x 4.58 x 1.05 m: RF_Fix_FallenBone_1, RF_Fix_FallenBone_2, RF_Fix_FallenBone_3, RF_Fix_FallenBone_4 and 1 more
+19:07:42 | INFO: Data are loaded, start creating Blender stuff
+19:07:42 | INFO: Blender create Mesh node moot-fire
+19:07:44 | INFO: glTF import finished in 2.41s
+[rf 1848s] prop RF_Fix_Brazier_1: 1 objects from moot-fire.glb
+[rf 1858s] patch 31 add_model 6 copies of prop wrymwretch/moot-fire, 1.60 x 1.60 x 1.37 m: RF_Fix_Brazier_1, RF_Fix_Brazier_2, RF_Fix_Brazier_3, RF_Fix_Brazier_4 and 2 more
+19:07:54 | INFO: Data are loaded, start creating Blender stuff
+19:07:54 | INFO: Blender create Mesh node candle-stand
+19:07:56 | INFO: glTF import finished in 1.26s
+[rf 1860s] prop RF_Fix_Candles_1: 1 objects from candle-stand.glb
+[rf 1864s] patch 32 add_model 3 copies of prop wrymwretch/candle-stand, 0.95 x 0.87 x 2.20 m: RF_Fix_Candles_1, RF_Fix_Candles_2, RF_Fix_Candles_3
+[rf 1864s] patch 33 light_add RF_Fix_Light_Fire1 POINT 800
+[rf 1864s] patch 34 light_add RF_Fix_Light_Fire2 POINT 800
+[rf 1864s] patch 35 light_add RF_Fix_Light_Fire3 POINT 800
+[rf 1864s] patch 36 light_add RF_Fix_Light_Fire4 POINT 800
+[rf 1864s] patch 37 light_add RF_Fix_Light_Fire5 POINT 800
+[rf 1864s] patch 38 light_add RF_Fix_Light_Fire6 POINT 800
+[rf 1864s] patch 39 light_add RF_Fix_Light_Hum1 POINT 11000
+[rf 1865s] patch 40 light_add RF_Fix_Light_Hum2 POINT 11000
+[rf 1865s] patch 41 light_add RF_Fix_Light_Hum3 POINT 11000
+[rf 1865s] patch 42 light_set lt-s_bone_choir-bone-hum-north, lt-s_bone_choir-bone-hum-south
+[rf 1865s] patch 43 light_set lt-s_bone_choir-silver-glints
+[rf 1865s] patch 44 light_set lt-s_bone_choir-skull-gold
+[rf 1880s] patch 45 camera_pose s_bone_choir: position 1 of 3 accepted
+[rf 1893s] patch 46 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf 1903s] patch 47 camera_pose RF_Cam_Story_03_low: position 1 of 3 accepted
+[rf 1912s] patch 48 camera_pose RF_Cam_Story_04_leading: position 1 of 3 accepted
+[rf 1928s] patch 49 camera_add RF_Cam_Fix_TunedRib: position 1 of 3 accepted
+[rf 1942s] patch 50 camera_add RF_Cam_Fix_FireBowl: position 1 of 3 accepted
+[rf 1942s] patch bone-choir.json: 51 of 51 ops done, 0 failed
+Info: Packed 13 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1943s] saved refined.blend: 1616 -> 2610562 triangles, 106 objects added
+[rf 1943s] REFINE OK wrymwretch/bone-choir in 1943s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
