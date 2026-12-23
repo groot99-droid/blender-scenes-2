@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/gbi_L2_4/cast.json",
+"size": 2512,
+"sha256": "b660fb102fac659711b09982d982fe57aebd5a9f9323b62e1cac745582627391",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/gbi_L2_4.cast.ok",
+"size": 89,
+"sha256": "795950029ad4755b1ed0e85eff6203be09e794e74336f220d4bf024019046387",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/logs/cast.log",
+"size": 1720,
+"sha256": "ad18839eb05439150bbb7d551e636effcd38f14ae8e794399aa0cecc0d55fcd1",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/logs/stills_final.log",
+"size": 1501,
+"sha256": "8032d9d5de267bff01282cf65aa60fa8922bba9692a02ba2be10eb928f40a1f3",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_cast/RF_Cam_Cast_01.jpg",
+"size": 189607,
+"sha256": "f289d9991db3eb13d311643d7f3a7a4ea260a93bd89a75a0808dc6b761a645c5",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_cast/RF_Cam_Detail.jpg",
+"size": 260956,
+"sha256": "72e4f96417c6e33da1d1f98f114a79784f14d18846c4cea3fe7001650e9e2200",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_cast/RF_Cam_Story_06_high.jpg",
+"size": 208020,
+"sha256": "5f2f423ec4bbda875b4077d40f50c23c0f5ffdebccaa15b38d9135dfe844143c",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/1_arrival.jpg",
+"size": 311101,
+"sha256": "9a3e5dd8a32ff7cd26cf1da6ed702af644050d858b73a7cf5621da3829c88b45",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/2_wide.jpg",
+"size": 333755,
+"sha256": "21341fc135f18d4d9ed71d0743b0c983d3f2522e50241e062895e8d896b92388",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/3_detail.jpg",
+"size": 295318,
+"sha256": "97c9ddc9bf2ba481418d1e491f5f99c557d6a881ad3e933849720a94128af0d9",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/4_night.jpg",
+"size": 311728,
+"sha256": "6ac7316a862027ad7abad51fba58fe972b468ac807915fcce23ed9387d78672b",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/RF_Cam_Detail.jpg",
+"size": 319413,
+"sha256": "a4ef9d4b5ebf1bdae279eeea3d85eb8baba05fe5e6368bd161d4bafc4b92e506",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_L2_4/stills_final/RF_Cam_Entrance.jpg",
+"size": 306071,
+"sha256": "bb58b6883de376bc3c95df5e67459ffd2f10eda748f6b4c56aade290f25ae179",
+"parts": 0
+}
+]
