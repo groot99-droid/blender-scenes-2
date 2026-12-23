@@ -1,0 +1,96 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2776,
+   "dark_share": 0.042,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3592,
+   "dark_share": 0.0021,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3404,
+   "dark_share": 0.0026,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": 0.3541,
+   "dark_share": 0.0002,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.1939,
+   "dark_share": 0.1545,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.2399,
+   "dark_share": 0.0901,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.5523,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.6694,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3205,
+   "dark_share": 0.0053,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a1_dinner": {
+   "mean_luma": 0.5138,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a2_breakfast": {
+   "mean_luma": 0.3223,
+   "dark_share": 0.0013,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "e_warning_unpick": {
+   "mean_luma": 0.4658,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a5_kitchen_bear": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: no clear view"
+  }
+ },
+ "warnings": []
+}
