@@ -1,0 +1,5 @@
+esc.sh: stuffed-ones/ritual-room from /workspace/job/src/esc/games/stuffed-ones/blender/ritual-room.build.json, 16 threads
+ESC_BUILD 0s compiled 3 scenes of stuffed-ones/ritual-room | scale 1.0 | rig True | overrides True
+ROSW {"step": "blockout", "game": "stuffed-ones", "location": "ritual-room", "scene": "a5_ritual_room", "pieces": 22, "lights_tinted": 0, "markers": 0}
+ESC_BUILD 1s OK {"status": "ok", "scene": "stuffed-ones/ritual-room", "pieces": 22, "props": 4, "models_swapped": 0, "lights": 6, "cameras": 3, "scale": 1.0, "overrides_applied": {}, "build_sha256": "fc957adcaf0f84171a35de79fc837881a03089e05a971ffc3032acae3bd6cabe", "seconds": 0.5, "blender": "5.2.1 LTS"}
+esc.sh: wrote /workspace/job/out/esc/stuffed-ones/ritual-room/built.blend (136793 bytes), /workspace/job/out/esc/stuffed-ones/ritual-room/build.json, /workspace/job/out/esc/stuffed-ones/ritual-room/compiled/

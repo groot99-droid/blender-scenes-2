@@ -1,0 +1,34 @@
+00:01.824  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/ritual-room/built.blend"
+[rf    0s] built scene: 42 objects, 536 triangles, 3 cameras
+[rf    0s] esc stuffed-ones/ritual-room: interior, 22 pieces, 4 props, 3 scenes, tier 2
+18:05:28 | INFO: Data are loaded, start creating Blender stuff
+18:05:28 | INFO: Blender create Mesh node altar
+18:05:29 | INFO: glTF import finished in 1.32s
+[rf    6s] prop RF_ritual_room_Prop_altar: 1 objects from altar.glb
+18:05:30 | INFO: Data are loaded, start creating Blender stuff
+18:05:30 | INFO: Blender create Mesh node lectern
+18:05:31 | INFO: glTF import finished in 0.89s
+[rf    8s] prop RF_ritual_room_Prop_lectern: 1 objects from lectern.glb
+18:05:31 | INFO: Data are loaded, start creating Blender stuff
+18:05:31 | INFO: Blender create Mesh node book-page
+18:05:32 | INFO: glTF import finished in 0.61s
+[rf    8s] prop RF_ritual_room_Prop_page: 1 objects from book-page.glb
+18:05:32 | INFO: Data are loaded, start creating Blender stuff
+18:05:32 | INFO: Blender create Mesh node hand-sewn-book
+18:05:33 | INFO: glTF import finished in 0.85s
+[rf    9s] prop RF_ritual_room_Prop_book: 1 objects from hand-sewn-book.glb
+[rf   10s] props: 4 swapped, 0 without a usable model
+[rf  168s] interface: found 0 devices: 
+[rf  168s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  168s] storycam: set 7.6 x 7.6 x 4.1 m, interior, floor -0.01; 1 doors, 5 entries, 2 lights, 0 lamps, 0 mirrors
+[rf  169s] storycam: placed 7 of 15 shots (3249 rays)
+[rf  175s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  175s] checks: 0 images relinked, 0 missing, 2 objects given a fallback material, 0 black materials
+[rf  175s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_07_insert
+Info: Packed 3 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  175s] saved refined.blend: 536 -> 543150 triangles, 56 objects added
+[rf  175s] REFINE OK stuffed-ones/ritual-room in 175s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
