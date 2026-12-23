@@ -1,0 +1,46 @@
+00:00.602  blend            | Read blend: "/workspace/job/out/lot/rdwe_giant_chair/refined.blend"
+00:01.129  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+SKIPPED 1_arrival: fix: no clear view
+00:07.163  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+01:13.005  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/2_wide.jpg'
+RENDERED 2_wide in 72s
+01:17.412  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+02:23.226  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/3_detail.jpg'
+RENDERED 3_detail in 70s
+02:27.944  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+03:24.015  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 61s
+03:28.767  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+04:18.042  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 54s
+04:21.788  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+05:10.544  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 52s
+05:14.116  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+06:08.442  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 58s
+SKIPPED RF_Cam_Story_02_low: fix: black: camera is behind the north wall
+06:13.023  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+07:19.702  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 71s
+SKIPPED RF_Cam_Story_04_high: fix: no clear view
+SKIPPED RF_Cam_Story_05_insert: fix: close-ups aimed at the box remote, which is hidden now
+07:24.156  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+08:23.423  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 64s
+08:27.130  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+09:29.001  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 66s
+09:33.197  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+10:34.722  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Story_08_establishing.jpg'
+RENDERED RF_Cam_Story_08_establishing in 66s
+SKIPPED RF_Cam_Story_09_high: fix: close-ups aimed at the box remote, which is hidden now
+10:39.090  render           | Saved: '/tmp/cat_probe_h3q0u42t/probe.jpg'
+11:50.466  render           | Saved: '/workspace/job/out/lot/rdwe_giant_chair/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 76s
+SKIPPED plan: fix: survey plan with black cut-outs, not a view of the set
+CAT DONE /workspace/job/out/lot/rdwe_giant_chair/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
