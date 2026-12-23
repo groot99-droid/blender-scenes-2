@@ -1,0 +1,41 @@
+00:01.691  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/kings-halls/refined.blend"
+00:04.926  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:21.992  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+02:17.225  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 132s
+02:31.294  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+04:50.895  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 154s
+05:04.539  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+07:09.885  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Fix_Mirrors.jpg'
+RENDERED RF_Cam_Fix_Mirrors in 139s
+07:20.415  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+08:19.291  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 69s
+08:33.800  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+10:39.364  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 140s
+10:51.851  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+12:04.400  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 85s
+12:17.482  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+13:27.887  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 83s
+SKIPPED RF_Cam_Story_05_insert: fix: macro of an unreadable dark photograph on a blank board
+13:38.433  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+15:16.330  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 108s
+15:28.459  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+16:29.211  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/s-kings-halls.jpg'
+RENDERED s-kings-halls in 73s
+16:35.722  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+18:19.378  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/s-second-collision.jpg'
+RENDERED s-second-collision in 110s
+18:23.956  render           | Saved: '/tmp/cat_probe_fmpdmbfq/probe.jpg'
+19:58.517  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1/s-the-oars.jpg'
+RENDERED s-the-oars in 99s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/kings-halls/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
