@@ -1,0 +1,560 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "forest_deep",
+ "tag": "forest_deep",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/forest_deep/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 16:15:26",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.4,
+  "import_script": 0.1,
+  "refine": 367.4,
+  "measure_after": 0.4,
+  "checks": 94.4,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 1.4,
+  "total": 464.6
+ },
+ "tris_before": {
+  "objects": 1070,
+  "tris": 5314088,
+  "tris_with_instances": 5342088
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "windfalls: 6 fallen trunks with broken limbs in the groves beside the walk",
+    "objects": 2
+   },
+   {
+    "what": "boulders: 49 mossy stones in the groves, sunk in the ground (instanced)",
+    "objects": 10
+   },
+   {
+    "what": "bare young trees in the gaps between the pines: 4 (one mesh, instanced)",
+    "objects": 2
+   },
+   {
+    "what": "fallen branches on the litter: 140 (instanced)",
+    "objects": 2
+   },
+   {
+    "what": "dead bracken, rank grass and heather standing out of the snow (instanced; none on the paths)",
+    "objects": 20
+   },
+   {
+    "what": "catalogue models: 4 split-rail fence lengths along the walk's edge; 2 x hollow_log; 4 x tree_stump_01"
+   },
+   {
+    "what": "moss and lichen on the bark of 744 trees and stumps (5 materials layered)"
+   },
+   {
+    "what": "snow on what faces up of the new stone, timber and plants (wdi_common.snow_cap)",
+    "materials": 5
+   },
+   {
+    "what": "view WDI_Cam_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/forest_deep.json at (-53.25, -54.75, 44.52)"
+   },
+   {
+    "what": "snow with depth over the trail near the cameras: 213 tiles, 2-9 cm drifts, trodden slush and 243 boot prints",
+    "objects": 1
+   },
+   {
+    "what": "needles and twigs fallen on the snow under the trees: 1236 (instanced)",
+    "objects": 4
+   },
+   {
+    "what": "film light: a cool snow bounce over the Entrance and Group views",
+    "lights": [
+     "RF_Forestdeep_L_Fill_snowbounce_Entrance",
+     "RF_Forestdeep_L_Fill_snowbounce_Group"
+    ]
+   },
+   {
+    "what": "story round: 1 lore props placed and contact-checked (<= 5 mm), 0 period devices, 8 story cameras",
+    "objects": 1
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_den, WDI_Cam_fen, WDI_Cam_glade, WDI_Cam_grotto, WDI_Cam_moll, WDI_Cam_oak, WDI_Cam_overview",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -23.25,
+     25.75,
+     2.031
+    ],
+    "target": [
+     -23.25,
+     13.75,
+     1.127
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -30.75,
+     20.25,
+     2.622
+    ],
+    "target": [
+     -3.048,
+     -2.747,
+     1.007
+    ],
+    "lens": 18.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     6.675,
+     2.248,
+     1.421
+    ],
+    "target": [
+     0.675,
+     2.248,
+     0.071
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     7.297,
+     -2.176,
+     1.628
+    ],
+    "target": [
+     -6.562,
+     3.564,
+     1.179
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance"
+  ],
+  "lights": [
+   {
+    "name": "RF_Forestdeep_L_Fill_snowbounce_Entrance",
+    "watts": 260.0,
+    "note": "the moonlit snow's bounce over the view"
+   },
+   {
+    "name": "RF_Forestdeep_L_Fill_snowbounce_Group",
+    "watts": 260.0,
+    "note": "the moonlit snow's bounce over the view"
+   },
+   {
+    "name": "RF_Forestdeep_L_Story_kickfill_StoryW_03_insert",
+    "watts": 1.5,
+    "at": [
+     -16.925,
+     -16.048,
+     -0.04
+    ]
+   }
+  ],
+  "notes": [
+   "view WDI_Cam_moll: shut in by WP_fen_mist at 0.69 m and no open eye within 4 m; left",
+   "storycam: shot 3 (high, sink) not placed: subject blocked x55, against or inside geometry x5, not high x4",
+   "story: not placed: last_prints (rejected: pen 0.0 mm into , gap 1000.0 mm); rot (lost)",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 6635944",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_overview (moved or lens changed)"
+ ],
+ "added_objects": 79,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_den",
+   "WDI_Cam_fen",
+   "WDI_Cam_glade",
+   "WDI_Cam_grotto",
+   "WDI_Cam_moll",
+   "WDI_Cam_oak",
+   "WDI_Cam_overview"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_reveal",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1104,
+  "tris": 6229526,
+  "tris_with_instances": 9171872
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 20,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.007,
+     "objects": 17,
+     "top_object": "RF_Forestdeep_SnowNeedles",
+     "top_share": 0.368,
+     "plane_share": 0.653,
+     "thing_share": 0.368,
+     "one_plane": false,
+     "median_m": 4.65
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.021,
+     "objects": 40,
+     "top_object": "RF_Forestdeep_SnowNeedles",
+     "top_share": 0.146,
+     "plane_share": 0.444,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 13.29
+    },
+    "RF_Cam_Group": {
+     "miss": 0.014,
+     "objects": 33,
+     "top_object": "RF_Forestdeep_SnowNeedles",
+     "top_share": 0.181,
+     "plane_share": 0.389,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 8.5
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.028,
+     "objects": 37,
+     "top_object": "PH_rock_face_02_1@0.003",
+     "top_share": 0.146,
+     "plane_share": 0.264,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 11.64
+    },
+    "HM_StillCam": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "cave_pool_rock.001",
+     "top_share": 0.562,
+     "plane_share": 0.319,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 6.89
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.375,
+     "objects": 14,
+     "top_object": "HM_Ground",
+     "top_share": 0.458,
+     "plane_share": 0.306,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 18.21
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.007,
+     "objects": 33,
+     "top_object": "HM_Ground",
+     "top_share": 0.174,
+     "plane_share": 0.674,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 8.06
+    },
+    "RF_Cam_Story_03_reveal": {
+     "miss": 0.243,
+     "objects": 22,
+     "top_object": "HM_Mere",
+     "top_share": 0.25,
+     "plane_share": 0.41,
+     "thing_share": 0.25,
+     "one_plane": false,
+     "median_m": 17.69
+    },
+    "RF_Cam_Story_04_silhouette": {
+     "miss": 0.035,
+     "objects": 30,
+     "top_object": "HM_Mere",
+     "top_share": 0.292,
+     "plane_share": 0.431,
+     "thing_share": 0.292,
+     "one_plane": false,
+     "median_m": 22.56
+    },
+    "RF_Cam_Story_05_low": {
+     "miss": 0.236,
+     "objects": 26,
+     "top_object": "pine_short@0.009",
+     "top_share": 0.139,
+     "plane_share": 0.201,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 8.99
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "HM_Mere",
+     "top_share": 0.924,
+     "plane_share": 1.0,
+     "thing_share": 0.924,
+     "one_plane": true,
+     "median_m": 1.06,
+     "nearly_blank": "one object (HM_Mere) fills 92% of the frame"
+    },
+    "RF_Cam_Story_07_silhouette": {
+     "miss": 0.007,
+     "objects": 35,
+     "top_object": "HM_Ground",
+     "top_share": 0.278,
+     "plane_share": 0.403,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 7.69
+    },
+    "RF_Cam_Story_08_dutch": {
+     "miss": 0.021,
+     "objects": 27,
+     "top_object": "HM_Ground",
+     "top_share": 0.174,
+     "plane_share": 0.215,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 7.55
+    },
+    "WDI_Cam_den": {
+     "miss": 0.0,
+     "objects": 25,
+     "top_object": "HM_Ground",
+     "top_share": 0.222,
+     "plane_share": 0.312,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 14.35
+    },
+    "WDI_Cam_fen": {
+     "miss": 0.014,
+     "objects": 30,
+     "top_object": "hanging_oak.001",
+     "top_share": 0.361,
+     "plane_share": 0.174,
+     "thing_share": 0.361,
+     "one_plane": false,
+     "median_m": 14.09
+    },
+    "WDI_Cam_glade": {
+     "miss": 0.0,
+     "objects": 29,
+     "top_object": "HM_Ground",
+     "top_share": 0.208,
+     "plane_share": 0.403,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 7.79
+    },
+    "WDI_Cam_grotto": {
+     "miss": 0.007,
+     "objects": 40,
+     "top_object": "RF_Forestdeep_SnowNeedles",
+     "top_share": 0.16,
+     "plane_share": 0.451,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 17.74
+    },
+    "WDI_Cam_moll": {
+     "miss": 0.34,
+     "objects": 22,
+     "top_object": "HM_Mere",
+     "top_share": 0.208,
+     "plane_share": 0.347,
+     "thing_share": 0.208,
+     "one_plane": false,
+     "median_m": 12.07
+    },
+    "WDI_Cam_oak": {
+     "miss": 0.014,
+     "objects": 66,
+     "top_object": "HM_Ground",
+     "top_share": 0.396,
+     "plane_share": 0.444,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 83.19
+    },
+    "WDI_Cam_overview": {
+     "miss": 0.0,
+     "objects": 75,
+     "top_object": "HM_Ground",
+     "top_share": 0.306,
+     "plane_share": 0.507,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 84.43
+    }
+   }
+  },
+  "materials": {
+   "objects": 1122,
+   "materials": 100,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.5,
+   "cameras": 93.9
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 166159888,
+ "polyhaven": [
+  {
+   "id": "tree_stump_01",
+   "type": "model",
+   "title": "Tree Stump 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/tree_stump_01",
+   "in_catalogue": true,
+   "files": [
+    "tree_stump_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "hollow_log",
+   "section": "wdi_meshy",
+   "file": "hollow_log.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "split_rail_fence",
+   "section": "wdi_meshy",
+   "file": "split_rail_fence.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "tree_stump_01",
+   "section": "polyhaven",
+   "file": "tree_stump_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "1s built scene: 1203 objects, 5314088 triangles, 8 cameras",
+  "4s scene forest_deep (forest): map 48 x 36, 686 standing things, 8 still cameras",
+  "5s step ok: windfalls",
+  "5s step ok: boulders",
+  "6s step ok: saplings",
+  "7s step ok: branches",
+  "8s step ok: undergrowth",
+  "10s prop RF_forest_deep_split_rail_fence: 1 objects from split_rail_fence.glb",
+  "12s prop RF_forest_deep_hollow_log: 1 objects from hollow_log.glb",
+  "13s prop RF_forest_deep_tree_stump_01: 1 objects from tree_stump_01_1k.gltf",
+  "14s step ok: catalogue models",
+  "14s step ok: bark life",
+  "14s step ok: snow",
+  "14s step ok: frost",
+  "107s step ok: cameras",
+  "108s view HM_StillCam: eye (-12.0, 19.2, 3.21), first hit 8.53 m (WP_grotto_water), open 6.7 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "108s view WDI_Cam_den: eye (25.95, 5.85, 1.73), first hit 26.66 m (HM_Ground), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "108s view WDI_Cam_fen: eye (-4.5, -5.25, 1.78), first hit 19.12 m (pine_short@0.011), open 7.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "108s view WDI_Cam_glade: eye (-22.05, 9.15, 1.61), first hit 8.50 m (PH_rock_face_02_1@0.004), open 6.1 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "109s view WDI_Cam_grotto: eye (-7.95, 10.35, 2.25), first hit 19.34 m (PH_rock_moss_set_02_3@0.005), open 11.6 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "109s view WDI_Cam_moll: eye (-4.05, -8.55, 1.72), first hit 0.69 m (WP_fen_mist), open 0.2 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "115s note: view WDI_Cam_moll: shut in by WP_fen_mist at 0.69 m and no open eye within 4 m; left",
+  "115s view WDI_Cam_oak: eye (-53.25, -54.75, 45.0), first hit 99.00 m (-), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "115s view WDI_Cam_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (RF_Forestdeep_Undergrowth_Bracken0_piece), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "115s step ok: project views",
+  "119s step ok: snow skin",
+  "120s step ok: snow litter",
+  "120s step ok: film light",
+  "142s interface: found 0 devices: ",
+  "320s storycam: plan: 3 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_silhouette, RF_Cam_StoryW_05_dutch, RF_Cam_StoryW_06_reveal, RF_Cam_Wide)",
+  "320s storycam: set 436.3 x 409.3 x 52.2 m, exterior, floor 0.31; 0 doors, 0 entries, 11 lights, 93 lamps, 0 mirrors",
+  "368s storycam: placed 2 of 3 shots (4070 rays)",
+  "368s note: story: not placed: last_prints (rejected: pen 0.0 mm into , gap 1000.0 mm); rot (lost)",
+  "368s step ok: story",
+  "368s step ok: mist",
+  "368s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "368s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_overview (moved or lens changed)",
+  "463s checks: 20 cameras looked through, 0 re-aimed, 0 left out",
+  "463s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "465s saved refined.blend: 5314088 -> 6229526 triangles, 79 objects added"
+ ]
+}

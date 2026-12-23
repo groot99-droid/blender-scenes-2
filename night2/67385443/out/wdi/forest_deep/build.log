@@ -1,0 +1,138 @@
+wdi.sh: forest_deep (woods) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_wild_build.py -- --scene forest_deep --save /workspace/job/out/wdi/forest_deep/build/forest_deep_base.blend
+GRID HM_Ground: 66874 points, 66348 quads
+WATER HM_Mere: z -0.45, 2101 quads
+WATER HM_Water_marsh: z -0.45, 2880 quads
+WATER HM_Water_wallow: z -0.22, 186 quads
+16:13:20 | INFO: Data are loaded, start creating Blender stuff
+16:13:20 | INFO: Blender create Mesh node low.001
+16:13:20 | INFO: Blender create Mesh node moss rock 10.001
+16:13:20 | INFO: Blender create Mesh node moss rock 13
+16:13:20 | INFO: Blender create Mesh node moss rock 14.001
+16:13:20 | INFO: Blender create Mesh node moss rock 11.001
+16:13:21 | INFO: Blender create Mesh node moss rock 12
+16:13:21 | INFO: Blender create Mesh node low.004
+16:13:21 | INFO: glTF import finished in 0.95s
+PH rock_moss_set_02: 7 pieces, longest 1.69, 1.21, 1.63, 2.20, 1.95, 1.58, 2.09
+16:13:22 | INFO: Data are loaded, start creating Blender stuff
+16:13:22 | INFO: Blender create Mesh node realCap_Model_7
+16:13:23 | INFO: glTF import finished in 1.07s
+PH single_root: 1 pieces, longest 1.84
+16:13:28 | INFO: Data are loaded, start creating Blender stuff
+16:13:28 | INFO: Blender create Mesh node 0
+16:13:29 | INFO: glTF import finished in 0.63s
+CUT dead_tree lantern: 252 faces
+16:13:31 | INFO: Data are loaded, start creating Blender stuff
+16:13:31 | INFO: Blender create Mesh node 0
+16:13:33 | INFO: glTF import finished in 1.51s
+16:13:33 | INFO: Data are loaded, start creating Blender stuff
+16:13:33 | INFO: Blender create Mesh node 0
+16:13:35 | INFO: glTF import finished in 2.27s
+16:13:38 | INFO: Data are loaded, start creating Blender stuff
+16:13:38 | INFO: Blender create Mesh node Mesh_0
+16:13:41 | INFO: glTF import finished in 3.88s
+16:13:44 | INFO: Data are loaded, start creating Blender stuff
+16:13:44 | INFO: Blender create Mesh node 0
+16:13:45 | INFO: glTF import finished in 1.00s
+CUT hanging_oak noose: 213 strand faces, 299 coil faces pressed onto the limb as bark
+16:13:46 | INFO: Data are loaded, start creating Blender stuff
+16:13:46 | INFO: Blender create Mesh node 0
+16:13:48 | INFO: glTF import finished in 1.78s
+CUT charcoal_kiln smoke puff: 2016 faces
+16:13:49 | INFO: Data are loaded, start creating Blender stuff
+16:13:49 | INFO: Blender create Mesh node 0
+16:13:52 | INFO: glTF import finished in 3.11s
+CUT mother_moll_hut smoke wisp: 952 faces
+BUILDING mollHut: mother_moll_hut 6.1 wide x 6.3 deep x 5.0 m tall at (25.5, 21.1) door S
+16:13:58 | INFO: Data are loaded, start creating Blender stuff
+16:13:58 | INFO: Blender create Mesh node 0
+16:13:58 | INFO: glTF import finished in 0.51s
+GROTTO pool at z 0.47: 1722 cells of water skin, 5 stones on its back shore
+16:14:05 | INFO: Data are loaded, start creating Blender stuff
+16:14:05 | INFO: Blender create Mesh node 0
+16:14:05 | INFO: glTF import finished in 0.44s
+16:14:07 | INFO: Data are loaded, start creating Blender stuff
+16:14:07 | INFO: Blender create Mesh node rock_face_section_1_proxy
+16:14:07 | INFO: glTF import finished in 0.26s
+PH rock_face_01: 1 pieces, longest 4.95
+16:14:07 | INFO: Data are loaded, start creating Blender stuff
+16:14:07 | INFO: Blender create Mesh node rock_face_section_2_proxy
+16:14:08 | INFO: glTF import finished in 0.37s
+PH rock_face_02: 1 pieces, longest 2.71
+16:14:08 | INFO: Data are loaded, start creating Blender stuff
+16:14:08 | INFO: Blender create Mesh node modelShape.005
+16:14:09 | INFO: Blender create Mesh node modelShape.002
+16:14:09 | INFO: Blender create Mesh node modelShape
+16:14:09 | INFO: Blender create Mesh node medium.001
+16:14:09 | INFO: Blender create Mesh node modelShape.003
+16:14:09 | INFO: Blender create Mesh node mesh1-geometry.003
+16:14:09 | INFO: glTF import finished in 0.77s
+PH rock_moss_set_01: 6 pieces, longest 3.37, 3.26, 2.11, 2.13, 3.00, 2.76
+MOSS WP_den_moss: 25 specks
+DEN mouth at (-27.75, 10.65, 0.18): rock faces cut (mouth, hollow) {'PH_rock_moss_set_01_1@0.001': (210, 111), 'PH_rock_moss_set_01_4@0.002': (0, 1242), 'PH_rock_moss_set_01_3@0.001': (0, 0)}, 67 edge points snapped, hollow 336 faces, 196 speck faces gone
+PH fern_02: 4 pieces, longest 0.61, 0.99, 0.87, 0.59
+16:14:17 | INFO: Data are loaded, start creating Blender stuff
+16:14:17 | INFO: Blender create Mesh node branches_b_dynamesh.001
+16:14:17 | INFO: Blender create Mesh node branches_b_dynamesh.002
+16:14:18 | INFO: Blender create Mesh node branches_b_dynamesh.003
+16:14:18 | INFO: glTF import finished in 0.29s
+PH dry_branches_medium_01: 3 pieces, longest 1.30, 1.04, 0.78
+16:14:19 | INFO: Data are loaded, start creating Blender stuff
+16:14:19 | INFO: Blender create Mesh node tt_01_rep.001
+16:14:19 | INFO: glTF import finished in 0.53s
+PH tree_stump_01: 1 pieces, longest 1.59
+16:14:21 | INFO: Data are loaded, start creating Blender stuff
+16:14:21 | INFO: Blender create Mesh node Cylinder.001
+16:14:21 | INFO: glTF import finished in 0.24s
+PH rusted_spade_01: 1 pieces, longest 1.10
+PH shrub_02: 4 pieces, longest 1.37, 1.22, 1.86, 1.00
+16:14:22 | INFO: Data are loaded, start creating Blender stuff
+16:14:22 | INFO: Blender create Mesh node realCap_Model_3
+16:14:22 | INFO: glTF import finished in 0.23s
+PH rock_07: 1 pieces, longest 0.32
+TREES planned: 147 in the map (rings {1: 93, 2: 18, 3: 23}), 568 outside
+16:14:23 | INFO: Data are loaded, start creating Blender stuff
+16:14:23 | INFO: Blender create Mesh node 0
+16:14:24 | INFO: glTF import finished in 0.71s
+16:14:28 | INFO: Data are loaded, start creating Blender stuff
+16:14:28 | INFO: Blender create Mesh node 0
+16:14:29 | INFO: glTF import finished in 0.90s
+PH grass_medium_02: 5 pieces, longest 0.16, 0.20, 0.26, 0.36, 0.43
+SWEPT 16 scatter pieces within 2.8 m of an eye-level camera
+  GONE pine_tall at (-14.25, 18.75), 2.29 m from the nearest low eye
+  GONE pine_tall at (-11.25, -8.25), 7.21 m from the nearest low eye
+  GONE pine_tall at (-20.27, 6.30), 3.36 m from the nearest low eye
+  GONE dead_tree at (-0.63, -8.06), 3.46 m from the nearest low eye
+SHARPEN trees by the eye-level views: 102 near full, 116 near 0.6, 4 removed; 17 raised to 0.6 by the high views
+VEIL HM_veil_den_0: pine_tall at (-29.37, 22.13)
+VEIL HM_veil_den_1: pine_tall at (-29.36, 8.06)
+BUILT forest_deep objects 1192 faces 5092568 triangles 5314076 trees 715 lights 9 {'den_lip': 1, 'moon_pool': 2, 'fire': 1, 'lamp': 1, 'moss': 2, 'grotto_moon': 2}
+  LIGHT den_lip    L_den_lip_fd.lt_den_lip      ( -27.63,   10.83,   0.44) POINT     5.0 W gain   1.00 shadow False
+  LIGHT moon_pool  L_moon_pool_fd.lt_moon_oak   (   4.35,   -4.77,  16.42) SPOT   4300.0 W gain   1.00 shadow True
+  LIGHT fire       L_fire_fd.lt_clamp           (  19.50,   14.30,   0.55) POINT   300.0 W gain   1.00 shadow True
+  LIGHT lamp       L_lamp_fd.lt_clamp_smoke     (  19.65,   16.65,   1.75) POINT    55.0 W gain   1.00 shadow False
+  LIGHT moss       L_moss_fd.lt_moss_den        ( -27.67,   10.12,   0.57) POINT    30.0 W gain   1.00 shadow False
+  LIGHT moss       L_moss_fd.lt_rot_fen         ( -11.25,  -15.38,  -0.25) POINT    30.0 W gain   1.00 shadow False
+  LIGHT moon_pool  L_moon_pool_fd.lt_moon_grotto (  -5.90,   22.90,  16.29) SPOT   1300.0 W gain   0.30 shadow True
+  LIGHT grotto_moon L_grotto_moon_fd.lt_grotto_catch (  -5.50,   21.17,  13.47) SPOT  11000.0 W gain   1.00 shadow True
+  LIGHT grotto_moon L_grotto_moon_fd.lt_grotto_bounce ( -11.00,   29.07,   0.55) AREA    120.0 W gain   1.00 shadow False
+Info: Saved as "forest_deep_base.blend"
+SAVED /workspace/job/out/wdi/forest_deep/build/forest_deep_base.blend
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/forest_deep/build/forest_deep_base.blend -t 16 --python-exit-code 1 --python /workspace/job/refine/wdi/apply_look.py -- --tools /workspace/job/src/wdi/Who-Did-It-reland/tools/blender --look /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_looks/wild_fen.json --views-file /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_views/forest_deep.json --save /workspace/job/out/wdi/forest_deep/built.blend
+00:03.334  blend            | Read blend: "/workspace/job/out/wdi/forest_deep/build/forest_deep_base.blend"
+LOOK wild_fen applied; keys ['color', 'emissive', 'fog', 'lights', 'moon', 'name', 'post', 'render', 'sky', 'snow', 'snowfall', 'water']
+CAMERAS ['WDI_Cam_overview', 'WDI_Cam_oak', 'WDI_Cam_fen', 'WDI_Cam_moll', 'WDI_Cam_den', 'WDI_Cam_glade', 'WDI_Cam_grotto']
+Info: Saved as "built.blend"
+SAVED /workspace/job/out/wdi/forest_deep/built.blend missing images: 0 []
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/forest_deep/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/forest_deep/contract_built.json
+00:01.988  blend            | Read blend: "/workspace/job/out/wdi/forest_deep/built.blend"
+CONTRACT /workspace/job/out/wdi/forest_deep/contract_built.json {'nodes': 0, 'openings': 0, 'models': 1023, 'meshy_tris': 69}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

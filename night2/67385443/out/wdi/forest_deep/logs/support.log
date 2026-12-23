@@ -1,0 +1,125 @@
+00:02.872  blend            | Read blend: "/workspace/job/out/wdi/forest_deep/refined.blend"
+[sc 0s] instancers: 20 instances: 8576
+[sc 48s] gathered 1208 objects, 322178 islands, 6501713 tris; skipped hang/scatter/hidden: 9 0 0
+[sc 84s] BVH built over 6501713 tris
+[sc 95s] contacts 2000 / 222146
+[sc 103s] contacts 4000 / 222146
+[sc 107s] contacts 6000 / 222146
+[sc 113s] contacts 8000 / 222146
+[sc 122s] contacts 10000 / 222146
+[sc 130s] contacts 12000 / 222146
+[sc 141s] contacts 14000 / 222146
+[sc 151s] contacts 16000 / 222146
+[sc 160s] contacts 18000 / 222146
+[sc 170s] contacts 20000 / 222146
+[sc 181s] contacts 22000 / 222146
+[sc 193s] contacts 24000 / 222146
+[sc 203s] contacts 26000 / 222146
+[sc 213s] contacts 28000 / 222146
+[sc 223s] contacts 30000 / 222146
+[sc 232s] contacts 32000 / 222146
+[sc 241s] contacts 34000 / 222146
+[sc 255s] contacts 36000 / 222146
+[sc 269s] contacts 38000 / 222146
+[sc 277s] contacts 40000 / 222146
+[sc 292s] contacts 42000 / 222146
+[sc 307s] contacts 44000 / 222146
+[sc 322s] contacts 46000 / 222146
+[sc 338s] contacts 48000 / 222146
+[sc 348s] contacts 50000 / 222146
+[sc 351s] contacts 52000 / 222146
+[sc 355s] contacts 54000 / 222146
+[sc 358s] contacts 56000 / 222146
+[sc 363s] contacts 58000 / 222146
+[sc 368s] contacts 60000 / 222146
+[sc 374s] contacts 62000 / 222146
+[sc 379s] contacts 64000 / 222146
+[sc 384s] contacts 66000 / 222146
+[sc 390s] contacts 68000 / 222146
+[sc 395s] contacts 70000 / 222146
+[sc 399s] contacts 72000 / 222146
+[sc 400s] contacts 74000 / 222146
+[sc 402s] contacts 76000 / 222146
+[sc 407s] contacts 78000 / 222146
+[sc 416s] contacts 80000 / 222146
+[sc 425s] contacts 82000 / 222146
+[sc 434s] contacts 84000 / 222146
+[sc 441s] contacts 86000 / 222146
+[sc 446s] contacts 88000 / 222146
+[sc 449s] contacts 90000 / 222146
+[sc 451s] contacts 92000 / 222146
+[sc 454s] contacts 94000 / 222146
+[sc 456s] contacts 96000 / 222146
+[sc 458s] contacts 98000 / 222146
+[sc 462s] contacts 100000 / 222146
+[sc 466s] contacts 102000 / 222146
+[sc 470s] contacts 104000 / 222146
+[sc 473s] contacts 106000 / 222146
+[sc 477s] contacts 108000 / 222146
+[sc 480s] contacts 110000 / 222146
+[sc 485s] contacts 112000 / 222146
+[sc 488s] contacts 114000 / 222146
+[sc 496s] contacts 116000 / 222146
+[sc 504s] contacts 118000 / 222146
+[sc 514s] contacts 120000 / 222146
+[sc 521s] contacts 122000 / 222146
+[sc 525s] contacts 124000 / 222146
+[sc 528s] contacts 126000 / 222146
+[sc 532s] contacts 128000 / 222146
+[sc 536s] contacts 130000 / 222146
+[sc 540s] contacts 132000 / 222146
+[sc 543s] contacts 134000 / 222146
+[sc 547s] contacts 136000 / 222146
+[sc 550s] contacts 138000 / 222146
+[sc 553s] contacts 140000 / 222146
+[sc 557s] contacts 142000 / 222146
+[sc 560s] contacts 144000 / 222146
+[sc 565s] contacts 146000 / 222146
+[sc 571s] contacts 148000 / 222146
+[sc 576s] contacts 150000 / 222146
+[sc 581s] contacts 152000 / 222146
+[sc 587s] contacts 154000 / 222146
+[sc 595s] contacts 156000 / 222146
+[sc 601s] contacts 158000 / 222146
+[sc 608s] contacts 160000 / 222146
+[sc 615s] contacts 162000 / 222146
+[sc 620s] contacts 164000 / 222146
+[sc 625s] contacts 166000 / 222146
+[sc 631s] contacts 168000 / 222146
+[sc 636s] contacts 170000 / 222146
+[sc 642s] contacts 172000 / 222146
+[sc 648s] contacts 174000 / 222146
+[sc 660s] contacts 176000 / 222146
+[sc 668s] contacts 178000 / 222146
+[sc 674s] contacts 180000 / 222146
+[sc 682s] contacts 182000 / 222146
+[sc 688s] contacts 184000 / 222146
+[sc 694s] contacts 186000 / 222146
+[sc 699s] contacts 188000 / 222146
+[sc 704s] contacts 190000 / 222146
+[sc 710s] contacts 192000 / 222146
+[sc 714s] contacts 194000 / 222146
+[sc 719s] contacts 196000 / 222146
+[sc 722s] contacts 198000 / 222146
+[sc 725s] contacts 200000 / 222146
+[sc 727s] contacts 202000 / 222146
+[sc 728s] contacts 204000 / 222146
+[sc 732s] contacts 206000 / 222146
+[sc 734s] contacts 208000 / 222146
+[sc 743s] contacts 210000 / 222146
+[sc 842s] contacts 212000 / 222146
+[sc 849s] contacts 214000 / 222146
+[sc 863s] contacts 216000 / 222146
+[sc 879s] contacts 218000 / 222146
+[sc 900s] contacts 220000 / 222146
+[sc 928s] contacts 222000 / 222146
+[sc 930s] contacts done in 846s
+[sc 1094s] rigid bodies: 139831 from 222146 islands
+[sc 1106s] support resolved in 13 rounds; 137947 unsupported bodies of 139831
+[sc 1129s] supported-only BVH built
+[sc 1195s] findings: 33103 {'floating': 32263, 'leaning on air': 835, 'overlapping': 5}
+[sc 1205s] wrote /workspace/job/out/wdi/forest_deep/support.json
+[sc 1221s] wrote /workspace/job/out/wdi/forest_deep/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

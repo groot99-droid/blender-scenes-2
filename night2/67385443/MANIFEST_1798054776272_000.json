@@ -1,0 +1,218 @@
+[
+{
+"path": "out/wdi/forest_deep/build.json",
+"size": 170,
+"sha256": "8c4f569f72a712b3e3c6bce30f06a470188782102a79d74b1af55c2a329ff3d6",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/build.log",
+"size": 9297,
+"sha256": "5064298109b872d5a5356781e068d041555d612be8f9374a0e00737dcd9638f0",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/contract_built.json",
+"size": 260070,
+"sha256": "af66fedd0be8710b1990f70c9acfcdc4ab6eaf14aadf3b95c545d7f7d46af2b2",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/forest_deep.ok",
+"size": 162,
+"sha256": "e15855ee0eaa2ea58df7cdad2c3cd0d2188c1d6cef3da8cca570e9504525fc6b",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/build.log",
+"size": 205,
+"sha256": "66f4e788f653e193e4c03e89215fcc4ba5257de3ecaa3f54e29c21de823d9a21",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/refine.log",
+"size": 3987,
+"sha256": "ef4c9796b39387f1548c88ed93baa9ef5f1069430389ee5e12dfe9262a6b893c",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/sheet_r1.log",
+"size": 173,
+"sha256": "da01d9c9232ff00816fc6eae5dba6fa18853429587d52457a9a2ced497bfef7a",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/stills_r1.log",
+"size": 4706,
+"sha256": "0089b875c2e8d30bd5435e0679ffcc940529a76a4182a59166828942fd241270",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/logs/support.log",
+"size": 4591,
+"sha256": "b26537ecb8bd899019c77792925aa507c966a3c8ccfa727056922b8ca897477f",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/refine.json",
+"size": 15080,
+"sha256": "8dd65d5fb56dd682f43b0c4cbd938e1ccfe576d41cc758b4c574599003f65bdf",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/refined.blend",
+"size": 166159888,
+"sha256": "10ffa5348f53ca6fd74f0c29ccc238c62ffef0766cf08e9cbec91bc58d97bb1b",
+"parts": 2
+},
+{
+"path": "out/wdi/forest_deep/sheet_r1.jpg",
+"size": 2206968,
+"sha256": "899fa51f8a83c477a7d4ec1c251f0c518a4c8cfa67af7d08a25542ce7eff6602",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/shotlist.json",
+"size": 7679,
+"sha256": "cdde37e8199dcfee30488f07cb6a0d2839e8df483d34efa0a8f0e9185e3d6160",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/HM_StillCam.jpg",
+"size": 276300,
+"sha256": "29a7e2d93b41f5e5a72394470b030e85e93ffeabcc9e9d56e262cb6a71841986",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Detail.jpg",
+"size": 312315,
+"sha256": "0d27fcc279e97e681689dc49563fa8fe28781acaa0841e6a43650527ae8afc33",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Entrance.jpg",
+"size": 347647,
+"sha256": "9f9a15289916f4f9cbaf04dd377d8bcc96c3513b11d57ce37e774fc31731161a",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Group.jpg",
+"size": 385472,
+"sha256": "05994a34908db36fe7460f626954006e8c95074c0e13fcf0896c38a2ad19db56",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 476792,
+"sha256": "826043b9c2b1a466b96bbd37f09a39f5fd9499d2e19ed2795e52d14ec07c3ad7",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 435826,
+"sha256": "be853e8de82f81084130c16d9b78d0ba2b5e2b46987f556858a1cadd40877627",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_03_reveal.jpg",
+"size": 374113,
+"sha256": "d3f6bd7087c656a2b81e84d577e3e2c086c712d799d7c9c5d4e86e40ff6ee745",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_04_silhouette.jpg",
+"size": 326478,
+"sha256": "07cb92c2e263048078503633e68fcc8e4d483cb998abfa486fb94596232ef720",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 291717,
+"sha256": "cdebcd888a589d66dbdd3a72669e5b8c35778fef5aa0cf51385e17fd9662d324",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 206113,
+"sha256": "793a37cb3c421aec9693af7d0de72542340b77b4de59394741b359a2310b73d8",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_07_silhouette.jpg",
+"size": 343719,
+"sha256": "16bceb7246bd51511a96bdaff334270df7c327215df4841f68e78a9677f824a5",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Story_08_dutch.jpg",
+"size": 313626,
+"sha256": "93163e1ded79c1b2e3e9f55376f96fe42c293ee30461d504aaaf3a9961131911",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/RF_Cam_Wide.jpg",
+"size": 310182,
+"sha256": "574321dc2197536c3201eef544a6f45f292cf66034164bf570c2eb6f2c7e7586",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_den.jpg",
+"size": 388842,
+"sha256": "9786b4732673378a3b4beab62230f54540ee637d330f33ad4eb2759adf85a653",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_fen.jpg",
+"size": 407860,
+"sha256": "893d991dedc066df3e7d11d807b6fcffcc682fe8a6fc4ecf40a256892c4c07d1",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_glade.jpg",
+"size": 319213,
+"sha256": "77360d60f1c6fd4d5cce4079818c6a12255355d79355fea7499a66c32010c918",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_grotto.jpg",
+"size": 405575,
+"sha256": "6bc066241028f8123c036f6299f96754f58107edee88851464c14b3676014e58",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_moll.jpg",
+"size": 370579,
+"sha256": "e220478178423b7039171024c0158bcf19c7888ab1713f056e7515b458cea563",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_oak.jpg",
+"size": 762949,
+"sha256": "5a91e95b14fd5426e7eab7134e0270cd4ea30604aca2992b780d0e0f374f720a",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/WDI_Cam_overview.jpg",
+"size": 760813,
+"sha256": "681d3299fda2b0e97e6286a4ec6ad59a41193f45aceb6beec5169765b6bead37",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/stills_r1/stills.json",
+"size": 2755,
+"sha256": "d45d9fc1b2485a4afcc44490b9adf9d6dd769ce944f529aa8cba606acff61cdd",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/story.json",
+"size": 3243,
+"sha256": "feb1f95c6be26734e7866fde764ba0ede30d4368c039581c7d0ed549d2f7eef9",
+"parts": 0
+},
+{
+"path": "out/wdi/forest_deep/support.json",
+"size": 17074438,
+"sha256": "7c7d06ee0cf560ea5893875817ae87ddd4ca61456a77c5660071359349ba6f7f",
+"parts": 0
+}
+]
