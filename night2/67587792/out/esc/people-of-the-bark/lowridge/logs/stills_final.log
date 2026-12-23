@@ -1,0 +1,35 @@
+00:00.685  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/lowridge/refined.blend"
+00:01.296  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.513  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+00:55.064  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 54s
+00:56.720  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+01:34.078  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 43s
+01:40.003  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+02:32.742  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Fix_Homes.jpg'
+RENDERED RF_Cam_Fix_Homes in 55s
+02:34.519  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+03:11.853  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 42s
+03:15.672  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+04:14.763  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 61s
+SKIPPED RF_Cam_Story_02_insert: fix: smeared bark at 2 m, the tally broken across a groove
+04:17.168  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+05:00.883  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Story_03_dutch.jpg'
+RENDERED RF_Cam_Story_03_dutch in 47s
+05:03.780  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+05:47.173  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 45s
+05:49.538  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+06:59.110  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/c2_sorrel_wall.jpg'
+RENDERED c2_sorrel_wall in 73s
+07:01.942  render           | Saved: '/tmp/cat_probe_t4vbaxgk/probe.jpg'
+07:48.186  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/lowridge/stills_final/c5_lowridge.jpg'
+RENDERED c5_lowridge in 49s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/lowridge/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
