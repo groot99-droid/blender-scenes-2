@@ -1,0 +1,44 @@
+00:02.077  blend            | Read blend: "/workspace/job/out/wdi/outskirts_crypt/refined.blend"
+[sc 0s] instancers: 0 instances: 0
+[sc 13s] gathered 348 objects, 135917 islands, 4061781 tris; skipped hang/scatter/hidden: 2 0 0
+[sc 27s] BVH built over 4061781 tris
+[sc 43s] contacts 2000 / 60727
+[sc 54s] contacts 4000 / 60727
+[sc 64s] contacts 6000 / 60727
+[sc 72s] contacts 8000 / 60727
+[sc 79s] contacts 10000 / 60727
+[sc 84s] contacts 12000 / 60727
+[sc 89s] contacts 14000 / 60727
+[sc 93s] contacts 16000 / 60727
+[sc 99s] contacts 18000 / 60727
+[sc 103s] contacts 20000 / 60727
+[sc 107s] contacts 22000 / 60727
+[sc 112s] contacts 24000 / 60727
+[sc 117s] contacts 26000 / 60727
+[sc 122s] contacts 28000 / 60727
+[sc 127s] contacts 30000 / 60727
+[sc 130s] contacts 32000 / 60727
+[sc 133s] contacts 34000 / 60727
+[sc 135s] contacts 36000 / 60727
+[sc 137s] contacts 38000 / 60727
+[sc 139s] contacts 40000 / 60727
+[sc 142s] contacts 42000 / 60727
+[sc 144s] contacts 44000 / 60727
+[sc 146s] contacts 46000 / 60727
+[sc 148s] contacts 48000 / 60727
+[sc 150s] contacts 50000 / 60727
+[sc 151s] contacts 52000 / 60727
+[sc 154s] contacts 54000 / 60727
+[sc 156s] contacts 56000 / 60727
+[sc 159s] contacts 58000 / 60727
+[sc 230s] contacts 60000 / 60727
+[sc 288s] contacts done in 260s
+[sc 341s] rigid bodies: 27220 from 60727 islands
+[sc 342s] support resolved in 8 rounds; 26264 unsupported bodies of 27220
+[sc 350s] supported-only BVH built
+[sc 357s] findings: 5975 {'floating': 5773, 'leaning on air': 193, 'overlapping': 9}
+[sc 357s] wrote /workspace/job/out/wdi/outskirts_crypt/support.json
+[sc 358s] wrote /workspace/job/out/wdi/outskirts_crypt/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

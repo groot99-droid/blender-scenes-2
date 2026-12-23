@@ -1,0 +1,74 @@
+[
+{
+"path": "out/wdi/outskirts_crypt/build.json",
+"size": 178,
+"sha256": "bb2e946376d122f0cc3635909317c7ed340a1f291dda3e0b63188fe2aae2e21b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/build.log",
+"size": 1869,
+"sha256": "cf3776c84a7d87feb81a365d5557e2f65d50d4af953d33c7e9bf857873378093",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/build.log",
+"size": 217,
+"sha256": "83953850ad03b3acbcc6b29085b525e90963a64dc3d36fae0aa8edc925482a95",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/refine.log",
+"size": 2330,
+"sha256": "5786da91878949cce2c671aaff36489c478d40b93e052799af052d311280ac1a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/stills_r1.log",
+"size": 1268,
+"sha256": "cc52651b026580b1d8be288e0e85039ffc76378f99301a7de64a263fe189d167",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/support.log",
+"size": 1731,
+"sha256": "1a0519a8b40f050fc7d02e5ecb8fc6a117d1b606d6bde42a64a124259b4b1af2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/outskirts_crypt.fail",
+"size": 146,
+"sha256": "3efc7a1578b80693a5c657fbb446ac66e184a9e0086a5cd3036ceeccb7ad3ba8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/refine.json",
+"size": 40816,
+"sha256": "d4984e067f56ed20d6d9b6c214339d194385bf2b349f18626f14c247ab7103f4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/refined.blend",
+"size": 669926005,
+"sha256": "383e5d675a235a0c2aea82cefc0193f8f0cbedae4efdc4a50a306c6aa4cb7454",
+"parts": 8
+},
+{
+"path": "out/wdi/outskirts_crypt/shotlist.json",
+"size": 5387,
+"sha256": "54747346287b819df5aa24ace7a5b76409c5ec70126eee8af5ea5129f4ea0da0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/support.json",
+"size": 3138012,
+"sha256": "ec085d8bff366a35d07bb18feeeadfc54abc9598e6d92b869ea8bbe77a5522d7",
+"parts": 0
+}
+]

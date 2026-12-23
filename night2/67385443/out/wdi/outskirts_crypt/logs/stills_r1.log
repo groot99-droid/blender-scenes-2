@@ -1,0 +1,25 @@
+00:01.999  blend            | Read blend: "/workspace/job/out/wdi/outskirts_crypt/refined.blend"
+00:10.934  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+SKIPPED HM_StillCam: a village camera that frames another outskirts site
+00:40.165  render           | Saved: '/tmp/cat_probe_7037ayd_/probe.jpg'
+07:32.101  cycles           | ERROR OIDN error: invalid argument
+07:32.101  cycles           | ERROR invalid argument
+07:32.101  cycles           | ERROR Refer to the Cycles GPU rendering documentation for possible solutions:
+                            | https://docs.blender.org/manual/en/latest/render/cycles/gpu_rendering.html
+                            | 
+07:32.101  cycles           | ERROR Error running denoiser.
+Traceback (most recent call last):
+  File "/workspace/job/sets/box/cat_render.py", line 342, in <module>
+    bpy.ops.render.render(write_still=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+RuntimeError: Error: invalid argument
+Error: invalid argument
+
+Error: invalid argument
+Error: invalid argument
+
+Error: script failed, file: '/workspace/job/sets/box/cat_render.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
