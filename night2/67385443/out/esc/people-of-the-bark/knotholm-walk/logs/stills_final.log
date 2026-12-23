@@ -1,0 +1,38 @@
+00:01.760  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/knotholm-walk/refined.blend"
+00:03.987  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.791  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+04:16.952  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 253s
+04:21.298  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+08:19.510  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 242s
+08:22.745  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+12:10.809  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Fix_LowerStreet.jpg'
+RENDERED RF_Cam_Fix_LowerStreet in 231s
+12:14.039  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+15:54.663  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Fix_Temple.jpg'
+RENDERED RF_Cam_Fix_Temple in 224s
+15:59.860  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+19:57.226  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 243s
+20:02.249  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+23:49.687  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 232s
+23:54.376  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+27:50.693  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 241s
+SKIPPED RF_Cam_Story_03_insert: fix: a lantern cap fills the frame, the painted saying does not read
+27:54.928  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+31:49.361  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 239s
+31:53.145  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+35:26.665  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 217s
+35:30.750  render           | Saved: '/tmp/cat_probe_gbd6wiy4/probe.jpg'
+39:37.342  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final/c5_temple.jpg'
+RENDERED c5_temple in 251s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/knotholm-walk/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

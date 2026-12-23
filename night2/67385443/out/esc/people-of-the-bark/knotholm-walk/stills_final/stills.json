@@ -1,0 +1,82 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3117,
+   "dark_share": 0.0246,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2737,
+   "dark_share": 0.0413,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_LowerStreet": {
+   "mean_luma": 0.2175,
+   "dark_share": 0.0678,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Temple": {
+   "mean_luma": 0.2721,
+   "dark_share": 0.0285,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2934,
+   "dark_share": 0.0198,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2772,
+   "dark_share": 0.0229,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.2762,
+   "dark_share": 0.034,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_dutch": {
+   "mean_luma": 0.2848,
+   "dark_share": 0.0171,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2639,
+   "dark_share": 0.0266,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c5_temple": {
+   "mean_luma": 0.2873,
+   "dark_share": 0.0217,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: a lantern cap fills the frame, the painted saying does not read"
+  }
+ },
+ "warnings": []
+}
