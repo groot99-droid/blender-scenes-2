@@ -1,0 +1,92 @@
+[
+{
+"path": "out/lot/motel_b/logs/sheet.log",
+"size": 166,
+"sha256": "ed83ee6b6f8994cb17c97d1ac123884de9231eaedfcd4872518fc336e144989d",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/logs/stills_final.log",
+"size": 2504,
+"sha256": "dd5d39726b3c6e57902da467a39a6c7c396f2a5708751e1a5755e9405bf576df",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/motel_b.final.ok",
+"size": 70,
+"sha256": "beacbd87bf67e0fe2d6b88cdb886fe39446b904f2e6cc7984a6cf7a84d682395",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/sheet.jpg",
+"size": 1119090,
+"sha256": "163d2bd7e53f0b8f9a150a670fec3b334e2e50cf61c95ed8b37551a571d5f2ea",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/3_detail.jpg",
+"size": 462432,
+"sha256": "9e4ea63aa5d84feebfe4534852c7042ed541e6114047669ad99f19abf84889ba",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Detail.jpg",
+"size": 411491,
+"sha256": "98be1e24bab73ba1659904521cb658b5744794f0f833e5a3ddaaa10c6cbb0f69",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Entrance.jpg",
+"size": 382737,
+"sha256": "e9a8f99a432eb3eac027ee71ea7f65770208f9936abd2ddb632ac5f06d75db42",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Group.jpg",
+"size": 375881,
+"sha256": "c30b6fe3adb4c124a332a9e9d07e80397e67e0ef9fb351b83797ace59f8438b0",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 433332,
+"sha256": "17be4185bcbf1f6b281bb339b1e411e0fad76477085216a9763037ca4dbe0d2b",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 417370,
+"sha256": "f0200590a4e1f2dac099f949bfbf25b32b91e3d6e42b147880a4b31a7e86d7bd",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 361222,
+"sha256": "a001555a91c14c68c00a286b6dc660875fc121ec57e530d962fff990c103671b",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 293198,
+"sha256": "ec98b456095ebc8ff87a428ce5a3c8db122f3261d483ce5082dff4c24400a1b1",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 323333,
+"sha256": "325ec439779b2e88be20a775124c85097b038519020eb62f77a660a9afd21c9e",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/RF_Cam_Wide.jpg",
+"size": 421201,
+"sha256": "19a745b409ad0c3607aa094cb8e3fd882a07d15db9a241ca1d0640d89495c03d",
+"parts": 0
+},
+{
+"path": "out/lot/motel_b/stills_final/stills.json",
+"size": 1432,
+"sha256": "5df75d413c3c1709f3c9e3ebd35b75c48026339eee32a196ac8be4d7154e1e88",
+"parts": 0
+}
+]
