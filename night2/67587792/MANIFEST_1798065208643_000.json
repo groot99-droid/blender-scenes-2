@@ -1,0 +1,74 @@
+[
+{
+"path": "out/lot/second_floor/logs/sheet.log",
+"size": 170,
+"sha256": "d0974a101ca4f1ccb1a77f8e1f308fb51d8a37eb896d130fc567a56f36564292",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/logs/stills_final.log",
+"size": 1898,
+"sha256": "9be19ff25a7e589a5284dcf95b0bff7ab3e32a5f822218dc927623d8292e8ce1",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/second_floor.final.ok",
+"size": 69,
+"sha256": "d803f6582f90b32015fb9587d0543a07c52463df1e7daf4dd3115ce5eb11abe5",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/sheet.jpg",
+"size": 737598,
+"sha256": "9777ff914e30c484eebfcb355274b8deeb4a3a412760de4d11184345ce73ffd8",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Detail.jpg",
+"size": 350337,
+"sha256": "06d5109792b6d4f4d90c367c4f482a07016f763ed64d61e5fd9c17aa507976e3",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Entrance.jpg",
+"size": 403468,
+"sha256": "e7a38cbe1687aa7be777a3d7106dc931397ebe07f08d0422d81f08ccc13a25fb",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Group.jpg",
+"size": 298188,
+"sha256": "26dbb68b4146c8bcd161ce713a5dd0df6863b9c05a4410dae8e2e9c1875b620b",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 302719,
+"sha256": "4a46866c5de2de5e0cd468e93cd349d13283bfc0f348de686941b999263a17f3",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 327012,
+"sha256": "0ebdb43d48bddfd87c935a900e3c6b289ec21e9261a052695728dc7ba53dac4c",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 146139,
+"sha256": "8526c9795995e6256beb4b692465e5a762c268c6d80492c9561b7a77f7f12a89",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/RF_Cam_Wide.jpg",
+"size": 435220,
+"sha256": "7e341d4a36f72ba4f94e7adb47a03f9612cc09d029285ccad6599a086768d162",
+"parts": 0
+},
+{
+"path": "out/lot/second_floor/stills_final/stills.json",
+"size": 1006,
+"sha256": "15e242eec1ea426daed6c654f1164c9012012fbf30bfe043e09d5781d7a2078f",
+"parts": 0
+}
+]
