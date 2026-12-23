@@ -1,0 +1,158 @@
+[
+{
+"path": "out/esc/man-eater/sams-office/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/refine.log",
+"size": 11174,
+"sha256": "c8e797ab7b6d1e9889dfea5ed6571a5e8c3ea68496aaf9f13a2407f8adb58262",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/sheet_r1.log",
+"size": 183,
+"sha256": "78f8f8630f3e640a031eca9915138af9fc35cce7554a92e9698bf61b8e9773b9",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/logs/stills_r1.log",
+"size": 3791,
+"sha256": "3e4ff0f68efc973640890d97fe11e9210fc61c8d15f318b83493981c4c84af1e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/refine.json",
+"size": 27497,
+"sha256": "669631acf84073c41da810719a9c30a1b3330e7f528c3cb339995538e14874fd",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/refined.blend",
+"size": 182991945,
+"sha256": "8209d5399939ea6d40bc741f5695fc09f57991a8f7e4f76b594fa1465c0d3259",
+"parts": 2
+},
+{
+"path": "out/esc/man-eater/sams-office/sams-office.ok",
+"size": 142,
+"sha256": "d888a5fc1c04c479248d8211c58b1c695922364a0378e234b226f330f695a4aa",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/sheet_r1.jpg",
+"size": 1432990,
+"sha256": "45631aa41fce8452ac93ac3938563f5e301cb6f7cd51d15558ca556d09424422",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/shotlist.json",
+"size": 7173,
+"sha256": "abd35b6b16525e01001a6d135530f92efce477dc71371dfa51ebf8249d4559c6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Detail.jpg",
+"size": 405819,
+"sha256": "87c39bbec2ba3366dbe545b783d1fa2c6c9e312354c5bffca2c589d67fdadd2b",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Entrance.jpg",
+"size": 341058,
+"sha256": "20b3fd7ac3ad7fa9a9f33e779be46cfc04022f0586534bfa93755a70218a05a0",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Fix_FromMess.jpg",
+"size": 355871,
+"sha256": "1bd6d84def1b731d62e8d445fb22690210ac6dcae7a5a694dede03e942c2afc1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Group.jpg",
+"size": 335853,
+"sha256": "190926f7d2b85e5591bcb5941989bd65c0de7066568b5d562e2961eb2ebb3b3e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 328073,
+"sha256": "181e43c5d8d1261feb35cef0764026a528d9f2fac189a9d55201e326406c4c23",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 369727,
+"sha256": "ef1f9291c74e3da8f488f6c8830d65c14a00ac27ff7aafa6eca1517e944f5f65",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 388938,
+"sha256": "5da5f23659e0775f9ae9257cc183d14d01da085d0ac3a8398e555ebe6e7537a2",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 276537,
+"sha256": "83bb9baee2025fdb92c161d43e7546af0b0dee9b07f0633d7a1f2eb859758a85",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 196124,
+"sha256": "cdccfee23a85bbdadfb28a131f3998272a755dc9c05db3440519a4d256a8aad2",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_06_silhouette.jpg",
+"size": 221710,
+"sha256": "df6d95cbc3e5ccd89a7d83a466e380669508917b41a1edc04c7ce9712b876a95",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 227360,
+"sha256": "7fcaca480b71767c9d7bf6d5ca862f83ea43abbc769085bb0ace12ed949fabbc",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_08_insert.jpg",
+"size": 192957,
+"sha256": "884b9e271ae80e75e94fdf29c9168d019cd8c3e66077582b3fc0b8f3b0fb916f",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/RF_Cam_Wide.jpg",
+"size": 389713,
+"sha256": "7a9d60d6beed9ccaee5cf3b71cea876776d90215e98e9595c3aac0fc08e13344",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/d5_sam_office.jpg",
+"size": 307930,
+"sha256": "70e2d75a0a5ce675d259d10e5641d3812ea34b1fe1907b27f3ab89d45eccd271",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/n4_office.jpg",
+"size": 340093,
+"sha256": "a1291fccc37748b68d60253d1e58c6fbf4abe371a334789381481ca9a715cbe6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/stills_r1/stills.json",
+"size": 2132,
+"sha256": "ccae5eddcc5cb5494790fbde474c246d1b5f11587d3b559ab0a58a05ba75cd39",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/sams-office/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

@@ -1,0 +1,160 @@
+00:01.847  blend            | Read blend: "/workspace/job/out/esc/man-eater/sams-office/built.blend"
+[rf    0s] built scene: 42 objects, 398 triangles, 2 cameras
+[rf    0s] esc man-eater/sams-office: interior, 24 pieces, 5 props, 2 scenes, tier 2
+20:32:32 | INFO: Data are loaded, start creating Blender stuff
+20:32:32 | INFO: Blender create Mesh node heavy-wooden-desk
+20:32:34 | INFO: glTF import finished in 2.17s
+[rf    3s] prop RF_sams_office_Model_desk: 1 objects from heavy-wooden-desk.glb
+20:32:34 | INFO: Data are loaded, start creating Blender stuff
+20:32:34 | INFO: Blender create Mesh node green-desk-lamp
+20:32:35 | INFO: glTF import finished in 1.12s
+[rf    4s] prop RF_sams_office_Model_desk-lamp: 1 objects from green-desk-lamp.glb
+20:32:35 | INFO: Data are loaded, start creating Blender stuff
+20:32:35 | INFO: Blender create Mesh node office-chair
+20:32:36 | INFO: glTF import finished in 1.08s
+[rf    5s] prop RF_sams_office_Model_office-chair: 1 objects from office-chair.glb
+20:32:36 | INFO: Data are loaded, start creating Blender stuff
+20:32:36 | INFO: Blender create Mesh node wooden-chair
+20:32:38 | INFO: glTF import finished in 1.36s
+[rf    6s] prop RF_sams_office_Model_side-chair: 1 objects from wooden-chair.glb
+20:32:38 | INFO: Data are loaded, start creating Blender stuff
+20:32:38 | INFO: Blender create Mesh node mess-shelf-tins
+20:32:39 | INFO: glTF import finished in 1.66s
+[rf    8s] prop RF_sams_office_Model_mess-shelf: 1 objects from mess-shelf-tins.glb
+20:32:39 | INFO: Data are loaded, start creating Blender stuff
+20:32:39 | INFO: Blender create Mesh node mess-table
+20:32:42 | INFO: glTF import finished in 2.42s
+[rf   10s] prop RF_sams_office_Model_mess-table: 1 objects from mess-table.glb
+20:32:53 | INFO: Data are loaded, start creating Blender stuff
+20:32:53 | INFO: Blender create Mesh node meal-tray
+20:32:53 | INFO: glTF import finished in 0.74s
+[rf   22s] prop RF_sams_office_Prop_staff-plate: 1 objects from meal-tray.glb
+20:32:54 | INFO: Data are loaded, start creating Blender stuff
+20:32:54 | INFO: Blender create Mesh node wall-clock
+20:32:55 | INFO: glTF import finished in 1.08s
+[rf   23s] prop RF_sams_office_Prop_clock: 1 objects from wall-clock.glb
+[rf   23s] props: 2 swapped, 3 without a usable model
+[rf   50s] interface: found 0 devices: 
+[rf   50s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   50s] storycam: set 11.6 x 5.6 x 4.6 m, interior, floor -0.01; 0 doors, 2 entries, 3 lights, 4 lamps, 0 mirrors
+[rf   68s] storycam: placed 8 of 16 shots (4862 rays)
+[rf  101s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf  101s] checks: 0 images relinked, 0 missing, 18 objects given a fallback material, 0 black materials
+[rf  101s] patch 0 hide 1 objects with what hangs on them (1): RF_sams_office_PropSolid_cabinet
+20:34:13 | INFO: Data are loaded, start creating Blender stuff
+20:34:13 | INFO: Blender create Mesh node log-cabinet
+20:34:15 | INFO: glTF import finished in 1.90s
+[rf  103s] prop RF_Fix_FilingCabinet_1: 1 objects from log-cabinet.glb
+[rf  103s] patch 1 add_model 1 copies of prop lira-calyx/log-cabinet, 0.68 x 0.74 x 1.30 m: RF_Fix_FilingCabinet_1
+[rf  103s] patch 2 move RF_sams_office_ModelFit_side-chair by [-0.15, 0, 0]
+[rf  103s] patch 3 hide 1 objects with what hangs on them (3): RF_sams_office_PropFit_clock
+20:34:15 | INFO: Data are loaded, start creating Blender stuff
+20:34:15 | INFO: Blender create Mesh node frame.001
+20:34:15 | INFO: Blender create Mesh node hours.001
+20:34:15 | INFO: Blender create Mesh node minutes.001
+20:34:15 | INFO: Blender create Mesh node hub.001
+20:34:15 | INFO: glTF import finished in 0.10s
+[rf  104s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf  104s] patch 4 add_model 1 copies of library ph/wall_clock, 0.35 x 0.05 x 0.35 m: RF_Fix_Clock_1
+[rf  104s] patch 5 hide 8 objects with what hangs on them (16): RF_sams_office_Scraps_floor_0_0, RF_sams_office_Scraps_floor_0_1, RF_sams_office_Scraps_floor_1_0, RF_sams_office_Scraps_floor_1_1 and 4 more
+[rf  104s] patch 6 material_new RF_Fix_Manila on RF_sams_office_PropSolid_folder-source, RF_sams_office_PropSolid_folder-roster
+[rf  104s] patch 7 scale RF_sams_office_PropSolid_folder-source by [1, 1, 0.4]
+[rf  104s] patch 8 drop 1 of 1 objects stand: RF_sams_office_PropSolid_folder-source
+[rf  104s] patch 9 drop 1 of 1 objects stand: RF_sams_office_ModelFit_desk-lamp
+20:34:15 | INFO: Data are loaded, start creating Blender stuff
+20:34:15 | INFO: Blender create Mesh node telephone
+20:34:17 | INFO: glTF import finished in 1.38s
+[rf  106s] prop RF_Fix_Telephone_1: 1 objects from telephone.glb
+[rf  106s] patch 10 add_model 1 copies of prop behind-the-peephole/telephone, 0.27 x 0.19 x 0.19 m: RF_Fix_Telephone_1
+20:34:17 | INFO: Data are loaded, start creating Blender stuff
+20:34:17 | INFO: Blender create Mesh node logbook
+20:34:18 | INFO: glTF import finished in 0.93s
+[rf  107s] prop RF_Fix_Logbook_1: 1 objects from logbook.glb
+[rf  107s] patch 11 add_model 1 copies of prop behind-the-peephole/logbook, 0.24 x 0.31 x 0.05 m: RF_Fix_Logbook_1
+20:34:19 | INFO: Data are loaded, start creating Blender stuff
+20:34:19 | INFO: Blender create Mesh node noticeboard
+20:34:20 | INFO: glTF import finished in 1.62s
+[rf  109s] prop RF_Fix_Notices_1: 1 objects from noticeboard.glb
+[rf  109s] patch 12 add_model 1 copies of prop behind-the-peephole/noticeboard, 1.30 x 0.17 x 1.15 m: RF_Fix_Notices_1
+20:34:20 | INFO: Data are loaded, start creating Blender stuff
+20:34:20 | INFO: Blender create Mesh node archive-cabinet
+20:34:22 | INFO: glTF import finished in 1.90s
+[rf  111s] prop RF_Fix_Archive_1: 1 objects from archive-cabinet.glb
+[rf  111s] patch 13 add_model 1 copies of prop dr-tox-rise/archive-cabinet, 0.66 x 0.55 x 1.40 m: RF_Fix_Archive_1
+20:34:22 | INFO: Data are loaded, start creating Blender stuff
+20:34:22 | INFO: Blender create Mesh node cardboard_box_01
+20:34:22 | INFO: glTF import finished in 0.16s
+[rf  111s] prop RF_Fix_FileBox_1: 1 objects from cardboard_box_01.glb
+[rf  111s] patch 14 add_model 1 copies of library ph/cardboard_box_01, 0.45 x 0.34 x 0.30 m: RF_Fix_FileBox_1
+20:34:23 | INFO: Data are loaded, start creating Blender stuff
+20:34:23 | INFO: Blender create Mesh node coat-stand
+20:34:24 | INFO: glTF import finished in 0.94s
+[rf  112s] prop RF_Fix_CoatStand_1: 1 objects from coat-stand.glb
+[rf  113s] patch 15 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.65 x 0.65 x 1.75 m: RF_Fix_CoatStand_1
+20:34:24 | INFO: Data are loaded, start creating Blender stuff
+20:34:24 | INFO: Blender create Mesh node laced-boots
+20:34:25 | INFO: glTF import finished in 1.20s
+[rf  114s] prop RF_Fix_Boots_1: 1 objects from laced-boots.glb
+[rf  114s] patch 16 add_model 1 copies of prop man-eater/laced-boots, 0.31 x 0.36 x 0.30 m: RF_Fix_Boots_1
+20:34:26 | INFO: Data are loaded, start creating Blender stuff
+20:34:26 | INFO: Blender create Mesh node painted-steel-radiator
+20:34:27 | INFO: glTF import finished in 1.20s
+[rf  116s] prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb
+[rf  116s] patch 17 add_model 1 copies of prop man-eater/painted-steel-radiator, 0.27 x 1.02 x 0.68 m: RF_Fix_Radiator_1
+20:34:27 | INFO: Data are loaded, start creating Blender stuff
+20:34:27 | INFO: Blender create Mesh node safe
+20:34:29 | INFO: glTF import finished in 2.11s
+[rf  118s] prop RF_Fix_Safe_1: 1 objects from safe.glb
+[rf  118s] patch 18 add_model 1 copies of prop behind-the-peephole/safe, 0.56 x 0.53 x 0.76 m: RF_Fix_Safe_1
+20:34:30 | INFO: Data are loaded, start creating Blender stuff
+20:34:30 | INFO: Blender create Mesh node bookshelf
+20:34:31 | INFO: glTF import finished in 1.41s
+[rf  120s] prop RF_Fix_Bookcase_1: 1 objects from bookshelf.glb
+[rf  120s] patch 19 add_model 1 copies of prop endless-temple/bookshelf, 0.55 x 1.38 x 1.90 m: RF_Fix_Bookcase_1
+20:34:32 | INFO: Data are loaded, start creating Blender stuff
+20:34:32 | INFO: Blender create Mesh node master-map
+20:34:34 | INFO: glTF import finished in 1.95s
+[rf  122s] prop RF_Fix_Map_1: 1 objects from master-map.glb
+[rf  122s] patch 20 add_model 1 copies of prop missing-campsites/master-map, 0.07 x 0.95 x 0.72 m: RF_Fix_Map_1
+[rf  122s] patch 21 duplicate 3 copies of RF_sams_office_Wall_x-558_-250_p_Skirt_Moulding: RF_Fix_GlazingV_1, RF_Fix_GlazingV_2, RF_Fix_GlazingV_3
+[rf  122s] patch 22 scale RF_Fix_GlazingV_1 by [1, 0.01, 9.7]
+[rf  122s] patch 23 scale RF_Fix_GlazingV_2 by [1, 0.01, 9.7]
+[rf  122s] patch 24 scale RF_Fix_GlazingV_3 by [1, 0.01, 9.7]
+[rf  123s] patch 25 duplicate 1 copies of RF_sams_office_Wall_x-558_-250_p_Skirt_Moulding: RF_Fix_GlazingH_1
+[rf  123s] patch 26 scale RF_Fix_GlazingH_1 by [1, 0.4, 0.27]
+[rf  123s] patch 27 scale RF_sams_office_ModelFit_mess-table by [1, 1, 1.26]
+[rf  123s] patch 28 move RF_sams_office_PropFit_staff-plate, RF_sams_office_Story_mess-meal by [0, 0, 0.151]
+[rf  123s] patch 29 add_model 2 copies of prop man-eater/wooden-chair, 0.71 x 0.66 x 0.90 m: RF_Fix_MessChair_1, RF_Fix_MessChair_2
+20:34:34 | INFO: Data are loaded, start creating Blender stuff
+20:34:34 | INFO: Blender create Mesh node supply-crate
+20:34:36 | INFO: glTF import finished in 1.59s
+[rf  124s] prop RF_Fix_MessCrate_1: 1 objects from supply-crate.glb
+[rf  125s] patch 30 add_model 2 copies of prop man-eater/supply-crate, 0.44 x 0.95 x 0.41 m: RF_Fix_MessCrate_1, RF_Fix_MessCrate_2
+[rf  125s] patch 31 add_model 1 copies of prop behind-the-peephole/noticeboard, 0.13 x 0.95 x 0.84 m: RF_Fix_MessNotices_1
+20:34:37 | INFO: Data are loaded, start creating Blender stuff
+20:34:37 | INFO: Blender create Mesh node dustbin
+20:34:38 | INFO: glTF import finished in 1.07s
+[rf  126s] prop RF_Fix_MessBin_1: 1 objects from dustbin.glb
+[rf  127s] patch 32 add_model 1 copies of prop behind-the-peephole/dustbin, 0.56 x 0.54 x 0.55 m: RF_Fix_MessBin_1
+20:34:38 | INFO: Data are loaded, start creating Blender stuff
+20:34:38 | INFO: Blender create Mesh node Cylinder
+20:34:38 | INFO: glTF import finished in 0.14s
+[rf  127s] prop RF_Fix_Pendant_1: 1 objects from hanging_industrial_lamp_1k.gltf
+[rf  127s] patch 33 add_model 2 copies of prop hanging_industrial_lamp, 0.41 x 0.41 x 1.00 m: RF_Fix_Pendant_1, RF_Fix_Pendant_2
+[rf  127s] patch 34 light_add RF_Fix_Light_Office POINT 110
+[rf  127s] patch 35 light_add RF_Fix_Light_CabinetFill SPOT 180
+[rf  127s] patch 36 light_add RF_Fix_Light_Mess POINT 70
+[rf  127s] patch 37 light_set lt-n4_office-desk-lamp
+[rf  127s] patch 38 light_add RF_Fix_Light_DeskBulb POINT 9
+[rf  129s] patch 39 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf  132s] patch 40 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  134s] patch 41 camera_pose RF_Cam_Story_08_insert: position 1 of 3 accepted
+[rf  136s] patch 42 camera_add RF_Cam_Fix_FromMess: position 1 of 3 accepted
+[rf  136s] patch sams-office.json: 43 of 43 ops done, 0 failed
+Info: Packed 40 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  137s] saved refined.blend: 398 -> 1349139 triangles, 122 objects added
+[rf  137s] REFINE OK man-eater/sams-office in 137s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

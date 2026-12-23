@@ -1,0 +1,52 @@
+00:01.694  blend            | Read blend: "/workspace/job/out/esc/man-eater/sams-office/refined.blend"
+00:04.735  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:18.315  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+02:11.587  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 127s
+02:21.005  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+04:50.536  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 159s
+05:00.557  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+07:40.280  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Fix_FromMess.jpg'
+RENDERED RF_Cam_Fix_FromMess in 170s
+07:50.828  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+10:08.166  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 148s
+10:16.093  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+13:07.290  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 179s
+13:16.368  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+15:32.620  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 145s
+15:40.048  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+17:24.503  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 112s
+17:31.465  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+19:30.441  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 126s
+19:38.088  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+21:20.121  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 110s
+21:28.284  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+23:31.412  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_06_silhouette.jpg'
+RENDERED RF_Cam_Story_06_silhouette in 131s
+23:37.285  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+25:51.199  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 140s
+26:01.367  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+29:34.067  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 223s
+29:44.688  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+32:40.206  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 186s
+32:50.399  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+35:53.041  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/d5_sam_office.jpg'
+RENDERED d5_sam_office in 193s
+36:02.871  render           | Saved: '/tmp/cat_probe_1asm3ehy/probe.jpg'
+39:00.932  render           | Saved: '/workspace/job/out/esc/man-eater/sams-office/stills_r1/n4_office.jpg'
+RENDERED n4_office in 188s
+CAT DONE /workspace/job/out/esc/man-eater/sams-office/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
