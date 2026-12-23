@@ -1,0 +1,75 @@
+{
+ "cameras": {
+  "BP_Cam_Bpsmithy_Overview": {
+   "mean_luma": 0.128,
+   "dark_share": 0.6894,
+   "exposure_added": 3.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Anvil": {
+   "mean_luma": 0.2019,
+   "dark_share": 0.0993,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Bellows": {
+   "mean_luma": 0.2197,
+   "dark_share": 0.2903,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_CoalBin": {
+   "mean_luma": 0.2017,
+   "dark_share": 0.1434,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_ColdSide": {
+   "mean_luma": 0.2419,
+   "dark_share": 0.1846,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Door": {
+   "mean_luma": 0.2055,
+   "dark_share": 0.0183,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Hearth": {
+   "mean_luma": 0.2161,
+   "dark_share": 0.1842,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Quench": {
+   "mean_luma": 0.2006,
+   "dark_share": 0.1371,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_ToolRack": {
+   "mean_luma": 0.2117,
+   "dark_share": 0.0234,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2049,
+   "dark_share": 0.1024,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

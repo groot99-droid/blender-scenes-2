@@ -1,0 +1,39 @@
+00:00.696  blend            | Read blend: "/workspace/job/out/wdi/bp_smithy/refined.blend"
+00:01.076  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:02.613  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+00:03.151  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+EXPOSURE BP_Cam_Bpsmithy_Overview: mean 0.025, +3.00 EV gives 0.132
+00:06.042  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/BP_Cam_Bpsmithy_Overview.jpg'
+RENDERED BP_Cam_Bpsmithy_Overview in 5s
+00:06.648  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+00:20.884  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Anvil.jpg'
+RENDERED RF_Cam_Anvil in 15s
+00:21.513  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+00:34.844  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Bellows.jpg'
+RENDERED RF_Cam_Bellows in 14s
+00:35.437  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+00:49.508  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_CoalBin.jpg'
+RENDERED RF_Cam_CoalBin in 15s
+00:50.162  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+01:05.946  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_ColdSide.jpg'
+RENDERED RF_Cam_ColdSide in 16s
+01:06.586  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+01:19.772  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Door.jpg'
+RENDERED RF_Cam_Door in 14s
+01:20.350  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+01:34.328  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Hearth.jpg'
+RENDERED RF_Cam_Hearth in 15s
+01:35.344  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+02:17.491  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Quench.jpg'
+RENDERED RF_Cam_Quench in 43s
+02:19.524  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+02:48.037  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_ToolRack.jpg'
+RENDERED RF_Cam_ToolRack in 31s
+02:49.815  render           | Saved: '/tmp/cat_probe_1d7hl0d7/probe.jpg'
+03:50.559  render           | Saved: '/workspace/job/out/wdi/bp_smithy/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 63s
+CAT DONE /workspace/job/out/wdi/bp_smithy/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/bp_smithy/bp_smithy.final.ok",
+"size": 70,
+"sha256": "07d867949d6ac58df5406383589de364e06d099ad1a8002e7b238c88936bb5c0",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/logs/sheet.log",
+"size": 168,
+"sha256": "0784ab684d57b39b2e40e9e11dc46dfedea56e6af21cb8e71736f5d935f20329",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/logs/stills_final.log",
+"size": 2590,
+"sha256": "0858c0c5f386fd53148441dd667a53248d8a4f00cb1ad9edfa6a7d713d394e7f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/sheet.jpg",
+"size": 1311969,
+"sha256": "f291b75394d463d21f31c02df156c2172b6a57b6c1bb3bbdd2f1c689793cf77c",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/BP_Cam_Bpsmithy_Overview.jpg",
+"size": 261615,
+"sha256": "71bd189aa37c8e3287730a641af681c34f136d5bcca7d3c720879454d68d7e45",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Anvil.jpg",
+"size": 539303,
+"sha256": "2f9a64bc0623861d873e07dfcfa3bb5caf6556e5b7469ea7a54e3d597fd8ce62",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Bellows.jpg",
+"size": 410126,
+"sha256": "5b3b2350cfc09908b18e264ca274ee49e1f3b8a77afabf5af7a86a84a27f0a1d",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_CoalBin.jpg",
+"size": 537259,
+"sha256": "bbe15605c9c4776a02bec36b47655248ded56afdf7663f267ec75834fdbe4b4a",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_ColdSide.jpg",
+"size": 477690,
+"sha256": "3d21dcf69120db11bfc143e04014693809183602e82b2212e14d3e47fd443926",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Door.jpg",
+"size": 572049,
+"sha256": "4cd28d6ac939c8604d7f71e8162cb3d89183872d912479d9df6d7748554d3f43",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Hearth.jpg",
+"size": 475598,
+"sha256": "1b42af11fda2e7958768ebfe9dacaf6213edaba199156de089bd78eb9bef0ab1",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Quench.jpg",
+"size": 565518,
+"sha256": "27262befdaa40743c53d0377860023cbd4e36ce0a84c7c11227a8cb3c16eeb11",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_ToolRack.jpg",
+"size": 483030,
+"sha256": "fc9b13ba2d057ba7c94e6f4b6337dc328efdffb819ade7bc268dbd00c027d85c",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/RF_Cam_Wide.jpg",
+"size": 598676,
+"sha256": "7806b44f67f3ecb3265d6c57b1f2738197139ce170784746de9acb32c8c773f3",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_smithy/stills_final/stills.json",
+"size": 1398,
+"sha256": "c96cb557b68f56cbe9a9badd7346afef3b14a8f6eeb0d7379a23f53fb5666861",
+"parts": 0
+}
+]
