@@ -1,0 +1,68 @@
+{
+ "cameras": {
+  "RF_Cam_Story_01_the_tower_on_the_reef": {
+   "mean_luma": 0.1201,
+   "dark_share": 0.0743,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_the_scratched_seal": {
+   "mean_luma": 0.1919,
+   "dark_share": 0.059,
+   "exposure_added": 1.8,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_the_ordinance": {
+   "mean_luma": 0.4261,
+   "dark_share": 0.0053,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_up_the_stair": {
+   "mean_luma": 0.1558,
+   "dark_share": 0.2176,
+   "exposure_added": 1.49,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_the_sill": {
+   "mean_luma": 0.2235,
+   "dark_share": 0.073,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_struck_through": {
+   "mean_luma": 0.3312,
+   "dark_share": 0.0529,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_the_landward_turn": {
+   "mean_luma": 0.2505,
+   "dark_share": 0.2553,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_the_beam_on_the_town": {
+   "mean_luma": 0.1381,
+   "dark_share": 0.0113,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_09_the_hatch": {
+   "mean_luma": 0.1239,
+   "dark_share": 0.1185,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

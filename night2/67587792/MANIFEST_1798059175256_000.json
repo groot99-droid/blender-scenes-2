@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/pal_lighthouse/logs/sheet.log",
+"size": 172,
+"sha256": "1c6452b097a15e1cb5ecd1ca190b89ae61206e94c3777ba5bc2144d23efc9908",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/logs/stills_final.log",
+"size": 2962,
+"sha256": "7545cbb3fe26f0ab7012378eb33475dffb4b2be72b5dd5e57637f6aa07e34336",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/pal_lighthouse.final.ok",
+"size": 69,
+"sha256": "1f7718f6c6c3c8f2e482de72a50b0df4c742889796ea20c8ebc1296f89111cb5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/sheet.jpg",
+"size": 833502,
+"sha256": "fd77e9ff7c242408df75577d549ac45ecc437f32640dc0b21cf35e96b53002b0",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_01_the_tower_on_the_reef.jpg",
+"size": 163189,
+"sha256": "82972b617ba70822c8c85dc1e71c90518a3bab544ac030d37daaed38ba9295ab",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_02_the_scratched_seal.jpg",
+"size": 260316,
+"sha256": "acb34df3a43b01db698b7d40ce32ec3d9e06ef87033a6e72ff235791f31c2a1e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_03_the_ordinance.jpg",
+"size": 474089,
+"sha256": "6a583b4fb656b397f221a3e1a30a5fec4e169258d6b769bfbb7d2fb79385a353",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_04_up_the_stair.jpg",
+"size": 664689,
+"sha256": "89ef350e12e22ed508a71fb40e11005cf92a487c713b00150dbb67d51c7040ee",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_05_the_sill.jpg",
+"size": 266012,
+"sha256": "97228ab8b6598d9a91605a0e9b78a85c1bb19ce7fde2be62b5326c18759ea11c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_06_struck_through.jpg",
+"size": 193920,
+"sha256": "2c2b4ad9016378f400067ae981dda44684feefc7db800d7b2ca8c2ba5f0c8bab",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_07_the_landward_turn.jpg",
+"size": 340961,
+"sha256": "db1c212f581f104d2b0bf2d21c234f0ba9879dda780051161ed85341ee13395e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_08_the_beam_on_the_town.jpg",
+"size": 126294,
+"sha256": "9892c1135fddbf17156785fb8b38eff1efd8ed6c556ba2d8217d3df816cf5bbd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/RF_Cam_Story_09_the_hatch.jpg",
+"size": 143668,
+"sha256": "e9101b0e82234a30a5c3c1d465b9cc02cdedb62d4f97e4d6816ef49b2521cfcd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_lighthouse/stills_final/stills.json",
+"size": 1410,
+"sha256": "61d2e75bb5e501440f94323391b5e33a792a81ead3c4f4cf6b04db96c2b75414",
+"parts": 0
+}
+]
