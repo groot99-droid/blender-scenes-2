@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/outskirts_crypt/logs/sheet.log",
+"size": 174,
+"sha256": "09f578fea974ff0010c709889443f1a2f0517aab5690b007545f8a34c9b289c3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/stills_final.log",
+"size": 4100,
+"sha256": "46bd16d18786700aac8b34f693d2b0a12f3b632fcd660ff40139063c3f810cc2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/outskirts_crypt.final.ok",
+"size": 70,
+"sha256": "867cd8719c750175c6b0fef86be0303883a704db7fc8320917127f83261171de",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/sheet.jpg",
+"size": 1252449,
+"sha256": "5bb3cc39222cd281bf280cda836fbd0d21ed841df7b38d7fca02a140d65e87ce",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Approach.jpg",
+"size": 315807,
+"sha256": "98b22e2b7b477cd374ede4e437910da7f8f6a4828dcb4cc0bcc63bbe191b8517",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Door.jpg",
+"size": 455787,
+"sha256": "29d0b717fd7f68a3c53df6f59fcb01446a74520a5e5367f9888b3685bf92ef47",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Hero.jpg",
+"size": 410521,
+"sha256": "411ee85c6b869414c84b1dbec60c864a019239f2c2cd134b12617b0168fe1a50",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Reverse.jpg",
+"size": 509331,
+"sha256": "2fbb198265232f6696fcd1a8e901a3bc9a7b913fe12cdbb467ffa53dc2641854",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 584899,
+"sha256": "6d1ba13114cb4e67a886799345b20ed1b982c2124dc5ba1a994523e67ad03ab0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 465142,
+"sha256": "7ac8840c990a9a14bacc65570f1ad08d6c2eabf9aee57fddb127cd42ed20999b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_03_reveal.jpg",
+"size": 245253,
+"sha256": "2316b707752bc5432370ee002a6d6e11d8f51dcd8e8e0d04d9134c6715d93624",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 270361,
+"sha256": "cab05e454acdbbb26947fa3a0a6bef06fdecdca6a3fc9fef20fa4bc9b3cd5ab4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 352096,
+"sha256": "e0258a8b4ee26a157b226807a33c7a8c9dcb41e688b7535d481d9a33139da26b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 512254,
+"sha256": "7234fa3c3afa699929024917adeec9e51f7073c225c25b1a37a201a9aa1ed827",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/RF_Cam_Wide.jpg",
+"size": 396223,
+"sha256": "2d3bc20de7b9d32c29bc29d6518629458784cd7fe49a4b4965f9549784c4edea",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/stills_final/stills.json",
+"size": 4532,
+"sha256": "9f00cc95e30150aa5b8d0d5ff53fed4bbe530a64929f830fe671f396f246b378",
+"parts": 0
+}
+]

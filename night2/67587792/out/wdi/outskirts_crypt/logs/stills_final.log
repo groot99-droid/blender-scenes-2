@@ -1,0 +1,56 @@
+00:00.564  blend            | Read blend: "/workspace/job/out/wdi/outskirts_crypt/refined.blend"
+00:03.623  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+SKIPPED HM_StillCam: a village camera that frames another outskirts site
+00:09.619  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+01:41.414  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Approach.jpg'
+RENDERED RF_Cam_Approach in 98s
+01:45.448  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+04:59.890  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Door.jpg'
+RENDERED RF_Cam_Door in 198s
+05:02.605  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+08:50.985  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Hero.jpg'
+RENDERED RF_Cam_Hero in 231s
+08:54.158  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+11:40.256  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Reverse.jpg'
+RENDERED RF_Cam_Reverse in 169s
+11:43.040  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+13:29.082  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 109s
+13:31.875  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+15:07.945  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 99s
+15:09.862  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+17:02.780  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 115s
+17:04.299  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+18:30.284  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 88s
+18:31.939  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+20:43.135  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 133s
+20:44.763  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+22:40.352  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 117s
+22:41.937  render           | Saved: '/tmp/cat_probe_lkuyhk6h/probe.jpg'
+24:01.126  render           | Saved: '/workspace/job/out/wdi/outskirts_crypt/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 81s
+SKIPPED WDI_Cam_aerial_east: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_aerial_west: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_crypt: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_dark_mass_chapel: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hermit: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hideout_close: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_hideout_far: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_mill_front: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_mill_wide: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_railyard: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_station_street: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_trapper: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_trestle: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_union_hall: a village camera that frames another outskirts site
+SKIPPED WDI_Cam_waystation: a village camera that frames another outskirts site
+CAT DONE /workspace/job/out/wdi/outskirts_crypt/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
