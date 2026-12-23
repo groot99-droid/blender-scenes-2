@@ -1,0 +1,68 @@
+00:01.274  blend            | Read blend: "/workspace/job/out/wdi/apoth_loft/built.blend"
+[rf    0s] built scene: 38 objects, 233356 triangles, 0 cameras
+[rf    1s] step ok: shell: walls
+[rf    2s] step ok: shell: ceiling
+[rf    2s] note: floor kept (a stair well is cut in it; the generators lay whole rectangles)
+[rf    2s] step ok: shell: floor
+[rf    2s] step ok: grey box al.drying_frame_0
+[rf    2s] step ok: grey box al.drying_frame_1
+[rf    2s] ctx.prop(herb_rack) failed: AssetNotFound: prop 'herb_rack' is not in props.json
+20:12:08 | INFO: Data are loaded, start creating Blender stuff
+20:12:08 | INFO: Blender create Mesh node 0
+20:12:08 | INFO: glTF import finished in 0.05s
+[rf    2s] step ok: grey box al.herb_loft
+[rf    2s] step ok: grey box al.beam_w
+[rf    2s] step ok: grey box al.beam_c
+[rf    2s] step ok: grey box al.beam_e
+[rf    2s] step ok: grey box al.herbs_c
+[rf    2s] step ok: grey box al.herbs_e
+[rf    2s] note: no model (grey boxes left as built): al.drying_frame_0 (Drying frame: slatted trays of petals and roots on four legs); al.drying_frame_1 (Drying frame: slatted trays of petals and roots on four legs); al.herb_loft (Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind)
+[rf    2s] step ok: bar cloth
+[rf    2s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf    3s] step ok: ware
+[rf    3s] step ok: back bar al.jar_shelf_b
+[rf    4s] step ok: shelf and table ware
+[rf    7s] step ok: newspaper
+[rf    7s] step ok: print 0
+[rf    7s] step ok: print 1
+[rf    7s] step ok: wall clock
+[rf    7s] step ok: print 3
+[rf    7s] step ok: print 4
+[rf    7s] step ok: bill 0
+[rf    7s] step ok: bill 1
+20:12:13 | INFO: Data are loaded, start creating Blender stuff
+20:12:13 | INFO: Blender create Mesh node 0
+20:12:14 | INFO: glTF import finished in 0.28s
+[rf    7s] prop RF_apoth_loft_crates_sacks: 1 objects from crates_sacks.glb
+[rf    7s] step ok: clutter crates_sacks
+[rf    8s] step ok: dado
+[rf    8s] step ok: wall posts
+20:12:15 | INFO: Data are loaded, start creating Blender stuff
+20:12:15 | INFO: Blender create Mesh node 0
+20:12:18 | INFO: glTF import finished in 2.97s
+[rf   12s] prop RF_apoth_loft_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   12s] step ok: wdi_tankard_rack
+[rf   12s] step ok: cobwebs
+[rf   12s] step ok: hop bines
+20:12:19 | INFO: Data are loaded, start creating Blender stuff
+20:12:19 | INFO: Blender create Mesh node 0
+20:12:25 | INFO: glTF import finished in 5.80s
+[rf   18s] prop RF_apoth_loft_wdi_cards_coins: 1 objects from wdi_cards_coins.glb
+[rf   18s] step ok: cards
+[rf   18s] step ok: dress
+[rf   23s] interface: found 0 devices: 
+[rf   24s] storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_reveal, RF_Cam_StoryW_04_dutch, RF_Cam_Wide)
+[rf   25s] storycam: set 10.0 x 7.0 x 4.8 m, interior, floor 0.00; 0 doors, 1 entries, 1 lights, 21 lamps, 0 mirrors
+[rf   26s] storycam: placed 1 of 2 shots (5132 rays)
+[rf   26s] note: story: not placed: guide_page (lost); mortar_dust (lost); cot_candle (lost)
+[rf   26s] step ok: story
+[rf   26s] step ok: relight
+[rf   27s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf   27s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 51 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   28s] saved refined.blend: 233356 -> 2497555 triangles, 74 objects added
+[rf   28s] REFINE OK apoth_loft in 28s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

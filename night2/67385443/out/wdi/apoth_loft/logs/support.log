@@ -1,0 +1,14 @@
+00:01.642  blend            | Read blend: "/workspace/job/out/wdi/apoth_loft/refined.blend"
+[sc 0s] instancers: 9 instances: 70
+[sc 4s] gathered 76 objects, 1729 islands, 1867548 tris; skipped hang/scatter/hidden: 9 0 0
+[sc 7s] BVH built over 1867548 tris
+[sc 50s] contacts done in 43s
+[sc 64s] rigid bodies: 91 from 1716 islands
+[sc 64s] support resolved in 3 rounds; 18 unsupported bodies of 91
+[sc 68s] supported-only BVH built
+[sc 68s] findings: 20 {'floating': 7, 'leaning on air': 1, 'overlapping': 12}
+[sc 68s] wrote /workspace/job/out/wdi/apoth_loft/support.json
+[sc 68s] wrote /workspace/job/out/wdi/apoth_loft/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

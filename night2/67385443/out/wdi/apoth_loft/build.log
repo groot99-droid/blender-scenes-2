@@ -1,0 +1,132 @@
+wdi.sh: apoth_loft (rooms) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_room_build.py -- --scene apoth_loft --out /workspace/job/out/wdi/apoth_loft/build --no-bake
+ROOM source {"script": "tools/blender/meshy_room_build.py", "scriptMd5": "2bc27b19a54bc31f922f3251f041ccb7", "room": "tools/blender/meshy_rooms/apoth_loft.json", "roomMd5": "01a7acb98658e9109e3d29847305c411", "roomBakeMd5": "c51a1777e2fe835b1b26c0f4f568167c", "look": "tools/blender/meshy_looks/interior_fp.json", "lookMd5": "a7cf9838667302c7edcf6986b2528cf1", "lookBakeMd5": "7e17c23b45828fef37cb4d2cf7581d18", "lookRoomMd5": "289e4b0e774e90f3043d8ade17f632de", "kit": "tools/blender/meshy_interior_build.py", "kitMd5": "8a7a0c0668084b48e9e4ec3a0c79126b", "loader": "tools/blender/meshy_room_file.py", "loaderMd5": "011a4a874ae7a3c174a0b55a00939dfc", "roomSchema": "v2", "layout": "default", "argv": ["--scene", "apoth_loft", "--out", "build", "--no-bake"], "blender": "5.2.1 LTS"}
+ROOM apoth_loft: room 10 x 7 x 2.4 m, openings 
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:563: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+20:11:31 | INFO: Data are loaded, start creating Blender stuff
+20:11:31 | INFO: Blender create Mesh node 0
+20:11:31 | INFO: glTF import finished in 0.05s
+ROOM piece al.herb_rack_0: herb_rack box [-3.00, 3.39, 1.30, -2.00, 3.48, 1.98] size 1.00 x 0.09 x 0.68
+ROOM piece al.drying_frame_0: box box [-0.95, 2.70, 0.00, -0.05, 3.30, 1.35] size 0.90 x 0.60 x 1.35
+PLASTER: role plaster (worn_mossy_plasterwall) is locked but not cached; a warm flat plaster stands in (python tools/blender/materials/fetch.py --roles plaster --res 1k)
+20:11:32 | INFO: Data are loaded, start creating Blender stuff
+20:11:32 | INFO: Blender create Mesh node branches_b_dynamesh.001
+20:11:32 | INFO: Blender create Mesh node branches_b_dynamesh.002
+20:11:32 | INFO: Blender create Mesh node branches_b_dynamesh.003
+20:11:32 | INFO: glTF import finished in 0.21s
+PH dry_branches_medium_01: 8401 faces, 1.059, 1.299, 0.340 m
+ROOM scan T_dry_branches_medium_01: contrast gamma 0.66
+ROOM piece al.roots_0: dry_branches_medium_01 box [-0.77, 2.78, 1.35, -0.23, 3.22, 1.50] size 0.55 x 0.44 x 0.14
+ROOM piece al.drying_frame_1: box box [0.05, 2.70, 0.00, 0.95, 3.30, 1.35] size 0.90 x 0.60 x 1.35
+ROOM piece al.roots_1: dry_branches_medium_01 box [0.23, 2.79, 1.35, 0.77, 3.21, 1.50] size 0.54 x 0.43 x 0.14
+20:11:33 | INFO: Data are loaded, start creating Blender stuff
+20:11:33 | INFO: Blender create Mesh node Cube.001
+20:11:33 | INFO: glTF import finished in 0.02s
+PH Shelf_01: 1 pieces, longest 2.08
+ROOM piece al.jar_shelf_b: Shelf_01 box [1.02, 3.24, 0.00, 1.98, 3.48, 1.98] size 0.95 x 0.24 x 1.98
+ROOM piece al.herb_rack_1: herb_rack box [2.05, 3.39, 1.30, 3.05, 3.48, 1.98] size 1.00 x 0.09 x 0.68
+ROOM piece al.herb_loft: box box [4.03, 2.58, 0.00, 4.97, 3.48, 2.10] size 0.95 x 0.90 x 2.10
+20:11:36 | INFO: Data are loaded, start creating Blender stuff
+20:11:36 | INFO: Blender create Mesh node DiameterSmall.012
+20:11:36 | INFO: Blender create Mesh node Cylinder.014
+20:11:36 | INFO: Blender create Mesh node Plane.006
+20:11:36 | INFO: Blender create Mesh node DiameterSmall.004
+20:11:36 | INFO: glTF import finished in 0.17s
+PH wine_barrel_01: 4328 faces, 0.742, 0.756, 0.870 m
+20:11:37 | INFO: Data are loaded, start creating Blender stuff
+20:11:37 | INFO: Blender create Mesh node Cylinder.003
+20:11:37 | INFO: glTF import finished in 0.13s
+PH ceramic_vase_02: 1 pieces, longest 0.31
+ROOM scan T_wine_barrel_01: contrast gamma 0.51
+ROOM piece al.barrel: wine_barrel_01 box [4.22, 0.63, 0.00, 4.98, 1.37, 1.15] size 0.76 x 0.74 x 1.15
+20:11:39 | INFO: Data are loaded, start creating Blender stuff
+20:11:39 | INFO: Blender create Mesh node 0
+20:11:39 | INFO: glTF import finished in 0.09s
+ROOM piece al.flour_sacks: flour_sacks box [-4.98, -0.47, 0.00, -4.62, 0.47, 0.57] size 0.36 x 0.95 x 0.57
+20:11:40 | INFO: Data are loaded, start creating Blender stuff
+20:11:40 | INFO: Blender create Mesh node Cube.005
+20:11:41 | INFO: Blender create Mesh node Cube.020
+20:11:41 | INFO: Blender create Mesh node Cube.001
+20:11:41 | INFO: glTF import finished in 0.10s
+PH wooden_crate_01: 3288 faces, 0.825, 0.409, 0.350 m
+20:11:41 | INFO: Data are loaded, start creating Blender stuff
+20:11:41 | INFO: Blender create Mesh node Oilkanister_Body_low
+20:11:41 | INFO: Blender create Mesh node Oilkanister_Handle_low
+20:11:41 | INFO: glTF import finished in 0.05s
+PH oil_tin: 1416 faces, 0.114, 0.154, 0.205 m
+ROOM scan T_wooden_crate_01: contrast gamma 0.71
+ROOM scan T_oil_tin: contrast gamma 0.67
+ROOM piece al.tin_crate: wooden_crate_01 box [-4.98, -1.41, 0.00, -4.57, -0.59, 0.55] size 0.41 x 0.82 x 0.55
+20:11:43 | INFO: Data are loaded, start creating Blender stuff
+20:11:43 | INFO: Blender create Mesh node 0
+20:11:43 | INFO: glTF import finished in 0.23s
+ROOM piece al.trunk: kit_chest box [-3.95, -3.48, 0.00, -3.05, -2.93, 0.60] size 0.90 x 0.55 x 0.60
+ROOM piece al.bottle_crate: wooden_crate_01 box [-1.93, -3.48, 0.00, -1.07, -3.02, 0.70] size 0.87 x 0.46 x 0.70
+20:11:45 | INFO: Data are loaded, start creating Blender stuff
+20:11:45 | INFO: Blender create Mesh node Cube.003
+20:11:45 | INFO: glTF import finished in 0.02s
+PH wooden_table_02: 1 pieces, longest 1.13
+ROOM scan T_wooden_table_02: contrast gamma 0.76
+ROOM piece al.mortar_table: wooden_table_02 box [-0.87, -3.48, 0.00, 0.27, -2.77, 0.80] size 1.13 x 0.71 x 0.80
+20:11:46 | INFO: Data are loaded, start creating Blender stuff
+20:11:46 | INFO: Blender create Mesh node Cube.001
+20:11:47 | INFO: glTF import finished in 0.09s
+PH side_table_tall_01: 1 pieces, longest 0.76
+ROOM scan T_side_table_tall_01: contrast gamma 0.77
+ROOM piece al.green_lamp: side_table_tall_01 box [2.31, -1.19, 0.00, 2.69, -0.81, 0.76] size 0.38 x 0.38 x 0.76
+20:11:48 | INFO: Data are loaded, start creating Blender stuff
+20:11:48 | INFO: Blender create Mesh node bed.001
+20:11:48 | INFO: glTF import finished in 0.09s
+PH vintage_day_bed: 1 pieces, longest 1.97
+ROOM day bed al.cot: mattress probed: top 0.526 m, x -0.34..0.29, y -0.95..0.95 in the bed's frame (its head +y)
+ROOM pillow 1: {"grid_top": [35, 23], "grid_under": [48, 39], "lattice": [135, 90], "steep_thresholds": [0.011, 0.011], "verts": 2677, "faces": 5350, "passes": 4, "bedding_edge_samples": 33296, "air_over_1cm_share": 0.0184, "air_max": 0.0457, "air_median": 0.0025, "least_clearance": 0.00248, "thick_min": 0.018, "thick_max": 0.078, "top_max": 0.6287, "bedding": [0.529, 0.579]}
+ROOM piece al.cot: vintage_day_bed box [3.07, -3.44, 0.00, 3.93, -1.46, 1.13] size 0.85 x 1.97 x 1.13
+ROOM piece al.beam_w: box box [-3.08, -3.49, 2.16, -2.92, 3.49, 2.38] size 0.16 x 6.98 x 0.22
+ROOM piece al.beam_c: box box [-0.08, -3.49, 2.16, 0.08, 3.49, 2.38] size 0.16 x 6.98 x 0.22
+ROOM piece al.beam_e: box box [2.92, -3.49, 2.16, 3.08, 3.49, 2.38] size 0.16 x 6.98 x 0.22
+ROOM piece al.herbs_c: box box [-0.15, -0.20, 1.77, 0.15, 1.40, 2.15] size 0.30 x 1.60 x 0.38
+ROOM piece al.herbs_e: box box [2.85, 0.90, 1.77, 3.15, 2.30, 2.15] size 0.30 x 1.40 x 0.38
+ROOM lights [('al.lt_green_lamp', 'candle', (2.5, -1.0, 0.8529999852180481))], pools at [(2.5, -1.0, 0.8529999852180481)], groups ['candle', 'fill'], moon toward (0.0, 0.0, 1.0)
+PH masters removed: 14
+ROOM material seams split: +12 vertices
+ROOM bake targets 32, edges split adding 20313 vertices
+/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_room_build.py:5304: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+ROOM exposure {"E": 4.0, "E_pool": 2.37548, "E_cap": 41.15937, "pool_p90": 0.02456, "hot_p99": 0.18635, "hot_p99_display": 0.7484, "far_p2": 0.00033, "far_p10": 0.00036, "ink_D": 0.01102, "far_p2_over_ink": 0.11932, "far_p10_over_ink": 0.13053, "far_p10_display": 0.00239, "ink_display": 0.07903, "k": 2.07052, "wdi_exposure": 1.93188, "ink_target_luma": 22.65, "below_ink_vertices": 131999, "total_vertices": 154672, "below_ink_share": 0.8534, "lilac_fixed_vertices": 0, "purple_guard_vertices": 0, "step_ratio": 2.5, "step_raised_vertices": 933, "hot_eased_vertices": 1052, "share_at_floor": {"apoth_loft_StairRail_al_stairs": 1.0, "apoth_loft_al_drying_frame_0": 1.0, "apoth_loft_al_drying_frame_1": 1.0, "apoth_loft_al_trunk": 1.0, "apoth_loft_al_beam_w": 1.0, "apoth_loft_al_roots_0": 0.905, "apoth_loft_al_beam_c": 0.862, "apoth_loft_al_bottle_crate": 0.852, "apoth_loft_Skirting": 0.837, "apoth_loft_al_roots_1": 0.804, "apoth_loft_al_herb_loft": 0.782, "apoth_loft_al_mortar_table": 0.765}, "corners": {"SW": {"vertices": 1080, "raw_median_ink": 0.41, "raw_p5_ink": 0.12, "lifted_median_ink": 1.34, "lifted_p5_ink": 1.21, "display_median": 0.109}, "SE": {"vertices": 1080, "raw_median_ink": 1.94, "raw_p5_ink": 0.35, "lifted_median_ink": 2.31, "lifted_p5_ink": 1.9, "display_median": 0.175}, "NW": {"vertices": 1080, "raw_median_ink": 0.46, "raw_p5_ink": 0.44, "lifted_median_ink": 1.28, "lifted_p5_ink": 1.22, "display_median": 0.104}}, "bakeSeconds": 0.0, "samples": 0, "light": "loft", "weights": {"candle": 1.0, "fill": 0.06}, "lightNumbers": {"far_wall": 27.0, "far_wall_is": "Wall_W", "dim_floor": 36.4}}
+ROOM collision al.herb_rack_0: 17 boxes
+ROOM collision al.drying_frame_0: 1 boxes
+ROOM collision al.roots_0: 25 boxes
+ROOM collision al.drying_frame_1: 1 boxes
+ROOM collision al.roots_1: 32 boxes
+ROOM collision al.jar_shelf_b: 5 boxes
+ROOM collision al.herb_rack_1: 17 boxes
+ROOM collision al.herb_loft: 4 boxes
+ROOM collision al.barrel: 68 boxes
+ROOM collision al.flour_sacks: 48 boxes
+ROOM collision al.tin_crate: 18 boxes
+ROOM collision al.trunk: 11 boxes
+ROOM collision al.bottle_crate: 27 boxes
+ROOM collision al.mortar_table: 1 boxes
+ROOM collision al.green_lamp: 11 boxes
+ROOM collision al.cot: 56 boxes
+ROOM collision al.beam_w: 0 boxes
+ROOM collision al.beam_c: 0 boxes
+ROOM collision al.beam_e: 0 boxes
+ROOM collision al.herbs_c: 0 boxes
+ROOM collision al.herbs_e: 0 boxes
+ROOM spawn stairs: moved 0.350 m out of a slot (shortest eye-height run 0.50 -> 0.85 m)
+ROOM walk {"r0.30": {"spawnFree": true, "reachableShare": 0.69, "tilesReached": 57, "tilesNotReached": [[5, 7], [9, 7]], "portalNearestReachM": 0.83, "portalFires": true, "pieceNearestM": {"al.herb_rack_0": 0.259, "al.drying_frame_0": 0.307, "al.roots_0": 0.388, "al.drying_frame_1": 0.31, "al.roots_1": 0.395, "al.jar_shelf_b": 0.301, "al.herb_rack_1": 0.294, "al.herb_loft": 0.308, "al.barrel": 0.146, "al.flour_sacks": 0.075, "al.tin_crate": 0.112, "al.trunk": 0.28, "al.bottle_crate": 0.24, "al.mortar_table": 0.309, "al.green_lamp": 0.21, "al.cot": 0.242, "al.beam_w": 0.0, "al.beam_c": 0.0, "al.beam_e": 0.0, "al.herbs_c": 0.0, "al.herbs_e": 0.0}}, "r0.35": {"spawnFree": true, "reachableShare": 0.662, "tilesReached": 57, "tilesNotReached": [[5, 7], [9, 7]], "portalNearestReachM": 0.89, "portalFires": true, "pieceNearestM": {"al.herb_rack_0": 0.318, "al.drying_frame_0": 0.357, "al.roots_0": 0.448, "al.drying_frame_1": 0.364, "al.roots_1": 0.455, "al.jar_shelf_b": 0.346, "al.herb_rack_1": 0.35, "al.herb_loft": 0.355, "al.barrel": 0.193, "al.flour_sacks": 0.103, "al.tin_crate": 0.141, "al.trunk": 0.315, "al.bottle_crate": 0.287, "al.mortar_table": 0.361, "al.green_lamp": 0.252, "al.cot": 0.297, "al.beam_w": 0.0, "al.beam_c": 0.0, "al.beam_e": 0.0, "al.herbs_c": 0.0, "al.herbs_e": 0.0}}, "r0.40": {"spawnFree": true, "reachableShare": 0.634, "tilesReached": 57, "tilesNotReached": [[5, 7], [9, 7]], "portalNearestReachM": 0.93, "portalFires": true, "pieceNearestM": {"al.herb_rack_0": 0.368, "al.drying_frame_0": 0.406, "al.roots_0": 0.488, "al.drying_frame_1": 0.41, "al.roots_1": 0.495, "al.jar_shelf_b": 0.402, "al.herb_rack_1": 0.395, "al.herb_loft": 0.407, "al.barrel": 0.245, "al.flour_sacks": 0.118, "al.tin_crate": 0.171, "al.trunk": 0.351, "al.bottle_crate": 0.334, "al.mortar_table": 0.409, "al.green_lamp": 0.308, "al.cot": 0.323, "al.beam_w": 0.0, "al.beam_c": 0.0, "al.beam_e": 0.0, "al.herbs_c": 0.0, "al.herbs_e": 0.0}}}
+ROOM spots [{"id": "al.herb_loft", "kind": "hide", "variant": "herbLoft", "tile": [10, 1], "tileCentre": [4.5, 3.0], "piece": "al.herb_loft", "centre": [4.5, 3.03], "box": [4.025, 2.58, 0.0, 4.975, 3.48, 2.1], "fromTileM": 0.03, "face": "S", "bodyNearestM": {"r0.30": 0.308, "r0.35": 0.355, "r0.40": 0.407}}, {"id": "al.under_bed", "kind": "hide", "variant": "underBed", "tile": [9, 6], "tileCentre": [3.5, -2.0], "piece": "al.cot", "centre": [3.5, -2.45], "box": [3.073, -3.436, 0.0, 3.927, -1.464, 1.127], "fromTileM": 0.45, "face": "W", "bodyNearestM": {"r0.30": 0.242, "r0.35": 0.297, "r0.40": 0.323}, "gapUnderM": 0.0}, {"id": "al.trunk", "kind": "body", "variant": "trunk", "tile": [2, 7], "tileCentre": [-3.5, -3.0], "piece": "al.trunk", "centre": [-3.5, -3.206], "box": [-3.95, -3.48, 0.0, -3.05, -2.933, 0.601], "fromTileM": 0.206, "face": "N", "bodyNearestM": {"r0.30": 0.28, "r0.35": 0.315, "r0.40": 0.351}}]
+Info: Saved as "apoth_loft.blend"
+ROOM saved /workspace/job/out/wdi/apoth_loft/build/apoth_loft.blend 26197369
+ROOM manifest /workspace/job/out/wdi/apoth_loft/build/apoth_loft.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/apoth_loft/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/apoth_loft/contract_built.json
+00:00.874  blend            | Read blend: "/workspace/job/out/wdi/apoth_loft/built.blend"
+CONTRACT /workspace/job/out/wdi/apoth_loft/contract_built.json {'nodes': 4, 'openings': 2, 'models': 4, 'meshy_tris': 4}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

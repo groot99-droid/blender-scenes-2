@@ -1,0 +1,164 @@
+[
+{
+"path": "out/wdi/apoth_loft/apoth_loft.ok",
+"size": 155,
+"sha256": "c7d6db71195a8ec972d857c4a52385c46fca1ef1ca72624a8c2c33ba735b4847",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/build.json",
+"size": 168,
+"sha256": "79fbd3ba08f1f99df0eadc4f3aa1f7fc409104cff04be64b77a2e14b0de02b9b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/build.log",
+"size": 13871,
+"sha256": "d504506281d81ac8ba55ab8fbf82c047e782a439d800ac509532e7551e2a441e",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/contract_built.json",
+"size": 3148,
+"sha256": "993f22773c81935ad0aae1e5d43899d4e6809a0461cd782c328b7054abb2c80b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/build.log",
+"size": 202,
+"sha256": "66f460fdb4eee5ebd4d5b45a52712c31c21f0d01f2da4223e106fe061d9ac4c2",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/refine.log",
+"size": 3670,
+"sha256": "777143afa81dd9a40c6b0b56f6e671e93cf2f730147aadd1bcbd5803cadb33d8",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/sheet_r1.log",
+"size": 171,
+"sha256": "e9c36bb1b011b57f7a1f70e35c99052dabed768a50e5cd13868a75aa9450f4b9",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/stills_r1.log",
+"size": 2986,
+"sha256": "c825d36a454078f3fcc5d312e357f54ca464036a36ffb6a5501d88be3094d085",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/support.log",
+"size": 711,
+"sha256": "a208d748bae23306aa1f8d384083ed31da1e051145ee7f6ad4db23755a95632d",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/refine.json",
+"size": 13146,
+"sha256": "4cdda6f18110196d841a2cbc3fffdf3a77e112821629b3b9da05c82daf23f562",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/refined.blend",
+"size": 197377942,
+"sha256": "17c0729c8a721d3ed63a01c989f0765cc00fe2b9a2d6e4c905783c2d9cc791bf",
+"parts": 3
+},
+{
+"path": "out/wdi/apoth_loft/room.json",
+"size": 37491,
+"sha256": "66fa0cc098950e7f745a122dc571ceaafdadc14ce4c154a9676b34871d6a77b0",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/room_file.json",
+"size": 14971,
+"sha256": "01bf7f2cd13f232737aee0a3c7a16814e89beae7555cb67b70503c8382734037",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/sheet_r1.jpg",
+"size": 783889,
+"sha256": "0ec046c453bb94d7d636051b824cceccf111f403ce7506b69d6a5a07823208ce",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/shotlist.json",
+"size": 5024,
+"sha256": "d8dc3e8cccb7fdac465686fab04addfc275842b8d4051099ee89248710e6bf44",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Detail.jpg",
+"size": 301679,
+"sha256": "9c348efb0e2e1c51694b7cfb7b7a956c24290b2f76322f7ffd900099d3d505ad",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Entrance.jpg",
+"size": 339445,
+"sha256": "2b433445a532d476b8c3b0367e809ab071e59770d75066f61e717e9919c8d108",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Group.jpg",
+"size": 268338,
+"sha256": "5dd0b4e1430475dd567f2590f312244c88b39c8b0b72a40f01b5431c4a764caa",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 320244,
+"sha256": "3cbb4a282ec13d7ddc8e1e8d7ee3790e92762dbbd2a99a95f8da91f35aa1d946",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_02_silhouette.jpg",
+"size": 213136,
+"sha256": "288513b7c92ceb430e0afd0806b6e04322c6feebf4a60158b7e5f7fca7e6219b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 279839,
+"sha256": "835cfb50381b242bc1f8213f8ab948e38923097aa3d976b69fcc64649dcf840b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 306725,
+"sha256": "b180a8103234578e294ae9ba9010d7c4cf7c4a3c48509877a6a3853d724c54b3",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_05_reveal.jpg",
+"size": 299035,
+"sha256": "e0856953a5a25d6a30f4b0ace94f59fffd1ed081d6540da022273ce6e6036b66",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Wide.jpg",
+"size": 351888,
+"sha256": "bd5958a98a44126d180a4c54e5baac02511870f2e170407129419f152b5ea725",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/stills.json",
+"size": 1303,
+"sha256": "1a22709344b3f8507abe19a07ea3690ab187d7eb1f87b83902b3ec58fdaa4733",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/story.json",
+"size": 2697,
+"sha256": "5c4f8967f1433eeb12d73f6bd3cbaf233a041f679857b3c35de8f2d2189c17d6",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/support.json",
+"size": 11881,
+"sha256": "6ce58f2a196634b75ae647eeec40ce15c4cce5100d644e7b688c879ab76fd4b9",
+"parts": 0
+}
+]
