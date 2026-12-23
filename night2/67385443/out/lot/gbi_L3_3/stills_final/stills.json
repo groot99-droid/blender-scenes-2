@@ -1,0 +1,131 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.437,
+   "dark_share": 0.02,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.3519,
+   "dark_share": 0.0708,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.4083,
+   "dark_share": 0.0144,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "4_night": {
+   "mean_luma": 0.3666,
+   "dark_share": 0.0308,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.5386,
+   "dark_share": 0.0052,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Desks": {
+   "mean_luma": 0.45,
+   "dark_share": 0.0136,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Lounge": {
+   "mean_luma": 0.3253,
+   "dark_share": 0.0301,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.4794,
+   "dark_share": 0.0074,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_high": {
+   "mean_luma": 0.4472,
+   "dark_share": 0.0261,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": 0.3825,
+   "dark_share": 0.0264,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.3809,
+   "dark_share": 0.001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.3556,
+   "dark_share": 0.0274,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": 0.3813,
+   "dark_share": 0.0253,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.456,
+   "dark_share": 0.0093,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_low": {
+   "mean_luma": 0.4409,
+   "dark_share": 0.025,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3351,
+   "dark_share": 0.0688,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_low": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: the fuse box lying on its side, seen from below"
+  },
+  "plan": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: cut-open overhead plan, not a film view"
+  }
+ },
+ "warnings": []
+}
