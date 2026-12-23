@@ -1,0 +1,140 @@
+[
+{
+"path": "out/lot/rdwe_elevator_lobby/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/logs/refine.log",
+"size": 18222,
+"sha256": "49d215313698da529c30005b3d3dadb84a3705591eafc8d0ba845be4cce8b579",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/logs/stills_r1.log",
+"size": 3499,
+"sha256": "52d9dd74e7619475516d459ac3231f45222f7d8bd1e382bad43751e0c0265e51",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/rdwe_elevator_lobby.ok",
+"size": 142,
+"sha256": "539f21fa5238492317f46c5936eae3f324e11fad36dc6e43d77836531cd742ad",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/refine.json",
+"size": 30323,
+"sha256": "3b6b1025a60a8974be8c7417e8a917673cad35c419fcfb4ae2294881d899d993",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/refined.blend",
+"size": 94281078,
+"sha256": "53231baea3e29bac233ac10189ae8c0c29cba58c34ac30ee2299208bba420ca6",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/sheet_r1.jpg",
+"size": 1586261,
+"sha256": "d65023a71df466cea00963ebc12e6069d60824e0d4dff1b2475e9e3b6ae8e9b2",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/1_arrival.jpg",
+"size": 428738,
+"sha256": "2fdae3106168d569561e4b4f6a6366392a6dfdb89de5c742c1911f5a8eb8b836",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/2_wide.jpg",
+"size": 390951,
+"sha256": "17aee75fa4792d1147cbcaadc4fbda23d1027e79ece613a54ec1bdb87744bb5a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/3_detail.jpg",
+"size": 383006,
+"sha256": "87401f0e4140948dd6486ab644037089d2b299870222bbce1a8e66b7e971345a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Detail.jpg",
+"size": 339211,
+"sha256": "53d745cce2b381f1ebc1f045bd7ba65aa4649a21d77b7acef688e334fb00dbc9",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Entrance.jpg",
+"size": 480148,
+"sha256": "3d18bb26f3b73f1a7946650f0db1632594b35517f4e4138e219864aab039c67e",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Group.jpg",
+"size": 365710,
+"sha256": "fd1cd42bf7e64c4c203e65244392bc1ade6b9ddf245d307aeccd578ef581b1fb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 439340,
+"sha256": "9df06acd415e5d15bf2a939da241953710288aa5455ee2f59dbc6a8942baf88f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 404976,
+"sha256": "00a102148877b6c0164c46ab6ebaf23c10e8b2b720f52c3e18f47ac7030a50dd",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 279619,
+"sha256": "6339c5643506b02586f73afc3cde5df299f2af68cbcb760a6215d87f39478626",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_04_establishing.jpg",
+"size": 454766,
+"sha256": "05b3cfc40172595abf5557a0e8027de2baa346ae3670e34e6db83addd0076a01",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 393772,
+"sha256": "e3c3d2e282a49756f4b344ee807ccecc058bd786236e982115b1188ea3b5feeb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Story_06_reveal.jpg",
+"size": 368884,
+"sha256": "52b29dc25e603cb891b62c9425cf61fedc89dd4ef340222b173a3bb1a67306ad",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/RF_Cam_Wide.jpg",
+"size": 385149,
+"sha256": "e116bf49893efed98ef3e736e6f632c920edf4007ef9e9c12a9dac2ccf2344ab",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/plan.jpg",
+"size": 345058,
+"sha256": "762d631555aef105d26d18cc557a37727790e9a03d5ec27f2409b4c895d98a9d",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/stills_r1/stills.json",
+"size": 1956,
+"sha256": "e55dc3fc47a9940c2f8bca30f18043145612b3257a07edf40dc36a1b988c1a73",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_elevator_lobby/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
