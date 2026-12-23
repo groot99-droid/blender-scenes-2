@@ -1,0 +1,146 @@
+[
+{
+"path": "out/esc/heartstream/marrow-caverns/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/logs/refine.log",
+"size": 12434,
+"sha256": "973a3d115ccbf2fd13bccc2b02e56e29c13eb2eaa2735628df6e28820c8680c0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/logs/stills_r1.log",
+"size": 3894,
+"sha256": "27f0d6b96c04ef56c9607f9492a352807a9026cc9f5a7349f4818e45bfebc09c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/marrow-caverns.ok",
+"size": 142,
+"sha256": "0149a206fa29201a59c148de4aff21900452e95c12591f335e6a6625e3a22c30",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/refine.json",
+"size": 42341,
+"sha256": "87f05428531d8a3454bac1664ea2dd1586120ece1dee31d69bff5b67116a97e6",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/refined.blend",
+"size": 93253401,
+"sha256": "67eab21bee9dfb52190c33d3e488919adce21d11c9b1686456c7cffa2b16da5d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/sheet_r1.jpg",
+"size": 1451651,
+"sha256": "e97d6a293309d6648e8bacbe3588b53eeb70c8781e80fa9fe51e329670dd112b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Detail.jpg",
+"size": 343959,
+"sha256": "06f09054f10c9e0e5101cd3baa6ee03e0a695f817352e83ceaebbe37ca8f5e5a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Entrance.jpg",
+"size": 326925,
+"sha256": "887d70f5adf2b33372a04208b8b3883ab7851d4c1264e48d2a1689def0ed1ffc",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Fix_Aisle.jpg",
+"size": 363179,
+"sha256": "861e63a5ca9b0cc88a8ac674f04e7c0988394e7453ea4cdc754945e1f611f9c7",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Group.jpg",
+"size": 358970,
+"sha256": "260c8d662d493555e64f71aedbc957e38ca7011c04ea5ec9d08f978cbe8fa126",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 391870,
+"sha256": "93c353fd1b5290331f7ce38cfa6e1f267ed0aaa54e6402af11424f2667bae2e1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 381369,
+"sha256": "06d53e51968618322ee1fe6f72a357ccd9359addfef79ef28398340f4d20007f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_03_high.jpg",
+"size": 270390,
+"sha256": "1e984644f9065d0cc70800b13e33d3cbed1a437f8e7e91d02dc6bdd6f28dcaec",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 296349,
+"sha256": "6c6f112ecaa09d9c751b709e7d2e7ac01124e141e1c2a9ee0856c6da106bf872",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 220202,
+"sha256": "2f0c9d7905ea7edef5b8a4d209c472c7640e568eaf3ef886911ad3d1df7a26ff",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_07_insert.jpg",
+"size": 236672,
+"sha256": "0f44913daf12e2154e5da50d65acfdeb3ccb25b931c79f73a686fea889872a76",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Story_08_low.jpg",
+"size": 319198,
+"sha256": "b2b0f0d9e652a1d09e51010dba2fca0955198f0e1a13a6359575d206c8f1e11d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/RF_Cam_Wide.jpg",
+"size": 342784,
+"sha256": "e69ebc8472c7e18c0c71e612f12c48c881218d6e07c004f2e3c715f1b047f502",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/s3_lamps.jpg",
+"size": 343747,
+"sha256": "e488f378b2fa637ecd7b6c850b9be4f87a0ded6e30f4516cec2deabef5e712bc",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/s3_marrow.jpg",
+"size": 367430,
+"sha256": "a193cdaf33fa5c316bccdcbfd1211fb161764b034fb81ebb23902ccd1aa93053",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/s3_marrow_after.jpg",
+"size": 359345,
+"sha256": "bbf0321cfee32e7bdb13ef982c3a7666f25482e7343c18f88ab4be92b20aa16f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_r1/stills.json",
+"size": 2287,
+"sha256": "bdcd681c7794723d1e44afbdaceddb625d6feccba077d84edf5fe2f8f3d5c823",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

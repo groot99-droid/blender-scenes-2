@@ -1,0 +1,1756 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "heartstream",
+ "scene": "heartstream/marrow-caverns",
+ "tag": "marrow_caverns",
+ "tier": 2,
+ "built": "/workspace/job/out/esc/heartstream/marrow-caverns/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 18:32:03",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 2284.6,
+  "measure_after": 0.3,
+  "checks": 94.7,
+  "patch": 286.1,
+  "pack": 0.0,
+  "save": 1.3,
+  "total": 2667.2
+ },
+ "tris_before": {
+  "objects": 68,
+  "tris": 1264,
+  "tris_with_instances": 1264
+ },
+ "script": "/workspace/job/refine/esc/heartstream/refine_heartstream.py",
+ "refine": {
+  "fits": {
+   "pod-next-1": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-next-2": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-next-3": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-next-4": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-seat-1": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-seat-2": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-seat-3": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "pod-seat-4": {
+    "model_dims_m": [
+     1.998,
+     2.0,
+     1.704
+    ],
+    "box_m": [
+     1.0,
+     2.0,
+     0.8
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6171,
+    "worst_side_ratio": 1.62
+   },
+   "rack-1": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-2": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-3": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-4": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-5": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-6": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "rack-7": {
+    "model_dims_m": [
+     2.0,
+     1.075,
+     1.903
+    ],
+    "box_m": [
+     2.0,
+     0.5,
+     1.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.6644,
+    "worst_side_ratio": 1.51
+   },
+   "pillar-1": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-2": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-3": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-4": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "pillar-wall": {
+    "model_dims_m": [
+     2.071,
+     1.976,
+     3.0
+    ],
+    "box_m": [
+     0.8,
+     0.8,
+     3.0
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.59
+   },
+   "mark-stone": {
+    "model_dims_m": [
+     0.784,
+     0.787,
+     1.1
+    ],
+    "box_m": [
+     0.8,
+     0.6,
+     1.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.31
+   },
+   "board-group": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "lamp-1": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-2": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-3": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-4": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-5": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-6": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-7": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "lamp-8": {
+    "model_dims_m": [
+     0.562,
+     0.709,
+     0.9
+    ],
+    "box_m": [
+     0.3,
+     0.3,
+     0.9
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 2.36
+   },
+   "bowl-alcove": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   },
+   "bowl-board": {
+    "model_dims_m": [
+     0.22,
+     0.221,
+     0.106
+    ],
+    "box_m": [
+     0.22,
+     0.22,
+     0.1
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.98,
+    "worst_side_ratio": 1.03
+   },
+   "piece-1": {
+    "model_dims_m": [
+     0.04,
+     0.038,
+     0.013
+    ],
+    "box_m": [
+     0.04,
+     0.04,
+     0.02
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1677,
+    "worst_side_ratio": 1.3
+   },
+   "piece-2": {
+    "model_dims_m": [
+     0.04,
+     0.038,
+     0.013
+    ],
+    "box_m": [
+     0.04,
+     0.04,
+     0.02
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1677,
+    "worst_side_ratio": 1.3
+   },
+   "piece-3": {
+    "model_dims_m": [
+     0.04,
+     0.038,
+     0.013
+    ],
+    "box_m": [
+     0.04,
+     0.04,
+     0.02
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1677,
+    "worst_side_ratio": 1.3
+   },
+   "piece-4": {
+    "model_dims_m": [
+     0.04,
+     0.038,
+     0.013
+    ],
+    "box_m": [
+     0.04,
+     0.04,
+     0.02
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1677,
+    "worst_side_ratio": 1.3
+   },
+   "board-hall-1": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-2": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-3": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-4": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-5": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-6": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-7": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   },
+   "board-hall-8": {
+    "model_dims_m": [
+     0.9,
+     0.389,
+     0.085
+    ],
+    "box_m": [
+     0.9,
+     0.35,
+     0.12
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0844,
+    "worst_side_ratio": 1.31
+   }
+  },
+  "changed": [
+   "wall-west -> bevelled solid, flesh",
+   "divider-west-south -> bevelled solid, flesh",
+   "divider-west-arch -> bevelled solid, flesh",
+   "divider-west-north -> bevelled solid, flesh",
+   "divider-east-south -> bevelled solid, flesh",
+   "divider-east-arch -> bevelled solid, flesh",
+   "divider-east-north -> bevelled solid, flesh",
+   "wall-east -> bevelled solid, flesh",
+   "wall-south-left -> bevelled solid, flesh",
+   "wall-south-lintel -> bevelled solid, flesh",
+   "wall-south-right -> bevelled solid, flesh",
+   "wall-north-left -> bevelled solid, flesh",
+   "wall-north-above -> bevelled solid, flesh",
+   "wall-north-below -> bevelled solid, flesh",
+   "wall-north-right -> bevelled solid, flesh",
+   "floor -> floor as a dressed solid, bone",
+   "ceiling -> ceiling body, flesh",
+   "puddle-main -> bevelled solid, liquid",
+   "puddle-west -> bevelled solid, liquid",
+   "puddle-east -> bevelled solid, liquid",
+   "shaft-opening -> bevelled solid, flesh",
+   "niche-pier-1 -> bevelled solid, flesh",
+   "niche-pier-2 -> bevelled solid, flesh",
+   "niche-pier-3 -> bevelled solid, flesh",
+   "niche-pier-4 -> bevelled solid, flesh",
+   "niche-pier-5 -> bevelled solid, flesh",
+   "glow-vein-north -> bevelled solid, glow",
+   "glow-vein-west -> bevelled solid, glow",
+   "28 shell solids roughened as bone/flesh/glow/liquid/membrane (279614 points)",
+   "prop pod-next-1 -> model sleeping-pod",
+   "prop pod-next-2 -> model sleeping-pod",
+   "prop pod-next-3 -> model sleeping-pod",
+   "prop pod-next-4 -> model sleeping-pod",
+   "prop pod-seat-1 -> model sleeping-pod",
+   "prop pod-seat-2 -> model sleeping-pod",
+   "prop pod-seat-3 -> model sleeping-pod",
+   "prop pod-seat-4 -> model sleeping-pod",
+   "prop rack-1 -> model board-rack",
+   "prop rack-2 -> model board-rack",
+   "prop rack-3 -> model board-rack",
+   "prop rack-4 -> model board-rack",
+   "prop rack-5 -> model board-rack",
+   "prop rack-6 -> model board-rack",
+   "prop rack-7 -> model board-rack",
+   "prop pillar-1 -> model membrane-pillar",
+   "prop pillar-2 -> model membrane-pillar",
+   "prop pillar-3 -> model membrane-pillar",
+   "prop pillar-4 -> model membrane-pillar",
+   "prop pillar-wall -> model membrane-pillar",
+   "prop mark-stone -> model mark-stone",
+   "prop board-group -> model counter-board",
+   "prop lamp-1 -> model marrow-lamp",
+   "prop lamp-2 -> model marrow-lamp",
+   "prop lamp-3 -> model marrow-lamp",
+   "prop lamp-4 -> model marrow-lamp",
+   "prop lamp-5 -> model marrow-lamp",
+   "prop lamp-6 -> model marrow-lamp",
+   "prop lamp-7 -> model marrow-lamp",
+   "prop lamp-8 -> model marrow-lamp",
+   "prop bowl-alcove -> model bone-bowl",
+   "prop bowl-board -> model bone-bowl",
+   "prop piece-1 -> model counter-piece",
+   "prop piece-2 -> model counter-piece",
+   "prop piece-3 -> model counter-piece",
+   "prop piece-4 -> model counter-piece",
+   "prop board-hall-1 -> model counter-board",
+   "prop board-hall-2 -> model counter-board",
+   "prop board-hall-3 -> model counter-board",
+   "prop board-hall-4 -> model counter-board",
+   "prop board-hall-5 -> model counter-board",
+   "prop board-hall-6 -> model counter-board",
+   "prop board-hall-7 -> model counter-board",
+   "prop board-hall-8 -> model counter-board",
+   "film light: 8 practical(s) in lamp/lantern/glow props",
+   "film dressing: flakes on 6 floor patch(es), lying on the folded surface",
+   "film dressing: bonechips on 6 floor patch(es), lying on the folded surface",
+   "film dressing: bonepieces_chips on 6 floor patch(es), lying on the folded surface",
+   "story: 4 lore props laid with contact (worst 0.0 mm into anything), 0 screens, 0 panels, 8 story cameras"
+  ],
+  "kept": [
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     28.295,
+     0.0,
+     1.672
+    ],
+    "look_at": [
+     1.993,
+     -0.945,
+     1.0
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s3_lamps",
+    "why": "the whole room from its far corner",
+    "openness": 8.14
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     2.338,
+     -0.65,
+     1.0
+    ],
+    "look_at": [
+     0.0,
+     -2.0,
+     0.066
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s3_lamps",
+    "why": "close on 'board-group' (2 interactions)",
+    "openness": 3.74
+   },
+   {
+    "name": "RF_Cam_Group",
+    "location": [
+     -1.434,
+     0.53,
+     1.53
+    ],
+    "look_at": [
+     -0.15,
+     -2.1,
+     0.58
+    ],
+    "lens_mm": 35,
+    "lit_as_scene": "s3_lamps",
+    "why": "the largest group of props (6: board-group, piece-1, piece-2, piece-3, piece-4, bowl-board)",
+    "openness": 6.11
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     -23.0,
+     0.0,
+     1.6
+    ],
+    "look_at": [
+     3.986,
+     -1.891,
+     1.029
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s3_marrow",
+    "why": "from where the player first stands, at eye height"
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_low"
+  ],
+  "lights": [
+   {
+    "scene": "s3_marrow",
+    "key": "glow-main",
+    "type": "AREA",
+    "energy": 8000.0,
+    "world_strength": 0.5,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "glow-west",
+     "glow-east"
+    ]
+   },
+   {
+    "scene": "s3_marrow_after",
+    "key": "glow-main",
+    "type": "AREA",
+    "energy": 3600.0,
+    "world_strength": 0.3,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "glow-west",
+     "glow-east"
+    ]
+   },
+   {
+    "scene": "s3_lamps",
+    "key": "glow-main",
+    "type": "AREA",
+    "energy": 6400.0,
+    "world_strength": 0.4,
+    "lights": 6,
+    "fills_above_a_tenth_of_the_key": [
+     "glow-west",
+     "glow-east"
+    ]
+   }
+  ],
+  "notes": [
+   "glow of 24 liquid, membrane and tissue pieces cut to {'liquid': 0.15, 'membrane': 0.25, 'flesh': 0.25} of the build's",
+   "prop 'lamp-3': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'lamp-4': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'lamp-5': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'lamp-6': its model is deeper than its box and was moved out of the wall behind it",
+   "prop 'piece-1' moved -0.037 m to stand on what is under it",
+   "prop 'piece-2' moved -0.037 m to stand on what is under it",
+   "prop 'piece-3' moved -0.037 m to stand on what is under it",
+   "prop 'piece-4' moved -0.037 m to stand on what is under it",
+   "prop 'board-hall-1' moved -0.218 m to stand on what is under it",
+   "prop 'board-hall-2' moved -0.116 m to stand on what is under it",
+   "prop 'board-hall-3' moved -0.218 m to stand on what is under it",
+   "prop 'board-hall-4' moved -0.225 m to stand on what is under it",
+   "prop 'board-hall-5' moved -0.214 m to stand on what is under it",
+   "prop 'board-hall-6' moved -0.211 m to stand on what is under it",
+   "prop 'board-hall-7' moved -0.213 m to stand on what is under it",
+   "prop 'board-hall-8' moved -0.221 m to stand on what is under it",
+   "exposure: every scene +0.5 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "camera RF_Cam_Entrance: no clear place found for it",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "story: lore prop chips left out: surface under it steps 116 mm (an edge); surface under it steps 31 mm (an edge); the surface under it is too steep",
+   "storycam: shot 4 (reveal, alcoves) not placed: outside the set x52, no near shape at the frame's side x8, against or inside geometry x4",
+   "storycam: shot 5 (leading, hall) not placed: no candidates",
+   "storycam: shot 10 (silhouette, lamps) not placed: outside the set x12"
+  ]
+ },
+ "added_objects": 264,
+ "cameras": {
+  "kept": [
+   "s3_lamps",
+   "s3_marrow",
+   "s3_marrow_after"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 110,
+  "tris": 3762588,
+  "tris_with_instances": 6533308
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 15,
+   "reaimed": [
+    {
+     "camera": "RF_Cam_Detail",
+     "why": "one object (RF_marrow_caverns_Solid_floor) fills 92% of the frame",
+     "old_rot": [
+      1.23776,
+      -0.0,
+      2.0944
+     ],
+     "new_rot": [
+      1.54688,
+      -0.0,
+      0.56679
+     ],
+     "target": [
+      0.013,
+      3.004,
+      0.896
+     ],
+     "view": {
+      "miss": 0.0,
+      "objects": 9,
+      "top_object": "RF_marrow_caverns_Solid_floor",
+      "top_share": 0.299,
+      "plane_share": 0.431,
+      "thing_share": 0.139,
+      "one_plane": false,
+      "median_m": 15.2
+     }
+    }
+   ],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.396,
+     "plane_share": 0.507,
+     "thing_share": 0.0,
+     "one_plane": false,
+     "median_m": 14.45
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_marrow_caverns_WallCore_wall-west",
+     "top_share": 0.486,
+     "plane_share": 0.486,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 7.07
+    },
+    "RF_Cam_Story_04_low": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_marrow_caverns_WallCore_wall-east",
+     "top_share": 0.66,
+     "plane_share": 0.354,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.87
+    },
+    "RF_Cam_Story_05_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_marrow_caverns_Prop_board-group_counter-board.001",
+     "top_share": 0.5,
+     "plane_share": 0.479,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 0.52
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.868,
+     "plane_share": 0.868,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 3.33,
+     "nearly_blank": "one object (RF_marrow_caverns_Solid_floor) fills 87% of the frame"
+    },
+    "RF_Cam_Story_07_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.59,
+     "plane_share": 0.868,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 1.86
+    },
+    "s3_marrow": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.438,
+     "plane_share": 0.611,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 19.61
+    },
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.917,
+     "plane_share": 1.0,
+     "thing_share": 0.069,
+     "one_plane": true,
+     "median_m": 3.07,
+     "blank": "one object (RF_marrow_caverns_Solid_floor) fills 92% of the frame"
+    },
+    "RF_Cam_Group": {
+     "miss": 0.021,
+     "objects": 6,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.84,
+     "plane_share": 0.965,
+     "thing_share": 0.035,
+     "one_plane": true,
+     "median_m": 5.01
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.438,
+     "plane_share": 0.507,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 19.1
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.5,
+     "plane_share": 0.542,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 16.56
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.458,
+     "plane_share": 0.507,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 10.73
+    },
+    "s3_lamps": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "RF_marrow_caverns_WallCore_wall-west",
+     "top_share": 0.417,
+     "plane_share": 0.361,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 8.59
+    },
+    "RF_Cam_Story_08_low": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "RF_marrow_caverns_WallCore_wall-north-right",
+     "top_share": 0.389,
+     "plane_share": 0.34,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 3.47
+    },
+    "s3_marrow_after": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "RF_marrow_caverns_Solid_floor",
+     "top_share": 0.514,
+     "plane_share": 0.639,
+     "thing_share": 0.014,
+     "one_plane": false,
+     "median_m": 23.91
+    }
+   }
+  },
+  "materials": {
+   "objects": 152,
+   "materials": 39,
+   "fallback_given": {
+    "count": 38,
+    "list": [
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BoneChips_floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_BonePieces_Chips_floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Flakes_floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_marrow_caverns_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_marrow_caverns_Grit_0_1",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 94.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/heartstream/marrow-caverns.json",
+  "ops": 62,
+  "done": 62,
+  "failed": [],
+  "notes": [
+   "op 13: no surface to give a material (empties?), left alone: RF_Fix_RimStone_1, RF_Fix_RimStone_10, RF_Fix_RimStone_11, RF_Fix_RimStone_12 and 49 more",
+   "op 61: RF_Cam_Fix_Aisle films story frame 1, like RF_Cam_Story_04_low, the nearest camera"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Aisle",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_low",
+   "RF_Cam_Story_05_insert",
+   "RF_Cam_Story_07_insert",
+   "RF_Cam_Story_08_low",
+   "RF_Cam_Wide",
+   "s3_lamps",
+   "s3_marrow",
+   "s3_marrow_after"
+  ],
+  "seconds": 286.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 93253401,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "esc_heartstream_bone_shard",
+   "section": "trellis",
+   "file": "esc_heartstream_bone_shard.glb",
+   "source": "ComfyUI TRELLIS.2",
+   "licence": "owner's own",
+   "count": 22
+  },
+  {
+   "id": "heartstream/board-rack",
+   "section": "esc_comfy",
+   "file": "board-rack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 28
+  },
+  {
+   "id": "heartstream/bone-bowl",
+   "section": "esc_comfy",
+   "file": "bone-bowl.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "heartstream/carving-slab",
+   "section": "esc_comfy",
+   "file": "carving-slab.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "heartstream/counter-board",
+   "section": "esc_comfy",
+   "file": "counter-board.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 68
+  },
+  {
+   "id": "heartstream/counter-piece",
+   "section": "esc_comfy",
+   "file": "counter-piece.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "heartstream/elders-bench",
+   "section": "esc_comfy",
+   "file": "elders-bench.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 7
+  },
+  {
+   "id": "heartstream/flake-pile",
+   "section": "esc_comfy",
+   "file": "flake-pile.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "heartstream/gathering-basket",
+   "section": "esc_comfy",
+   "file": "gathering-basket.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 10
+  },
+  {
+   "id": "heartstream/mark-stone",
+   "section": "esc_comfy",
+   "file": "mark-stone.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "heartstream/marrow-lamp",
+   "section": "esc_comfy",
+   "file": "marrow-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 19
+  },
+  {
+   "id": "heartstream/membrane-pillar",
+   "section": "esc_comfy",
+   "file": "membrane-pillar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 19
+  },
+  {
+   "id": "heartstream/resonant-growth",
+   "section": "esc_comfy",
+   "file": "resonant-growth.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 30
+  },
+  {
+   "id": "heartstream/river-boulder",
+   "section": "esc_comfy",
+   "file": "river-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 53
+  },
+  {
+   "id": "heartstream/sleeping-pod",
+   "section": "esc_comfy",
+   "file": "sleeping-pod.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 8
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 109 objects, 1264 triangles, 3 cameras",
+  "0s esc heartstream/marrow-caverns: interior, 28 pieces, 44 props, 3 scenes, tier 2",
+  "48s prop RF_marrow_caverns_Prop_pod-next-1: 1 objects from sleeping-pod.glb",
+  "49s prop RF_marrow_caverns_Prop_rack-1: 1 objects from board-rack.glb",
+  "50s prop RF_marrow_caverns_Prop_pillar-1: 1 objects from membrane-pillar.glb",
+  "52s prop RF_marrow_caverns_Prop_mark-stone: 1 objects from mark-stone.glb",
+  "53s prop RF_marrow_caverns_Prop_board-group: 1 objects from counter-board.glb",
+  "53s prop RF_marrow_caverns_Prop_lamp-1: 1 objects from marrow-lamp.glb",
+  "54s prop RF_marrow_caverns_Prop_bowl-alcove: 1 objects from bone-bowl.glb",
+  "55s prop RF_marrow_caverns_Prop_piece-1: 1 objects from counter-piece.glb",
+  "56s props: 44 swapped, 0 without a usable model",
+  "452s story: PROBLEM lore prop chips left out: surface under it steps 116 mm (an edge); surface under it steps 31 mm (an edge); the surface under it is too steep",
+  "452s interface: found 0 devices: ",
+  "452s storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)",
+  "454s storycam: set 60.6 x 40.6 x 12.6 m, interior, floor 0.00; 0 doors, 3 entries, 14 lights, 0 lamps, 0 mirrors",
+  "2278s storycam: placed 8 of 16 shots (4404 rays)",
+  "2380s checks: 15 cameras looked through, 1 re-aimed, 0 left out",
+  "2380s checks: 0 images relinked, 0 missing, 38 objects given a fallback material, 0 black materials",
+  "2389s patch 0 duplicate 4 copies of RF_marrow_caverns_PropFit_pod-seat-1: RF_Fix_AlcovePod_1, RF_Fix_AlcovePod_2, RF_Fix_AlcovePod_3, RF_Fix_AlcovePod_4",
+  "2398s patch 1 duplicate 6 copies of RF_marrow_caverns_PropFit_pod-next-1: RF_Fix_NextPod_1, RF_Fix_NextPod_2, RF_Fix_NextPod_3, RF_Fix_NextPod_4 and 2 more",
+  "2398s patch 2 hide 32 objects with what hangs on them (95): RF_marrow_caverns_PropFit_board-hall-1, RF_marrow_caverns_PropFit_board-hall-2, RF_marrow_caverns_PropFit_board-hall-3, RF_marrow_caverns_PropFit_board-hall-4 and 28 more",
+  "2398s patch 3 hide 7 objects with what hangs on them (7): RF_marrow_caverns_Solid_glow-vein-north, RF_marrow_caverns_Solid_glow-vein-west, RF_marrow_caverns_Solid_niche-pier-1, RF_marrow_caverns_Solid_niche-pier-2 and 3 more",
+  "2398s patch 4 hide 1 objects with what hangs on them (3): RF_marrow_caverns_PropFit_bowl-alcove",
+  "2398s patch 5 light_set RF_marrow_caverns_Practical_lamp-1, RF_marrow_caverns_Practical_lamp-2, RF_marrow_caverns_Practical_lamp-3, RF_marrow_caverns_Practical_lamp-4 and 4 more",
+  "2398s patch 6 light_set lt-s3_marrow-glow-east, lt-s3_marrow-glow-main, lt-s3_marrow-glow-west, lt-s3_lamps-glow-east and 2 more",
+  "2398s patch 7 light_set lt-s3_marrow_after-glow-east, lt-s3_marrow_after-glow-main, lt-s3_marrow_after-glow-west",
+  "2398s patch 8 light_set lt-s3_lamps-lamps-east, lt-s3_lamps-lamps-west, lt-s3_marrow-lamps-east, lt-s3_marrow-lamps-west and 2 more",
+  "2398s patch 9 move RF_marrow_caverns_Solid_puddle-east, RF_marrow_caverns_Solid_puddle-main, RF_marrow_caverns_Solid_puddle-west by [0, 0, 0.03]",
+  "2398s patch 10 material_new RF_Fix_PoolWater on RF_marrow_caverns_Solid_puddle-east, RF_marrow_caverns_Solid_puddle-main, RF_marrow_caverns_Solid_puddle-west",
+  "2400s prop RF_Fix_RimStone_1: 1 objects from river-boulder.glb",
+  "2405s patch 11 add_model 33 copies of prop heartstream/river-boulder, 0.85 x 0.85 x 0.78 m: RF_Fix_RimStone_1, RF_Fix_RimStone_2, RF_Fix_RimStone_3, RF_Fix_RimStone_4 and 29 more",
+  "2408s patch 12 add_model 20 copies of prop heartstream/river-boulder, 2.70 x 2.69 x 2.47 m: RF_Fix_WallStone_1, RF_Fix_WallStone_2, RF_Fix_WallStone_3, RF_Fix_WallStone_4 and 16 more",
+  "2408s patch 13 material_assign MAT_rf_heartstream_marrow_floor_bone on RF_marrow_caverns_Solid_floor, RF_Fix_RimStone_10_river-boulder, RF_Fix_RimStone_11_river-boulder, RF_Fix_RimStone_12_river-boulder and 50 more",
+  "2409s patch 14 add_model 9 copies of prop heartstream/membrane-pillar, 4.42 x 4.22 x 6.40 m: RF_Fix_ColumnFoot_1, RF_Fix_ColumnFoot_2, RF_Fix_ColumnFoot_3, RF_Fix_ColumnFoot_4 and 5 more",
+  "2410s patch 15 add_model 1 copies of prop heartstream/membrane-pillar, 4.42 x 4.22 x 6.40 m: RF_Fix_ColumnHead_1",
+  "2410s patch 16 rotate RF_Fix_ColumnHead_1 euler [180, 0, 30]",
+  "2410s patch 17 duplicate 8 copies of RF_Fix_ColumnHead_1: RF_Fix_ColumnHeads_1, RF_Fix_ColumnHeads_2, RF_Fix_ColumnHeads_3, RF_Fix_ColumnHeads_4 and 4 more",
+  "2410s patch 18 add_model 4 copies of prop heartstream/membrane-pillar, 2.35 x 2.24 x 3.40 m: RF_Fix_AlcovePillar_1, RF_Fix_AlcovePillar_2, RF_Fix_AlcovePillar_3, RF_Fix_AlcovePillar_4",
+  "2411s prop RF_Fix_GrowthBig_1: 1 objects from resonant-growth.glb",
+  "2413s patch 19 add_model 10 copies of prop heartstream/resonant-growth, 2.98 x 3.00 x 4.40 m: RF_Fix_GrowthBig_1, RF_Fix_GrowthBig_2, RF_Fix_GrowthBig_3, RF_Fix_GrowthBig_4 and 6 more",
+  "2415s patch 20 add_model 10 copies of prop heartstream/resonant-growth, 1.56 x 1.57 x 2.30 m: RF_Fix_GrowthMid_1, RF_Fix_GrowthMid_2, RF_Fix_GrowthMid_3, RF_Fix_GrowthMid_4 and 6 more",
+  "2417s patch 21 add_model 10 copies of prop heartstream/resonant-growth, 0.81 x 0.82 x 1.20 m: RF_Fix_GrowthSmall_1, RF_Fix_GrowthSmall_2, RF_Fix_GrowthSmall_3, RF_Fix_GrowthSmall_4 and 6 more",
+  "2418s prop RF_Fix_Bench_1: 1 objects from elders-bench.glb",
+  "2426s patch 22 add_model 7 copies of prop heartstream/elders-bench, 1.21 x 3.60 x 1.37 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4 and 3 more",
+  "2428s prop RF_Fix_Slab_1: 1 objects from carving-slab.glb",
+  "2432s patch 23 add_model 2 copies of prop heartstream/carving-slab, 1.80 x 1.54 x 0.84 m: RF_Fix_Slab_1, RF_Fix_Slab_2",
+  "2433s patch 24 add_model 2 copies of prop heartstream/counter-board, 0.89 x 0.48 x 0.08 m: RF_Fix_SlabBoard_1, RF_Fix_SlabBoard_2",
+  "2440s patch 25 add_model 5 copies of prop heartstream/bone-bowl, 0.34 x 0.34 x 0.16 m: RF_Fix_Bowl_1, RF_Fix_Bowl_2, RF_Fix_Bowl_3, RF_Fix_Bowl_4 and 1 more",
+  "2442s prop RF_Fix_Basket_1: 1 objects from gathering-basket.glb",
+  "2453s patch 26 add_model 10 copies of prop heartstream/gathering-basket, 0.58 x 0.58 x 0.55 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3, RF_Fix_Basket_4 and 6 more",
+  "2454s prop RF_Fix_Flakes_1: 1 objects from flake-pile.glb",
+  "2461s patch 27 add_model 10 copies of prop heartstream/flake-pile, 1.10 x 1.08 x 0.49 m: RF_Fix_Flakes_1, RF_Fix_Flakes_2, RF_Fix_Flakes_3, RF_Fix_Flakes_4 and 6 more",
+  "2461s prop RF_Fix_Shard_1: 1 objects from esc_heartstream_bone_shard.glb",
+  "2478s patch 28 add_model 22 copies of trellis esc_heartstream_bone_shard, 0.53 x 0.55 x 0.37 m: RF_Fix_Shard_1, RF_Fix_Shard_2, RF_Fix_Shard_3, RF_Fix_Shard_4 and 18 more",
+  "2518s patch 29 add_model 21 copies of prop heartstream/board-rack, 2.00 x 1.07 x 1.90 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 17 more",
+  "2560s patch 30 add_model 57 copies of prop heartstream/counter-board, 1.28 x 0.63 x 0.12 m: RF_Fix_RackBoard_1, RF_Fix_RackBoard_2, RF_Fix_RackBoard_3, RF_Fix_RackBoard_4 and 53 more",
+  "2569s patch 31 add_model 11 copies of prop heartstream/marrow-lamp, 1.56 x 1.44 x 1.60 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 7 more",
+  "2569s patch 32 light_add RF_Fix_Light_Lamp1 POINT 260",
+  "2569s patch 33 light_add RF_Fix_Light_Lamp2 POINT 260",
+  "2569s patch 34 light_add RF_Fix_Light_Lamp3 POINT 240",
+  "2570s patch 35 light_add RF_Fix_Light_Lamp4 POINT 260",
+  "2570s patch 36 light_add RF_Fix_Light_Lamp5 POINT 240",
+  "2570s patch 37 light_add RF_Fix_Light_Lamp6 POINT 260",
+  "2570s patch 38 light_add RF_Fix_Light_Lamp7 POINT 260",
+  "2570s patch 39 light_add RF_Fix_Light_Lamp8 POINT 260",
+  "2570s patch 40 light_add RF_Fix_Light_Lamp10 POINT 240",
+  "2570s patch 41 light_add RF_Fix_Light_Lamp11 POINT 240",
+  "2571s patch 42 light_add RF_Fix_Light_PillarKey AREA 500",
+  "2571s patch 43 duplicate 1 copies of RF_marrow_caverns_Solid_floor: RF_Fix_PassFloor_1",
+  "2571s patch 44 duplicate 2 copies of RF_marrow_caverns_WallCore_divider-west-south: RF_Fix_PassSide_1, RF_Fix_PassSide_2",
+  "2571s patch 45 duplicate 1 copies of RF_marrow_caverns_WallCore_wall-south-left: RF_Fix_PassEnd_1",
+  "2571s patch 46 duplicate 1 copies of RF_marrow_caverns_Solid_ceiling: RF_Fix_PassRoof_1",
+  "2571s patch 47 light_add RF_Fix_Light_Pass POINT 350",
+  "2585s patch 48 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "2595s patch 49 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "2602s patch 50 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "2610s patch 51 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "2616s patch 52 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted",
+  "2622s patch 53 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted",
+  "2628s patch 54 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted",
+  "2636s patch 55 camera_pose RF_Cam_Story_05_insert: position 1 of 3 accepted",
+  "2642s patch 56 camera_pose RF_Cam_Story_08_low: position 1 of 3 accepted",
+  "2647s patch 57 camera_pose s3_lamps: position 1 of 3 accepted",
+  "2652s patch 58 camera_pose s3_marrow: position 1 of 3 accepted",
+  "2659s patch 59 camera_pose s3_marrow_after: position 1 of 3 accepted",
+  "2659s patch 60 camera_skip RF_Cam_Story_06_insert: top of a stone on bare floor",
+  "2666s patch 61 camera_add RF_Cam_Fix_Aisle: position 1 of 3 accepted",
+  "2666s patch marrow-caverns.json: 62 of 62 ops done, 0 failed",
+  "2667s saved refined.blend: 1264 -> 3762588 triangles, 264 objects added"
+ ]
+}

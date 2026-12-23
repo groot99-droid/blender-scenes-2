@@ -1,0 +1,141 @@
+00:01.223  blend            | Read blend: "/workspace/job/out/esc/heartstream/marrow-caverns/built.blend"
+[rf    0s] built scene: 109 objects, 1264 triangles, 3 cameras
+[rf    0s] esc heartstream/marrow-caverns: interior, 28 pieces, 44 props, 3 scenes, tier 2
+18:32:50 | INFO: Data are loaded, start creating Blender stuff
+18:32:50 | INFO: Blender create Mesh node sleeping-pod
+18:32:51 | INFO: glTF import finished in 0.65s
+[rf   48s] prop RF_marrow_caverns_Prop_pod-next-1: 1 objects from sleeping-pod.glb
+18:32:52 | INFO: Data are loaded, start creating Blender stuff
+18:32:52 | INFO: Blender create Mesh node board-rack
+18:32:52 | INFO: glTF import finished in 0.60s
+[rf   49s] prop RF_marrow_caverns_Prop_rack-1: 1 objects from board-rack.glb
+18:32:53 | INFO: Data are loaded, start creating Blender stuff
+18:32:53 | INFO: Blender create Mesh node membrane-pillar
+18:32:53 | INFO: glTF import finished in 0.69s
+[rf   50s] prop RF_marrow_caverns_Prop_pillar-1: 1 objects from membrane-pillar.glb
+18:32:54 | INFO: Data are loaded, start creating Blender stuff
+18:32:54 | INFO: Blender create Mesh node mark-stone
+18:32:55 | INFO: glTF import finished in 0.88s
+[rf   52s] prop RF_marrow_caverns_Prop_mark-stone: 1 objects from mark-stone.glb
+18:32:55 | INFO: Data are loaded, start creating Blender stuff
+18:32:55 | INFO: Blender create Mesh node counter-board
+18:32:55 | INFO: glTF import finished in 0.78s
+[rf   53s] prop RF_marrow_caverns_Prop_board-group: 1 objects from counter-board.glb
+18:32:56 | INFO: Data are loaded, start creating Blender stuff
+18:32:56 | INFO: Blender create Mesh node marrow-lamp
+18:32:56 | INFO: glTF import finished in 0.59s
+[rf   53s] prop RF_marrow_caverns_Prop_lamp-1: 1 objects from marrow-lamp.glb
+18:32:57 | INFO: Data are loaded, start creating Blender stuff
+18:32:57 | INFO: Blender create Mesh node bone-bowl
+18:32:57 | INFO: glTF import finished in 0.50s
+[rf   54s] prop RF_marrow_caverns_Prop_bowl-alcove: 1 objects from bone-bowl.glb
+18:32:57 | INFO: Data are loaded, start creating Blender stuff
+18:32:57 | INFO: Blender create Mesh node counter-piece
+18:32:58 | INFO: glTF import finished in 0.48s
+[rf   55s] prop RF_marrow_caverns_Prop_piece-1: 1 objects from counter-piece.glb
+[rf   56s] props: 44 swapped, 0 without a usable model
+[rf  452s] story: PROBLEM lore prop chips left out: surface under it steps 116 mm (an edge); surface under it steps 31 mm (an edge); the surface under it is too steep
+[rf  452s] interface: found 0 devices: 
+[rf  452s] storycam: plan: 16 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  454s] storycam: set 60.6 x 40.6 x 12.6 m, interior, floor 0.00; 0 doors, 3 entries, 14 lights, 0 lamps, 0 mirrors
+[rf 2278s] storycam: placed 8 of 16 shots (4404 rays)
+[rf 2380s] checks: 15 cameras looked through, 1 re-aimed, 0 left out
+[rf 2380s] checks: 0 images relinked, 0 missing, 38 objects given a fallback material, 0 black materials
+[rf 2389s] patch 0 duplicate 4 copies of RF_marrow_caverns_PropFit_pod-seat-1: RF_Fix_AlcovePod_1, RF_Fix_AlcovePod_2, RF_Fix_AlcovePod_3, RF_Fix_AlcovePod_4
+[rf 2398s] patch 1 duplicate 6 copies of RF_marrow_caverns_PropFit_pod-next-1: RF_Fix_NextPod_1, RF_Fix_NextPod_2, RF_Fix_NextPod_3, RF_Fix_NextPod_4 and 2 more
+[rf 2398s] patch 2 hide 32 objects with what hangs on them (95): RF_marrow_caverns_PropFit_board-hall-1, RF_marrow_caverns_PropFit_board-hall-2, RF_marrow_caverns_PropFit_board-hall-3, RF_marrow_caverns_PropFit_board-hall-4 and 28 more
+[rf 2398s] patch 3 hide 7 objects with what hangs on them (7): RF_marrow_caverns_Solid_glow-vein-north, RF_marrow_caverns_Solid_glow-vein-west, RF_marrow_caverns_Solid_niche-pier-1, RF_marrow_caverns_Solid_niche-pier-2 and 3 more
+[rf 2398s] patch 4 hide 1 objects with what hangs on them (3): RF_marrow_caverns_PropFit_bowl-alcove
+[rf 2398s] patch 5 light_set RF_marrow_caverns_Practical_lamp-1, RF_marrow_caverns_Practical_lamp-2, RF_marrow_caverns_Practical_lamp-3, RF_marrow_caverns_Practical_lamp-4 and 4 more
+[rf 2398s] patch 6 light_set lt-s3_marrow-glow-east, lt-s3_marrow-glow-main, lt-s3_marrow-glow-west, lt-s3_lamps-glow-east and 2 more
+[rf 2398s] patch 7 light_set lt-s3_marrow_after-glow-east, lt-s3_marrow_after-glow-main, lt-s3_marrow_after-glow-west
+[rf 2398s] patch 8 light_set lt-s3_lamps-lamps-east, lt-s3_lamps-lamps-west, lt-s3_marrow-lamps-east, lt-s3_marrow-lamps-west and 2 more
+[rf 2398s] patch 9 move RF_marrow_caverns_Solid_puddle-east, RF_marrow_caverns_Solid_puddle-main, RF_marrow_caverns_Solid_puddle-west by [0, 0, 0.03]
+[rf 2398s] patch 10 material_new RF_Fix_PoolWater on RF_marrow_caverns_Solid_puddle-east, RF_marrow_caverns_Solid_puddle-main, RF_marrow_caverns_Solid_puddle-west
+19:12:01 | INFO: Data are loaded, start creating Blender stuff
+19:12:01 | INFO: Blender create Mesh node river-boulder
+19:12:02 | INFO: glTF import finished in 1.33s
+[rf 2400s] prop RF_Fix_RimStone_1: 1 objects from river-boulder.glb
+[rf 2405s] patch 11 add_model 33 copies of prop heartstream/river-boulder, 0.85 x 0.85 x 0.78 m: RF_Fix_RimStone_1, RF_Fix_RimStone_2, RF_Fix_RimStone_3, RF_Fix_RimStone_4 and 29 more
+[rf 2408s] patch 12 add_model 20 copies of prop heartstream/river-boulder, 2.70 x 2.69 x 2.47 m: RF_Fix_WallStone_1, RF_Fix_WallStone_2, RF_Fix_WallStone_3, RF_Fix_WallStone_4 and 16 more
+[rf 2408s] patch 13 material_assign MAT_rf_heartstream_marrow_floor_bone on RF_marrow_caverns_Solid_floor, RF_Fix_RimStone_10_river-boulder, RF_Fix_RimStone_11_river-boulder, RF_Fix_RimStone_12_river-boulder and 50 more
+[rf 2409s] patch 14 add_model 9 copies of prop heartstream/membrane-pillar, 4.42 x 4.22 x 6.40 m: RF_Fix_ColumnFoot_1, RF_Fix_ColumnFoot_2, RF_Fix_ColumnFoot_3, RF_Fix_ColumnFoot_4 and 5 more
+[rf 2410s] patch 15 add_model 1 copies of prop heartstream/membrane-pillar, 4.42 x 4.22 x 6.40 m: RF_Fix_ColumnHead_1
+[rf 2410s] patch 16 rotate RF_Fix_ColumnHead_1 euler [180, 0, 30]
+[rf 2410s] patch 17 duplicate 8 copies of RF_Fix_ColumnHead_1: RF_Fix_ColumnHeads_1, RF_Fix_ColumnHeads_2, RF_Fix_ColumnHeads_3, RF_Fix_ColumnHeads_4 and 4 more
+[rf 2410s] patch 18 add_model 4 copies of prop heartstream/membrane-pillar, 2.35 x 2.24 x 3.40 m: RF_Fix_AlcovePillar_1, RF_Fix_AlcovePillar_2, RF_Fix_AlcovePillar_3, RF_Fix_AlcovePillar_4
+19:12:13 | INFO: Data are loaded, start creating Blender stuff
+19:12:13 | INFO: Blender create Mesh node resonant-growth
+19:12:14 | INFO: glTF import finished in 0.96s
+[rf 2411s] prop RF_Fix_GrowthBig_1: 1 objects from resonant-growth.glb
+[rf 2413s] patch 19 add_model 10 copies of prop heartstream/resonant-growth, 2.98 x 3.00 x 4.40 m: RF_Fix_GrowthBig_1, RF_Fix_GrowthBig_2, RF_Fix_GrowthBig_3, RF_Fix_GrowthBig_4 and 6 more
+[rf 2415s] patch 20 add_model 10 copies of prop heartstream/resonant-growth, 1.56 x 1.57 x 2.30 m: RF_Fix_GrowthMid_1, RF_Fix_GrowthMid_2, RF_Fix_GrowthMid_3, RF_Fix_GrowthMid_4 and 6 more
+[rf 2417s] patch 21 add_model 10 copies of prop heartstream/resonant-growth, 0.81 x 0.82 x 1.20 m: RF_Fix_GrowthSmall_1, RF_Fix_GrowthSmall_2, RF_Fix_GrowthSmall_3, RF_Fix_GrowthSmall_4 and 6 more
+19:12:20 | INFO: Data are loaded, start creating Blender stuff
+19:12:20 | INFO: Blender create Mesh node elders-bench
+19:12:21 | INFO: glTF import finished in 1.52s
+[rf 2418s] prop RF_Fix_Bench_1: 1 objects from elders-bench.glb
+[rf 2426s] patch 22 add_model 7 copies of prop heartstream/elders-bench, 1.21 x 3.60 x 1.37 m: RF_Fix_Bench_1, RF_Fix_Bench_2, RF_Fix_Bench_3, RF_Fix_Bench_4 and 3 more
+19:12:29 | INFO: Data are loaded, start creating Blender stuff
+19:12:29 | INFO: Blender create Mesh node carving-slab
+19:12:30 | INFO: glTF import finished in 1.21s
+[rf 2428s] prop RF_Fix_Slab_1: 1 objects from carving-slab.glb
+[rf 2432s] patch 23 add_model 2 copies of prop heartstream/carving-slab, 1.80 x 1.54 x 0.84 m: RF_Fix_Slab_1, RF_Fix_Slab_2
+[rf 2433s] patch 24 add_model 2 copies of prop heartstream/counter-board, 0.89 x 0.48 x 0.08 m: RF_Fix_SlabBoard_1, RF_Fix_SlabBoard_2
+[rf 2440s] patch 25 add_model 5 copies of prop heartstream/bone-bowl, 0.34 x 0.34 x 0.16 m: RF_Fix_Bowl_1, RF_Fix_Bowl_2, RF_Fix_Bowl_3, RF_Fix_Bowl_4 and 1 more
+19:12:43 | INFO: Data are loaded, start creating Blender stuff
+19:12:43 | INFO: Blender create Mesh node gathering-basket
+19:12:44 | INFO: glTF import finished in 1.33s
+[rf 2442s] prop RF_Fix_Basket_1: 1 objects from gathering-basket.glb
+[rf 2453s] patch 26 add_model 10 copies of prop heartstream/gathering-basket, 0.58 x 0.58 x 0.55 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3, RF_Fix_Basket_4 and 6 more
+19:12:56 | INFO: Data are loaded, start creating Blender stuff
+19:12:56 | INFO: Blender create Mesh node flake-pile
+19:12:57 | INFO: glTF import finished in 0.67s
+[rf 2454s] prop RF_Fix_Flakes_1: 1 objects from flake-pile.glb
+[rf 2461s] patch 27 add_model 10 copies of prop heartstream/flake-pile, 1.10 x 1.08 x 0.49 m: RF_Fix_Flakes_1, RF_Fix_Flakes_2, RF_Fix_Flakes_3, RF_Fix_Flakes_4 and 6 more
+19:13:04 | INFO: Data are loaded, start creating Blender stuff
+19:13:04 | INFO: Blender create Mesh node esc_heartstream_bone_shard
+19:13:04 | INFO: glTF import finished in 0.58s
+[rf 2461s] prop RF_Fix_Shard_1: 1 objects from esc_heartstream_bone_shard.glb
+[rf 2478s] patch 28 add_model 22 copies of trellis esc_heartstream_bone_shard, 0.53 x 0.55 x 0.37 m: RF_Fix_Shard_1, RF_Fix_Shard_2, RF_Fix_Shard_3, RF_Fix_Shard_4 and 18 more
+[rf 2518s] patch 29 add_model 21 copies of prop heartstream/board-rack, 2.00 x 1.07 x 1.90 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 17 more
+[rf 2560s] patch 30 add_model 57 copies of prop heartstream/counter-board, 1.28 x 0.63 x 0.12 m: RF_Fix_RackBoard_1, RF_Fix_RackBoard_2, RF_Fix_RackBoard_3, RF_Fix_RackBoard_4 and 53 more
+[rf 2569s] patch 31 add_model 11 copies of prop heartstream/marrow-lamp, 1.56 x 1.44 x 1.60 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 7 more
+[rf 2569s] patch 32 light_add RF_Fix_Light_Lamp1 POINT 260
+[rf 2569s] patch 33 light_add RF_Fix_Light_Lamp2 POINT 260
+[rf 2569s] patch 34 light_add RF_Fix_Light_Lamp3 POINT 240
+[rf 2570s] patch 35 light_add RF_Fix_Light_Lamp4 POINT 260
+[rf 2570s] patch 36 light_add RF_Fix_Light_Lamp5 POINT 240
+[rf 2570s] patch 37 light_add RF_Fix_Light_Lamp6 POINT 260
+[rf 2570s] patch 38 light_add RF_Fix_Light_Lamp7 POINT 260
+[rf 2570s] patch 39 light_add RF_Fix_Light_Lamp8 POINT 260
+[rf 2570s] patch 40 light_add RF_Fix_Light_Lamp10 POINT 240
+[rf 2570s] patch 41 light_add RF_Fix_Light_Lamp11 POINT 240
+[rf 2571s] patch 42 light_add RF_Fix_Light_PillarKey AREA 500
+[rf 2571s] patch 43 duplicate 1 copies of RF_marrow_caverns_Solid_floor: RF_Fix_PassFloor_1
+[rf 2571s] patch 44 duplicate 2 copies of RF_marrow_caverns_WallCore_divider-west-south: RF_Fix_PassSide_1, RF_Fix_PassSide_2
+[rf 2571s] patch 45 duplicate 1 copies of RF_marrow_caverns_WallCore_wall-south-left: RF_Fix_PassEnd_1
+[rf 2571s] patch 46 duplicate 1 copies of RF_marrow_caverns_Solid_ceiling: RF_Fix_PassRoof_1
+[rf 2571s] patch 47 light_add RF_Fix_Light_Pass POINT 350
+[rf 2585s] patch 48 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf 2595s] patch 49 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf 2602s] patch 50 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf 2610s] patch 51 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf 2616s] patch 52 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf 2622s] patch 53 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted
+[rf 2628s] patch 54 camera_pose RF_Cam_Story_04_low: position 1 of 3 accepted
+[rf 2636s] patch 55 camera_pose RF_Cam_Story_05_insert: position 1 of 3 accepted
+[rf 2642s] patch 56 camera_pose RF_Cam_Story_08_low: position 1 of 3 accepted
+[rf 2647s] patch 57 camera_pose s3_lamps: position 1 of 3 accepted
+[rf 2652s] patch 58 camera_pose s3_marrow: position 1 of 3 accepted
+[rf 2659s] patch 59 camera_pose s3_marrow_after: position 1 of 3 accepted
+[rf 2659s] patch 60 camera_skip RF_Cam_Story_06_insert: top of a stone on bare floor
+[rf 2666s] patch 61 camera_add RF_Cam_Fix_Aisle: position 1 of 3 accepted
+[rf 2666s] patch marrow-caverns.json: 62 of 62 ops done, 0 failed
+Info: Packed 3 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 2667s] saved refined.blend: 1264 -> 3762588 triangles, 264 objects added
+[rf 2667s] REFINE OK heartstream/marrow-caverns in 2667s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
