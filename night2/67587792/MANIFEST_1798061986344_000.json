@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/pal_gallows/logs/sheet.log",
+"size": 170,
+"sha256": "9f99d70af5cdd2aeadb6ba7fb25037b5a8312ff9fef4e05a7243a1780978a631",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/logs/stills_final.log",
+"size": 2691,
+"sha256": "a6b7245595b8a3b0e97a594b931a0cc01960533abe42d1a1adb03d76969965c7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/pal_gallows.final.ok",
+"size": 70,
+"sha256": "89293b3a734048506b09286f24570f3a8de95817218a57de5b53a5e60a6934cf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/sheet.jpg",
+"size": 1102147,
+"sha256": "e92a98d17a74091920cf0126200c5b9c9862ea8f6b22c564ffa63e7a33873d1c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_01_the_square_at_the_turning.jpg",
+"size": 397479,
+"sha256": "ec98b5a635ed04f228ec869a119503a693989a2e07811bc3769107442aef6dc3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_02_cloches_by_size.jpg",
+"size": 378969,
+"sha256": "b40f84ce0de1403467dbe1de06b7cadfbe309ddb3cdb241d5750979fea2c280e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_03_the_iron_cloche.jpg",
+"size": 367035,
+"sha256": "78f1a6caba04f5c5e6b59bd86b28d9947f200178acb1a7488c9acfdf145da3f3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_04_the_menu.jpg",
+"size": 226864,
+"sha256": "ebb4a0eb8a0e25c6afb81350a81d4db921afc6d36ca0ba298d3b5e12767d7faf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_05_the_half_moon.jpg",
+"size": 317497,
+"sha256": "4837b1f1fc7f081218e523ca0d650d6975c4fed570aa6418a7ae8dd90ea88f27",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_06_the_rope.jpg",
+"size": 316910,
+"sha256": "7a9c8834727397079a15a355eb95cf3f0823cb78d1c43793bbe7d1e699587c01",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_07_the_chalk_line.jpg",
+"size": 498102,
+"sha256": "453e05d58d721f0e41328b3f3ac829b6bfeca8fa52d5fc980dbce90e1c164970",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_08_from_the_gallery.jpg",
+"size": 527058,
+"sha256": "a4138ad9ecc4be1e54898840d9ae12d7681d49594d4d44c3210626749a7a6ffd",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_09_the_doors_open.jpg",
+"size": 355626,
+"sha256": "1a0b18f004ce888548882cbdfabc5e12a9750e5865423dacaa074b46cdbb3353",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/RF_Cam_10_1793_the_committee.jpg",
+"size": 481833,
+"sha256": "3348b7ff34e06daae001c6142b8f3163077d81310f471d5eeb02d3470fab45d8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_gallows/stills_final/stills.json",
+"size": 1480,
+"sha256": "85276e0a4242a8b1e85c64ebf9ac2ca58c5e86aac97bdbdb1f555174f23f89e0",
+"parts": 0
+}
+]
