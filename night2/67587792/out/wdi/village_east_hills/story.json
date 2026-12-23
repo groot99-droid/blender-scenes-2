@@ -1,0 +1,107 @@
+{
+ "scene": "village_east_hills",
+ "family": "village",
+ "props": [
+  {
+   "id": "reward",
+   "make": "bill",
+   "why": "the reward bill",
+   "invented": true,
+   "status": "rejected: pen 25.32 mm into Frostbound_Outpost@0.001, gap 0.0 mm",
+   "contact": {
+    "pen_mm": 25.32,
+    "gap_mm": 0.0,
+    "against": "Frostbound_Outpost@0.001"
+   },
+   "at": [
+    158.051,
+    31.916,
+    18.002
+   ],
+   "objects": 1
+  },
+  {
+   "id": "prints",
+   "make": "prints",
+   "why": "prints toward the Outpost",
+   "invented": false,
+   "status": "lost",
+   "contact": null,
+   "at": [
+    140.638,
+    21.129,
+    0.0
+   ],
+   "objects": 8
+  }
+ ],
+ "lost": [
+  {
+   "id": "reward",
+   "why": "rejected: pen 25.32 mm into Frostbound_Outpost@0.001, gap 0.0 mm"
+  },
+  {
+   "id": "prints",
+   "why": "lost"
+  }
+ ],
+ "beats": [
+  {
+   "id": "reward",
+   "what": "The reward bill for the Vane strongbox on the stile.",
+   "kind": "insert",
+   "status": "focus not found"
+  },
+  {
+   "id": "trestle",
+   "what": "The broken trestle: the line is down.",
+   "kind": [
+    "low",
+    "silhouette"
+   ],
+   "status": "planned",
+   "names": [
+    "broken_trestle@0.001"
+   ]
+  },
+  {
+   "id": "outpost",
+   "what": "The outlaws' Outpost on the hill.",
+   "kind": "reveal",
+   "status": "planned",
+   "names": [
+    "Frostbound_Outpost@0.001"
+   ]
+  },
+  {
+   "id": "prints",
+   "what": "Prints up from the stile toward the Outpost.",
+   "kind": "leading",
+   "status": "focus not found"
+  },
+  {
+   "id": "stile",
+   "what": "The outlaws' stile.",
+   "kind": "ots",
+   "status": "planned",
+   "names": []
+  }
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Story_03_silhouette",
+  "RF_Cam_Story_04_reveal",
+  "RF_Cam_Story_05_ots"
+ ],
+ "interface": {
+  "status": "surveyed",
+  "found": [],
+  "applied": [],
+  "note": "HollowMere is 1893: no screens, keypads or switches; interface presets left unapplied, period dials built instead"
+ },
+ "retouched": [],
+ "backings": [],
+ "cleared": [],
+ "story": "Over the outlaws' stile and the beck gate into the hills: the Outpost where the outlaws hole up, the broken trestle (the line is down: the way out of town is cut) and the Old Rising Gate. The Bandit's road out with the Vane strongbox ran this way to the sea."
+}

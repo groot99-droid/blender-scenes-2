@@ -1,0 +1,28 @@
+00:00.522  blend            | Read blend: "/workspace/job/out/wdi/village_east_hills/refined.blend"
+/workspace/job/refine/cast.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m.use_nodes or m.node_tree is None:
+[cast] set: 1639 objects, 1515 render-visible, 126 hidden from rays
+21:04:52 | INFO: Data are loaded, start creating Blender stuff
+21:04:52 | INFO: Blender create Mesh node geometry_0
+21:04:53 | INFO: glTF import finished in 0.54s
+[rf    1s] prop RF_Cast_01_bandit: 3 objects from bandit.glb
+[cast] obstacles: 11075 meshes and instances
+/workspace/job/refine/cast.py:1539: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mt is None or not mt.use_nodes:
+/workspace/job/refine/cast.py:1134: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat is None or not mat.use_nodes or mat.get("rf_cast_look"):
+[cast] member 1 bandit: placed 
+Info: No new files have been packed
+Info: Saved copy as "cast.blend"
+[cast] saved /workspace/job/out/wdi/village_east_hills/cast.blend
+00:38.691  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[cast] render on ['NVIDIA GeForce RTX 3090']
+01:45.670  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_cast/RF_Cam_Cast_01.jpg'
+[cast] RENDERED RF_Cam_Cast_01 in 67s
+02:34.948  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_cast/RF_Cam_Wide.jpg'
+[cast] RENDERED RF_Cam_Wide in 49s
+03:56.520  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_cast/RF_Cam_Entrance.jpg'
+[cast] RENDERED RF_Cam_Entrance in 82s
+05:12.824  render           | Saved: '/workspace/job/out/wdi/village_east_hills/stills_cast/RF_Cam_Story_03_silhouette.jpg'
+[cast] RENDERED RF_Cam_Story_03_silhouette in 76s
+CAST DONE 1 placed, 0 dropped, 4 stills

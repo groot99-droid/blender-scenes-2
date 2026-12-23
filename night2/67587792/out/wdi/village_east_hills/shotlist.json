@@ -1,0 +1,246 @@
+{
+ "scene": "village_east_hills",
+ "kept": [
+  "HM_StillCam",
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "shot": 1,
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: The East Hills, its geography and ways out.",
+   "lens_mm": 22,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -0.784,
+    -33.0,
+    11.22
+   ],
+   "look_at": [
+    -0.784,
+    110.509,
+    7.62
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out.",
+   "subject": "the set",
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 9,
+    "near": 99.0,
+    "share": 0.0,
+    "blank_top": 0.14,
+    "openness": 3.9,
+    "pitch": -1.4,
+    "up_m": 13.12,
+    "lens": 22,
+    "foreground": 0.13,
+    "lit": 0.93
+   },
+   "score": 12.68,
+   "candidates": 32,
+   "status": "storycam: placed"
+  },
+  {
+   "camera": "RF_Cam_Story_02_low",
+   "kind": "low",
+   "beat": "trestle",
+   "what": "The broken trestle: the line is down.",
+   "lens_mm": 18.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    182.214,
+    15.871,
+    19.821
+   ],
+   "look_at": [
+    188.001,
+    -0.029,
+    18.018
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale. (aimed at the beat's own subject)",
+   "subject": "trestle",
+   "subject_box": [
+    [
+     180.371,
+     -16.474,
+     9.671
+    ],
+    [
+     195.631,
+     16.416,
+     26.026
+    ]
+   ],
+   "frame_share": 0.721,
+   "checks": {
+    "vis": 0.86,
+    "share": 0.721,
+    "foreground": 0.0,
+    "sky": 0.29,
+    "near": 0.42
+   },
+   "score": 3.25,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.67
+  },
+  {
+   "camera": "RF_Cam_Story_03_silhouette",
+   "kind": "silhouette",
+   "beat": "trestle",
+   "what": "The broken trestle: the line is down.",
+   "lens_mm": 35.2,
+   "fstop": 4.0,
+   "focus_m": 98.43,
+   "location": [
+    102.379,
+    -48.111,
+    11.109
+   ],
+   "look_at": [
+    188.001,
+    -0.029,
+    17.849
+   ],
+   "roll_deg": 0.0,
+   "why": "Silhouette: the subject dark against its light. (aimed at the beat's own subject)",
+   "subject": "trestle",
+   "subject_box": [
+    [
+     180.371,
+     -16.474,
+     9.671
+    ],
+    [
+     195.631,
+     16.416,
+     26.026
+    ]
+   ],
+   "frame_share": 0.122,
+   "checks": {
+    "vis": 0.71,
+    "share": 0.122,
+    "foreground": 0.18,
+    "sky": 0.32,
+    "near": 99.0
+   },
+   "score": 3.5,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": null
+  },
+  {
+   "camera": "RF_Cam_Story_04_reveal",
+   "kind": "reveal",
+   "beat": "outpost",
+   "what": "The outlaws' Outpost on the hill.",
+   "lens_mm": 28.0,
+   "fstop": 4.0,
+   "focus_m": 76.054,
+   "location": [
+    228.378,
+    72.542,
+    37.872
+   ],
+   "look_at": [
+    165.973,
+    32.016,
+    22.138
+   ],
+   "roll_deg": 0.0,
+   "why": "Reveal: the subject framed through a doorway, gap or foreground shape. (aimed at the beat's own subject)",
+   "subject": "outpost",
+   "subject_box": [
+    [
+     155.36,
+     21.818,
+     16.275
+    ],
+    [
+     176.586,
+     42.213,
+     28.002
+    ]
+   ],
+   "frame_share": 0.098,
+   "checks": {
+    "vis": 0.57,
+    "share": 0.098,
+    "foreground": 0.39,
+    "sky": 0.25,
+    "near": 1.55
+   },
+   "score": 2.44,
+   "candidates": 88,
+   "status": "placed (aimed)",
+   "lit_share": 0.82
+  },
+  {
+   "camera": "RF_Cam_Story_05_ots",
+   "kind": "ots",
+   "beat": "stile",
+   "what": "The outlaws' stile.",
+   "lens_mm": 41.0,
+   "fstop": 2.8,
+   "focus_m": 11.506,
+   "location": [
+    134.403,
+    30.229,
+    10.78
+   ],
+   "look_at": [
+    131.585,
+    19.075,
+    10.944
+   ],
+   "roll_deg": 0.0,
+   "why": "Over the shoulder toward the way on: anticipation of what comes through. (aimed at the beat's own subject)",
+   "subject": "stile",
+   "subject_box": [
+    [
+     129.0,
+     18.6,
+     9.944
+    ],
+    [
+     131.0,
+     20.6,
+     11.944
+    ]
+   ],
+   "frame_share": 0.106,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.106,
+    "foreground": 0.0,
+    "sky": 0.39,
+    "near": 1.5
+   },
+   "score": 4.49,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.57
+  },
+  {
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first thing a visitor sees of The East Hills.",
+   "status": "storycam: not placed: foreground covers 42% of the frame x4, foreground covers 40% of the frame x4, against or inside geometry x1",
+   "candidates": 18
+  }
+ ],
+ "kickers": [],
+ "total_rf_cameras": 9
+}

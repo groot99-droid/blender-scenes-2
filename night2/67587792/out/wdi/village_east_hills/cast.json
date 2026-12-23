@@ -1,0 +1,112 @@
+{
+ "project": "wdi",
+ "family": "village",
+ "scene": "village_east_hills",
+ "status": "ok",
+ "blend": "/workspace/job/out/wdi/village_east_hills/refined.blend",
+ "table": "/workspace/job/refine/cast/wdi.json",
+ "started": "2026-12-23 21:04:51",
+ "members": [
+  {
+   "n": 1,
+   "id": "bandit",
+   "who": "the Bandit",
+   "model": "wdi_char/bandit",
+   "beat": "outpost",
+   "lore": "village/story/village_east_hills.json: 'the Outpost where the outlaws hole up ... The Bandit's road out with the Vane strongbox ran this way to the sea'",
+   "doing": "at the outlaws' Outpost, watching the road",
+   "stray_bones": {},
+   "hem_verts_to_shins": 0,
+   "rig": {
+    "bones": 44,
+    "roles": 14,
+    "missing": [],
+    "capes": [],
+    "forward_from": "foot mesh",
+    "followers": 1,
+    "skirt": [],
+    "head": "spine.005",
+    "spine": "spine.001",
+    "clips": [
+     "Running",
+     "Walking"
+    ]
+   },
+   "target": "{'model': 'Frostbound_Outpost'}",
+   "beat_focus": [
+    165.97,
+    32.02,
+    22.14
+   ],
+   "placed_at": [
+    157.355,
+    32.016,
+    16.611
+   ],
+   "yaw": 87.3,
+   "tries": 1,
+   "floor_z": 16.516,
+   "feet_gap_mm": 2.0,
+   "touch": null,
+   "status": "placed",
+   "pose": "stand",
+   "flecks_fixed": 0,
+   "texels_padded": 274715,
+   "film_look": 1,
+   "key_light": {
+    "name": "RF_Cast_01_Key",
+    "energy": 40,
+    "linked_to_member_only": true,
+    "at": [
+     158.39,
+     32.87,
+     18.19
+    ]
+   },
+   "camera": {
+    "name": "RF_Cam_Cast_01",
+    "lens": 22.0,
+    "dist": 1.9,
+    "angle": 60,
+    "at": [
+     158.37,
+     33.7,
+     18.06
+    ]
+   },
+   "root": "RF_Cast_01_bandit"
+  }
+ ],
+ "placed": 1,
+ "dropped": 0,
+ "cameras": {
+  "cast": [
+   "RF_Cam_Cast_01"
+  ],
+  "existing_seeing_cast": [
+   "RF_Cam_Wide",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_03_silhouette"
+  ],
+  "test": []
+ },
+ "cast_blend": "/workspace/job/out/wdi/village_east_hills/cast.blend",
+ "stills": [
+  "RF_Cam_Cast_01",
+  "RF_Cam_Wide",
+  "RF_Cam_Entrance",
+  "RF_Cam_Story_03_silhouette"
+ ],
+ "seconds": 309.8,
+ "log": [
+  "0s set: 1639 objects, 1515 render-visible, 126 hidden from rays",
+  "4s obstacles: 11075 meshes and instances",
+  "30s member 1 bandit: placed ",
+  "35s saved /workspace/job/out/wdi/village_east_hills/cast.blend",
+  "36s render on ['NVIDIA GeForce RTX 3090']",
+  "103s RENDERED RF_Cam_Cast_01 in 67s",
+  "152s RENDERED RF_Cam_Wide in 49s",
+  "233s RENDERED RF_Cam_Entrance in 82s",
+  "310s RENDERED RF_Cam_Story_03_silhouette in 76s"
+ ]
+}
