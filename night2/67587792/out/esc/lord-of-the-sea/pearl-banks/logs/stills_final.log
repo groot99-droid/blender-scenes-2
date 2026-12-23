@@ -1,0 +1,29 @@
+00:00.661  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/pearl-banks/refined.blend"
+00:01.211  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:03.935  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+00:53.590  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 52s
+00:54.828  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+01:02.142  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 9s
+SKIPPED RF_Cam_Story_01_high: view: one object (RF_pearl_banks_Sea_shallows) fills 99% of the frame
+01:03.894  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+01:58.522  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 57s
+02:01.292  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+02:58.905  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 60s
+03:01.111  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+03:45.928  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 47s
+03:48.626  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+04:30.529  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 45s
+04:32.442  render           | Saved: '/tmp/cat_probe_ab9nk_m8/probe.jpg'
+05:15.065  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final/s-pearl-banks.jpg'
+RENDERED s-pearl-banks in 45s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/pearl-banks/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
