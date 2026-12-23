@@ -1,0 +1,53 @@
+00:01.810  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/boat-cabin/refined.blend"
+00:04.923  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:17.442  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+01:13.264  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 68s
+01:19.714  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+02:28.191  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 75s
+02:33.238  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+03:58.349  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 90s
+04:06.125  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+05:38.765  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 101s
+05:45.596  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+07:10.238  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 91s
+SKIPPED RF_Cam_Story_04_insert: fix: bare boards
+07:13.175  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+08:23.190  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 73s
+08:29.097  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+09:59.374  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 96s
+10:06.928  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+11:05.252  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 66s
+11:14.460  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+12:13.283  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 68s
+12:20.300  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+13:25.448  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 72s
+13:31.403  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+14:40.329  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-dawn.jpg'
+RENDERED s-cabin-dawn in 75s
+14:46.534  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+15:51.043  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-princess.jpg'
+RENDERED s-cabin-princess in 71s
+15:55.694  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+16:47.389  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-tally.jpg'
+RENDERED s-cabin-tally in 56s
+16:51.829  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+18:21.851  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-chart-table.jpg'
+RENDERED s-chart-table in 95s
+18:28.285  render           | Saved: '/tmp/cat_probe_fv8h_iwx/probe.jpg'
+19:52.345  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-the-inventory.jpg'
+RENDERED s-the-inventory in 90s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/boat-cabin/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

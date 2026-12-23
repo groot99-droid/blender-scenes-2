@@ -1,0 +1,158 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/boat-cabin.ok",
+"size": 142,
+"sha256": "4b49e4e696a9144aef4573b0b3574a2ef0803bd4e648f2daa4a34ae3dd815308",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/logs/refine.log",
+"size": 9590,
+"sha256": "2f0ba43346875bbeeec9ba6b61aa83af9d30513d720bac94ca326c3c6a681953",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/logs/sheet_r1.log",
+"size": 188,
+"sha256": "2da2487b4ee5aaaba3eb8220d19da6ab8fd0a67631247213e8ac3c45a8664feb",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/logs/stills_r1.log",
+"size": 3887,
+"sha256": "f13a247c202183765b202fa881e6f996f573f4764ca4701d8b900c23953be8e8",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/refine.json",
+"size": 29634,
+"sha256": "e7df4e465428e4aebd8629a05c0edea76e059675a27419d46f933f462184c947",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/refined.blend",
+"size": 106711994,
+"sha256": "6346665c2712e01809c9921a6088022fe4feb00ffa90281ee2fc78f211b61dca",
+"parts": 2
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/sheet_r1.jpg",
+"size": 1821876,
+"sha256": "64c0706cf3e4c8ffe50648b001a9199991ed63235b3639354801da66b360eeb2",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/shotlist.json",
+"size": 7434,
+"sha256": "0b42e36ff794863dea702abbb96344cd834a8efdd21c3f0cf0a22f05f63b5f11",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Detail.jpg",
+"size": 322514,
+"sha256": "79ac50e207958b18475dd01fcc6a4232a856266ff9ce30525df6220acc621daf",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Entrance.jpg",
+"size": 424395,
+"sha256": "75be54eb79f63f639f2695247c9b48bb0dee23636c289a690a938f72e88218ae",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 436390,
+"sha256": "a544b9d6f5244a9a52ee19b6b2993666f8e07d15c5eacaac624bf5036399e1fb",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 437824,
+"sha256": "62a94d26e778a106f2e55b7290e37f15cb63ae33876c97e0c41402bad9f28917",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 235713,
+"sha256": "c98cc7df5479bc94cae7178d12c4c5fda42a7b5a6e6e7b37f50132ecd9d937c7",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 394283,
+"sha256": "1aecb1229f5af8a2a38b61e1277e9d4a022ec1f089e708f483f57d359161cc92",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 315665,
+"sha256": "b7ea34595bd00d6afbc0744ef4ef5b55118f7be1fd68ac143cfa3766b26fe034",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 331084,
+"sha256": "3941482b78b344d7e60f9f841708b152e27d9e5cc46c89182023303fd47c0cf2",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Story_08_insert.jpg",
+"size": 246362,
+"sha256": "25b292056a58c516abf294f2807aa7c64692cfa22d773133934b15d922b53df4",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/RF_Cam_Wide.jpg",
+"size": 509637,
+"sha256": "798dea22088628fd4ffac1acb36f3ad2845c5b9f596ffb40ea6dd1d4f3dc06f2",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-dawn.jpg",
+"size": 460249,
+"sha256": "21bea6acc755a1905b776060924a4498313998f3293b447328efa8a551d87844",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-princess.jpg",
+"size": 494480,
+"sha256": "cf798559977b28799f7db8bb1405b961c5acd399e2be6408cefa86032879df82",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-cabin-tally.jpg",
+"size": 487260,
+"sha256": "1dcaa67421649fba68c2f61ca620067cf6896747f05d4887b53cdb7f68011bf1",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-chart-table.jpg",
+"size": 488416,
+"sha256": "ebde1e876e13468f1ef50b530cf386605f3cb328aa04696c2f3e1b95c59ee6ed",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/s-the-inventory.jpg",
+"size": 455722,
+"sha256": "ccb52336b86e46855552358e143772e497b2b7eedfb990f168ce6f921acec6cf",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/stills_r1/stills.json",
+"size": 2280,
+"sha256": "d9a2d4e99f6089fdbdbecc38e0f8d81fcff23ccd45611a18bef579d8948b99d5",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/boat-cabin/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

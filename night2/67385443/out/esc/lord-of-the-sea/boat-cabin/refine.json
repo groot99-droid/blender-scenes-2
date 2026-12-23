@@ -1,0 +1,1055 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "esc",
+ "project_name": "esc-ZINE99",
+ "family": "lord-of-the-sea",
+ "scene": "lord-of-the-sea/boat-cabin",
+ "tag": "boat_cabin",
+ "tier": 1,
+ "built": "/workspace/job/out/esc/lord-of-the-sea/boat-cabin/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 17:45:56",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 119.0,
+  "measure_after": 0.2,
+  "checks": 27.6,
+  "patch": 16.6,
+  "pack": 0.1,
+  "save": 1.0,
+  "total": 165.0
+ },
+ "tris_before": {
+  "objects": 42,
+  "tris": 616,
+  "tris_with_instances": 616
+ },
+ "script": "/workspace/job/refine/esc/lord_of_the_sea/refine_lord_of_the_sea.py",
+ "refine": {
+  "fits": {
+   "chart-table": {
+    "model_dims_m": [
+     1.4,
+     0.946,
+     1.373
+    ],
+    "box_m": [
+     1.4,
+     0.9,
+     0.95
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.8698,
+    "worst_side_ratio": 1.26
+   },
+   "rope-coil": {
+    "model_dims_m": [
+     0.6,
+     0.57,
+     0.066
+    ],
+    "box_m": [
+     0.6,
+     0.6,
+     0.2
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.4711,
+    "worst_side_ratio": 2.06
+   },
+   "strongbox": {
+    "model_dims_m": [
+     0.5,
+     0.499,
+     0.403
+    ],
+    "box_m": [
+     0.5,
+     0.35,
+     0.3
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.805,
+    "worst_side_ratio": 1.24
+   },
+   "rum-bottle-3": {
+    "model_dims_m": [
+     0.158,
+     0.123,
+     0.32
+    ],
+    "box_m": [
+     0.09,
+     0.09,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.75
+   },
+   "rum-bottle-1": {
+    "model_dims_m": [
+     0.158,
+     0.123,
+     0.32
+    ],
+    "box_m": [
+     0.09,
+     0.09,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.75
+   },
+   "rum-bottle-2": {
+    "model_dims_m": [
+     0.158,
+     0.123,
+     0.32
+    ],
+    "box_m": [
+     0.09,
+     0.09,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.75
+   },
+   "harbour-book": {
+    "model_dims_m": [
+     1.005,
+     1.174,
+     0.4
+    ],
+    "box_m": [
+     0.3,
+     0.06,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     90,
+     0,
+     0
+    ],
+    "scale": 0.3406,
+    "worst_side_ratio": 1.51
+   },
+   "dividers": {
+    "model_dims_m": [
+     0.941,
+     0.335,
+     0.18
+    ],
+    "box_m": [
+     0.04,
+     0.02,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     0,
+     90,
+     90
+    ],
+    "scale": 0.1913,
+    "worst_side_ratio": 1.6
+   },
+   "rum-bottle-shelf": {
+    "model_dims_m": [
+     0.158,
+     0.123,
+     0.32
+    ],
+    "box_m": [
+     0.09,
+     0.09,
+     0.32
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.75
+   },
+   "tea-caddy-2": {
+    "model_dims_m": [
+     0.173,
+     0.161,
+     0.18
+    ],
+    "box_m": [
+     0.14,
+     0.14,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.23
+   },
+   "tea-caddy": {
+    "model_dims_m": [
+     0.173,
+     0.161,
+     0.18
+    ],
+    "box_m": [
+     0.14,
+     0.14,
+     0.18
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.23
+   },
+   "lantern": {
+    "model_dims_m": [
+     0.213,
+     0.225,
+     0.4
+    ],
+    "box_m": [
+     0.2,
+     0.2,
+     0.4
+    ],
+    "fit_rotation_deg": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "worst_side_ratio": 1.12
+   }
+  },
+  "changed": [
+   "bulkhead-aft -> wall core under boards",
+   "bulkhead-fore-port -> wall core under boards",
+   "bulkhead-fore-lintel -> wall core under boards",
+   "bulkhead-fore-stbd -> wall core under boards",
+   "wall-port-aft -> wall core under boards",
+   "wall-port-above -> wall core under boards",
+   "wall-port-below -> wall core under boards",
+   "wall-port-fore -> wall core under boards",
+   "wall-starboard -> wall core under boards",
+   "floor -> nailed boards",
+   "ceiling-main -> ceiling body, wood",
+   "ceiling-aft -> ceiling body, wood",
+   "ceiling-hatch-port -> ceiling body, wood",
+   "ceiling-hatch-stbd -> ceiling body, wood",
+   "deck-hatch -> bevelled solid, glow",
+   "beam-1 -> family construction",
+   "beam-2 -> family construction",
+   "beam-3 -> family construction",
+   "shelf-lower -> bevelled solid, wood",
+   "shelf-upper -> bevelled solid, wood",
+   "shelf-port -> bevelled solid, wood",
+   "bunk -> bevelled solid, wood",
+   "bunk-blanket -> bevelled solid, fabric",
+   "ladder-tread-1 -> family construction",
+   "ladder-tread-2 -> family construction",
+   "ladder-tread-3 -> family construction",
+   "ladder-tread-4 -> family construction",
+   "ladder-tread-5 -> family construction",
+   "ladder-rail -> family construction",
+   "prop chart-table -> model chart-table",
+   "prop rope-coil -> model rope-coil",
+   "prop strongbox -> model strongbox",
+   "prop rum-bottle-3 -> model rum-bottle",
+   "prop rum-bottle-1 -> model rum-bottle",
+   "prop rum-bottle-2 -> model rum-bottle",
+   "prop harbour-book -> model harbour-book",
+   "prop dividers -> model brass-dividers",
+   "prop spice-jar -> bevelled stand-in",
+   "prop rum-bottle-shelf -> model rum-bottle",
+   "prop tea-caddy-2 -> model tea-caddy",
+   "prop sale-deed -> bevelled stand-in",
+   "prop tea-caddy -> model tea-caddy",
+   "prop spice-jar-2 -> bevelled stand-in",
+   "prop lantern -> model ship-lantern",
+   "film light: 1 practical(s) in lantern/lamp props",
+   "film dressing: grit on 6 floor patch(es)",
+   "film dressing: shavings on 6 floor patch(es)",
+   "world: a graded, clouded sky for the camera only; the build file's flat world still lights the scene",
+   "story: 6 of 6 things the story leaves behind built and seated",
+   "story: black flecks lifted in 11 baked textures: Material_0 (metal flecks 2.0%), Material_0 (normal map 0.2% steep: strength 1.0 -> 0.3), Material_0 (1.0% black), Material_0.005 (normal map 0.5% steep: strength 1.0 -> 0.3), Material_0.004 (metal flecks 5.2%), Material_0.004 (normal map 0.5% steep: strength 1.0 -> 0.3)",
+   "story cameras: 8 placed from 9 beats",
+   "contact fix: RF_boat_cabin_PropFit_rope-coil lifted 1 mm out of RF_boat_cabin_Floor_floor_Floor_boards",
+   "contact fix: RF_boat_cabin_PropFit_rum-bottle-3 lifted 1 mm out of RF_boat_cabin_Floor_floor_Floor_boards",
+   "contact fix: RF_boat_cabin_PropFit_rum-bottle-shelf lifted 1 mm out of RF_boat_cabin_Solid_shelf-lower",
+   "contact fix: RF_boat_cabin_PropFit_tea-caddy lifted 1 mm out of RF_boat_cabin_Solid_shelf-upper"
+  ],
+  "kept": [
+   "wall run Run_x-308_-175: 1 boxes kept as dressed cores behind the new faces",
+   "wall run Run_x308_-175: 3 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y-182_-300: 4 boxes kept as dressed cores behind the new faces",
+   "wall run Run_y182_-300: 1 boxes kept as dressed cores behind the new faces",
+   "porthole: kept as built (emissive glass)",
+   "scene cameras, lights, player-start and interact markers: untouched"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Wide",
+    "location": [
+     -2.167,
+     -0.917,
+     1.4
+    ],
+    "look_at": [
+     0.35,
+     0.272,
+     0.88
+    ],
+    "lens_mm": 18,
+    "lit_as_scene": "s-cabin-dawn",
+    "why": "the whole room from its far corner",
+    "openness": 4.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "location": [
+     -1.375,
+     0.7,
+     1.355
+    ],
+    "look_at": [
+     1.0,
+     1.05,
+     0.522
+    ],
+    "lens_mm": 50,
+    "lit_as_scene": "s-cabin-dawn",
+    "why": "close on 'chart-table' (9 interactions)",
+    "openness": 2.8
+   },
+   {
+    "name": "RF_Cam_Entrance",
+    "location": [
+     2.367,
+     -0.601,
+     1.386
+    ],
+    "look_at": [
+     0.7,
+     0.543,
+     1.1
+    ],
+    "lens_mm": 24,
+    "lit_as_scene": "s-cabin-dawn",
+    "why": "what you see on coming in, at eye height (1.6 m)",
+    "openness": 3.84
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert"
+  ],
+  "lights": [
+   {
+    "scene": "s-cabin-dawn",
+    "key": "porthole-dawn",
+    "type": "SPOT",
+    "energy": 120,
+    "world_strength": 0.25,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-cabin-princess",
+    "key": "porthole-noon",
+    "type": "SPOT",
+    "energy": 150,
+    "world_strength": 0.4,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-chart-table",
+    "key": "lantern-flame",
+    "type": "POINT",
+    "energy": 40,
+    "world_strength": 0.15,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-cabin-tally",
+    "key": "lantern-flame",
+    "type": "POINT",
+    "energy": 25,
+    "world_strength": 0.1,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   },
+   {
+    "scene": "s-the-inventory",
+    "key": "porthole-grey",
+    "type": "SPOT",
+    "energy": 90,
+    "world_strength": 0.35,
+    "lights": 2,
+    "fills_above_a_tenth_of_the_key": []
+   }
+  ],
+  "notes": [
+   "prop 'rum-bottle-1' moved -0.046 m to stand on what is under it",
+   "prop 'rum-bottle-2' moved -0.048 m to stand on what is under it",
+   "exposure: every scene +0.4 stops on the project's rig value, and  (the rig was matched to white proxies)",
+   "camera RF_Cam_Group: no clear place found for it",
+   "still blockout primitives: porthole",
+   "no model: spice-jar (spice-jar): no model: prop 'lord-of-the-sea/spice-jar' is not in props.json; sale-deed (sale-deed): no model: prop 'lord-of-the-sea/sale-deed' is not in props.json; spice-jar-2 (spice-jar): no model: prop 'lord-of-the-sea/spice-jar' is not in props.json",
+   "every camera carries esc_frame: set that frame before rendering through it (esc_common.frame_for)",
+   "storycam: shot 6 (silhouette, chart) not placed: outside the set x6",
+   "storycam: shot 9 (reveal, wall) not placed: outside the set x76, against or inside geometry x12, no near shape at the frame's side x8",
+   "storycam: shot 10 (ots, stair) not placed: outside the set x107, against or inside geometry x57, subject blocked x14",
+   "story: harbour-book-open stands in for prop:harbour-book",
+   "story contact: harbour-book-open seated in place of prop:harbour-book (slid no); STILL CROSSES RF_boat_cabin_Prop_chart-table_chart-table.001; uneven support (128 mm) (sunk 0.0 mm, gap 23.7 mm)",
+   "story contact: tide-tables seated on prop:chart-table (slid no); STILL CROSSES RF_boat_cabin_Prop_chart-table_chart-table.001; uneven support (62 mm) (sunk 0.0 mm, gap 13.3 mm)",
+   "contact audit: harbour-book-open sunk 0.0 mm, gap 23.7 mm",
+   "contact audit: tide-tables sunk 0.0 mm, gap 13.3 mm"
+  ]
+ },
+ "added_objects": 151,
+ "cameras": {
+  "kept": [
+   "s-cabin-dawn",
+   "s-cabin-princess",
+   "s-cabin-tally",
+   "s-chart-table",
+   "s-the-inventory"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 86,
+  "tris": 1022390,
+  "tris_with_instances": 1406070
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 16,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "RF_boat_cabin_Prop_chart-table_chart-table.001",
+     "top_share": 0.41,
+     "plane_share": 0.34,
+     "thing_share": 0.41,
+     "one_plane": false,
+     "median_m": 2.66
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.285,
+     "plane_share": 0.292,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 2.95
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.021,
+     "objects": 26,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.25,
+     "plane_share": 0.271,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.06
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "RF_boat_cabin_Solid_shelf-lower",
+     "top_share": 0.66,
+     "plane_share": 0.826,
+     "thing_share": 0.66,
+     "one_plane": false,
+     "median_m": 0.4
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.049,
+     "objects": 10,
+     "top_object": "RF_boat_cabin_Wall_x308_-175_n_Boards1_Boards",
+     "top_share": 0.41,
+     "plane_share": 0.451,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 0.75
+    },
+    "s-cabin-dawn": {
+     "miss": 0.0,
+     "objects": 24,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.271,
+     "plane_share": 0.299,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 2.6
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "RF_boat_cabin_Wall_y-182_-300_p_Boards0_Boards",
+     "top_share": 0.889,
+     "plane_share": 0.889,
+     "thing_share": 0.111,
+     "one_plane": false,
+     "median_m": 1.0,
+     "nearly_blank": "one object (RF_boat_cabin_Wall_y-182_-300_p_Boards0_Boards) fills 89% of the frame"
+    },
+    "s-cabin-princess": {
+     "miss": 0.056,
+     "objects": 20,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.326,
+     "plane_share": 0.354,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 2.9
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 32,
+     "top_object": "RF_boat_cabin_Prop_chart-table_chart-table.001",
+     "top_share": 0.139,
+     "plane_share": 0.243,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 2.39
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.049,
+     "objects": 25,
+     "top_object": "RF_boat_cabin_Floor_floor_Floor_boards",
+     "top_share": 0.174,
+     "plane_share": 0.333,
+     "thing_share": 0.062,
+     "one_plane": false,
+     "median_m": 3.21
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.354,
+     "plane_share": 0.361,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 2.84
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_boat_cabin_Prop_chart-table_chart-table.001",
+     "top_share": 0.403,
+     "plane_share": 0.486,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 1.11
+    },
+    "s-chart-table": {
+     "miss": 0.014,
+     "objects": 19,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 2.77
+    },
+    "s-cabin-tally": {
+     "miss": 0.014,
+     "objects": 19,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.361,
+     "plane_share": 0.403,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 2.77
+    },
+    "RF_Cam_Story_08_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "RF_boat_cabin_Prop_tea-caddy-2_tea-caddy.001",
+     "top_share": 0.486,
+     "plane_share": 0.549,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 0.32
+    },
+    "s-the-inventory": {
+     "miss": 0.0,
+     "objects": 24,
+     "top_object": "RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards",
+     "top_share": 0.271,
+     "plane_share": 0.299,
+     "thing_share": 0.097,
+     "one_plane": false,
+     "median_m": 2.6
+    }
+   }
+  },
+  "materials": {
+   "objects": 115,
+   "materials": 50,
+   "fallback_given": {
+    "count": 26,
+    "list": [
+     {
+      "object": "RF_boat_cabin_Grit_0_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_0_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Grit_floor_5_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_0_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_0_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_1_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_1_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_2_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_2_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_3_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_3_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_4_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_4_1",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_5_0",
+      "kind": "ground"
+     },
+     {
+      "object": "RF_boat_cabin_Shavings_floor_5_1",
+      "kind": "ground"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 27.5
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/esc/lord-of-the-sea/boat-cabin.json",
+  "ops": 50,
+  "done": 50,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Story_08_insert",
+   "RF_Cam_Wide",
+   "s-cabin-dawn",
+   "s-cabin-princess",
+   "s-cabin-tally",
+   "s-chart-table",
+   "s-the-inventory"
+  ],
+  "seconds": 16.6
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 106711994,
+ "polyhaven": [
+  {
+   "id": "wine_barrel_01",
+   "type": "model",
+   "title": "Wine Barrel 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wine_barrel_01",
+   "in_catalogue": true,
+   "files": [
+    "wine_barrel_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_stool_01",
+   "type": "model",
+   "title": "Wooden Stool 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_stool_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_stool_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-altrulan/toad-jar",
+   "section": "esc_comfy",
+   "file": "toad-jar.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 9
+  },
+  {
+   "id": "lord-of-the-sea/brass-dividers",
+   "section": "esc_comfy",
+   "file": "brass-dividers.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/chart-table",
+   "section": "esc_comfy",
+   "file": "chart-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/harbour-book",
+   "section": "esc_comfy",
+   "file": "harbour-book.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/lobster-pot",
+   "section": "esc_comfy",
+   "file": "lobster-pot.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rum-bottle",
+   "section": "esc_comfy",
+   "file": "rum-bottle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "lord-of-the-sea/ship-lantern",
+   "section": "esc_comfy",
+   "file": "ship-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/strongbox",
+   "section": "esc_comfy",
+   "file": "strongbox.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/tea-caddy",
+   "section": "esc_comfy",
+   "file": "tea-caddy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "lord-of-the-sea/tea-chest",
+   "section": "esc_comfy",
+   "file": "tea-chest.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "man-eater/laced-boots",
+   "section": "esc_comfy",
+   "file": "laced-boots.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/quilted-bed",
+   "section": "esc_comfy",
+   "file": "quilted-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wine_barrel_01",
+   "section": "polyhaven",
+   "file": "wine_barrel_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_stool_01",
+   "section": "polyhaven",
+   "file": "wooden_stool_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 92 objects, 616 triangles, 5 cameras",
+  "1s esc lord-of-the-sea/boat-cabin: interior, 30 pieces, 15 props, 5 scenes, tier 1",
+  "4s prop RF_boat_cabin_Prop_chart-table: 1 objects from chart-table.glb",
+  "5s prop RF_boat_cabin_Prop_rope-coil: 1 objects from rope-coil.glb",
+  "6s prop RF_boat_cabin_Prop_strongbox: 1 objects from strongbox.glb",
+  "7s prop RF_boat_cabin_Prop_rum-bottle-3: 1 objects from rum-bottle.glb",
+  "7s prop RF_boat_cabin_Prop_harbour-book: 1 objects from harbour-book.glb",
+  "8s prop RF_boat_cabin_Prop_dividers: 1 objects from brass-dividers.glb",
+  "9s prop RF_boat_cabin_Prop_tea-caddy-2: 1 objects from tea-caddy.glb",
+  "9s prop RF_boat_cabin_Prop_lantern: 1 objects from ship-lantern.glb",
+  "10s props: 12 swapped, 3 without a usable model",
+  "70s interface: found 0 devices: ",
+  "70s storycam: plan: 17 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)",
+  "70s storycam: set 6.6 x 4.1 x 2.8 m, interior, floor -0.01; 3 doors, 5 entries, 3 lights, 1 lamps, 0 mirrors",
+  "109s storycam: placed 8 of 17 shots (1699 rays)",
+  "147s checks: 16 cameras looked through, 0 re-aimed, 0 left out",
+  "147s checks: 0 images relinked, 0 missing, 26 objects given a fallback material, 0 black materials",
+  "147s patch 0 hide 26 objects with what hangs on them (52): RF_boat_cabin_Grit_0_0, RF_boat_cabin_Grit_0_1, RF_boat_cabin_Grit_floor_0_0, RF_boat_cabin_Grit_floor_0_1 and 22 more",
+  "148s patch 1 hide 4 objects with what hangs on them (4): RF_boat_cabin_Solid_bunk, RF_boat_cabin_Solid_bunk-blanket, RF_boat_cabin_PropSolid_spice-jar, RF_boat_cabin_PropSolid_spice-jar-2",
+  "148s patch 2 duplicate 2 copies of RF_boat_cabin_Timber_ladder-rail: RF_Fix_LadderRail_1, RF_Fix_LadderRail_2",
+  "148s patch 3 scale RF_Fix_LadderRail_1 by [1.915, 1, 1.915]",
+  "148s patch 4 scale RF_Fix_LadderRail_2 by [1.915, 1, 1.915]",
+  "148s patch 5 rotate RF_boat_cabin_Timber_ladder-tread-1 euler [0, 90, 0]",
+  "148s patch 6 move RF_boat_cabin_Timber_ladder-tread-1 to [-1.95, 0, -1.25]",
+  "148s patch 7 rotate RF_boat_cabin_Timber_ladder-tread-2 euler [0, 90, 0]",
+  "148s patch 8 move RF_boat_cabin_Timber_ladder-tread-2 to [-2.5, 0, -1.1]",
+  "148s patch 9 rotate RF_boat_cabin_Timber_ladder-tread-3 euler [0, 90, 0]",
+  "148s patch 10 move RF_boat_cabin_Timber_ladder-tread-3 to [-3.05, 0, -0.95]",
+  "148s patch 11 rotate RF_boat_cabin_Timber_ladder-tread-4 euler [0, 90, 0]",
+  "148s patch 12 move RF_boat_cabin_Timber_ladder-tread-4 to [-3.6, 0, -0.8]",
+  "148s patch 13 rotate RF_boat_cabin_Timber_ladder-tread-5 euler [0, 90, 0]",
+  "148s patch 14 move RF_boat_cabin_Timber_ladder-tread-5 to [-4.15, 0, -0.65]",
+  "148s patch 15 move RF_boat_cabin_PropFit_rope-coil to [-1.78, -0.68, -0.002]",
+  "153s prop RF_Fix_Bed_1: 1 objects from quilted-bed.glb",
+  "153s patch 16 add_model 1 copies of prop stuffed-ones/quilted-bed, 1.90 x 1.29 x 1.11 m: RF_Fix_Bed_1",
+  "153s patch 17 scale RF_Fix_Bed_1 by [0.78, 1, 0.9]",
+  "154s patch 18 drop 1 of 1 objects stand: RF_Fix_Bed_1",
+  "154s patch 19 duplicate 1 copies of RF_boat_cabin_Floor_floor_Floor_boards: RF_Fix_HoldFloor_1",
+  "155s patch 20 duplicate 1 copies of RF_boat_cabin_Solid_ceiling-main: RF_Fix_HoldDeckhead_1",
+  "155s patch 21 duplicate 1 copies of RF_boat_cabin_Wall_y182_-300_n_Boards0_Boards: RF_Fix_HoldStbd_1",
+  "156s patch 22 duplicate 1 copies of RF_boat_cabin_Wall_y-182_-300_p_Boards0_Boards: RF_Fix_HoldPort_1",
+  "157s patch 23 duplicate 1 copies of RF_boat_cabin_Wall_x-308_-175_p_Boards0_Boards: RF_Fix_HoldEnd_1",
+  "157s patch 24 duplicate 1 copies of RF_boat_cabin_WallCore_bulkhead-aft: RF_Fix_HoldEndCore_1",
+  "157s patch 25 duplicate 1 copies of RF_boat_cabin_WallCore_wall-port-aft: RF_Fix_HoldPortCore_1",
+  "157s patch 26 duplicate 1 copies of RF_boat_cabin_WallCore_wall-starboard: RF_Fix_HoldStbdCore_1",
+  "157s patch 27 duplicate 1 copies of RF_boat_cabin_Floor_floor_Floor_dirt: RF_Fix_HoldDirt_1",
+  "158s prop RF_Fix_TeaChest_1: 1 objects from tea-chest.glb",
+  "158s patch 28 add_model 3 copies of prop lord-of-the-sea/tea-chest, 0.80 x 0.53 x 0.60 m: RF_Fix_TeaChest_1, RF_Fix_TeaChest_2, RF_Fix_TeaChest_3",
+  "158s patch 29 move RF_boat_cabin_Story_harbour-book-open to [-0.12, 1.36, 0.75]",
+  "159s patch 30 drop 1 of 1 objects stand: RF_boat_cabin_Story_harbour-book-open",
+  "159s patch 31 move RF_boat_cabin_Story_tide-tables to [1.2, 1.6, 1.3]",
+  "159s patch 32 drop 1 of 1 objects stand: RF_boat_cabin_Story_tide-tables",
+  "159s prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf",
+  "159s patch 33 add_model 1 copies of prop wine_barrel_01, 0.72 x 0.74 x 0.85 m: RF_Fix_Barrel_1",
+  "159s prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf",
+  "159s patch 34 add_model 1 copies of prop wooden_stool_01, 0.58 x 0.59 x 0.48 m: RF_Fix_Stool_1",
+  "160s prop RF_Fix_Boots_1: 1 objects from laced-boots.glb",
+  "160s patch 35 add_model 1 copies of prop man-eater/laced-boots, 0.33 x 0.36 x 0.28 m: RF_Fix_Boots_1",
+  "161s prop RF_Fix_Crock_1: 1 objects from toad-jar.glb",
+  "161s patch 36 add_model 9 copies of prop dr-tox-altrulan/toad-jar, 0.17 x 0.20 x 0.20 m: RF_Fix_Crock_1, RF_Fix_Crock_2, RF_Fix_Crock_3, RF_Fix_Crock_4 and 5 more",
+  "161s patch 37 duplicate 8 copies of RF_boat_cabin_PropFit_rum-bottle-shelf: RF_Fix_Bottle_1, RF_Fix_Bottle_2, RF_Fix_Bottle_3, RF_Fix_Bottle_4 and 4 more",
+  "161s patch 38 duplicate 5 copies of RF_boat_cabin_PropFit_tea-caddy: RF_Fix_Caddy_1, RF_Fix_Caddy_2, RF_Fix_Caddy_3, RF_Fix_Caddy_4 and 1 more",
+  "161s patch 39 duplicate 1 copies of RF_boat_cabin_WallCore_wall-port-above: RF_Fix_LanternHook_1",
+  "161s patch 40 scale RF_Fix_LanternHook_1 by [0.033, 0.08, 0.447]",
+  "161s patch 41 light_set RF_boat_cabin_Practical_lantern",
+  "161s patch 42 light_add RF_Fix_Light_Lantern POINT 50",
+  "161s patch 43 move RF_boat_cabin_Story_sketch by [0.36, 0.018, 0]",
+  "163s prop RF_Fix_LobsterPot_1: 1 objects from lobster-pot.glb",
+  "163s patch 44 add_model 1 copies of prop lord-of-the-sea/lobster-pot, 0.70 x 0.66 x 0.35 m: RF_Fix_LobsterPot_1",
+  "163s patch 45 light_add RF_Fix_Light_Hold POINT 25",
+  "163s patch 46 hide 1 objects with what hangs on them (1): RF_boat_cabin_Timber_ladder-rail",
+  "163s patch 47 exposure 4.20 -> 3.80",
+  "163s patch 48 camera_skip RF_Cam_Story_04_insert: bare boards",
+  "164s patch 49 camera_pose RF_Cam_Story_06_insert: position 1 of 3 accepted",
+  "164s patch boat-cabin.json: 50 of 50 ops done, 0 failed",
+  "165s saved refined.blend: 616 -> 1022390 triangles, 151 objects added"
+ ]
+}

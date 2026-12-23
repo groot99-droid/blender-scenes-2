@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3799,
+   "dark_share": 0.0528,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.4047,
+   "dark_share": 0.0285,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.5385,
+   "dark_share": 0.0031,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.4849,
+   "dark_share": 0.021,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.7127,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": 0.5098,
+   "dark_share": 0.0265,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.6319,
+   "dark_share": 0.0336,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_low": {
+   "mean_luma": 0.4103,
+   "dark_share": 0.0351,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_insert": {
+   "mean_luma": 0.3365,
+   "dark_share": 0.0749,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4059,
+   "dark_share": 0.0433,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-cabin-dawn": {
+   "mean_luma": 0.413,
+   "dark_share": 0.0315,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-cabin-princess": {
+   "mean_luma": 0.3312,
+   "dark_share": 0.0594,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-cabin-tally": {
+   "mean_luma": 0.4464,
+   "dark_share": 0.0519,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-chart-table": {
+   "mean_luma": 0.5117,
+   "dark_share": 0.0311,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-the-inventory": {
+   "mean_luma": 0.39,
+   "dark_share": 0.0412,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare boards"
+  }
+ },
+ "warnings": []
+}
