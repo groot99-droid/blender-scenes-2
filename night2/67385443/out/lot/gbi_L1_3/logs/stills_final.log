@@ -1,0 +1,56 @@
+00:01.918  blend            | Read blend: "/workspace/job/out/lot/gbi_L1_3/refined.blend"
+00:03.971  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:22.675  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+08:14.622  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 491s
+08:29.487  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+15:12.326  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/2_wide.jpg'
+RENDERED 2_wide in 418s
+15:24.251  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+23:13.698  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/3_detail.jpg'
+RENDERED 3_detail in 481s
+23:23.343  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+28:32.362  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/4_night.jpg'
+RENDERED 4_night in 319s
+28:40.462  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+32:43.272  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 251s
+32:51.873  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+35:09.054  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 146s
+35:20.191  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+39:33.324  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Fix_Aisle.jpg'
+RENDERED RF_Cam_Fix_Aisle in 264s
+39:42.498  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+44:04.743  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 271s
+44:13.038  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+48:57.473  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_01_reveal.jpg'
+RENDERED RF_Cam_Story_01_reveal in 293s
+49:03.771  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+54:36.961  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 339s
+54:46.872  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+59:48.830  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 312s
+59:57.869  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+01:05:09.860  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 321s
+SKIPPED RF_Cam_Story_05_high: fix: plain door, bare slab corridor, bare floor
+01:05:19.134  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+01:08:36.819  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 207s
+SKIPPED RF_Cam_Story_07_low: fix: plain door, bare slab corridor, bare floor
+SKIPPED RF_Cam_Story_08_high: fix: plain door, bare slab corridor, bare floor
+01:08:43.419  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+01:09:48.448  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Story_09_leading.jpg'
+RENDERED RF_Cam_Story_09_leading in 72s
+01:09:56.281  render           | Saved: '/tmp/cat_probe_aln8z6cs/probe.jpg'
+01:13:51.008  render           | Saved: '/workspace/job/out/lot/gbi_L1_3/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 243s
+SKIPPED plan: fix: cut-open overhead plan, not a film view
+CAT DONE /workspace/job/out/lot/gbi_L1_3/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
