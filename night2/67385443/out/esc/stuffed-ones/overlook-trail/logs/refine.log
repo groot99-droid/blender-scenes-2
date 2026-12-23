@@ -1,0 +1,100 @@
+00:00.997  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/overlook-trail/built.blend"
+[rf    0s] built scene: 34 objects, 2820 triangles, 1 cameras
+[rf    0s] esc stuffed-ones/overlook-trail: exterior, 24 pieces, 3 props, 1 scenes, tier 3
+[rf    5s] ground: 151 x 1268 lines, 188634 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+[rf    9s] trees: 670 instances in 1 groups
+19:27:06 | INFO: Data are loaded, start creating Blender stuff
+19:27:06 | INFO: Blender create Mesh node rucksack
+19:27:07 | INFO: glTF import finished in 1.71s
+[rf   16s] prop RF_overlook_trail_Prop_rucksack: 1 objects from rucksack.glb
+19:27:08 | INFO: Data are loaded, start creating Blender stuff
+19:27:08 | INFO: Blender create Mesh node paper-map
+19:27:10 | INFO: glTF import finished in 1.68s
+[rf   19s] prop RF_overlook_trail_Prop_map: 1 objects from paper-map.glb
+19:27:10 | INFO: Data are loaded, start creating Blender stuff
+19:27:10 | INFO: Blender create Mesh node binoculars
+19:27:12 | INFO: glTF import finished in 1.66s
+[rf   21s] prop RF_overlook_trail_Prop_binoculars: 1 objects from binoculars.glb
+[rf   21s] props: 3 swapped, 0 without a usable model
+[rf   60s] interface: found 0 devices: 
+[rf   60s] storycam: plan: 15 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf   60s] storycam: set 15.6 x 400.6 x 20.6 m, exterior, floor 6.87; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors
+[rf   90s] storycam: placed 4 of 15 shots (33899 rays)
+[rf   94s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf   94s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   94s] ph_texture forrest_ground_01: ao, arm, diff, disp, nor_gl, rough
+[rf   94s] patch 0 texture forrest_ground_01, 2.6 m, on RF_overlook_trail_Ground, RF_overlook_trail_Ground_Apron
+[rf   94s] ph_texture mossy_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   94s] patch 1 texture mossy_rock, 1.6 m, on RF_overlook_trail_RockLedge_Rock_0_piece, RF_overlook_trail_RockOutcrop_Rock_0_piece
+[rf   94s] patch 2 duplicate 2 copies of RF_overlook_trail_Ground_Apron: RF_Fix_Land_1, RF_Fix_Land_2
+[rf   94s] patch 3 hide 1 objects with what hangs on them (1): RF_overlook_trail_Ground_Apron
+[rf   94s] patch 4 duplicate 4 copies of RF_overlook_trail_RockLedge_Rock_0_piece: RF_Fix_Crag_1, RF_Fix_Crag_2, RF_Fix_Crag_3, RF_Fix_Crag_4
+[rf   94s] patch 5 duplicate 11 copies of RF_overlook_trail_RockOutcrop_Rock_0_piece: RF_Fix_RimRock_1, RF_Fix_RimRock_2, RF_Fix_RimRock_3, RF_Fix_RimRock_4 and 7 more
+[rf   94s] patch 6 duplicate 16 copies of RF_overlook_trail_RockLedge_Rock_0_piece: RF_Fix_BankRock_1, RF_Fix_BankRock_2, RF_Fix_BankRock_3, RF_Fix_BankRock_4 and 12 more
+[rf   94s] patch 7 duplicate 15 copies of RF_overlook_trail_RockOutcrop_Rock_0_piece: RF_Fix_BankRockB_1, RF_Fix_BankRockB_2, RF_Fix_BankRockB_3, RF_Fix_BankRockB_4 and 11 more
+[rf   94s] patch 8 hide 1 objects with what hangs on them (2): RF_overlook_trail_RockLedge_Rock_0
+[rf   94s] patch 9 move RF_overlook_trail_RailLog1_Log, RF_overlook_trail_RailLog2_Log by [0, 0, -0.11]
+[rf   94s] patch 10 hide 1 objects with what hangs on them (1): RF_overlook_trail_Story_route
+[rf   94s] patch 11 duplicate 2 copies of RF_overlook_trail_Pine_pine_0: RF_Fix_Forest0_1, RF_Fix_Forest0_2
+[rf   94s] patch 12 duplicate 3 copies of RF_overlook_trail_Pine_pine_1: RF_Fix_Forest1_1, RF_Fix_Forest1_2, RF_Fix_Forest1_3
+[rf   94s] patch 13 duplicate 3 copies of RF_overlook_trail_Pine_pine_2: RF_Fix_Forest2_1, RF_Fix_Forest2_2, RF_Fix_Forest2_3
+[rf   94s] patch 14 duplicate 2 copies of RF_overlook_trail_Pine_pine_3: RF_Fix_Forest3_1, RF_Fix_Forest3_2
+[rf   94s] patch 15 rotate RF_Fix_Forest1_3 euler [1.964, 0, 0]
+[rf   94s] patch 16 rotate RF_Fix_Forest2_3 euler [1.964, 0, 0]
+[rf   94s] patch 17 duplicate 14 copies of RF_overlook_trail_Pine_pine_0_piece: RF_Fix_PineA_1, RF_Fix_PineA_2, RF_Fix_PineA_3, RF_Fix_PineA_4 and 10 more
+[rf   94s] patch 18 duplicate 31 copies of RF_overlook_trail_Pine_pine_1_piece: RF_Fix_PineB_1, RF_Fix_PineB_2, RF_Fix_PineB_3, RF_Fix_PineB_4 and 27 more
+[rf   94s] patch 19 duplicate 29 copies of RF_overlook_trail_Pine_pine_2_piece: RF_Fix_PineC_1, RF_Fix_PineC_2, RF_Fix_PineC_3, RF_Fix_PineC_4 and 25 more
+[rf   94s] patch 20 duplicate 27 copies of RF_overlook_trail_Pine_pine_3_piece: RF_Fix_PineD_1, RF_Fix_PineD_2, RF_Fix_PineD_3, RF_Fix_PineD_4 and 23 more
+[rf   94s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf   97s] patch 21 add_model 55 copies of prop fern_02, 3.03 x 3.00 x 0.55 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 51 more
+[rf  102s] patch 22 add_model 55 copies of prop fern_02, 3.06 x 3.08 x 0.55 m: RF_Fix_FernB_1, RF_Fix_FernB_2, RF_Fix_FernB_3, RF_Fix_FernB_4 and 51 more
+[rf  103s] prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend
+[rf  108s] patch 23 add_model 35 copies of prop shrub_02, 1.00 x 2.58 x 1.00 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 31 more
+[rf  123s] patch 24 add_model 54 copies of prop shrub_02, 1.00 x 2.58 x 1.00 m: RF_Fix_ShrubB_1, RF_Fix_ShrubB_2, RF_Fix_ShrubB_3, RF_Fix_ShrubB_4 and 50 more
+19:28:54 | INFO: Data are loaded, start creating Blender stuff
+19:28:54 | INFO: Blender create Mesh node modelShape.005
+19:28:55 | INFO: Blender create Mesh node modelShape.002
+19:28:55 | INFO: Blender create Mesh node modelShape
+19:28:55 | INFO: Blender create Mesh node medium.001
+19:28:55 | INFO: Blender create Mesh node modelShape.003
+19:28:55 | INFO: Blender create Mesh node mesh1-geometry.003
+19:28:55 | INFO: glTF import finished in 0.32s
+[rf  124s] prop RF_Fix_MossRocks_1: 6 objects from rock_moss_set_01_1k.gltf
+[rf  125s] patch 25 add_model 4 copies of prop rock_moss_set_01, 2.57 x 2.49 x 0.49 m: RF_Fix_MossRocks_1, RF_Fix_MossRocks_2, RF_Fix_MossRocks_3, RF_Fix_MossRocks_4
+19:28:56 | INFO: Data are loaded, start creating Blender stuff
+19:28:56 | INFO: Blender create Mesh node tt_01_rep.001
+19:28:56 | INFO: glTF import finished in 0.22s
+[rf  125s] prop RF_Fix_Stump_1: 1 objects from tree_stump_01_1k.gltf
+[rf  126s] patch 26 add_model 4 copies of prop tree_stump_01, 1.82 x 1.85 x 0.50 m: RF_Fix_Stump_1, RF_Fix_Stump_2, RF_Fix_Stump_3, RF_Fix_Stump_4
+19:28:58 | INFO: Data are loaded, start creating Blender stuff
+19:28:58 | INFO: Blender create Mesh node branches_b_dynamesh.001
+19:28:58 | INFO: Blender create Mesh node branches_b_dynamesh.002
+19:28:58 | INFO: Blender create Mesh node branches_b_dynamesh.003
+19:28:58 | INFO: glTF import finished in 0.11s
+[rf  127s] prop RF_Fix_Branches_1: 3 objects from dry_branches_medium_01_1k.gltf
+[rf  129s] patch 27 add_model 7 copies of prop dry_branches_medium_01, 1.42 x 1.54 x 0.39 m: RF_Fix_Branches_1, RF_Fix_Branches_2, RF_Fix_Branches_3, RF_Fix_Branches_4 and 3 more
+19:29:00 | INFO: Data are loaded, start creating Blender stuff
+19:29:00 | INFO: Blender create Mesh node split-boulder
+19:29:01 | INFO: glTF import finished in 0.54s
+[rf  130s] prop RF_Fix_SplitBoulder_1: 1 objects from split-boulder.glb
+[rf  130s] patch 28 add_model 3 copies of prop missing-campsites/split-boulder, 2.03 x 2.29 x 0.68 m: RF_Fix_SplitBoulder_1, RF_Fix_SplitBoulder_2, RF_Fix_SplitBoulder_3
+[rf  130s] patch 29 world strength 0.3 -> 0.75
+[rf  130s] patch 30 exposure -1.30 -> -0.80
+[rf  132s] patch 31 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  134s] patch 32 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  135s] patch 33 camera_pose RF_Cam_Story_02_silhouette: position 1 of 3 accepted
+[rf  137s] patch 34 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted
+[rf  138s] patch 35 camera_pose RF_Cam_Story_04_reveal: position 1 of 3 accepted
+[rf  140s] patch 36 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  142s] patch 37 camera_pose a1_trail_overlook: position 1 of 3 accepted
+[rf  142s] patch overlook-trail.json: 38 of 38 ops done, 0 failed
+Info: Packed 18 file(s)
+[rf  142s] WARNING the file links 2 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  143s] saved refined.blend: 2820 -> 1746146 triangles, 36 objects added
+[rf  143s] REFINE OK stuffed-ones/overlook-trail in 143s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

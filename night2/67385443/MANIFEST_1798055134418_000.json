@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/stuffed-ones/overlook-trail/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/logs/refine.log",
+"size": 8689,
+"sha256": "4adeea68ef00c2667943ce6a79e51fd59ae09d8705c72a5fd04a5187b32b2433",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/logs/stills_r1.log",
+"size": 2471,
+"sha256": "80bf8f45e7b605704fba22642db0057342c0ae9a9e3fd2e2f2409c48784c5157",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/overlook-trail.ok",
+"size": 141,
+"sha256": "84d9651e27b325fa10f607fe0a3f3e85e661cd3524d59f2ccaf0ab4e27b3ae56",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/refine.json",
+"size": 20692,
+"sha256": "b958619a4cfa08abffc5a680eb8b3b209e662dc1bae6fc4282413ea1bc3afafe",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/refined.blend",
+"size": 104134323,
+"sha256": "f9202ad7b4b6b6cfce3cf0faf58f0f6fadbb51cf0566bcad16941c19f58f79c4",
+"parts": 2
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/sheet_r1.jpg",
+"size": 1483665,
+"sha256": "abb73df138d9922dcafd6d24f2caa1c6cc239679f31299c5bb6f9e46d54e67c0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Detail.jpg",
+"size": 773195,
+"sha256": "df6adfd5aaa97aa63b9f91bf90441f5a5287b5b4e74fe9e466fedf4cdc8be486",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Entrance.jpg",
+"size": 546472,
+"sha256": "a09bbabb01764b446e55379eb8316b541ed90634b84440b6373525dfc52803a5",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Group.jpg",
+"size": 766982,
+"sha256": "5141e354a4d2a7a99b9c2968c245674912e147c1d3b29520694ecc1611d557c0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Story_01_insert.jpg",
+"size": 442710,
+"sha256": "d0600380087d6d6c02a2d175492fb42a6f24a5289a6ed063f3f6d9be54b5881a",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Story_02_silhouette.jpg",
+"size": 648301,
+"sha256": "df4c5e9aa080111da99d45870270080430a3411403a0de69278fb67478c27839",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Story_03_high.jpg",
+"size": 745295,
+"sha256": "df23b92d3e53e6b2603adf5e246b58799ebb5480551dbd8db2788a8a6aca80a0",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Story_04_reveal.jpg",
+"size": 624030,
+"sha256": "f2f5aabfdce0c9cb1183603955f61026e19c6cb280271995acbac9739a46089c",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/RF_Cam_Wide.jpg",
+"size": 659860,
+"sha256": "d275b5e43cdf73a8c0f90509f5161d5be06055de8102baaf9b642e984a4723b3",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/a1_trail_overlook.jpg",
+"size": 713252,
+"sha256": "df94acc4b14d513a7e7341e8e004ab90ab80b3c51030da8dd4526feb763fe37b",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/stills_r1/stills.json",
+"size": 1289,
+"sha256": "888d6499e99a406d38213ecbd181fba92ddbdb6cedce19247c8486f0b31fa5b6",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/overlook-trail/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
