@@ -1,0 +1,20 @@
+[
+{
+"path": "out/wdi/outskirts_union_hall/build.log",
+"size": 1622,
+"sha256": "a282c726d82d63ebe3fb719739cbd77a6a0f5b42962b1262e87f44b3b8ab3974",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/build.log",
+"size": 1877,
+"sha256": "83074f0790795a3065fe1f14d7adadd5784e513062aec360037934cb5fdcfe8c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/outskirts_union_hall.fail",
+"size": 282,
+"sha256": "8d7e6b619fa511a839bbd4b3b6b66223fccd0a1eeb46fb8edb93d7b777deb8a4",
+"parts": 0
+}
+]
