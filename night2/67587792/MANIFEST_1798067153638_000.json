@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/cottage_fisher/cottage_fisher.final.ok",
+"size": 70,
+"sha256": "1cf039ed5198ed07328b66e723d2c44a5e2f148eb439445828e19f74a3bc486d",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/logs/sheet.log",
+"size": 173,
+"sha256": "e093d17f08cf1e8fc69c668cd3e5380d13b4fe1867cf3c21f64c8a145bff33c2",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/logs/stills_final.log",
+"size": 2829,
+"sha256": "3c0375e1b6c410e247753ddc48a0b7190accdcc3d4036370cc70d07e591ca8c5",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/sheet.jpg",
+"size": 990714,
+"sha256": "4a7fd78ab622384b044714d600b6261d3ea39012ae29aa5b3419822074184ea9",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Detail.jpg",
+"size": 349673,
+"sha256": "41e2f6ec0c407dc4f322ca189f0ffdfc5841cd3b91c7b03f8c7643ba511d3aa2",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Entrance.jpg",
+"size": 363996,
+"sha256": "8ae025dc3583a2ccfe09abccbdeaaae13ea5e681bae52e048ee31e668ad93d03",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Fix_Gear.jpg",
+"size": 358567,
+"sha256": "f40bdb2071443da4ef8655fa9e2d7ef64eb127cc8abe304fb98dccbb10271a07",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 290257,
+"sha256": "bb9f4992c9e970994b919fb3570e79ca1037170163a0cc85d7d55bc912296850",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Group.jpg",
+"size": 371581,
+"sha256": "3886c460614c68b4991b3a1addd177bc844c0b8f46e2e36668284134a8f93a9f",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 349358,
+"sha256": "a70c13764ab90d7b5eb93d5d03393c4911cea8820f95dd30aeca6c63375b313b",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 364339,
+"sha256": "28c4ee9ad4b9f7ed903d65782a0c19a39b73102906a1a501ce4dcf375b742aa2",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Story_04_silhouette.jpg",
+"size": 371224,
+"sha256": "dd190d669644adda54233d2ffd6cea890d308dec4efe7159a2975b9e11da792e",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 252636,
+"sha256": "e69f83296ca6235c817a579a02a6225b1eb59d463b2b33e36075215c1410f965",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/RF_Cam_Wide.jpg",
+"size": 352294,
+"sha256": "0bd3517e99eb34364f20642c5ccc61af71fe6c3237f96e32e7d83aa8edff9b51",
+"parts": 0
+},
+{
+"path": "out/wdi/cottage_fisher/stills_final/stills.json",
+"size": 1636,
+"sha256": "05b7091d5d151fa72bfd5b7034d3860498d483ce28987b9f8bd16aa2da46279b",
+"parts": 0
+}
+]

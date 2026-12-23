@@ -1,0 +1,40 @@
+00:00.625  blend            | Read blend: "/workspace/job/out/wdi/cottage_fisher/refined.blend"
+00:03.295  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:17.003  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+02:45.522  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 162s
+02:56.269  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+05:15.677  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 150s
+05:24.195  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+07:27.191  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Fix_Gear.jpg'
+RENDERED RF_Cam_Fix_Gear in 132s
+07:36.519  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+08:57.365  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Fix_Stores.jpg'
+RENDERED RF_Cam_Fix_Stores in 90s
+09:07.454  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+11:11.987  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 135s
+11:23.118  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+13:00.209  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 108s
+13:10.527  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+15:12.571  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 132s
+SKIPPED RF_Cam_Story_03_dutch: fix: bare floor and one stool top; replaced by Gear and Stores
+15:23.099  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+17:35.595  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 143s
+17:43.919  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+17:52.971  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+EXPOSURE RF_Cam_Story_05_insert: mean 0.080, +1.93 EV gives 0.182
+19:14.410  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 99s
+19:24.064  render           | Saved: '/tmp/cat_probe_c4_h2rll/probe.jpg'
+21:04.065  render           | Saved: '/workspace/job/out/wdi/cottage_fisher/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 110s
+CAT DONE /workspace/job/out/wdi/cottage_fisher/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
