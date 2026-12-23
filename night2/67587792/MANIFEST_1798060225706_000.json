@@ -1,0 +1,158 @@
+[
+{
+"path": "out/wdi/outskirts_union_hall/build.json",
+"size": 183,
+"sha256": "7c2d2809a361e4ecc5627cd53e937f0b35b8cf836c64949ac347f146a509b2fe",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/build.log",
+"size": 37407,
+"sha256": "0bae7d82933439da9a65d28319af7e96291e6f7505242ce738ac69640f869ce1",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/build.log",
+"size": 227,
+"sha256": "5e9d67af826c135d761c3ac76e6dc7379c74fc3088cbe58f0f17ce57dd5b522b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/refine.log",
+"size": 2191,
+"sha256": "a5354ca9defd7e3b5804e300a7c4d5737fd696269ecc1a30e751adca37479ef3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/sheet_r1.log",
+"size": 182,
+"sha256": "ee8f3cc5b17afa7a4c2d9516ca45b7ffcd02b3e79b0d64a52e0d0280e0a3b82a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/stills_r1.log",
+"size": 4141,
+"sha256": "e0da4c9d958177e4244d8094ae12d7a0a5e1cba9bc37a887f8cf7e0779de4e2f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/support.log",
+"size": 1530,
+"sha256": "a69a2d8a485faeab703d9d9ac7deff751191610d890acc5d04ee19669ec82b3f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/outskirts_union_hall.ok",
+"size": 160,
+"sha256": "d2f96b3c5916595e4ba755d44fe8abb64bd863e9aff3d3645822f142ae364855",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/refine.json",
+"size": 46171,
+"sha256": "853145ffb1a79e28dcf53fe63045c06974780b4c70c45a81b3c80a2f1d8a5663",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/refined.blend",
+"size": 616815603,
+"sha256": "09121a3e140c96e1ecfed1e23dcb4352d466342184f57e41e61b2e35f26b2134",
+"parts": 7
+},
+{
+"path": "out/wdi/outskirts_union_hall/sheet_r1.jpg",
+"size": 1344267,
+"sha256": "1e1ce0d8b07586b280e1df868d7319a16f94151973c61462a7634d273ae376a8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/shotlist.json",
+"size": 5934,
+"sha256": "b4e0f995be3d7381c95a0ba9778648e10b50075d5c42e73f827bb95d9927bc5f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Approach.jpg",
+"size": 426610,
+"sha256": "3fc59303a4d4d626a9ed756f4db72393924fae6bb625b9cf2911450f43520d31",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Door.jpg",
+"size": 393707,
+"sha256": "43d2f6dc39a7af2f9d3c62221fe299842fd1bc4fcb8d30e49248bddf0cb9f21f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Hero.jpg",
+"size": 506209,
+"sha256": "036d49861c721cac40dd56a778ca4527c0d7983ee70583a7a785724dae09bfc4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Reverse.jpg",
+"size": 518418,
+"sha256": "43daa0e7b39af8b4feb2f4556b1a8ce8502c6c7dab44d80373d513de299ee6e4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 477513,
+"sha256": "a6663cf374b87eb93beafe7ece72d68f5061c19eb02881724bf4915ce492d1a9",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 507777,
+"sha256": "6a55e8129274841a2479909dd67bfc06fcf8c42429e14bc497715e732e322319",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 344386,
+"sha256": "33552964c1f6344592a03f75e48c2d0c902cdc3966b9b2985faffc6d60890e83",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_04_silhouette.jpg",
+"size": 428241,
+"sha256": "c3da0168efdff3913434c377192ab9b4fb2c7a7d0367e50960957a34e7c2a73c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 392047,
+"sha256": "09cbab6b86039d16696bae8baa5ed52aaf6f18dc2a01859e2e3ee7b23477ba4b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 342485,
+"sha256": "b7fd8b0d6a39888d7bf51029514f16fe5f2f1997cb0df48d3cee85f02de1417d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/RF_Cam_Wide.jpg",
+"size": 399653,
+"sha256": "ba188ac5778cb90c949e7c1c2d84ac5a74657b659d20fddc81d7d86d1cc29b16",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/stills_r1/stills.json",
+"size": 4535,
+"sha256": "0c92ff94ac3b435f3f8335f42ec65ac949e3b6c132814eba4dec6e8df0fb77e5",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/support.json",
+"size": 2924837,
+"sha256": "38c51e1a8ee5709d3aca12e694600f13e3ce1ae8b0534ec4c13650db59bcb6d7",
+"parts": 0
+}
+]
