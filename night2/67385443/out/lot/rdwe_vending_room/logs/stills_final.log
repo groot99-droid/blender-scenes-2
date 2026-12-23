@@ -1,0 +1,47 @@
+00:01.803  blend            | Read blend: "/workspace/job/out/lot/rdwe_vending_room/refined.blend"
+00:03.664  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.940  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+03:22.805  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 199s
+03:32.006  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+06:21.258  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/2_wide.jpg'
+RENDERED 2_wide in 178s
+06:31.255  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+08:28.889  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/3_detail.jpg'
+RENDERED 3_detail in 128s
+08:38.317  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+11:03.021  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 154s
+11:12.093  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+13:50.426  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 167s
+14:00.626  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+16:12.563  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 142s
+16:20.077  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+18:20.068  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 127s
+SKIPPED RF_Cam_Story_02_low: fix: tilted bare door; machine tops; shelf undersides; roofless plan
+SKIPPED RF_Cam_Story_03_high: fix: tilted bare door; machine tops; shelf undersides; roofless plan
+18:30.355  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+20:47.830  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 148s
+20:58.598  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+23:07.565  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 140s
+23:17.880  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+25:34.684  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 147s
+25:45.058  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+27:54.801  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Story_07_reveal.jpg'
+RENDERED RF_Cam_Story_07_reveal in 140s
+SKIPPED RF_Cam_Story_08_low: fix: tilted bare door; machine tops; shelf undersides; roofless plan
+28:04.582  render           | Saved: '/tmp/cat_probe_qwd_a1gm/probe.jpg'
+30:52.206  render           | Saved: '/workspace/job/out/lot/rdwe_vending_room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 177s
+SKIPPED plan: fix: tilted bare door; machine tops; shelf undersides; roofless plan
+CAT DONE /workspace/job/out/lot/rdwe_vending_room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
