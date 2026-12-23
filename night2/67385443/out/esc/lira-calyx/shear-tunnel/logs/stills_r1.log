@@ -1,0 +1,45 @@
+00:02.195  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/shear-tunnel/refined.blend"
+00:04.478  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:18.134  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+01:57.356  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 113s
+02:04.280  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+03:47.475  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 110s
+03:54.725  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+04:00.862  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+04:08.106  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+EXPOSURE RF_Cam_Fix_Journal: mean 0.045, +2.48 EV gives 0.175
+05:41.907  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Fix_Journal.jpg'
+RENDERED RF_Cam_Fix_Journal in 114s
+05:51.383  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+07:33.774  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Fix_ShaftBack.jpg'
+RENDERED RF_Cam_Fix_ShaftBack in 112s
+07:42.099  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+09:40.901  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 127s
+09:47.385  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+11:04.160  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Story_02_dutch.jpg'
+RENDERED RF_Cam_Story_02_dutch in 83s
+11:09.983  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+12:41.574  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 97s
+12:46.878  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+14:20.085  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 98s
+14:25.758  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+14:32.626  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+EXPOSURE b4-collapse: mean 0.066, +2.29 EV gives 0.203
+16:17.948  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/b4-collapse.jpg'
+RENDERED b4-collapse in 118s
+16:23.537  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+17:55.172  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/co-tunnel.jpg'
+RENDERED co-tunnel in 97s
+18:00.203  render           | Saved: '/tmp/cat_probe_hhb9kin7/probe.jpg'
+19:34.278  render           | Saved: '/workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1/ep-tunnel.jpg'
+RENDERED ep-tunnel in 99s
+CAT DONE /workspace/job/out/esc/lira-calyx/shear-tunnel/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
