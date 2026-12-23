@@ -1,0 +1,85 @@
+00:00.819  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/office/refined.blend"
+00:01.970  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.682  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+01:57.690  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 116s
+02:03.738  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+03:49.918  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 112s
+03:54.819  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+06:32.302  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 162s
+06:37.840  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+08:15.283  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 103s
+08:20.153  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+10:46.621  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 151s
+10:51.526  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+13:12.699  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 146s
+13:16.583  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+15:55.791  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 163s
+15:59.565  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+18:11.766  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 136s
+18:16.292  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+20:20.473  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Story_06_ots.jpg'
+RENDERED RF_Cam_Story_06_ots in 129s
+20:25.052  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+22:10.710  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 110s
+22:15.298  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+24:40.410  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n1_morning.jpg'
+RENDERED n1_morning in 150s
+24:45.246  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+26:51.168  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n1_office.jpg'
+RENDERED n1_office in 132s
+26:56.167  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+29:13.926  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n2_morning.jpg'
+RENDERED n2_morning in 142s
+29:18.783  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+31:23.211  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n2_office.jpg'
+RENDERED n2_office in 129s
+31:27.384  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+33:45.852  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n2_seventh_bell.jpg'
+RENDERED n2_seventh_bell in 143s
+33:50.093  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+36:00.315  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n3_morning.jpg'
+RENDERED n3_morning in 134s
+36:04.534  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+38:00.767  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n3_office.jpg'
+RENDERED n3_office in 120s
+38:04.142  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+40:06.402  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n3_tea.jpg'
+RENDERED n3_tea in 126s
+40:11.178  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+42:22.280  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n4_morning.jpg'
+RENDERED n4_morning in 136s
+42:26.511  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+44:21.170  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n4_office.jpg'
+RENDERED n4_office in 119s
+44:25.295  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+46:37.766  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n5_morning.jpg'
+RENDERED n5_morning in 137s
+46:41.911  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+48:44.791  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n5_office.jpg'
+RENDERED n5_office in 127s
+48:49.022  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+51:01.950  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n6_morning.jpg'
+RENDERED n6_morning in 137s
+51:06.186  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+52:57.201  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n6_office.jpg'
+RENDERED n6_office in 115s
+53:01.552  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+55:42.825  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n7_office.jpg'
+RENDERED n7_office in 166s
+55:47.210  render           | Saved: '/tmp/cat_probe_9v047u45/probe.jpg'
+58:17.583  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/office/stills_final/n7_your_door.jpg'
+RENDERED n7_your_door in 155s
+CAT DONE /workspace/job/out/esc/behind-the-peephole/office/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

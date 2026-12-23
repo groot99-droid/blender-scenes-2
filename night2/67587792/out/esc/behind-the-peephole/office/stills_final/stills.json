@@ -1,0 +1,187 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3023,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2626,
+   "dark_share": 0.034,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3252,
+   "dark_share": 0.0233,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2408,
+   "dark_share": 0.0212,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3354,
+   "dark_share": 0.0023,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.2644,
+   "dark_share": 0.0166,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.2178,
+   "dark_share": 0.0598,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": 0.1406,
+   "dark_share": 0.14,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_ots": {
+   "mean_luma": 0.2034,
+   "dark_share": 0.0553,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.209,
+   "dark_share": 0.0968,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n1_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n1_office": {
+   "mean_luma": 0.2516,
+   "dark_share": 0.0461,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_office": {
+   "mean_luma": 0.2507,
+   "dark_share": 0.0462,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n2_seventh_bell": {
+   "mean_luma": 0.2208,
+   "dark_share": 0.0133,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0413,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_office": {
+   "mean_luma": 0.2512,
+   "dark_share": 0.0461,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n3_tea": {
+   "mean_luma": 0.2135,
+   "dark_share": 0.0105,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n4_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n4_office": {
+   "mean_luma": 0.2512,
+   "dark_share": 0.046,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n5_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0413,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n5_office": {
+   "mean_luma": 0.2512,
+   "dark_share": 0.0461,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n6_morning": {
+   "mean_luma": 0.1776,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n6_office": {
+   "mean_luma": 0.2512,
+   "dark_share": 0.0461,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n7_office": {
+   "mean_luma": 0.258,
+   "dark_share": 0.0459,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "n7_your_door": {
+   "mean_luma": 0.2208,
+   "dark_share": 0.0046,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
