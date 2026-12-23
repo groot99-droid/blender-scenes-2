@@ -1,0 +1,1 @@
+build: exit 1: Traceback (most recent call last): FileNotFoundError: [Errno 2] No such file or directory: '/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/../../packages/content/data/palette.json' Error: script failed, file: 'tools/blender/meshy_village_build.py', exiting. 

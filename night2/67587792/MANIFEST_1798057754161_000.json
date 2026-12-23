@@ -1,0 +1,20 @@
+[
+{
+"path": "out/wdi/outskirts_crypt/build.log",
+"size": 1617,
+"sha256": "f4b125e3a9e37b8255d7f9a09b682092b5e5dac0d888116d8df2c747312ddd7f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/logs/build.log",
+"size": 1862,
+"sha256": "7479672980d8ac1798b4412e1ec8e1ebfe6866eb01a7ab5623f6441f4d549a40",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_crypt/outskirts_crypt.fail",
+"size": 282,
+"sha256": "8d7e6b619fa511a839bbd4b3b6b66223fccd0a1eeb46fb8edb93d7b777deb8a4",
+"parts": 0
+}
+]

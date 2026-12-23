@@ -1,0 +1,24 @@
+wdi.sh: outskirts_crypt (outskirts) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 70 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 70 --python-exit-code 1 -P tools/blender/meshy_village_build.py -- --save /workspace/job/out/wdi/_cache/hollowmere_base.blend
+Traceback (most recent call last):
+  File "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_village_build.py", line 38, in <module>
+    import meshy_import as mi  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_import.py", line 33, in <module>
+    import build_rig  # noqa: E402
+    ^^^^^^^^^^^^^^^^
+  File "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/build_rig.py", line 20, in <module>
+    import rig_common as rc  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/rig_common.py", line 357, in <module>
+    WORLD_RAMPS: dict[str, tuple[str, ...]] = _load_world_ramps()
+                                              ~~~~~~~~~~~~~~~~~^^
+  File "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/rig_common.py", line 351, in _load_world_ramps
+    with open(_PALETTE_JSON, encoding="utf-8") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/../../packages/content/data/palette.json'
+
+Error: script failed, file: 'tools/blender/meshy_village_build.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
