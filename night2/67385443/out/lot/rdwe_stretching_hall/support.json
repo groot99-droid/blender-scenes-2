@@ -1,0 +1,88 @@
+{
+ "scene": "refined.blend",
+ "seconds": 2.0,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 109,
+  "islands": 258,
+  "tested_nodes": 200,
+  "unsupported_bodies": 1,
+  "tris": 19824,
+  "skipped_hang": [],
+  "skipped_scatter": 1,
+  "cameras": 12
+ },
+ "findings": [
+  {
+   "object": "Void",
+   "island": 1,
+   "size_m": 2.6,
+   "pos": [
+    0.0,
+    23.35,
+    1.07
+   ],
+   "bbox_min": [
+    -0.66,
+    23.35,
+    -0.05
+   ],
+   "bbox_max": [
+    0.66,
+    23.35,
+    2.19
+   ],
+   "cam_dist": 2.49,
+   "score": 1.4201,
+   "tris": 2,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Void"
+   ],
+   "assembly": "Void",
+   "kind": "floating",
+   "gap_mm": 151.7,
+   "near": "Wall_White",
+   "note": "no contact"
+  },
+  {
+   "object": "RF_RdweStretchingHall_Litter_056",
+   "island": 0,
+   "size_m": 0.179,
+   "pos": [
+    -0.401,
+    22.795,
+    0.03
+   ],
+   "bbox_min": [
+    -0.452,
+    22.728,
+    -0.001
+   ],
+   "bbox_max": [
+    -0.35,
+    22.86,
+    0.064
+   ],
+   "cam_dist": 3.12,
+   "score": 0.022,
+   "tris": 276,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_RdweStretchingHall_Litter_056"
+   ],
+   "assembly": "RF_RdweStretchingHall_Litter",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "overlap_frac": 0.78,
+   "inside": "DoorLeaf_far",
+   "inside_is_shell": false
+  }
+ ]
+}

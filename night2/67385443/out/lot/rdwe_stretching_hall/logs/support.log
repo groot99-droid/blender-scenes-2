@@ -1,0 +1,14 @@
+00:02.241  blend            | Read blend: "/workspace/job/out/lot/rdwe_stretching_hall/refined.blend"
+[sc 0s] instancers: 1 instances: 1919
+[sc 0s] gathered 109 objects, 258 islands, 19824 tris; skipped hang/scatter/hidden: 0 7 100
+[sc 1s] BVH built over 19824 tris
+[sc 2s] contacts done in 1s
+[sc 2s] rigid bodies: 138 from 200 islands
+[sc 2s] support resolved in 3 rounds; 1 unsupported bodies of 138
+[sc 2s] supported-only BVH built
+[sc 2s] findings: 2 {'floating': 1, 'leaning on air': 0, 'overlapping': 1}
+[sc 2s] wrote /workspace/job/out/lot/rdwe_stretching_hall/support.json
+[sc 2s] wrote /workspace/job/out/lot/rdwe_stretching_hall/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

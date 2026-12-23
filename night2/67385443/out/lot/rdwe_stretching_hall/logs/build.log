@@ -1,0 +1,4 @@
+lot.sh: rdwe_stretching_hall from /workspace/job/src/lot/Farway-overworld-sets/blender/scenes/rdwe_stretching_hall.blend (worktree Farway-overworld-sets), 16 threads
+LOT_BUILD rdwe_stretching_hall: 141 objects, 54 Art meshes, 50 COL_, 12 lights, 4 cameras, greybox False, relinked 0, packed 0, missing 0
+LOT_BUILD saved /workspace/job/out/lot/rdwe_stretching_hall/built.blend
+lot.sh: wrote /workspace/job/out/lot/rdwe_stretching_hall/built.blend (1987454 bytes), /workspace/job/out/lot/rdwe_stretching_hall/built_layout.json, /workspace/job/out/lot/rdwe_stretching_hall/build.json

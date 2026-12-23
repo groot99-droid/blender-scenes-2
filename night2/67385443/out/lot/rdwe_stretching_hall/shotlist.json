@@ -1,0 +1,186 @@
+{
+ "scene": "rdwe_stretching_hall",
+ "kept": [
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "beat": "place",
+   "what": "Where we are: rdwe_stretching_hall, its geography and ways out.",
+   "kind": "establishing",
+   "status": "not placed: establishing: against or inside geometry x24, a near shape across the frame x16, closed frame x6"
+  },
+  {
+   "beat": "hall",
+   "what": "Run and the far door recedes; walk and it comes.",
+   "kind": "leading",
+   "status": "not placed: leading: no candidates; reveal: outside the set x76, against or inside geometry x14, no near shape at the frame's side x8"
+  },
+  {
+   "beat": "fins",
+   "what": "White fins down both walls.",
+   "kind": "low",
+   "status": "not placed: low: focus not in the file; reveal: focus not in the file; high: focus not in the file; low: focus not in the file; reveal: focus not in the file; high: focus not in the file"
+  },
+  {
+   "camera": "RF_Cam_Story_01_low",
+   "kind": "low",
+   "asked": "high",
+   "beat": "line",
+   "what": "The line down the floor.",
+   "lens_mm": 18,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    0.8,
+    0.0,
+    0.354
+   ],
+   "look_at": [
+    0.0,
+    0.0,
+    0.329
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale.",
+   "subject": "decor_Floor_Line",
+   "frame_share": 0.277,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 5,
+    "near": 0.35,
+    "share": 0.277,
+    "blank_top": 0.46,
+    "openness": 1.16,
+    "pitch": -1.8,
+    "up_m": 0.35,
+    "lens": 18,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 6.53,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_02_high",
+   "kind": "high",
+   "asked": "reveal",
+   "beat": "back",
+   "what": "Look back: the door you came in by is as far as the one ahead.",
+   "lens_mm": 24.6,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    1.366,
+    -19.705,
+    2.7
+   ],
+   "look_at": [
+    0.002,
+    -23.0,
+    1.079
+   ],
+   "roll_deg": 0.0,
+   "why": "High angle: looking down on it; vulnerability, overview.",
+   "subject": "DoorLeaf_doors",
+   "frame_share": 0.152,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 5,
+    "near": 0.3,
+    "share": 0.152,
+    "blank_top": 0.57,
+    "openness": 1.56,
+    "pitch": -24.4,
+    "up_m": 2.7,
+    "lens": 24.64,
+    "foreground": 0.0,
+    "lit": 0.91
+   },
+   "score": 8.1,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_03_insert",
+   "kind": "insert",
+   "asked": "insert",
+   "beat": "chalk",
+   "what": "Chalk: DO NOT RUN.",
+   "lens_mm": 36.4,
+   "fstop": 2.2,
+   "focus_m": 2.255,
+   "location": [
+    0.58,
+    -0.556,
+    1.753
+   ],
+   "look_at": [
+    -0.664,
+    0.126,
+    0.001
+   ],
+   "roll_deg": 0.0,
+   "why": "Insert: a macro look at the clue, shallow focus on it.",
+   "subject": "chalk",
+   "frame_share": 0.46,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 3,
+    "near": 1.25,
+    "share": 0.46,
+    "blank_top": 0.79,
+    "openness": 1.22,
+    "pitch": -51.0,
+    "up_m": 1.75,
+    "lens": 36.42,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 7.8,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_04_dutch",
+   "kind": "dutch",
+   "asked": "dutch",
+   "beat": "hall",
+   "what": "Run and the far door recedes; walk and it comes.",
+   "lens_mm": 26.7,
+   "fstop": 5.6,
+   "focus_m": 3.615,
+   "location": [
+    -1.379,
+    19.674,
+    1.35
+   ],
+   "look_at": [
+    -0.001,
+    23.0,
+    1.019
+   ],
+   "roll_deg": 11.0,
+   "why": "Dutch tilt: the room is wrong; unease.",
+   "subject": "DoorLeaf_far",
+   "frame_share": 0.182,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 5,
+    "near": 0.56,
+    "share": 0.182,
+    "blank_top": 0.61,
+    "openness": 1.53,
+    "pitch": -5.3,
+    "up_m": 1.35,
+    "lens": 26.66,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 6.29,
+   "status": "placed"
+  }
+ ],
+ "total_rf_cameras": 8
+}
