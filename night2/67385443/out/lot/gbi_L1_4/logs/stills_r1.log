@@ -1,0 +1,60 @@
+00:01.826  blend            | Read blend: "/workspace/job/out/lot/gbi_L1_4/refined.blend"
+00:03.482  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:23.626  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+02:21.975  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 139s
+02:32.594  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+04:25.108  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/2_wide.jpg'
+RENDERED 2_wide in 123s
+04:38.188  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+06:56.918  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 152s
+07:05.854  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+08:36.990  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/4_night.jpg'
+RENDERED 4_night in 100s
+08:43.005  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+09:53.799  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 77s
+10:04.774  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+11:56.510  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 123s
+12:02.930  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+13:09.642  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Fix_Records.jpg'
+RENDERED RF_Cam_Fix_Records in 73s
+13:20.630  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+14:54.286  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 105s
+15:04.810  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+17:07.426  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_01_high.jpg'
+RENDERED RF_Cam_Story_01_high in 133s
+17:20.666  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+19:56.445  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 169s
+20:07.271  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+22:14.542  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 138s
+22:23.581  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+25:05.170  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 171s
+25:19.369  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+27:13.311  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 128s
+27:21.054  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+29:24.548  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 131s
+29:34.011  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+31:07.119  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 103s
+31:19.260  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+34:11.033  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Story_08_low.jpg'
+RENDERED RF_Cam_Story_08_low in 184s
+SKIPPED RF_Cam_Story_09_high: fix: overhead plan; footprints on bare floor, already in Story_05
+34:23.281  render           | Saved: '/tmp/cat_probe_bpazh8iw/probe.jpg'
+36:35.535  render           | Saved: '/workspace/job/out/lot/gbi_L1_4/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 144s
+SKIPPED plan: fix: overhead plan; footprints on bare floor, already in Story_05
+CAT DONE /workspace/job/out/lot/gbi_L1_4/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
