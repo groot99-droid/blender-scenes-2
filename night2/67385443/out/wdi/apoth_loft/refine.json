@@ -1,0 +1,801 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "rooms",
+ "scene": "apoth_loft",
+ "tag": "apoth_loft",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/apoth_loft/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 23:07:01",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 24.0,
+  "measure_after": 0.3,
+  "checks": 0.3,
+  "patch": 4.3,
+  "pack": 0.1,
+  "save": 1.0,
+  "total": 30.2
+ },
+ "tris_before": {
+  "objects": 34,
+  "tris": 233356,
+  "tris_with_instances": 233356
+ },
+ "script": "/workspace/job/refine/wdi/rooms/refine_rooms.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_room_apoth_loft"
+    ],
+    "why": "the walk collision mesh (no material: it rendered as white boxes round every piece); kept, hidden"
+   },
+   {
+    "replaced": [
+     "apoth_loft_Wall_S",
+     "apoth_loft_Wall_E",
+     "apoth_loft_Wall_N",
+     "apoth_loft_Wall_W"
+    ],
+    "why": "plaster with lath or brick at the fallen patches (setkit vic.plaster_wall)"
+   },
+   {
+    "what": "walls: hand-laid plaster, damp, soot, fallen patches",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "apoth_loft_Ceiling"
+    ],
+    "why": "sagging lath-and-plaster ceiling (setkit vic.ceiling)"
+   },
+   {
+    "what": "ceiling: lath and plaster, smoked over the flames",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_w"
+    ],
+    "why": "al.beam_w: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_c"
+    ],
+    "why": "al.beam_c: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_beam_e"
+    ],
+    "why": "al.beam_e: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_herbs_c"
+    ],
+    "why": "al.herbs_c: hewn oak (setkit timber.beam)"
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_herbs_e"
+    ],
+    "why": "al.herbs_e: hewn oak (setkit timber.beam)"
+   },
+   {
+    "what": "ware on the bar and the tables (setkit vic.ware)",
+    "objects": 1
+   },
+   {
+    "replaced": [
+     "apoth_loft_al_jar_shelf_b"
+    ],
+    "why": "al.jar_shelf_b: the pale shelf unit -> dark oak back-bar shelving (setkit timber.shelving)"
+   },
+   {
+    "what": "49 bottles, jars, mugs, plates and bowls on the shelves and tables",
+    "objects": 2
+   },
+   {
+    "what": "a folded newspaper on a table",
+    "objects": 1
+   },
+   {
+    "what": "a framed print (print_prize_fighter.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_man_cap.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a drop-dial clock on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (photo_woman_bonnet.png) on the S wall",
+    "objects": 5
+   },
+   {
+    "what": "a framed print (print_bridge_river.png) on the E wall",
+    "objects": 5
+   },
+   {
+    "what": "a printed bill (bill_ales.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "a printed bill (bill_reward.png) on the W wall",
+    "objects": 1
+   },
+   {
+    "what": "crates_sacks (catalogue model) against the N wall",
+    "objects": 2
+   },
+   {
+    "what": "a beaded matchboard dado 1.05 m high on every free stretch of wall (setkit vic.matchboard)",
+    "objects": 4
+   },
+   {
+    "what": "6 hewn oak posts on the walls under the beam ends (setkit timber.members)",
+    "objects": 1
+   },
+   {
+    "what": "pewter tankards on a hanging rack against the E wall (wdi_tankard_rack)",
+    "objects": 2
+   },
+   {
+    "what": "8 cobwebs in the ceiling corners, at the beam ends and in the inglenook (curves, in code)",
+    "objects": 8
+   },
+   {
+    "what": "dried hop bines looped along a beam: a twisted stem and 62 papery cones (in code)",
+    "objects": 3
+   },
+   {
+    "what": "a dealt hand of cards and coins laid on a table (wdi_cards_coins, turned flat)",
+    "objects": 2
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 5 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 18
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -3.5,
+     3.0,
+     1.6
+    ],
+    "target": [
+     5.0,
+     1.6,
+     1.2
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -3.797,
+     -2.473,
+     1.8
+    ],
+    "target": [
+     4.3,
+     2.8,
+     1.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.639,
+     -0.135,
+     1.3
+    ],
+    "target": [
+     1.906,
+     0.401,
+     0.9
+    ],
+    "lens": 28.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -2.498,
+     -0.526,
+     1.6
+    ],
+    "target": [
+     1.906,
+     0.401,
+     0.9
+    ],
+    "lens": 24.0
+   },
+   "RF_Cam_Story_01_establishing"
+  ],
+  "lights": [
+   {
+    "name": "RF_Apothloft_L_Lamp_al_lt_green_lamp",
+    "watts": 22.0,
+    "at": [
+     2.5,
+     -1.0,
+     0.883
+    ]
+   },
+   {
+    "name": "RF_Apothloft_L_Fill_room",
+    "watts": 1.1,
+    "at": [
+     0.0,
+     0.0,
+     2.05
+    ]
+   },
+   {
+    "name": "RF_Apothloft_L_Story_keyfill_StoryW_02_low",
+    "watts": 32.4,
+    "at": [
+     -3.276,
+     -1.93,
+     1.249
+    ]
+   },
+   {
+    "name": "RF_Apothloft_L_Story_keyfill_StoryW_03_reveal",
+    "watts": 82.0,
+    "at": [
+     1.009,
+     1.595,
+     2.183
+    ]
+   }
+  ],
+  "notes": [
+   "floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+   "no model (grey boxes left as built): al.drying_frame_0 (Drying frame: slatted trays of petals and roots on four legs); al.drying_frame_1 (Drying frame: slatted trays of petals and roots on four legs); al.herb_loft (Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind)",
+   "table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+   "storycam: shot 3 (ots, stairs) not placed: outside the set x240",
+   "story: not placed: guide_page (lost); mortar_dust (lost); cot_candle (lost)",
+   "triangles in the project's meshes before: 229168",
+   "the walk GLB is not rebuilt from this file: the refined .blend is for stills and film; refine/wdi/check.sh proves the contract nodes did not move and runs the project's own checks"
+  ]
+ },
+ "added_objects": 74,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 79,
+  "tris": 2497555,
+  "tris_with_instances": 2509355
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 9,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.354,
+     "plane_share": 0.417,
+     "thing_share": 0.132,
+     "one_plane": false,
+     "median_m": 5.55
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "RF_Apothloft_Wall_Plaster",
+     "top_share": 0.278,
+     "plane_share": 0.292,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 2.87
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 17,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.368,
+     "plane_share": 0.382,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 5.14
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 25,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.292,
+     "plane_share": 0.312,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 4.03
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.319,
+     "plane_share": 0.347,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 4.41
+    },
+    "RF_Cam_Story_02_silhouette": {
+     "miss": 0.0,
+     "objects": 19,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.479,
+     "plane_share": 0.556,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 4.9
+    },
+    "RF_Cam_Story_03_low": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "RF_Apothloft_Dado_S0_Boards",
+     "top_share": 0.292,
+     "plane_share": 0.444,
+     "thing_share": 0.292,
+     "one_plane": false,
+     "median_m": 1.43
+    },
+    "RF_Cam_Story_04_dutch": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.319,
+     "plane_share": 0.375,
+     "thing_share": 0.306,
+     "one_plane": false,
+     "median_m": 2.28
+    },
+    "RF_Cam_Story_05_reveal": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "apoth_loft_Floor",
+     "top_share": 0.229,
+     "plane_share": 0.438,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 4.92
+    }
+   }
+  },
+  "materials": {
+   "objects": 72,
+   "materials": 88,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 0.3
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/apoth_loft.json",
+  "ops": 38,
+  "done": 38,
+  "failed": [],
+  "notes": [
+   "op 6: RF_Fix_JarRack_1: nothing below it within 20 m, not moved"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Bench",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_low",
+   "RF_Cam_Story_04_dutch",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 4.3
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend"
+ ],
+ "refined_bytes": 225429083,
+ "polyhaven": [
+  {
+   "id": "ceramic_pot",
+   "type": "model",
+   "title": "Ceramic Pot",
+   "authors": "Aron \u0141yczek",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/ceramic_pot",
+   "in_catalogue": true,
+   "files": [
+    "ceramic_pot_1k.gltf"
+   ]
+  },
+  {
+   "id": "jug_01",
+   "type": "model",
+   "title": "Jug 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/jug_01",
+   "in_catalogue": true,
+   "files": [
+    "jug_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "vintage_cabinet_01",
+   "type": "model",
+   "title": "Vintage Cabinet 01",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/vintage_cabinet_01",
+   "in_catalogue": true,
+   "files": [
+    "vintage_cabinet_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "vintage_oil_lamp",
+   "type": "model",
+   "title": "Vintage Oil Lamp",
+   "authors": "Monsta3D",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/vintage_oil_lamp",
+   "in_catalogue": true,
+   "files": [
+    "vintage_oil_lamp_1k.blend"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wicker_basket_02",
+   "type": "model",
+   "title": "Wicker Basket 02",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_02",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_02_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_bookshelf_worn",
+   "type": "model",
+   "title": "Wooden Bookshelf Worn",
+   "authors": "Ulan Cabanilla",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_bookshelf_worn",
+   "in_catalogue": true,
+   "files": [
+    "wooden_bookshelf_worn_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_stool_01",
+   "type": "model",
+   "title": "Wooden Stool 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_stool_01",
+   "in_catalogue": true,
+   "files": [
+    "wooden_stool_01_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "ceramic_pot",
+   "section": "polyhaven",
+   "file": "ceramic_pot_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 5
+  },
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "jug_01",
+   "section": "polyhaven",
+   "file": "jug_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/rag-rug",
+   "section": "esc_comfy",
+   "file": "rag-rug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "vintage_cabinet_01",
+   "section": "polyhaven",
+   "file": "vintage_cabinet_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "vintage_oil_lamp",
+   "section": "polyhaven",
+   "file": "vintage_oil_lamp_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  },
+  {
+   "id": "wdi_cards_coins",
+   "section": "scp_sets",
+   "file": "wdi_cards_coins.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_prop/leech_jar",
+   "section": "library",
+   "file": "leech_jar.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 8
+  },
+  {
+   "id": "wdi_prop/scales",
+   "section": "library",
+   "file": "scales.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  },
+  {
+   "id": "wdi_prop/tincture_bottle",
+   "section": "library",
+   "file": "tincture_bottle.glb",
+   "source": "props_new/assets.json",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 11
+  },
+  {
+   "id": "wdi_tankard_rack",
+   "section": "scp_sets",
+   "file": "wdi_tankard_rack.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 4
+  },
+  {
+   "id": "wicker_basket_02",
+   "section": "polyhaven",
+   "file": "wicker_basket_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_bookshelf_worn",
+   "section": "polyhaven",
+   "file": "wooden_bookshelf_worn_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wooden_stool_01",
+   "section": "polyhaven",
+   "file": "wooden_stool_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 2
+  }
+ ],
+ "warnings": [
+  "the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 38 objects, 233356 triangles, 0 cameras",
+  "1s step ok: shell: walls",
+  "1s step ok: shell: ceiling",
+  "1s note: floor kept (a stair well is cut in it; the generators lay whole rectangles)",
+  "1s step ok: shell: floor",
+  "1s step ok: grey box al.drying_frame_0",
+  "1s step ok: grey box al.drying_frame_1",
+  "1s ctx.prop(herb_rack) failed: AssetNotFound: prop 'herb_rack' is not in props.json",
+  "2s step ok: grey box al.herb_loft",
+  "2s step ok: grey box al.beam_w",
+  "2s step ok: grey box al.beam_c",
+  "2s step ok: grey box al.beam_e",
+  "2s step ok: grey box al.herbs_c",
+  "2s step ok: grey box al.herbs_e",
+  "2s note: no model (grey boxes left as built): al.drying_frame_0 (Drying frame: slatted trays of petals and roots on four legs); al.drying_frame_1 (Drying frame: slatted trays of petals and roots on four legs); al.herb_loft (Herb loft: a corner screen of herb bundles hung thick from a beam, room to crouch behind)",
+  "2s step ok: bar cloth",
+  "2s note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top",
+  "3s step ok: ware",
+  "3s step ok: back bar al.jar_shelf_b",
+  "4s step ok: shelf and table ware",
+  "6s step ok: newspaper",
+  "6s step ok: print 0",
+  "6s step ok: print 1",
+  "6s step ok: wall clock",
+  "6s step ok: print 3",
+  "6s step ok: print 4",
+  "6s step ok: bill 0",
+  "6s step ok: bill 1",
+  "7s prop RF_apoth_loft_crates_sacks: 1 objects from crates_sacks.glb",
+  "7s step ok: clutter crates_sacks",
+  "8s step ok: dado",
+  "8s step ok: wall posts",
+  "11s prop RF_apoth_loft_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb",
+  "11s step ok: wdi_tankard_rack",
+  "11s step ok: cobwebs",
+  "11s step ok: hop bines",
+  "19s prop RF_apoth_loft_wdi_cards_coins: 1 objects from wdi_cards_coins.glb",
+  "19s step ok: cards",
+  "19s step ok: dress",
+  "22s interface: found 0 devices: ",
+  "23s storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_reveal, RF_Cam_StoryW_04_dutch, RF_Cam_Wide)",
+  "23s storycam: set 10.0 x 7.0 x 4.8 m, interior, floor 0.00; 0 doors, 1 entries, 1 lights, 21 lamps, 0 mirrors",
+  "24s storycam: placed 1 of 2 shots (5132 rays)",
+  "24s note: story: not placed: guide_page (lost); mortar_dust (lost); cot_candle (lost)",
+  "24s step ok: story",
+  "24s step ok: relight",
+  "25s checks: 9 cameras looked through, 0 re-aimed, 0 left out",
+  "25s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "25s patch 0 hide 2 objects with what hangs on them (2): RF_Apothloft_Box_al_herbs_c, RF_Apothloft_Box_al_herbs_e",
+  "25s patch 1 duplicate 3 copies of apoth_loft_al_herb_rack_0: RF_Fix_HerbHang_1, RF_Fix_HerbHang_2, RF_Fix_HerbHang_3",
+  "25s patch 2 hide 2 objects with what hangs on them (2): apoth_loft_al_drying_frame_0, apoth_loft_al_drying_frame_1",
+  "25s prop RF_Fix_Cabinet_1: 8 objects from vintage_cabinet_01_1k.gltf",
+  "25s patch 3 add_model 1 copies of prop vintage_cabinet_01, 1.85 x 0.61 x 2.05 m: RF_Fix_Cabinet_1",
+  "25s patch 4 hide 1 objects with what hangs on them (1): apoth_loft_al_herb_loft",
+  "25s patch 5 hide 2 objects with what hangs on them (3): RF_Apothloft_HopCones, RF_Apothloft_HopStem",
+  "25s prop RF_Fix_JarRack_1: 1 objects from wooden_bookshelf_worn_1k.gltf",
+  "25s patch 6 add_model 1 copies of prop wooden_bookshelf_worn, 0.55 x 1.30 x 1.95 m: RF_Fix_JarRack_1",
+  "26s prop RF_Fix_NichePot_1: 1 objects from ceramic_pot_1k.gltf",
+  "26s patch 7 add_model 2 copies of prop ceramic_pot, 0.43 x 0.36 x 0.22 m: RF_Fix_NichePot_1, RF_Fix_NichePot_2",
+  "26s prop RF_Fix_NicheBottle_1: 1 objects from tincture_bottle.glb",
+  "26s patch 8 add_model 4 copies of library wdi_prop/tincture_bottle, 0.11 x 0.11 x 0.20 m: RF_Fix_NicheBottle_1, RF_Fix_NicheBottle_2, RF_Fix_NicheBottle_3, RF_Fix_NicheBottle_4",
+  "26s prop RF_Fix_GlassJar_1: 1 objects from leech_jar.glb",
+  "26s patch 9 add_model 3 copies of library wdi_prop/leech_jar, 0.12 x 0.12 x 0.14 m: RF_Fix_GlassJar_1, RF_Fix_GlassJar_2, RF_Fix_GlassJar_3",
+  "26s prop RF_Fix_RackBasket_1: 1 objects from wicker_basket_01_1k.gltf",
+  "26s patch 10 add_model 2 copies of prop wicker_basket_01, 0.34 x 0.44 x 0.13 m: RF_Fix_RackBasket_1, RF_Fix_RackBasket_2",
+  "26s patch 11 add_model 3 copies of prop ceramic_pot, 0.35 x 0.27 x 0.20 m: RF_Fix_RackPot_1, RF_Fix_RackPot_2, RF_Fix_RackPot_3",
+  "26s prop RF_Fix_RackJug_1: 1 objects from jug_01_1k.gltf",
+  "26s patch 12 add_model 2 copies of prop jug_01, 0.16 x 0.26 x 0.20 m: RF_Fix_RackJug_1, RF_Fix_RackJug_2",
+  "27s patch 13 add_model 5 copies of library wdi_prop/tincture_bottle, 0.10 x 0.10 x 0.18 m: RF_Fix_RackBottle_1, RF_Fix_RackBottle_2, RF_Fix_RackBottle_3, RF_Fix_RackBottle_4 and 1 more",
+  "27s patch 14 add_model 5 copies of library wdi_prop/leech_jar, 0.18 x 0.18 x 0.20 m: RF_Fix_RackJar_1, RF_Fix_RackJar_2, RF_Fix_RackJar_3, RF_Fix_RackJar_4 and 1 more",
+  "27s patch 15 duplicate 1 copies of apoth_loft_al_mortar_table: RF_Fix_WorkTable_1",
+  "27s patch 16 move apoth_loft_al_roots_0 to [0.8, 0.93, 0.84]",
+  "27s patch 17 move apoth_loft_al_roots_1 to [4.65, 2.72, 2.0]",
+  "27s patch 18 drop 2 of 2 objects stand: apoth_loft_al_roots_0, apoth_loft_al_roots_1",
+  "27s prop RF_Fix_BenchScales_1: 1 objects from scales.glb",
+  "27s patch 19 add_model 1 copies of library wdi_prop/scales, 0.29 x 0.30 x 0.22 m: RF_Fix_BenchScales_1",
+  "27s patch 20 add_model 2 copies of library wdi_prop/tincture_bottle, 0.14 x 0.14 x 0.20 m: RF_Fix_BenchBottle_1, RF_Fix_BenchBottle_2",
+  "27s prop RF_Fix_BenchLamp_1: 3 objects from vintage_oil_lamp_1k.blend",
+  "27s patch 21 add_model 1 copies of prop vintage_oil_lamp, 0.18 x 0.18 x 0.50 m: RF_Fix_BenchLamp_1",
+  "27s prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf",
+  "27s patch 22 add_model 2 copies of prop wooden_stool_01, 0.55 x 0.57 x 0.46 m: RF_Fix_Stool_1, RF_Fix_Stool_2",
+  "27s patch 23 add_model 1 copies of prop vintage_oil_lamp, 0.16 x 0.16 x 0.60 m: RF_Fix_GreenLamp_1",
+  "27s patch 24 scale apoth_loft_al_green_lamp_glow by 0.145",
+  "27s patch 25 move apoth_loft_al_green_lamp_glow by [2.0575, -0.915, 1.0113]",
+  "27s patch 26 light_set apoth_loft_Light_al_lt_green_lamp, RF_Apothloft_L_Lamp_al_lt_green_lamp",
+  "27s patch 27 light_add RF_Fix_Light_GreenLamp POINT 60",
+  "28s prop RF_Fix_Rug_1: 1 objects from rag-rug.glb",
+  "28s patch 28 add_model 1 copies of prop stuffed-ones/rag-rug, 1.53 x 1.60 x 0.16 m: RF_Fix_Rug_1",
+  "29s patch 29 add_model 2 copies of prop wicker_basket_01, 0.56 x 0.47 x 0.15 m: RF_Fix_FloorBasket_1, RF_Fix_FloorBasket_2",
+  "29s prop RF_Fix_TallBasket_1: 2 objects from wicker_basket_02_1k.gltf",
+  "29s patch 30 add_model 1 copies of prop wicker_basket_02, 0.45 x 0.33 x 0.26 m: RF_Fix_TallBasket_1",
+  "29s patch 31 material_set Material_0.003: emission_strength",
+  "29s patch 32 light_add RF_Fix_Light_BenchLamp POINT 22",
+  "29s patch 33 light_add RF_Fix_Light_FillRoom AREA 55",
+  "29s patch 34 light_add RF_Fix_Light_FillRack AREA 22",
+  "29s patch 35 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "29s patch 36 camera_add RF_Cam_Fix_Bench: position 1 of 3 accepted",
+  "29s patch 37 camera_pose RF_Cam_Story_02_silhouette: position 1 of 4 accepted",
+  "29s patch apoth_loft.json: 38 of 38 ops done, 0 failed",
+  "29s WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/vintage_oil_lamp/vintage_oil_lamp_1k.blend",
+  "30s saved refined.blend: 233356 -> 2497555 triangles, 74 objects added"
+ ]
+}

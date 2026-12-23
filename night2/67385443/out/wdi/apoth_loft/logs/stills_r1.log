@@ -1,0 +1,37 @@
+00:01.332  blend            | Read blend: "/workspace/job/out/wdi/apoth_loft/refined.blend"
+00:05.355  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.773  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+01:32.219  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 87s
+01:39.828  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+02:47.539  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 76s
+02:56.675  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+04:15.145  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Fix_Bench.jpg'
+RENDERED RF_Cam_Fix_Bench in 87s
+04:21.444  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+05:36.038  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 81s
+05:43.075  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+06:35.256  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 59s
+06:42.116  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+07:47.954  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Story_02_silhouette.jpg'
+RENDERED RF_Cam_Story_02_silhouette in 73s
+07:56.088  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+08:57.885  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 70s
+09:06.085  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+09:59.421  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 61s
+10:08.940  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+11:21.908  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Story_05_reveal.jpg'
+RENDERED RF_Cam_Story_05_reveal in 83s
+11:28.836  render           | Saved: '/tmp/cat_probe_y0heppzi/probe.jpg'
+12:30.771  render           | Saved: '/workspace/job/out/wdi/apoth_loft/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 69s
+CAT DONE /workspace/job/out/wdi/apoth_loft/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

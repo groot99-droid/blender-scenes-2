@@ -1,0 +1,122 @@
+[
+{
+"path": "out/wdi/apoth_loft/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/apoth_loft.ok",
+"size": 142,
+"sha256": "79d5e3df2d906a98eb3558294d7f1892ca5507304558926918591a4d551fe345",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/refine.log",
+"size": 10951,
+"sha256": "736b1fba3a7a6cc5a7075ea1f92552ad7f8dbf59377189aae82a53d967b16b5b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/sheet_r1.log",
+"size": 172,
+"sha256": "e1105edd53adfffcc76953e59e5bb8c65f16f4872f833ffff8c9eb5f01761211",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/logs/stills_r1.log",
+"size": 2511,
+"sha256": "a62f82e6c8b058f4b1298d04749e2dc86b33fc2f092b7f7df8f31709e1b3706e",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/refine.json",
+"size": 23308,
+"sha256": "35095430ae38328e034f66c6c31799daa257ecb280d23793e96960f52a577c97",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/refined.blend",
+"size": 225429083,
+"sha256": "cb747f89471f723abb232548f436d00c871c9672e5290d642d4bd80b490bb771",
+"parts": 3
+},
+{
+"path": "out/wdi/apoth_loft/sheet_r1.jpg",
+"size": 1004039,
+"sha256": "8a0d809719d6dcdd3615e5604493d17b1b9e68ffe85d281818528dcec30d7de7",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Detail.jpg",
+"size": 350359,
+"sha256": "05454ca3c723d833472bd13b2e3e26a530b8cb73ec72e62eef0c95e210fe37a5",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Entrance.jpg",
+"size": 333428,
+"sha256": "a991fa0453ce85e843511a0e3bfef4e73f015ee7ec0a39225a11f3388d932f67",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Fix_Bench.jpg",
+"size": 422740,
+"sha256": "848ddca6e26c0b8488f88b8471cecd61ee90b242adeefc92a20dc88201708b8f",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Group.jpg",
+"size": 396080,
+"sha256": "d33a7b8d928425b48a727d2eb346c6b594d059fe9e48098f59735da8b8cc469f",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 314280,
+"sha256": "456d3953d1a81e03c86f1c8fe24693df6ae1af6b055a9d0ca924858f77361f30",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_02_silhouette.jpg",
+"size": 245075,
+"sha256": "b313b435d0712aa33b355e9a2f4bf07a18cc11c673b36937f8b7dd809f455338",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 294152,
+"sha256": "672b15a3f39ac6f5b92c8148c9830f9450b864b7cede7876b9d816860dda0149",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_04_dutch.jpg",
+"size": 319653,
+"sha256": "de731c4db90fceccc5ff896997959bb00d49259187ccb61edc3c99789da847f7",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Story_05_reveal.jpg",
+"size": 396471,
+"sha256": "227944e769c087d758d81fe7c6967186f0b304c7fe1882bfd1a2764a279a058b",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/RF_Cam_Wide.jpg",
+"size": 321455,
+"sha256": "e85c2ea0e8e54135a0a24bdbf3af79b2f0c2dbe4f169acd3b6edc74b36b85d47",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/stills_r1/stills.json",
+"size": 1435,
+"sha256": "0cf29fbcd29860648235adea5f838d4b9ffcb82d701060b4ded14cddad7b715a",
+"parts": 0
+},
+{
+"path": "out/wdi/apoth_loft/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
