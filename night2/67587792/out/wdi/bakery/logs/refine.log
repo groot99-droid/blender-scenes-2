@@ -1,0 +1,226 @@
+00:00.675  blend            | Read blend: "/workspace/job/out/wdi/bakery/built.blend"
+[rf    0s] built scene: 70 objects, 448804 triangles, 0 cameras
+[rf    1s] step ok: shell: walls
+[rf    2s] step ok: shell: ceiling
+[rf    6s] step ok: shell: floor
+[rf    6s] step ok: grey box bk.peel_rack_0
+[rf    7s] step ok: grey box bk.chalkboard
+[rf   11s] step ok: panelled counter bk.behind_counter
+[rf   11s] step ok: grey box bk.behind_counter
+[rf   11s] step ok: grey box bk.hq_ovens
+[rf   11s] ctx.prop(glass_case) failed: AssetNotFound: prop 'glass_case' is not in props.json
+23:17:47 | INFO: Data are loaded, start creating Blender stuff
+23:17:47 | INFO: Blender create Mesh node 0
+23:17:48 | INFO: glTF import finished in 0.06s
+[rf   11s] step ok: grey box bk.bread_case_0
+[rf   11s] step ok: panelled counter bk.shop_counter
+[rf   11s] step ok: grey box bk.shop_counter
+[rf   11s] ctx.prop(glass_case) failed: AssetNotFound: prop 'glass_case' is not in props.json
+23:17:48 | INFO: Data are loaded, start creating Blender stuff
+23:17:48 | INFO: Blender create Mesh node 0
+23:17:48 | INFO: glTF import finished in 0.05s
+[rf   11s] step ok: grey box bk.bread_case_1
+[rf   11s] step ok: panelled counter bk.counter_end
+[rf   11s] step ok: grey box bk.counter_end
+[rf   11s] ctx.prop(glass_case) failed: AssetNotFound: prop 'glass_case' is not in props.json
+23:17:48 | INFO: Data are loaded, start creating Blender stuff
+23:17:48 | INFO: Blender create Mesh node 0
+23:17:48 | INFO: glTF import finished in 0.05s
+[rf   12s] step ok: grey box bk.bread_case_2
+[rf   12s] note: no model (grey boxes left as built): bk.peel_rack_0 (Peel rack: a wall rail hung with the long wooden bread peels); bk.hq_ovens (HQ station: Crumb's ovens, the Baker's station); bk.bread_case_0 (Glazed bread case: the day's loaves behind glass (its glazing waits for G15)); bk.bread_case_1 (Glazed bread case: the day's loaves behind glass (its glazing waits for G15)); bk.bread_case_2 (Glazed bread case: the day's loaves behind glass (its glazing waits for G15))
+[rf   12s] step ok: candle bk_lt_lamp_table
+[rf   12s] step ok: candle bk_lt_lamp_counter
+[rf   12s] step ok: hearth dress bk.oven
+[rf   12s] step ok: fire bk_lt_oven
+[rf   12s] step ok: candle bk_lt_shaping
+CLOTH rf_bakery_barcloth: solved 2448 verts in 52.5s, stretch p95 3.0%, widest seam 0.0 mm , still moving 190 mm/s  rf_bakery_barcloth_0b7f8b2006bd.npz
+CLOTH RF_Bakery_BarCloth: 19560 faces, 1418 crossings left [('cloth/cloth', 1418)]
+[rf   68s] step ok: bar cloth
+[rf   68s] note: table linen left out: setkit.cloth has no tested pose for a cloth lying over a table top
+[rf   68s] step ok: ware
+[rf   68s] step ok: grit
+[rf   68s] step ok: cinders
+[rf   69s] step ok: back bar bk.bread_shelf_0
+[rf   69s] step ok: back bar bk.bread_shelf_b_0
+[rf   69s] step ok: back bar bk.bread_shelf_1
+[rf   69s] step ok: back bar bk.bread_shelf_b_1
+[rf   71s] step ok: shelf and table ware
+[rf   75s] step ok: newspaper
+[rf   75s] step ok: print 0
+[rf   75s] step ok: print 1
+[rf   75s] step ok: wall clock
+[rf   75s] step ok: print 3
+[rf   75s] step ok: print 4
+[rf   75s] step ok: bar ware
+[rf   75s] step ok: bill 0
+[rf   75s] step ok: bill 1
+23:18:52 | INFO: Data are loaded, start creating Blender stuff
+23:18:52 | INFO: Blender create Mesh node 0
+23:18:52 | INFO: glTF import finished in 0.19s
+[rf   76s] prop RF_bakery_crates_sacks: 1 objects from crates_sacks.glb
+[rf   76s] step ok: clutter crates_sacks
+[rf   76s] step ok: dado
+[rf   76s] step ok: wall posts
+23:18:53 | INFO: Data are loaded, start creating Blender stuff
+23:18:53 | INFO: Blender create Mesh node 0
+23:18:55 | INFO: glTF import finished in 1.93s
+[rf   79s] prop RF_bakery_wdi_bar_oil_lamp: 1 objects from wdi_bar_oil_lamp.glb
+[rf   79s] step ok: bar oil lamp
+23:18:55 | INFO: Data are loaded, start creating Blender stuff
+23:18:55 | INFO: Blender create Mesh node 0
+23:18:56 | INFO: glTF import finished in 1.10s
+[rf   80s] prop RF_bakery_wdi_spirit_casks: 1 objects from wdi_spirit_casks.glb
+[rf   80s] step ok: wdi_spirit_casks
+23:18:56 | INFO: Data are loaded, start creating Blender stuff
+23:18:56 | INFO: Blender create Mesh node 0
+23:18:57 | INFO: glTF import finished in 0.92s
+[rf   81s] prop RF_bakery_wdi_tankard_rack: 1 objects from wdi_tankard_rack.glb
+[rf   81s] step ok: wdi_tankard_rack
+23:18:57 | INFO: Data are loaded, start creating Blender stuff
+23:18:57 | INFO: Blender create Mesh node 0
+23:19:00 | INFO: glTF import finished in 2.50s
+[rf   84s] prop RF_bakery_wdi_spittoon_scuttle: 1 objects from wdi_spittoon_scuttle.glb
+[rf   84s] step ok: coal scuttle
+[rf   84s] step ok: bar lamp 0
+[rf   84s] step ok: cobwebs
+23:19:00 | INFO: Data are loaded, start creating Blender stuff
+23:19:00 | INFO: Blender create Mesh node 0
+23:19:00 | INFO: glTF import finished in 0.32s
+[rf   84s] prop RF_bakery_wdi_fowling_piece: 1 objects from wdi_fowling_piece.glb
+[rf   84s] step ok: fowling piece
+23:19:00 | INFO: Data are loaded, start creating Blender stuff
+23:19:00 | INFO: Blender create Mesh node 0
+23:19:04 | INFO: glTF import finished in 3.23s
+[rf   87s] prop RF_bakery_wdi_cards_coins: 1 objects from wdi_cards_coins.glb
+[rf   87s] step ok: cards
+[rf   87s] note: step failed: clay pipes: RuntimeError: no table top found
+[rf   87s] Traceback (most recent call last):
+  File "/workspace/job/refine/wdi/wdi_common.py", line 111, in step
+    out = fn(*a, **kw)
+  File "/workspace/job/refine/wdi/rooms/refine_rooms.py", line 1285, in pipes
+    raise RuntimeError("no table top found")
+RuntimeError: no table top found
+
+[rf   87s] step ok: crumbs
+[rf   87s] step ok: dress
+[rf   94s] interface: found 0 devices: 
+[rf  107s] storycam: plan: 2 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_silhouette, RF_Cam_StoryW_05_low, RF_Cam_StoryW_06_reveal, RF_Cam_Wide)
+[rf  107s] storycam: set 16.5 x 9.8 x 3.0 m, interior, floor -0.01; 10 doors, 5 entries, 4 lights, 46 lamps, 0 mirrors
+[rf  111s] storycam: placed 1 of 1 shots (3777 rays)
+[rf  111s] note: story: not placed: tip_coin (lost); rumour_coin (lost); flour_sweep (rejected: pen 6.58 mm into RF_Bakery_Floor_Floor_boards, gap 1000.0 mm)
+[rf  111s] step ok: story
+[rf  111s] step ok: relight
+[rf  115s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  115s] checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials
+[rf  115s] patch 0 hide 3 objects with what hangs on them (4): RF_Bakery_FowlingPiece, RF_Bakery_GunHook0, RF_Bakery_GunHook1
+[rf  115s] patch 1 hide 1 objects with what hangs on them (1): bakery_bk_peel_rack_0
+[rf  115s] patch 2 hide 2 objects with what hangs on them (2): RF_Bakery_Web4, RF_Bakery_Web5
+[rf  115s] patch 3 hide 3 objects with what hangs on them (3): bakery_bk_bread_case_0, bakery_bk_bread_case_1, bakery_bk_bread_case_2
+[rf  115s] patch 4 duplicate 3 copies of RF_Bakery_Box_bk_shop_counter_Front: RF_Fix_CounterFront_1, RF_Fix_CounterFront_2, RF_Fix_CounterFront_3
+[rf  115s] patch 5 duplicate 3 copies of RF_Bakery_Box_bk_shop_counter_Panels: RF_Fix_CounterPanels_1, RF_Fix_CounterPanels_2, RF_Fix_CounterPanels_3
+[rf  115s] patch 6 duplicate 3 copies of RF_Bakery_Box_bk_shop_counter_Top: RF_Fix_CounterTop_1, RF_Fix_CounterTop_2, RF_Fix_CounterTop_3
+[rf  115s] patch 7 duplicate 5 copies of RF_Bakery_Box_bk_shop_counter_Panels: RF_Fix_LockBlock_1, RF_Fix_LockBlock_2, RF_Fix_LockBlock_3, RF_Fix_LockBlock_4 and 1 more
+[rf  115s] patch 8 scale RF_Fix_LockBlock_1 by [0.245, 3.1, 0.573]
+[rf  115s] patch 9 scale RF_Fix_LockBlock_2 by [0.245, 3.1, 0.573]
+[rf  115s] patch 10 scale RF_Fix_LockBlock_3 by [0.245, 3.1, 0.573]
+[rf  115s] patch 11 scale RF_Fix_LockBlock_4 by [0.245, 3.1, 0.573]
+[rf  115s] patch 12 scale RF_Fix_LockBlock_5 by [0.245, 3.1, 0.573]
+[rf  115s] patch 13 duplicate 10 copies of RF_Bakery_Box_bk_shop_counter_Panels: RF_Fix_CornerBlock_1, RF_Fix_CornerBlock_2, RF_Fix_CornerBlock_3, RF_Fix_CornerBlock_4 and 6 more
+[rf  115s] patch 14 scale RF_Fix_CornerBlock_1 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 15 scale RF_Fix_CornerBlock_2 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 16 scale RF_Fix_CornerBlock_3 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 17 scale RF_Fix_CornerBlock_4 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 18 scale RF_Fix_CornerBlock_5 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 19 scale RF_Fix_CornerBlock_6 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 20 scale RF_Fix_CornerBlock_7 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 21 scale RF_Fix_CornerBlock_8 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 22 scale RF_Fix_CornerBlock_9 by [0.2288, 2.0, 0.3524]
+[rf  115s] patch 23 scale RF_Fix_CornerBlock_10 by [0.2288, 2.0, 0.3524]
+23:19:31 | INFO: Data are loaded, start creating Blender stuff
+23:19:31 | INFO: Blender create Mesh node Mesh_0
+23:19:31 | INFO: glTF import finished in 0.02s
+[rf  115s] prop RF_Fix_ShapingTable_1: 1 objects from shaping_table.glb
+[rf  115s] patch 24 add_model 3 copies of library wdi_prop/shaping_table, 1.70 x 0.88 x 1.06 m: RF_Fix_ShapingTable_1, RF_Fix_ShapingTable_2, RF_Fix_ShapingTable_3
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0
+23:19:32 | INFO: glTF import finished in 0.02s
+[rf  115s] prop RF_Fix_DisplayCase_1: 1 objects from bread_display_case.glb
+[rf  116s] patch 25 add_model 1 copies of library wdi_prop/bread_display_case, 1.45 x 0.78 x 1.13 m: RF_Fix_DisplayCase_1
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0
+23:19:32 | INFO: glTF import finished in 0.02s
+[rf  116s] prop RF_Fix_BreadShelf_1: 1 objects from bread_shelf.glb
+[rf  116s] patch 26 add_model 1 copies of library wdi_prop/bread_shelf, 1.87 x 1.85 x 1.45 m: RF_Fix_BreadShelf_1
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0
+23:19:32 | INFO: glTF import finished in 0.02s
+[rf  116s] prop RF_Fix_Mixer_1: 1 objects from dough_mixer.glb
+[rf  116s] patch 27 add_model 1 copies of library wdi_prop/dough_mixer, 1.28 x 1.37 x 1.20 m: RF_Fix_Mixer_1
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0
+23:19:32 | INFO: glTF import finished in 0.01s
+[rf  116s] prop RF_Fix_Trough_1: 1 objects from dough_trough.glb
+[rf  116s] patch 28 add_model 1 copies of library wdi_prop/dough_trough, 1.93 x 1.98 x 0.62 m: RF_Fix_Trough_1
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0
+23:19:32 | INFO: glTF import finished in 0.01s
+[rf  116s] prop RF_Fix_FlourBin_1: 1 objects from flour_bin.glb
+[rf  116s] patch 29 add_model 1 copies of library wdi_prop/flour_bin, 1.02 x 1.02 x 0.67 m: RF_Fix_FlourBin_1
+23:19:32 | INFO: Data are loaded, start creating Blender stuff
+23:19:32 | INFO: Blender create Mesh node Mesh_0.001
+23:19:32 | INFO: glTF import finished in 0.07s
+[rf  116s] prop RF_Fix_SackPile_1: 1 objects from flour_sack_pile.glb
+[rf  116s] patch 30 add_model 1 copies of library wdi_ext/flour_sack_pile, 0.89 x 0.67 x 0.90 m: RF_Fix_SackPile_1
+23:19:33 | INFO: Data are loaded, start creating Blender stuff
+23:19:33 | INFO: Blender create Mesh node firewood-bundle
+23:19:33 | INFO: glTF import finished in 0.32s
+[rf  117s] prop RF_Fix_Firewood_1: 1 objects from firewood-bundle.glb
+[rf  117s] patch 31 add_model 2 copies of prop missing-campsites/firewood-bundle, 0.48 x 0.62 x 0.34 m: RF_Fix_Firewood_1, RF_Fix_Firewood_2
+23:19:33 | INFO: Data are loaded, start creating Blender stuff
+23:19:33 | INFO: Blender create Mesh node Mesh_0
+23:19:33 | INFO: glTF import finished in 0.02s
+[rf  117s] prop RF_Fix_Churn_1: 1 objects from milk_churn.glb
+[rf  117s] patch 32 add_model 2 copies of library wdi_prop/milk_churn, 0.53 x 0.52 x 0.70 m: RF_Fix_Churn_1, RF_Fix_Churn_2
+23:19:33 | INFO: Data are loaded, start creating Blender stuff
+23:19:33 | INFO: Blender create Mesh node Slice.003
+23:19:34 | INFO: glTF import finished in 0.05s
+[rf  117s] prop RF_Fix_Stool_1: 1 objects from wooden_stool_01_1k.gltf
+[rf  117s] patch 33 add_model 2 copies of prop wooden_stool_01, 0.63 x 0.64 x 0.50 m: RF_Fix_Stool_1, RF_Fix_Stool_2
+23:19:34 | INFO: Data are loaded, start creating Blender stuff
+23:19:34 | INFO: Blender create Mesh node Mesh_0
+23:19:34 | INFO: glTF import finished in 0.02s
+[rf  117s] prop RF_Fix_Bucket_1: 1 objects from water_bucket.glb
+[rf  117s] patch 34 add_model 1 copies of library wdi_prop/water_bucket, 0.44 x 0.41 x 0.31 m: RF_Fix_Bucket_1
+23:19:34 | INFO: Data are loaded, start creating Blender stuff
+23:19:34 | INFO: Blender create Mesh node bread-loaf
+23:19:34 | INFO: glTF import finished in 0.31s
+[rf  118s] prop RF_Fix_RackLoaf_1: 1 objects from bread-loaf.glb
+[rf  120s] patch 35 add_model 30 copies of prop man-eater/bread-loaf, 0.25 x 0.16 x 0.15 m: RF_Fix_RackLoaf_1, RF_Fix_RackLoaf_2, RF_Fix_RackLoaf_3, RF_Fix_RackLoaf_4 and 26 more
+[rf  120s] patch 36 add_model 6 copies of prop man-eater/bread-loaf, 0.28 x 0.19 x 0.17 m: RF_Fix_CounterLoaf_1, RF_Fix_CounterLoaf_2, RF_Fix_CounterLoaf_3, RF_Fix_CounterLoaf_4 and 2 more
+23:19:37 | INFO: Data are loaded, start creating Blender stuff
+23:19:37 | INFO: Blender create Mesh node Mesh_0
+23:19:37 | INFO: glTF import finished in 0.02s
+[rf  120s] prop RF_Fix_HangLamp_1: 1 objects from hanging_bar_lamp.glb
+[rf  121s] patch 37 add_model 3 copies of library wdi_prop/hanging_bar_lamp, 0.24 x 0.21 x 0.88 m: RF_Fix_HangLamp_1, RF_Fix_HangLamp_2, RF_Fix_HangLamp_3
+[rf  121s] patch 38 light_add RF_Fix_Light_LampA POINT 85
+[rf  121s] patch 39 light_add RF_Fix_Light_LampB POINT 85
+[rf  121s] patch 40 light_add RF_Fix_Light_LampC POINT 85
+[rf  121s] patch 41 light_add RF_Fix_Light_AmbientW AREA 80
+[rf  121s] patch 42 light_add RF_Fix_Light_AmbientE AREA 80
+[rf  121s] patch 43 light_set bakery_Light_bk_lt_oven
+[rf  121s] patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  121s] patch 45 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  122s] patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  122s] patch 47 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  122s] patch 48 camera_pose RF_Cam_Story_05_silhouette: position 1 of 3 accepted
+[rf  123s] patch 49 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  123s] patch 50 camera_skip RF_Cam_Story_02_insert: macro of scratches on a blank door
+[rf  123s] patch 51 camera_add RF_Cam_Fix_Shopfront: position 1 of 3 accepted
+[rf  123s] patch bakery.json: 52 of 52 ops done, 0 failed
+Info: Packed 62 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  124s] saved refined.blend: 448804 -> 6129548 triangles, 141 objects added
+[rf  124s] REFINE OK bakery in 124s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

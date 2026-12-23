@@ -1,0 +1,41 @@
+00:00.588  blend            | Read blend: "/workspace/job/out/wdi/bakery/refined.blend"
+00:06.599  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:21.087  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+00:39.201  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 33s
+00:46.582  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+01:20.466  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 41s
+01:31.339  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+02:21.504  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Fix_Shopfront.jpg'
+RENDERED RF_Cam_Fix_Shopfront in 61s
+02:31.326  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+03:24.008  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 62s
+03:36.218  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+04:41.622  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 78s
+SKIPPED RF_Cam_Story_02_insert: fix: macro of scratches on a blank door
+04:54.079  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+06:17.301  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 96s
+06:34.052  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+08:04.852  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 108s
+08:20.954  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+09:43.001  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_05_silhouette.jpg'
+RENDERED RF_Cam_Story_05_silhouette in 98s
+09:59.744  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+11:20.119  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 97s
+11:35.366  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+12:59.404  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Story_07_reveal.jpg'
+RENDERED RF_Cam_Story_07_reveal in 99s
+13:14.485  render           | Saved: '/tmp/cat_probe_ikdsttpl/probe.jpg'
+14:37.860  render           | Saved: '/workspace/job/out/wdi/bakery/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 98s
+CAT DONE /workspace/job/out/wdi/bakery/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

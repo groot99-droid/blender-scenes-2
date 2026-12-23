@@ -1,0 +1,176 @@
+[
+{
+"path": "out/wdi/bakery/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/bakery.ok",
+"size": 142,
+"sha256": "6e9a22741a6d92164401942bc9b31514c3e8c27af2f8c8c60fae489f6bae99f5",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/build.json",
+"size": 164,
+"sha256": "463d9faf7b39fd3702cd3dbc75cdfe0e0a7ee6c53d8e41f28d96956e5d5bfb1a",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/build.log",
+"size": 18166,
+"sha256": "fce53c328dc874ac25a476b92506557684a7bf05d6bd25b1d0bdf0fd1b0d7b54",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/contract_built.json",
+"size": 7606,
+"sha256": "6503a2842aa3c8e2eb5bd264f37bdac2c643e67e8e4ec58a85894fa7c165fadd",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/logs/build.log",
+"size": 194,
+"sha256": "3f54ac865e53f5c83669f714a8e3d7fed4c024cb26a222c30c09ea091a6bb519",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/logs/refine.log",
+"size": 14856,
+"sha256": "397365b1fd86e3a160629238e01d3fbb3499d463697102af38780d249bf2777d",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/logs/sheet_r1.log",
+"size": 168,
+"sha256": "9cd19274ca2440b7a9c7ffb7c7333c0947cfa352919c4038dd2428ee0f126e97",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/logs/stills_r1.log",
+"size": 2764,
+"sha256": "494c0bd511b4fb7a5ce081fe28aa3d0152783e232dc4332fdf27b8db31238157",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/refine.json",
+"size": 30624,
+"sha256": "d9c4f5c4b96de564feb75066607aa6104d30fb1efa582b5029906cafe0dd7dfd",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/refined.blend",
+"size": 411032732,
+"sha256": "829baeec2f8feab2707e14e69d186e3a9de6741e7fa2d2830c7c034d38a320ea",
+"parts": 5
+},
+{
+"path": "out/wdi/bakery/room.json",
+"size": 59546,
+"sha256": "5aa1256c960f76d7fe3200c7eed1c195ad443d584397781465008ae54a0b1e63",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/room_file.json",
+"size": 25452,
+"sha256": "85c826283c3ec4bc11d532be05be2102f00bd5ae2b074c60c8c2324fd54e419c",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/sheet_r1.jpg",
+"size": 1130286,
+"sha256": "9b2df584f1d53e39119bcee0ebcc7e849dd5a50cdea86f1d246483d9b42e072a",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/shotlist.json",
+"size": 6368,
+"sha256": "56fc0109a8f78acaf1dd4eacf0268faea570471035bcddb7e4c3ba54c9cd2111",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Detail.jpg",
+"size": 373281,
+"sha256": "9f01bdcf4dab78995d75a825af93a735645ae81cc1cfb3a5e202f8012ba03f97",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Entrance.jpg",
+"size": 387014,
+"sha256": "a5056d1aa6cf930448240290f16b260b49909eaff26bf6e3a6b15a3fbbb2afaa",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Fix_Shopfront.jpg",
+"size": 351956,
+"sha256": "2bfc7ac520f228234a9a83b9e09ba1c2ce49a8f2dced463f3f8962606735f3a8",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Group.jpg",
+"size": 397792,
+"sha256": "f233a710ca8468c0949c2ea94e7233ad2f3b5767d3d99c78386b1223377471b0",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 395935,
+"sha256": "96ae2472d4faff729f5a2aded0a14f9af3f4aefb6817293778f89384667e527b",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 172041,
+"sha256": "f0f2efb3e2a39d8654edad4a6fa1e3395b39839a859e1765dc3cdfade0edf11a",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 187956,
+"sha256": "f218e5fd7dd91b016d7e306cae99bcdcb7188b83e584dc6209aba912d13e211e",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_05_silhouette.jpg",
+"size": 350247,
+"sha256": "89565fed2e92386f941c082991d13a307a180e4e10083862415f7d8d554a8461",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_06_low.jpg",
+"size": 381258,
+"sha256": "54f0378e28bcb8ed2e7a54b069a4e41547fb8b5d8451c1b3ef17e0408186323a",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Story_07_reveal.jpg",
+"size": 379168,
+"sha256": "89a8cec1b195b887daff6b5c7d60b6dad8319399e6261c75c5e41a0d99cf14c7",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/RF_Cam_Wide.jpg",
+"size": 408639,
+"sha256": "d2983f58ba3bf0621de5ff9c9c8d05970d31ca994e3dbcc254747de68b88a81d",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_r1/stills.json",
+"size": 1762,
+"sha256": "5fdc58ff990572f38f9ca564b6f13895a0a1557c11c387a7ee64bf838dd2de57",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/story.json",
+"size": 4676,
+"sha256": "0f47afab132d7119872a0b2302556ae1853a83fb2183fd31b0a114a4f008dba6",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
