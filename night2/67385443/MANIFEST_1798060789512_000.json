@@ -1,0 +1,116 @@
+[
+{
+"path": "out/lot/rdwe_grocery/logs/sheet.log",
+"size": 171,
+"sha256": "fdd03296e734a40d8c6ac7d3dc454b51d6f053a8ca304b7278e9bf30d304c4eb",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/logs/stills_final.log",
+"size": 3942,
+"sha256": "b3e19a778f8f6808ea555e43c70c79e1846123a1539b2641be225b5d7d7ed4cd",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/rdwe_grocery.final.ok",
+"size": 70,
+"sha256": "2719d5c88f1f3ce3c82c493a0491491cf16a7a070e54063c694a321bc07f0742",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/sheet.jpg",
+"size": 1743425,
+"sha256": "ac6f1afb37c94eb7356c3fc0b186bf93c94df7ef779ec53e1e6634a3bd377ef3",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/1_arrival.jpg",
+"size": 453863,
+"sha256": "ad5dbae3b16e627f84b78d55a32c1530ac40629bf71dc81ded60f501d53d504e",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/2_wide.jpg",
+"size": 524888,
+"sha256": "29ff8bbfb34171b4f051c55a8ccdc8ab0f7f294761967091660eabcb49d753c8",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/3_detail.jpg",
+"size": 432077,
+"sha256": "f7b1279def37462687e07d7631a12d5558a0cd6e4168cd8fadb8f35ffb7d7439",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Detail.jpg",
+"size": 493844,
+"sha256": "2f4b575d7857ff7f5a6f45663d856f0b8e2db7fe0e7286c2f739782a1af49dce",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Entrance.jpg",
+"size": 440569,
+"sha256": "6241a57e4d68c19f89d4afc0a72ff09cc7ebb6b8aeba414e469c47882b745d0f",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Fix_Checkout.jpg",
+"size": 430898,
+"sha256": "6229cf4e9ae3116cbaf77dc0f2449c7048457d63448f45d21129edc9558f5a82",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Fix_Produce.jpg",
+"size": 514008,
+"sha256": "bb05a438373050b8de08cd3c960fae9f34055721e860f6ee632c504a8c62971b",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Group.jpg",
+"size": 522704,
+"sha256": "63a29ca442cf8b0eeead6acd7a44d194f5d10c5ff1f0a84e7bc5cbcc6a1b75c0",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 412023,
+"sha256": "8320864f59e55a7462722fcd9e1f82f31fd61dbe233a96fa17f1b9129e21347a",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Story_03_reveal.jpg",
+"size": 377907,
+"sha256": "0ccb95f9f36bef3ba0b9c8f38725f0b0de415ca65b57a10fd8ed435da3d246dc",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 389429,
+"sha256": "72f0c59e1a94d3077e5f8c39f10fceae3e640b18690cb4b4e7f2b3b7bcfcb642",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Story_06_reveal.jpg",
+"size": 400771,
+"sha256": "e006ab0bf648759c6e92d2af05e08045a775a5fb3ba8778e1c4f740e898f52af",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 351459,
+"sha256": "203b9a54beaf402054dfddca3830309ecb180dd03fe49310c3bb56cf52230695",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/RF_Cam_Wide.jpg",
+"size": 479887,
+"sha256": "df687335de0d819aa0512ad699bb8dcc385b6470f9f3472ae1b56460c3f9bea2",
+"parts": 0
+},
+{
+"path": "out/lot/rdwe_grocery/stills_final/stills.json",
+"size": 2801,
+"sha256": "e8847026042dec319c0110fdc0bb29a4666247f86c52208a0ae6062f627b5ad3",
+"parts": 0
+}
+]

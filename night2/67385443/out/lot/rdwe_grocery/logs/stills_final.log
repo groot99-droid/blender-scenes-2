@@ -1,0 +1,52 @@
+00:01.786  blend            | Read blend: "/workspace/job/out/lot/rdwe_grocery/refined.blend"
+00:04.746  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:44.904  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+08:05.075  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 481s
+08:27.083  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+15:04.523  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/2_wide.jpg'
+RENDERED 2_wide in 419s
+15:31.509  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+22:03.615  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/3_detail.jpg'
+RENDERED 3_detail in 419s
+22:31.787  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+27:50.298  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 347s
+28:12.982  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+34:09.548  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 379s
+34:35.964  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+41:05.784  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Fix_Checkout.jpg'
+RENDERED RF_Cam_Fix_Checkout in 416s
+41:35.629  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+47:42.204  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Fix_Produce.jpg'
+RENDERED RF_Cam_Fix_Produce in 396s
+48:06.913  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+54:11.136  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 389s
+54:41.130  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:00:29.312  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 378s
+SKIPPED RF_Cam_Story_02_insert: fix: a plain cardboard slab fills the first insert; the list insert is a near-white, soft close-up; the plan is a game drawing seen through the roof
+01:00:54.395  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:07:41.799  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 433s
+01:08:00.425  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:15:18.742  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 457s
+SKIPPED RF_Cam_Story_05_insert: fix: a plain cardboard slab fills the first insert; the list insert is a near-white, soft close-up; the plan is a game drawing seen through the roof
+01:15:44.300  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:23:14.281  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 476s
+01:23:35.309  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:30:27.372  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 433s
+01:30:55.776  render           | Saved: '/tmp/cat_probe_eex2qiwc/probe.jpg'
+01:37:28.476  render           | Saved: '/workspace/job/out/lot/rdwe_grocery/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 421s
+SKIPPED plan: fix: a plain cardboard slab fills the first insert; the list insert is a near-white, soft close-up; the plan is a game drawing seen through the roof
+CAT DONE /workspace/job/out/lot/rdwe_grocery/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
