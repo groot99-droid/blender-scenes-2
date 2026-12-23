@@ -1,0 +1,101 @@
+00:00.538  blend            | Read blend: "/workspace/job/out/wdi/village_west_woods/built.blend"
+[rf    0s] built scene: 1462 objects, 6673642 triangles, 3 cameras
+[rf    1s] section village_west_woods: box (-112, -40, -49.1, 142), 224 models near, 2 seams, 3 barriers
+21:42:32 | INFO: Data are loaded, start creating Blender stuff
+21:42:32 | INFO: Blender create Mesh node 0
+21:42:34 | INFO: glTF import finished in 2.11s
+[rf    3s] prop RF_village_west_woods_wdi_drystone_snow: 1 objects from wdi_drystone_snow.glb
+[rf    5s] step ok: wall b01b_west_wall 0
+[rf    5s] step ok: wall b06a_mass_wall 0
+[rf    5s] note: barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used
+21:42:36 | INFO: Data are loaded, start creating Blender stuff
+21:42:36 | INFO: Blender create Mesh node Mesh_0
+21:42:36 | INFO: glTF import finished in 0.32s
+[rf    6s] prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb
+[rf    6s] note: step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed
+[rf    6s] Traceback (most recent call last):
+  File "/workspace/job/refine/wdi/wdi_common.py", line 111, in step
+    out = fn(*a, **kw)
+  File "/workspace/job/refine/wdi/village/refine_village.py", line 298, in meshy_gate
+    raise RuntimeError(f"the ground under the gate falls {float(hz.max() - hz.min()):.1f} m (a bank): "
+                       "the project's exporter cuts its own bed there; not placed")
+RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed
+
+[rf    6s] step ok: lamp shore_trail_gate
+21:42:37 | INFO: Data are loaded, start creating Blender stuff
+21:42:37 | INFO: Blender create Mesh node Mesh_0
+21:42:37 | INFO: glTF import finished in 0.42s
+[rf    7s] prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb
+[rf    7s] step ok: gate mass_path_gate
+[rf    7s] step ok: track shore_trail_gate
+[rf    7s] step ok: track mass_path_gate
+21:42:38 | INFO: Data are loaded, start creating Blender stuff
+21:42:38 | INFO: Blender create Mesh node 0
+21:42:40 | INFO: glTF import finished in 2.69s
+[rf   10s] prop RF_village_west_woods_wdi_dray_casks: 1 objects from wdi_dray_casks.glb
+[rf   10s] step ok: street prop wdi_dray_casks
+[rf   10s] step ok: snow on wdi_dray_casks
+21:42:41 | INFO: Data are loaded, start creating Blender stuff
+21:42:41 | INFO: Blender create Mesh node 0
+21:42:41 | INFO: glTF import finished in 0.55s
+[rf   11s] prop RF_village_west_woods_wdi_notice_board: 1 objects from wdi_notice_board.glb
+[rf   11s] step ok: street prop wdi_notice_board
+[rf   11s] step ok: snow on wdi_notice_board
+21:42:42 | INFO: Data are loaded, start creating Blender stuff
+21:42:42 | INFO: Blender create Mesh node 0
+21:42:45 | INFO: glTF import finished in 3.16s
+[rf   14s] prop RF_village_west_woods_wdi_churn_handcart: 1 objects from wdi_churn_handcart.glb
+[rf   14s] step ok: street prop wdi_churn_handcart
+[rf   14s] step ok: snow on wdi_churn_handcart
+[rf   14s] step ok: dung
+[rf   15s] step ok: straw
+[rf   15s] step ok: dress
+[rf   15s] step ok: icicles
+[rf   15s] step ok: detail bump
+[rf   15s] step ok: mist
+[rf   22s] step ok: cameras
+[rf   92s] interface: found 0 devices: 
+[rf  201s] storycam: plan: 3 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_reveal, RF_Cam_StoryW_04_high, RF_Cam_StoryW_05_ots, RF_Cam_StoryW_06_silhouette, RF_Cam_Wide)
+[rf  202s] storycam: set 508.6 x 289.0 x 62.1 m, exterior, floor 8.40; 35 doors, 0 entries, 54 lights, 37 lamps, 0 mirrors
+[rf  288s] storycam: placed 2 of 3 shots (7180 rays)
+[rf  289s] step ok: story
+[rf  332s] checks: 15 cameras looked through, 0 re-aimed, 1 left out
+[rf  332s] checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials
+[rf  332s] patch 0 hide 2 objects with what hangs on them (2): pine_tall@0.480, pine_tall@0.641
+[rf  332s] patch 1 move RF_Villagewestwoods_Street2_wdi_churn_handcart to [-79.3, -14.2, 1.6]
+[rf  332s] patch 2 drop 1 of 1 objects stand: RF_Villagewestwoods_Street2_wdi_churn_handcart
+[rf  332s] patch 3 rotate RF_Villagewestwoods_Street1_wdi_notice_board yaw 180
+[rf  332s] patch 4 hide 2 objects with what hangs on them (2): RF_Villagewestwoods_Lamp_shore_trail_gate, RF_Villagewestwoods_Lamp_shore_trail_gate_Lantern
+[rf  332s] patch 5 light_set RF_Villagewestwoods_L_Lamp_Lamp_shore_trail_gate
+[rf  332s] patch 6 duplicate 1 copies of Frozen_Lantern_Post@0.003: RF_Fix_GateLantern_1
+[rf  333s] patch 7 drop 1 of 1 objects stand: RF_Fix_GateLantern_1
+[rf  333s] patch 8 light_add RF_Fix_Light_GateLantern POINT 200
+[rf  333s] patch 9 material_set MAT_rf_fallback_default: base_color, roughness
+[rf  333s] patch 10 light_set L_mass
+[rf  333s] patch 11 light_set L_lamp.023
+[rf  333s] patch 12 light_set L_lamp.024
+[rf  333s] patch 13 duplicate 1 copies of The_Witching_Lantern@0.001: RF_Fix_MassLantern_1
+[rf  334s] patch 14 drop 1 of 1 objects stand: RF_Fix_MassLantern_1
+[rf  334s] patch 15 light_add RF_Fix_Light_MassLantern POINT 60
+21:48:04 | INFO: Data are loaded, start creating Blender stuff
+21:48:04 | INFO: Blender create Mesh node Mesh_0.001
+21:48:04 | INFO: glTF import finished in 0.04s
+[rf  334s] prop RF_Fix_DrayLantern_1: 1 objects from storm_lantern.glb
+[rf  334s] patch 16 add_model 1 copies of library wdi_ext/storm_lantern, 0.28 x 0.26 x 0.45 m: RF_Fix_DrayLantern_1
+[rf  335s] patch 17 drop 1 of 1 objects stand: RF_Fix_DrayLantern_1
+[rf  335s] patch 18 light_add RF_Fix_Light_DrayLantern POINT 15
+[rf  339s] patch 19 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf  344s] patch 20 camera_pose RF_Cam_Story_05_reveal: position 1 of 4 accepted
+[rf  348s] patch 21 camera_pose RF_Cam_Story_02_low: position 1 of 4 accepted
+[rf  352s] patch 22 camera_pose RF_Cam_Detail: position 1 of 4 accepted
+[rf  352s] patch 23 camera_skip RF_Cam_Story_06_high: bare dark slope, the prints do not read
+[rf  355s] patch 24 camera_add RF_Cam_Fix_ChapelFront: position 1 of 4 accepted
+[rf  359s] patch 25 camera_add RF_Cam_Fix_WitchHut: position 1 of 4 accepted
+[rf  359s] patch village_west_woods.json: 26 of 26 ops done, 0 failed
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  361s] saved refined.blend: 6673642 -> 30155812 triangles, 208 objects added
+[rf  361s] REFINE OK village_west_woods in 361s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

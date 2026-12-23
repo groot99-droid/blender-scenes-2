@@ -1,0 +1,412 @@
+{
+ "scene": "village_west_woods",
+ "kept": [
+  "HM_StillCam",
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide",
+  "WDI_Cam_final",
+  "WDI_Cam_pullback"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "shot": 1,
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: The West Woods, its geography and ways out.",
+   "lens_mm": 22,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -0.784,
+    -33.0,
+    11.22
+   ],
+   "look_at": [
+    -0.784,
+    110.509,
+    7.62
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out.",
+   "subject": "the set",
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 9,
+    "near": 99.0,
+    "share": 0.0,
+    "blank_top": 0.14,
+    "openness": 3.9,
+    "pitch": -1.4,
+    "up_m": 13.12,
+    "lens": 22,
+    "foreground": 0.13,
+    "lit": 0.93
+   },
+   "score": 12.68,
+   "candidates": 32,
+   "status": "storycam: placed"
+  },
+  {
+   "camera": "RF_Cam_Story_02_low",
+   "kind": "low",
+   "beat": "crypt",
+   "what": "The Frozen Crypt of the Vane dead.",
+   "lens_mm": 18.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -51.139,
+    -9.138,
+    0.667
+   ],
+   "look_at": [
+    -56.6,
+    -11.4,
+    2.229
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale. (aimed at the beat's own subject)",
+   "subject": "crypt",
+   "subject_box": [
+    [
+     -60.475,
+     -13.554,
+     -0.872
+    ],
+    [
+     -52.725,
+     -9.246,
+     3.92
+    ]
+   ],
+   "frame_share": 0.738,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.738,
+    "foreground": 0.0,
+    "sky": 0.14,
+    "near": 0.42
+   },
+   "score": 3.65,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.67
+  },
+  {
+   "camera": "RF_Cam_Story_03_silhouette",
+   "kind": "silhouette",
+   "beat": "crypt",
+   "what": "The Frozen Crypt of the Vane dead.",
+   "lens_mm": 28.0,
+   "fstop": 4.0,
+   "focus_m": 13.341,
+   "location": [
+    -49.732,
+    0.037,
+    1.524
+   ],
+   "look_at": [
+    -56.6,
+    -11.4,
+    1.524
+   ],
+   "roll_deg": 0.0,
+   "why": "Silhouette: the subject dark against its light. (aimed at the beat's own subject)",
+   "subject": "crypt",
+   "subject_box": [
+    [
+     -60.475,
+     -13.554,
+     -0.872
+    ],
+    [
+     -52.725,
+     -9.246,
+     3.92
+    ]
+   ],
+   "frame_share": 0.36,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.36,
+    "foreground": 0.25,
+    "sky": 0.21,
+    "near": 0.41
+   },
+   "score": 2.97,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": null
+  },
+  {
+   "camera": "RF_Cam_Story_04_leading",
+   "kind": "leading",
+   "beat": "candles",
+   "what": "Candle stubs in the snow along the mass path.",
+   "lens_mm": 28.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -89.679,
+    39.691,
+    2.445
+   ],
+   "look_at": [
+    -89.988,
+    40.0,
+    1.072
+   ],
+   "roll_deg": 0.0,
+   "why": "Leading lines: the corridor draws the eye to its end. (aimed at the beat's own subject)",
+   "subject": "candles",
+   "subject_box": [
+    [
+     -90.063,
+     39.937,
+     1.031
+    ],
+    [
+     -89.913,
+     40.063,
+     1.114
+    ]
+   ],
+   "frame_share": 0.022,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.022,
+    "foreground": 0.14,
+    "sky": 0.0,
+    "near": 1.5
+   },
+   "score": 3.57,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.13
+  },
+  {
+   "camera": "RF_Cam_Story_05_reveal",
+   "kind": "reveal",
+   "beat": "cabin",
+   "what": "The trapper's cabin, smoke from the chimney.",
+   "lens_mm": 35.2,
+   "fstop": 4.0,
+   "focus_m": 39.483,
+   "location": [
+    -113.371,
+    10.867,
+    5.944
+   ],
+   "look_at": [
+    -85.5,
+    -17.004,
+    3.627
+   ],
+   "roll_deg": 0.0,
+   "why": "Reveal: the subject framed through a doorway, gap or foreground shape. (aimed at the beat's own subject)",
+   "subject": "cabin",
+   "subject_box": [
+    [
+     -89.421,
+     -21.629,
+     0.354
+    ],
+    [
+     -81.579,
+     -12.378,
+     6.899
+    ]
+   ],
+   "frame_share": 0.102,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.102,
+    "foreground": 0.36,
+    "sky": 0.18,
+    "near": 1.55
+   },
+   "score": 3.77,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.67
+  },
+  {
+   "camera": "RF_Cam_Story_06_high",
+   "kind": "high",
+   "beat": "prints",
+   "what": "Three sets of prints abreast, no lantern among them.",
+   "lens_mm": 24.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -58.944,
+    -12.863,
+    5.174
+   ],
+   "look_at": [
+    -59.791,
+    -14.909,
+    4.234
+   ],
+   "roll_deg": 0.0,
+   "why": "High angle: looking down on it; vulnerability, overview. (aimed at the beat's own subject)",
+   "subject": "prints",
+   "subject_box": [
+    [
+     -60.917,
+     -15.285,
+     4.112
+    ],
+    [
+     -58.666,
+     -14.532,
+     4.355
+    ]
+   ],
+   "frame_share": 0.306,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.306,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 2.46
+   },
+   "score": 4.31,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.93
+  },
+  {
+   "camera": "RF_Cam_Story_07_silhouette",
+   "shot": 3,
+   "kind": "silhouette",
+   "beat": "chapel",
+   "what": "The Dark Mass chapel through the pines.",
+   "lens_mm": 32,
+   "fstop": 4.0,
+   "focus_m": 38.576,
+   "location": [
+    -121.876,
+    0.241,
+    6.212
+   ],
+   "look_at": [
+    -97.587,
+    35.484,
+    5.709
+   ],
+   "roll_deg": 0.0,
+   "why": "Silhouette: the subject dark against its light.",
+   "subject": "chapel",
+   "frame_share": 0.274,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 10,
+    "near": 0.9,
+    "share": 0.274,
+    "blank_top": 0.36,
+    "openness": 3.22,
+    "pitch": -0.7,
+    "up_m": 0.9,
+    "lens": 32,
+    "foreground": 0.07,
+    "lit": 0.62,
+    "front": 0.0,
+    "behind": 1.5
+   },
+   "score": 8.06,
+   "candidates": 12,
+   "status": "storycam: placed"
+  },
+  {
+   "camera": "RF_Cam_Story_08_ots",
+   "kind": "ots",
+   "beat": "gate",
+   "what": "The shore-trail gate out of the woods.",
+   "lens_mm": 41.0,
+   "fstop": 2.8,
+   "focus_m": 13.808,
+   "location": [
+    -35.295,
+    -23.0,
+    0.954
+   ],
+   "look_at": [
+    -48.955,
+    -24.999,
+    0.67
+   ],
+   "roll_deg": 0.0,
+   "why": "Over the shoulder toward the way on: anticipation of what comes through. (aimed at the beat's own subject)",
+   "subject": "gate",
+   "subject_box": [
+    [
+     -50.3,
+     -24.2,
+     -0.53
+    ],
+    [
+     -47.9,
+     -21.8,
+     1.87
+    ]
+   ],
+   "frame_share": 0.088,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.088,
+    "foreground": 0.11,
+    "sky": 0.36,
+    "near": 1.5
+   },
+   "score": 4.45,
+   "candidates": 96,
+   "status": "placed (aimed)",
+   "lit_share": 0.83
+  },
+  {
+   "kind": "silhouette",
+   "beat": "chapel",
+   "what": "The Dark Mass chapel through the pines.",
+   "status": "aim: not placed: in the floor x55, subject blocked at its centre x21, subject share off x11",
+   "candidates": 96,
+   "subject_box": [
+    [
+     -108.02,
+     24.37,
+     1.46
+    ],
+    [
+     -91.95,
+     39.64,
+     10.95
+    ]
+   ]
+  },
+  {
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first thing a visitor sees of The West Woods.",
+   "status": "storycam: not placed: subject blocked x72",
+   "candidates": 72
+  }
+ ],
+ "kickers": [
+  {
+   "camera": "RF_Cam_Story_04_leading",
+   "at": [
+    -89.103,
+    39.884,
+    1.726
+   ],
+   "watts": 9.2,
+   "key": true
+  }
+ ],
+ "total_rf_cameras": 12
+}

@@ -1,0 +1,719 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "village",
+ "scene": "village_west_woods",
+ "tag": "village_west_woods",
+ "tier": 2,
+ "built": "/workspace/job/out/wdi/village_west_woods/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 21:42:31",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.2,
+  "import_script": 0.0,
+  "refine": 288.6,
+  "measure_after": 0.5,
+  "checks": 42.1,
+  "patch": 27.7,
+  "pack": 0.0,
+  "save": 1.4,
+  "total": 360.6
+ },
+ "tris_before": {
+  "objects": 1281,
+  "tris": 6673642,
+  "tris_with_instances": 6745642
+ },
+ "script": "/workspace/job/refine/wdi/village/refine_village.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "seam b01b_west_wall: dry-stone wall, snow on its top, 56 of 57 m (wdi_drystone_snow sections)",
+    "objects": 38
+   },
+   {
+    "what": "seam b06a_mass_wall: dry-stone wall, snow on its top, 15 of 15 m (wdi_drystone_snow sections)",
+    "objects": 10
+   },
+   {
+    "what": "seam shore_trail_gate: a cast-iron gas lamp beside the gate",
+    "objects": 2
+   },
+   {
+    "what": "seam mass_path_gate: the Frostbound gate (Meshy model, its own textures, uniform scale 2.320)",
+    "objects": 2
+   },
+   {
+    "what": "gate shore_trail_gate: a rutted cart track 28 m with standing water and verges",
+    "objects": 21
+   },
+   {
+    "what": "gate mass_path_gate: a rutted cart track 12 m with standing water and verges",
+    "objects": 21
+   },
+   {
+    "what": "wdi_dray_casks (catalogue model, 4.5 m) stood 16 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "wdi_notice_board (catalogue model, 1.9 m) stood 14 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "wdi_churn_handcart (catalogue model, 1.8 m) stood 17 m from the busiest spot",
+    "objects": 2
+   },
+   {
+    "what": "horse dung with straw, 8 places",
+    "objects": 1
+   },
+   {
+    "what": "straw trodden about the carts and stalls",
+    "objects": 58
+   },
+   {
+    "what": "342 icicles along the eaves of Frosted_Hearth_Cabin",
+    "objects": 2
+   },
+   {
+    "what": "190 icicles along the eaves of Frozen_Crypt_of_Bones",
+    "objects": 2
+   },
+   {
+    "what": "664 icicles along the eaves of Frostgrave_Chapel",
+    "objects": 2
+   },
+   {
+    "what": "834 icicles along the eaves of Frostwood_Witch_Hut",
+    "objects": 2
+   },
+   {
+    "what": "close-up relief on the section's models (a bump from each material's own image plus fine grain)",
+    "materials": 17
+   },
+   {
+    "what": "a torn ground mist over the section (the look's fog box is kept)",
+    "objects": 1
+   },
+   {
+    "what": "story round: 3 lore props placed and contact-checked (<= 5 mm), 0 period devices, 8 story cameras",
+    "objects": 21
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_final, WDI_Cam_pullback",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -52.1,
+     -23.0,
+     1.004
+    ],
+    "target": [
+     -72.1,
+     -23.0,
+     1.204
+    ],
+    "lens": 24.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -78.341,
+     4.346,
+     1.475
+    ],
+    "target": [
+     -80.116,
+     1.271,
+     1.264
+    ],
+    "lens": 32.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     -75.282,
+     40.33,
+     7.449
+    ],
+    "target": [
+     -56.6,
+     -11.4,
+     1.93
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -104.733,
+     -6.361,
+     5.199
+    ],
+    "target": [
+     -86.256,
+     -14.014,
+     2.036
+    ],
+    "lens": 22.0
+   },
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_silhouette"
+  ],
+  "lights": [
+   {
+    "name": "RF_Villagewestwoods_L_Lamp_Lamp_shore_trail_gate",
+    "watts": 260.0,
+    "at": [
+     -51.3,
+     -26.3,
+     1.036
+    ]
+   },
+   {
+    "name": "RF_Villagewestwoods_L_Story_stub_a_flame",
+    "watts": 2.5,
+    "at": [
+     -89.999,
+     40.0,
+     1.095
+    ]
+   },
+   {
+    "name": "RF_Villagewestwoods_L_Story_stub_b_flame",
+    "watts": 2.5,
+    "at": [
+     -86.937,
+     45.103,
+     0.884
+    ]
+   },
+   {
+    "name": "RF_Villagewestwoods_L_Story_keyfill_StoryW_02_leading",
+    "watts": 9.2,
+    "at": [
+     -89.103,
+     39.884,
+     1.726
+    ]
+   }
+  ],
+  "notes": [
+   "barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used",
+   "step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x72",
+   "the section's walk GLB (portals, spawns, seam walls, collision) is written by the project's meshy_walk_export.py --cut from its own export blend, not from this file: nothing here can move them",
+   "snow: setkit's stone, timber and turf carry no snow; judge the dykes, the track and the setts against the snow on the first stills",
+   "steps that failed and were left out: gate shore_trail_gate"
+  ]
+ },
+ "added_objects": 208,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_final",
+   "WDI_Cam_pullback"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_04_leading",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 1395,
+  "tris": 30155812,
+  "tris_with_instances": 30949888
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 15,
+   "reaimed": [],
+   "skipped": [
+    {
+     "camera": "RF_Cam_Story_04_leading",
+     "why": "one object (HM_Ground) fills 99% of the frame",
+     "aims_tried": 0
+    }
+   ],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.028,
+     "objects": 24,
+     "top_object": "RF_Villagewestwoods_Street0_wdi_dray_casks_01",
+     "top_share": 0.639,
+     "plane_share": 0.389,
+     "thing_share": 0.049,
+     "one_plane": false,
+     "median_m": 3.12
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.312,
+     "objects": 16,
+     "top_object": "HM_Ground",
+     "top_share": 0.194,
+     "plane_share": 0.257,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 10.11
+    },
+    "RF_Cam_Group": {
+     "miss": 0.125,
+     "objects": 18,
+     "top_object": "HM_Ground",
+     "top_share": 0.424,
+     "plane_share": 0.417,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 13.94
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.007,
+     "objects": 10,
+     "top_object": "pine_tall@0.339",
+     "top_share": 0.479,
+     "plane_share": 0.139,
+     "thing_share": 0.479,
+     "one_plane": false,
+     "median_m": 2.55
+    },
+    "HM_StillCam": {
+     "miss": 0.417,
+     "objects": 44,
+     "top_object": "HM_Mere",
+     "top_share": 0.139,
+     "plane_share": 0.271,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 86.91
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.34,
+     "objects": 37,
+     "top_object": "HM_Ground",
+     "top_share": 0.222,
+     "plane_share": 0.222,
+     "thing_share": 0.083,
+     "one_plane": false,
+     "median_m": 59.32
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.125,
+     "objects": 14,
+     "top_object": "HM_Ground",
+     "top_share": 0.326,
+     "plane_share": 0.208,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 4.19
+    },
+    "RF_Cam_Story_03_silhouette": {
+     "miss": 0.188,
+     "objects": 14,
+     "top_object": "HM_Ground",
+     "top_share": 0.451,
+     "plane_share": 0.361,
+     "thing_share": 0.125,
+     "one_plane": false,
+     "median_m": 11.97
+    },
+    "RF_Cam_Story_04_leading": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "HM_Ground",
+     "top_share": 0.993,
+     "plane_share": 1.0,
+     "thing_share": 0.007,
+     "one_plane": true,
+     "median_m": 1.55,
+     "blank": "one object (HM_Ground) fills 99% of the frame"
+    },
+    "RF_Cam_Story_05_reveal": {
+     "miss": 0.194,
+     "objects": 18,
+     "top_object": "HM_Ground",
+     "top_share": 0.347,
+     "plane_share": 0.451,
+     "thing_share": 0.104,
+     "one_plane": false,
+     "median_m": 25.57
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "HM_Ground",
+     "top_share": 0.833,
+     "plane_share": 0.681,
+     "thing_share": 0.118,
+     "one_plane": false,
+     "median_m": 2.84
+    },
+    "RF_Cam_Story_07_silhouette": {
+     "miss": 0.236,
+     "objects": 24,
+     "top_object": "HM_Ground",
+     "top_share": 0.375,
+     "plane_share": 0.438,
+     "thing_share": 0.076,
+     "one_plane": false,
+     "median_m": 15.19
+    },
+    "RF_Cam_Story_08_ots": {
+     "miss": 0.306,
+     "objects": 10,
+     "top_object": "HM_Mere",
+     "top_share": 0.312,
+     "plane_share": 0.368,
+     "thing_share": 0.312,
+     "one_plane": false,
+     "median_m": 20.19
+    },
+    "WDI_Cam_final": {
+     "miss": 0.236,
+     "objects": 22,
+     "top_object": "HM_Ground",
+     "top_share": 0.208,
+     "plane_share": 0.236,
+     "thing_share": 0.146,
+     "one_plane": false,
+     "median_m": 10.05
+    },
+    "WDI_Cam_pullback": {
+     "miss": 0.215,
+     "objects": 22,
+     "top_object": "HM_Ground",
+     "top_share": 0.188,
+     "plane_share": 0.215,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 10.45
+    }
+   }
+  },
+  "materials": {
+   "objects": 1441,
+   "materials": 101,
+   "fallback_given": {
+    "count": 29,
+    "list": [
+     {
+      "object": "RF_Villagewestwoods_Straw_00",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_01",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_02",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_03",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_04",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_05",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_06",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_07",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_08",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_09",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_10",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_11",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_12",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_13",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_14",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_15",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_16",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_17",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_18",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_19",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_20",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_21",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_22",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_23",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_24",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_25",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_26",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_27",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Villagewestwoods_Straw_28",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.3,
+   "cameras": 41.8
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/village_west_woods.json",
+  "ops": 26,
+  "done": 26,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "HM_StillCam",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_ChapelFront",
+   "RF_Cam_Fix_WitchHut",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_silhouette",
+   "RF_Cam_Story_05_reveal",
+   "RF_Cam_Story_07_silhouette",
+   "RF_Cam_Story_08_ots",
+   "RF_Cam_Wide",
+   "WDI_Cam_final",
+   "WDI_Cam_pullback"
+  ],
+  "seconds": 27.7
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 788682576,
+ "polyhaven": [],
+ "props_used": [
+  {
+   "id": "Frostbound_Gate",
+   "section": "wdi_meshy",
+   "file": "Frostbound_Gate.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "wdi_churn_handcart",
+   "section": "scp_sets",
+   "file": "wdi_churn_handcart.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_dray_casks",
+   "section": "scp_sets",
+   "file": "wdi_dray_casks.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "wdi_drystone_snow",
+   "section": "scp_sets",
+   "file": "wdi_drystone_snow.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 24
+  },
+  {
+   "id": "wdi_ext/storm_lantern",
+   "section": "library",
+   "file": "storm_lantern.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 1
+  },
+  {
+   "id": "wdi_notice_board",
+   "section": "scp_sets",
+   "file": "wdi_notice_board.glb",
+   "source": "made in Blender (code)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 1462 objects, 6673642 triangles, 3 cameras",
+  "1s section village_west_woods: box (-112, -40, -49.1, 142), 224 models near, 2 seams, 3 barriers",
+  "3s prop RF_village_west_woods_wdi_drystone_snow: 1 objects from wdi_drystone_snow.glb",
+  "5s step ok: wall b01b_west_wall 0",
+  "5s step ok: wall b06a_mass_wall 0",
+  "5s note: barrier b06b_mass_wall (86 m) left out: the section's dyke allowance (110 m) is used",
+  "6s prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb",
+  "6s note: step failed: gate shore_trail_gate: RuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed",
+  "6s Traceback (most recent call last):\n  File \"/workspace/job/refine/wdi/wdi_common.py\", line 111, in step\n    out = fn(*a, **kw)\n  File \"/workspace/job/refine/wdi/village/refine_village.py\", line 298, in meshy_gate\n    raise RuntimeError(f\"the ground under the gate falls {float(hz.max() - hz.min()):.1f} m (a bank): \"\n                       \"the project's exporter cuts its own bed there; not placed\")\nRuntimeError: the ground under the gate falls 1.9 m (a bank): the project's exporter cuts its own bed there; not placed\n",
+  "6s step ok: lamp shore_trail_gate",
+  "7s prop RF_village_west_woods_Frostbound_Gate: 1 objects from Frostbound_Gate.glb",
+  "7s step ok: gate mass_path_gate",
+  "7s step ok: track shore_trail_gate",
+  "7s step ok: track mass_path_gate",
+  "10s prop RF_village_west_woods_wdi_dray_casks: 1 objects from wdi_dray_casks.glb",
+  "10s step ok: street prop wdi_dray_casks",
+  "10s step ok: snow on wdi_dray_casks",
+  "11s prop RF_village_west_woods_wdi_notice_board: 1 objects from wdi_notice_board.glb",
+  "11s step ok: street prop wdi_notice_board",
+  "11s step ok: snow on wdi_notice_board",
+  "14s prop RF_village_west_woods_wdi_churn_handcart: 1 objects from wdi_churn_handcart.glb",
+  "14s step ok: street prop wdi_churn_handcart",
+  "14s step ok: snow on wdi_churn_handcart",
+  "14s step ok: dung",
+  "15s step ok: straw",
+  "15s step ok: dress",
+  "15s step ok: icicles",
+  "15s step ok: detail bump",
+  "15s step ok: mist",
+  "22s step ok: cameras",
+  "92s interface: found 0 devices: ",
+  "201s storycam: plan: 3 shots (10 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_low, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_reveal, RF_Cam_StoryW_04_high, RF_Cam_StoryW_05_ots, RF_Cam_StoryW_06_silhouette, RF_Cam_Wide)",
+  "202s storycam: set 508.6 x 289.0 x 62.1 m, exterior, floor 8.40; 35 doors, 0 entries, 54 lights, 37 lamps, 0 mirrors",
+  "288s storycam: placed 2 of 3 shots (7180 rays)",
+  "289s step ok: story",
+  "332s checks: 15 cameras looked through, 0 re-aimed, 1 left out",
+  "332s checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials",
+  "332s patch 0 hide 2 objects with what hangs on them (2): pine_tall@0.480, pine_tall@0.641",
+  "332s patch 1 move RF_Villagewestwoods_Street2_wdi_churn_handcart to [-79.3, -14.2, 1.6]",
+  "332s patch 2 drop 1 of 1 objects stand: RF_Villagewestwoods_Street2_wdi_churn_handcart",
+  "332s patch 3 rotate RF_Villagewestwoods_Street1_wdi_notice_board yaw 180",
+  "332s patch 4 hide 2 objects with what hangs on them (2): RF_Villagewestwoods_Lamp_shore_trail_gate, RF_Villagewestwoods_Lamp_shore_trail_gate_Lantern",
+  "332s patch 5 light_set RF_Villagewestwoods_L_Lamp_Lamp_shore_trail_gate",
+  "332s patch 6 duplicate 1 copies of Frozen_Lantern_Post@0.003: RF_Fix_GateLantern_1",
+  "333s patch 7 drop 1 of 1 objects stand: RF_Fix_GateLantern_1",
+  "333s patch 8 light_add RF_Fix_Light_GateLantern POINT 200",
+  "333s patch 9 material_set MAT_rf_fallback_default: base_color, roughness",
+  "333s patch 10 light_set L_mass",
+  "333s patch 11 light_set L_lamp.023",
+  "333s patch 12 light_set L_lamp.024",
+  "333s patch 13 duplicate 1 copies of The_Witching_Lantern@0.001: RF_Fix_MassLantern_1",
+  "334s patch 14 drop 1 of 1 objects stand: RF_Fix_MassLantern_1",
+  "334s patch 15 light_add RF_Fix_Light_MassLantern POINT 60",
+  "334s prop RF_Fix_DrayLantern_1: 1 objects from storm_lantern.glb",
+  "334s patch 16 add_model 1 copies of library wdi_ext/storm_lantern, 0.28 x 0.26 x 0.45 m: RF_Fix_DrayLantern_1",
+  "335s patch 17 drop 1 of 1 objects stand: RF_Fix_DrayLantern_1",
+  "335s patch 18 light_add RF_Fix_Light_DrayLantern POINT 15",
+  "339s patch 19 camera_pose RF_Cam_Wide: position 1 of 4 accepted",
+  "344s patch 20 camera_pose RF_Cam_Story_05_reveal: position 1 of 4 accepted",
+  "348s patch 21 camera_pose RF_Cam_Story_02_low: position 1 of 4 accepted",
+  "352s patch 22 camera_pose RF_Cam_Detail: position 1 of 4 accepted",
+  "352s patch 23 camera_skip RF_Cam_Story_06_high: bare dark slope, the prints do not read",
+  "355s patch 24 camera_add RF_Cam_Fix_ChapelFront: position 1 of 4 accepted",
+  "359s patch 25 camera_add RF_Cam_Fix_WitchHut: position 1 of 4 accepted",
+  "359s patch village_west_woods.json: 26 of 26 ops done, 0 failed",
+  "361s saved refined.blend: 6673642 -> 30155812 triangles, 208 objects added"
+ ]
+}
