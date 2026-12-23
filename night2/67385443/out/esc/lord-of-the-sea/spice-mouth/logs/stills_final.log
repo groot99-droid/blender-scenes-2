@@ -1,0 +1,40 @@
+00:01.666  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/spice-mouth/refined.blend"
+00:08.517  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:22.212  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+02:59.484  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 171s
+03:03.959  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+04:35.918  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 96s
+04:41.784  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+06:07.966  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Fix_River.jpg'
+RENDERED RF_Cam_Fix_River in 92s
+06:13.188  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+08:03.071  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 115s
+08:08.971  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+09:44.475  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 101s
+09:51.278  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+11:25.735  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 101s
+11:30.800  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+13:09.730  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 104s
+13:16.125  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+16:01.015  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Story_04_ots.jpg'
+RENDERED RF_Cam_Story_04_ots in 171s
+16:07.771  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+18:27.208  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 146s
+18:33.349  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+20:16.883  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 109s
+20:22.948  render           | Saved: '/tmp/cat_probe_1xkq3bzf/probe.jpg'
+21:56.501  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final/s-spice-mouth.jpg'
+RENDERED s-spice-mouth in 100s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/spice-mouth/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
