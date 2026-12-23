@@ -1,0 +1,447 @@
+00:01.084  blend            | Read blend: "/workspace/job/out/lot/gbi_L2_2/built.blend"
+[rf    0s] built scene: 628 objects, 12906 triangles, 5 cameras
+[rf    0s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (sign_exit): 1 texture slots swapped
+[rf    0s] note: scene read: 13 Art meshes, 8 materials, 124 colliders from COL_ objects (71 wall, 4 floor, 4 ceiling, 7 step, 38 furniture boxes), 25 layout points, 197 lights that render, 5 cameras
+[rf    1s] changed: 10 ceiling tiles lying where they fell (some broken), 10 dark gaps in the ceiling above them with cables hanging out
+RF survey: material Sky_Panel lightness 0.54
+RF survey: material Sky_Trim lightness 0.54
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (740 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (873 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (873 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (904 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1609 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1939 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (913 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (903 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (1010 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (1017 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1869 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1847 cells, 0 glass/frame): kept as a block
+RF survey: material SH_Trim lightness 0.20
+RF survey: not a window at u -26.95--21.95 z 3.30-6.00 (1119 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.15--25.15 z 4.10-4.20 (10 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -22.25--21.95 z 3.30-6.00 (49 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (930 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (930 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (1020 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (1020 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1950 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1950 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (716 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (875 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (859 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (894 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1601 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1946 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (852 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (863 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (724 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-0.40 z 6.00-6.20 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 1.20-1.60 z 3.20-3.70 (11 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (872 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-8.90 z 3.20-3.70 (26 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-9.80 z 3.70-6.20 (187 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-8.60 z 5.90-6.20 (11 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 9.00-9.30 z 3.20-3.40 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 9.20-9.60 z 3.80-4.10 (7 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 9.30-10.20 z 3.20-3.90 (36 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 9.60-13.70 z 3.20-6.20 (584 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 11.60-14.60 z 3.20-6.20 (390 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 14.30-14.60 z 5.90-6.20 (7 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1275 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 17.80-18.20 z 4.00-4.30 (7 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (839 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (828 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -0.50--0.10 z 5.90-6.20 (8 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (771 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (814 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-13.10 z 3.20-6.20 (1017 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-8.40 z 5.90-6.20 (7 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 12.50-13.10 z 3.20-3.90 (22 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 12.90-14.50 z 3.20-6.20 (187 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.00-13.40 z 3.20-4.10 (18 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.40-13.70 z 3.20-3.40 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 14.10-14.60 z 5.90-6.20 (9 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 14.30-14.60 z 5.60-5.90 (5 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-16.10 z 5.50-6.20 (17 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (740 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (873 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (873 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (904 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1609 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1939 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (930 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (930 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (1020 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (1020 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1950 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1950 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (917 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (903 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (1009 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (1020 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1866 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1837 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -7.90--4.80 z 3.20-6.20 (716 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.20--0.10 z 3.20-6.20 (875 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 0.10-3.50 z 3.20-6.20 (859 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.50-7.90 z 3.20-6.20 (894 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 8.10-14.60 z 3.20-6.20 (1601 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.60-22.10 z 3.20-6.20 (1946 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 14.80-15.40 z 3.20-6.00 (168 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 16.55-17.15 z 3.20-6.00 (168 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.30--15.20 z 3.20-6.20 (2584 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -15.20-14.80 z 3.20-6.20 (6314 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 14.90-16.80 z 6.10-6.20 (19 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 15.40-16.50 z 3.20-5.40 (242 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 17.00-26.30 z 3.20-6.20 (2376 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -15.20--12.50 z 3.20-5.90 (683 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -11.50--8.80 z 3.20-5.90 (682 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.50--11.50 z 5.46-5.86 (40 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (1117 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.55 z 3.20-6.20 (2299 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.55--4.85 z 3.20-6.20 (2288 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.55 z 3.20-6.20 (1813 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 5.15-12.55 z 3.20-6.20 (1804 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-21.25 z 3.20-6.20 (2293 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.25-26.05 z 3.20-6.20 (1116 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (1140 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.55 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.55--4.85 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.55 z 3.20-6.20 (2220 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 5.15-12.55 z 3.20-6.20 (2220 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-21.25 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.25-26.05 z 3.20-6.20 (1140 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (799 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -25.00--24.70 z 3.20-3.40 (4 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.85 z 3.20-6.20 (1484 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--20.85 z 5.10-5.50 (10 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -14.45--13.85 z 3.20-4.20 (32 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.25--4.85 z 3.20-6.20 (1976 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.85 z 3.20-6.20 (2041 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.85-12.55 z 3.20-6.20 (2075 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-19.85 z 3.20-6.20 (1490 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 19.25-19.55 z 3.20-3.60 (8 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 19.55-20.95 z 3.20-6.10 (211 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.55-26.05 z 3.20-6.20 (995 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (792 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -25.70--24.90 z 6.00-6.20 (12 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -23.10--22.70 z 4.80-5.10 (6 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.85 z 3.20-6.20 (1593 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -19.25--18.25 z 3.20-3.50 (20 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.25--4.85 z 3.20-6.20 (1921 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.85 z 3.20-6.20 (2062 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 4.85-12.55 z 3.20-6.20 (2098 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-20.95 z 3.20-6.20 (1687 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 19.65-20.95 z 5.40-6.20 (56 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.55-26.05 z 3.60-6.20 (153 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (1140 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.55 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.55--4.85 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.55 z 3.20-6.20 (2220 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 5.15-12.55 z 3.20-6.20 (2220 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-21.25 z 3.20-6.20 (2310 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.25-26.05 z 3.20-6.20 (178 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.10--22.30 z 3.20-6.20 (1115 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.25--13.55 z 3.20-6.20 (2299 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -12.55--4.85 z 3.20-6.20 (2304 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -3.85-3.55 z 3.20-6.20 (1609 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 2.35-3.25 z 4.90-6.20 (65 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 5.15-12.55 z 3.20-6.20 (1720 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 13.55-21.25 z 3.20-6.20 (2299 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 22.25-26.05 z 3.20-6.20 (1117 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -23.20--22.60 z 3.20-6.20 (180 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.45--20.85 z 3.20-6.20 (149 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -23.20--22.60 z 3.30-6.10 (168 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.45--20.85 z 3.30-6.10 (146 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -26.30--23.20 z 3.20-6.20 (785 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -22.60--21.50 z 3.20-5.40 (242 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -20.80-26.30 z 3.20-6.20 (11690 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 11.60-12.00 z 3.20-3.70 (11 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u 16.40-16.90 z 5.40-6.20 (20 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -23.20--22.60 z 3.20-6.20 (180 cells, 0 glass/frame): kept as a block
+RF survey: not a window at u -21.45--20.85 z 3.20-6.20 (157 cells, 0 glass/frame): kept as a block
+[rf  124s] note: wall survey: 134 runs on 36 faces; -/- band None holes 0 blocks 0 (49.3 m, z 3.20-6.20); -/- band None holes 0 blocks 0 (10.4 m, z 3.20-6.20); -/- band None holes 0 blocks 0 (10.4 m, z 3.20-6.20); -/- band None holes 0 blocks 0 (10.4 m, z 3.20-6.20); -/- band None holes 0 blocks 0 (10.4 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.1 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.1 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.4 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.4 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (6.5 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (6.5 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.1 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.1 m, z 3.20-6.20); -/- band None holes 0 blocks 1 (3.4 m, z 3.20-6.20)
+[rf  126s] changed: walls rebuilt as joinery and paper: 0 m of frame-and-fielded-panel wainscot (stiles, rails, raised fields, stuck ovolos), 27 m of moulded skirting, the dado cap, 0 m2 of printed damask paper in 0.53 m drops (seams, lifting edges, fading, damp), 64 m2 of plaster, picture rails and 29 m of plaster cornice; 0 of the game's wall-dressing meshes to RF_replaced
+[rf  175s] changed: a suspended ceiling rebuilt: 6170 mineral-fibre tiles (fissured, sagging up to 6 mm, 7 % stained), 89 missing (the dark plenum above), on a T-bar grid; 528 cells left to the game's light panels and vents
+[rf  263s] changed: the floor rebuilt in 10243 carpet tiles 500 mm, 7 mm thick, laid quarter-turned (a chequer of sheen), tones drifting; 108 lifting at a corner, 65 gone to the grey adhesive
+[rf  263s] changed: 12 office swivel chairs built in code (five-star base, twin casters, gas lift, upholstered seat and back), left where they were pushed, some on their sides
+[rf  263s] changed: 10 door-trim pieces at about 1 openings (casings with back-bands, jamb linings, metal thresholds)
+[rf  263s] changed: 37 switch and socket plates on the walls
+[rf  263s] changed: surface life spliced into 4 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf  267s] changed: 9000 grains of grit and fluff along the foot of the walls, bunched in the corners
+[rf  267s] changed: arrises rounded on 13 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 0 left: scaled, smooth or soft things)
+[rf  267s] changed: 55 leaflets and sheets of paper against the foot of the walls
+[rf  267s] changed: 19 cardboard cartons left behind against the walls (open or taped, some stacked, some on pallets)
+[rf  268s] changed: 431 pieces of litter on the floor (cans, cups, wrappers, cigarette ends, sheets), drifted against the walls
+[rf  269s] changed: 1 faceted round objects of the scene (lamp bases, vases, bowls) shaded smooth
+[rf  269s] changed: film light: 71 glowing faces of the dead fittings switched to a dead grey diffuser, so the dark bays read as dark
+[rf  269s] changed: film light: 70 of the scene's 197 lamps dead and the rest 1.20 x, so the room falls into pools of light and shadow; the world's fill cut to 30%
+[rf  270s] changed: story: Hazard_gas_1 (a translucent trigger box) replaced by low-lying gas haze 6.8 x 9.5 x 1.4 m
+[rf  270s] changed: story: a ceiling fitting and a 140 W area light under kit_L2_SH_Ceiling (the safe house: shop, stash, save, respawn pad)
+[rf  271s] interface: found 4 devices: control/lever, sign/exit, control/knob, control/lever
+[rf  271s] note: story devices found: control/lever:kit_to_L2_3_decor_Leaf_entry_Lever, sign/exit:Exit_Signs, control/knob:kit_L2_decor_SH_Desk_Knobs, control/lever:kit_to_L2_3_decor_Leaf_exit_Lever
+[rf  272s] changed: story prop lnf (poster) on Skin_M_D_wall_L2: The Lost and Found notice: gear back free, not ammo, consumables or perks. [0.0 mm into anything, 1 tries]
+[rf  274s] changed: story prop haz (poster) on Skin_M_D_wall_L2: A danger notice by the gas hazard. [0.0 mm into anything, 13 tries]
+20:45:26 | INFO: Data are loaded, start creating Blender stuff
+20:45:26 | INFO: Blender create Mesh node geometry_0
+20:45:26 | INFO: glTF import finished in 0.06s
+[rf  275s] prop RF_gbi_L2_2_Story_ammo_Root: 1 objects from ammo_pack.glb
+[rf  277s] changed: story prop ammo (lib) on RF_GbiL22_CarpetTiles_0: A pack of three rounds for the Error Deletion Ray (the game's own ammo pack model). [0.0 mm into anything, 1 tries]
+[rf  277s] changed: story prop missing (chalk) on RF_GbiL22_CarpetTiles_2: A chalk outline where one of the missing objects belongs. (invented) [0.0 mm into anything, 1 tries]
+[rf  278s] changed: story prop code (note) on RF_GbiL22_CarpetTiles_0: A note with the code's first digit (4, invented). [0.0 mm into anything, 1 tries]
+[rf  278s] changed: story prop trace (scratches) on RF_GbiL22_CarpetTiles_0: What the clawed creature leaves where it waits. (invented) [0.0 mm into anything, 1 tries]
+[rf  281s] story: camera try hazard/reveal: 120 candidates, placed, 0.8s
+[rf  283s] story: camera try hazsign/insert: 105 candidates, placed, 1.8s
+[rf  285s] story: camera try locker/insert: 105 candidates, placed, 1.8s
+[rf  286s] story: camera try puzzle/insert: 105 candidates, placed, 1.4s
+[rf  287s] story: camera try monster/insert: 105 candidates, placed, 1.2s
+[rf  288s] story: camera try safe/reveal: 120 candidates, none, 1.0s
+[rf  289s] story: camera try safe/high: 64 candidates, placed, 0.7s
+[rf  289s] story: camera try way/reveal: 120 candidates, none, 0.4s
+[rf  289s] story: camera try way/high: 64 candidates, none, 0.1s
+[rf  290s] story: camera try way/low: 192 candidates, none, 1.0s
+[rf  291s] story: camera try way/reveal: 120 candidates, none, 0.7s
+[rf  292s] story: camera try way/high: 64 candidates, placed, 0.5s
+[rf  294s] story: camera try loot/insert: 105 candidates, placed, 2.5s
+[rf  294s] story: camera try hazard/high: 64 candidates, none, 0.2s
+[rf  296s] story: camera try monster/high: 64 candidates, placed, 1.5s
+[rf  297s] story: camera try way/leading: 28 candidates, none, 0.2s
+[rf  297s] story: cameras: 9 story shots placed (budget 10, 4 kept)
+[rf  297s] changed: story round: 6 lore props, 0 devices, 9 story cameras (13 RF_Cam_* in all) from 8 beats of going_back_in/story/gbi_L2_2.json
+[rf  297s] note: check: tools/blender/check_layout.py must be run with --floor <the chamber's storey height> (B1 -3, L1 0, L2 3.2, L3 6.4, L4 9.6); refine/lot/rf_check.py does not pass it yet
+[rf  297s] note: no Poly Haven asset was added by this script
+[rf  297s] note: left out: stains and water on the floor, overturned furniture (it would need a collider), the night set's look
+[rf  365s] checks: 18 cameras looked through, 0 re-aimed, 0 left out
+[rf  365s] checks: 0 images relinked, 0 missing, 4 objects given a fallback material, 0 black materials
+[rf  365s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_04_insert
+[rf  365s] patch 0 camera_skip plan, RF_Cam_Story_04_insert, RF_Cam_Story_05_insert, RF_Cam_Story_07_high and 1 more: overhead plan; small note on bare floor; scratches on bare floor, twice; close-up of a door foot
+[rf  365s] patch 1 hide 4 objects with what hangs on them (4): RF_GbiL22_SwivelChair_00, RF_GbiL22_SwivelChair_06, RF_GbiL22_SwivelChair_07, RF_GbiL22_FallenTile_02
+[rf  366s] patch 2 duplicate 24 copies of kit_L2_decor_SH_Pegboard: RF_Fix_Spine_1, RF_Fix_Spine_2, RF_Fix_Spine_3, RF_Fix_Spine_4 and 20 more
+[rf  366s] patch 3 duplicate 23 copies of kit_L2_decor_SH_Pegboard: RF_Fix_Wing_1, RF_Fix_Wing_2, RF_Fix_Wing_3, RF_Fix_Wing_4 and 19 more
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  366s] ph_texture denim_fabric: ao, arm, diff, disp, nor_gl, rough
+[rf  366s] patch 4 texture denim_fabric, 0.6 m, on RF_Fix_Spine_1, RF_Fix_Spine_10, RF_Fix_Spine_11, RF_Fix_Spine_12 and 43 more
+20:46:58 | INFO: Data are loaded, start creating Blender stuff
+20:46:58 | INFO: Blender create Mesh node Plane.006
+20:46:58 | INFO: Blender create Mesh node Cube.012
+20:46:58 | INFO: Blender create Mesh node Cube.008
+20:46:58 | INFO: Blender create Mesh node Cube.004
+20:46:58 | INFO: Blender create Mesh node Cube.002
+20:46:58 | INFO: Blender create Mesh node Cube.006
+20:46:58 | INFO: Blender create Mesh node Cube.009
+20:46:58 | INFO: Blender create Mesh node Cube.011
+20:46:58 | INFO: Blender create Mesh node Cube.014
+20:46:58 | INFO: glTF import finished in 0.13s
+[rf  367s] prop RF_Fix_Desk_1: 9 objects from metal_office_desk.glb
+[rf  381s] patch 5 add_model 49 copies of library ph/metal_office_desk, 1.90 x 0.90 x 0.75 m: RF_Fix_Desk_1, RF_Fix_Desk_2, RF_Fix_Desk_3, RF_Fix_Desk_4 and 45 more
+[rf  381s] patch 6 duplicate 1 copies of RF_GbiL22_SwivelChair_01: RF_Fix_ChairBase_1
+[rf  381s] patch 7 rotate RF_Fix_ChairBase_1 euler [0, 0, 0]
+[rf  381s] patch 8 duplicate 40 copies of RF_Fix_ChairBase_1: RF_Fix_Chair_1, RF_Fix_Chair_2, RF_Fix_Chair_3, RF_Fix_Chair_4 and 36 more
+20:47:13 | INFO: Data are loaded, start creating Blender stuff
+20:47:13 | INFO: Blender create Mesh node Cube.021
+20:47:13 | INFO: glTF import finished in 0.02s
+[rf  382s] prop RF_Fix_TV_1: 1 objects from Television_01.glb
+[rf  391s] patch 9 add_model 21 copies of library ph/Television_01, 0.60 x 0.49 x 0.43 m: RF_Fix_TV_1, RF_Fix_TV_2, RF_Fix_TV_3, RF_Fix_TV_4 and 17 more
+20:47:22 | INFO: Data are loaded, start creating Blender stuff
+20:47:22 | INFO: Blender create Mesh node keyboard_low
+20:47:23 | INFO: Blender create Mesh node lid_floaters_low
+20:47:23 | INFO: Blender create Mesh node cover_low
+20:47:23 | INFO: glTF import finished in 0.12s
+[rf  391s] prop RF_Fix_Laptop_1: 3 objects from classic_laptop.glb
+[rf  401s] patch 10 add_model 19 copies of library ph/classic_laptop, 0.37 x 0.29 x 0.30 m: RF_Fix_Laptop_1, RF_Fix_Laptop_2, RF_Fix_Laptop_3, RF_Fix_Laptop_4 and 15 more
+20:47:33 | INFO: Data are loaded, start creating Blender stuff
+20:47:33 | INFO: Blender create Mesh node cardboard_box_01
+20:47:33 | INFO: glTF import finished in 0.09s
+[rf  402s] prop RF_Fix_DeskBox_1: 1 objects from cardboard_box_01.glb
+[rf  406s] patch 11 add_model 9 copies of library ph/cardboard_box_01, 0.34 x 0.44 x 0.28 m: RF_Fix_DeskBox_1, RF_Fix_DeskBox_2, RF_Fix_DeskBox_3, RF_Fix_DeskBox_4 and 5 more
+20:47:37 | INFO: Data are loaded, start creating Blender stuff
+20:47:37 | INFO: Blender create Mesh node telephone
+20:47:38 | INFO: glTF import finished in 0.82s
+[rf  407s] prop RF_Fix_Phone_1: 1 objects from telephone.glb
+[rf  423s] patch 12 add_model 37 copies of prop behind-the-peephole/telephone, 0.29 x 0.23 x 0.18 m: RF_Fix_Phone_1, RF_Fix_Phone_2, RF_Fix_Phone_3, RF_Fix_Phone_4 and 33 more
+20:47:54 | INFO: Data are loaded, start creating Blender stuff
+20:47:54 | INFO: Blender create Mesh node logbook
+20:47:55 | INFO: glTF import finished in 0.49s
+[rf  424s] prop RF_Fix_Ledger_1: 1 objects from logbook.glb
+[rf  440s] patch 13 add_model 33 copies of prop behind-the-peephole/logbook, 0.26 x 0.34 x 0.05 m: RF_Fix_Ledger_1, RF_Fix_Ledger_2, RF_Fix_Ledger_3, RF_Fix_Ledger_4 and 29 more
+20:48:12 | INFO: Data are loaded, start creating Blender stuff
+20:48:12 | INFO: Blender create Mesh node green-desk-lamp
+20:48:12 | INFO: glTF import finished in 0.54s
+[rf  441s] prop RF_Fix_Lamp_1: 1 objects from green-desk-lamp.glb
+[rf  450s] patch 14 add_model 18 copies of prop man-eater/green-desk-lamp, 0.32 x 0.31 x 0.40 m: RF_Fix_Lamp_1, RF_Fix_Lamp_2, RF_Fix_Lamp_3, RF_Fix_Lamp_4 and 14 more
+20:48:21 | INFO: Data are loaded, start creating Blender stuff
+20:48:21 | INFO: Blender create Mesh node steel-shelving-rack
+20:48:22 | INFO: glTF import finished in 0.69s
+[rf  451s] prop RF_Fix_Rack_1: 1 objects from steel-shelving-rack.glb
+[rf  464s] patch 15 add_model 35 copies of prop dr-tox-fall/steel-shelving-rack, 1.26 x 1.02 x 2.00 m: RF_Fix_Rack_1, RF_Fix_Rack_2, RF_Fix_Rack_3, RF_Fix_Rack_4 and 31 more
+20:48:36 | INFO: Data are loaded, start creating Blender stuff
+20:48:36 | INFO: Blender create Mesh node archive-cabinet
+20:48:37 | INFO: glTF import finished in 1.01s
+[rf  465s] prop RF_Fix_Files_1: 1 objects from archive-cabinet.glb
+[rf  473s] patch 16 add_model 21 copies of prop dr-tox-rise/archive-cabinet, 0.64 x 0.53 x 1.35 m: RF_Fix_Files_1, RF_Fix_Files_2, RF_Fix_Files_3, RF_Fix_Files_4 and 17 more
+20:48:45 | INFO: Data are loaded, start creating Blender stuff
+20:48:45 | INFO: Blender create Mesh node shielded-locker
+20:48:47 | INFO: glTF import finished in 2.50s
+[rf  476s] prop RF_Fix_Locker_1: 1 objects from shielded-locker.glb
+[rf  479s] patch 17 add_model 9 copies of prop dr-tox-finale/shielded-locker, 0.84 x 0.73 x 1.90 m: RF_Fix_Locker_1, RF_Fix_Locker_2, RF_Fix_Locker_3, RF_Fix_Locker_4 and 5 more
+20:48:51 | INFO: Data are loaded, start creating Blender stuff
+20:48:51 | INFO: Blender create Mesh node lost-property-cabinet
+20:48:52 | INFO: glTF import finished in 1.04s
+[rf  481s] prop RF_Fix_Lost_1: 1 objects from lost-property-cabinet.glb
+[rf  481s] patch 18 add_model 1 copies of prop behind-the-peephole/lost-property-cabinet, 0.98 x 0.48 x 1.85 m: RF_Fix_Lost_1
+20:48:53 | INFO: Data are loaded, start creating Blender stuff
+20:48:53 | INFO: Blender create Mesh node round-table
+20:48:54 | INFO: glTF import finished in 0.88s
+[rf  482s] prop RF_Fix_Table_1: 1 objects from round-table.glb
+[rf  483s] patch 19 add_model 2 copies of prop man-eater/round-table, 1.07 x 1.07 x 0.78 m: RF_Fix_Table_1, RF_Fix_Table_2
+20:48:55 | INFO: Data are loaded, start creating Blender stuff
+20:48:55 | INFO: Blender create Mesh node Cube.054
+20:48:55 | INFO: glTF import finished in 0.12s
+[rf  483s] prop RF_Fix_BreakChair_1: 1 objects from dining_chair_02.glb
+[rf  486s] patch 20 add_model 8 copies of library ph/dining_chair_02, 0.46 x 0.58 x 0.92 m: RF_Fix_BreakChair_1, RF_Fix_BreakChair_2, RF_Fix_BreakChair_3, RF_Fix_BreakChair_4 and 4 more
+20:48:58 | INFO: Data are loaded, start creating Blender stuff
+20:48:58 | INFO: Blender create Mesh node Mesh.009
+20:48:58 | INFO: glTF import finished in 0.07s
+[rf  487s] prop RF_Fix_Sofa_1: 1 objects from sofa_03.glb
+[rf  487s] patch 21 add_model 1 copies of library ph/sofa_03, 0.68 x 2.00 x 0.82 m: RF_Fix_Sofa_1
+20:48:58 | INFO: Data are loaded, start creating Blender stuff
+20:48:58 | INFO: Blender create Mesh node copier-cart
+20:48:59 | INFO: glTF import finished in 0.70s
+[rf  488s] prop RF_Fix_Copier_1: 1 objects from copier-cart.glb
+[rf  489s] patch 22 add_model 2 copies of prop dr-tox-finale/copier-cart, 1.63 x 1.91 x 1.10 m: RF_Fix_Copier_1, RF_Fix_Copier_2
+20:49:00 | INFO: Data are loaded, start creating Blender stuff
+20:49:00 | INFO: Blender create Mesh node generator-cart
+20:49:01 | INFO: glTF import finished in 0.75s
+[rf  490s] prop RF_Fix_Generator_1: 1 objects from generator-cart.glb
+[rf  490s] patch 23 add_model 1 copies of prop dr-tox-fall/generator-cart, 1.23 x 1.23 x 1.20 m: RF_Fix_Generator_1
+20:49:02 | INFO: Data are loaded, start creating Blender stuff
+20:49:02 | INFO: Blender create Mesh node water-drum
+20:49:03 | INFO: glTF import finished in 0.87s
+[rf  491s] prop RF_Fix_Drum_1: 1 objects from water-drum.glb
+[rf  492s] patch 24 add_model 3 copies of prop dr-tox-rise/water-drum, 0.63 x 0.63 x 0.90 m: RF_Fix_Drum_1, RF_Fix_Drum_2, RF_Fix_Drum_3
+20:49:04 | INFO: Data are loaded, start creating Blender stuff
+20:49:04 | INFO: Blender create Mesh node Cube.001
+20:49:04 | INFO: glTF import finished in 0.14s
+[rf  493s] prop RF_Fix_Trolley_1: 1 objects from industrial_storage_cart.glb
+[rf  493s] patch 25 add_model 1 copies of library ph/industrial_storage_cart, 1.36 x 1.77 x 1.37 m: RF_Fix_Trolley_1
+20:49:04 | INFO: Data are loaded, start creating Blender stuff
+20:49:04 | INFO: Blender create Mesh node supply-crate
+20:49:05 | INFO: glTF import finished in 0.81s
+[rf  494s] prop RF_Fix_Crate_1: 1 objects from supply-crate.glb
+[rf  495s] patch 26 add_model 3 copies of prop dr-tox-rise/supply-crate, 1.08 x 0.77 x 0.64 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3
+[rf  497s] patch 27 add_model 2 copies of prop dr-tox-rise/supply-crate, 0.90 x 0.63 x 0.55 m: RF_Fix_CrateTop_1, RF_Fix_CrateTop_2
+[rf  503s] patch 28 add_model 14 copies of library ph/cardboard_box_01, 0.58 x 0.66 x 0.36 m: RF_Fix_FloorBox_1, RF_Fix_FloorBox_2, RF_Fix_FloorBox_3, RF_Fix_FloorBox_4 and 10 more
+[rf  506s] patch 29 add_model 5 copies of library ph/cardboard_box_01, 0.57 x 0.56 x 0.30 m: RF_Fix_TopBox_1, RF_Fix_TopBox_2, RF_Fix_TopBox_3, RF_Fix_TopBox_4 and 1 more
+20:49:18 | INFO: Data are loaded, start creating Blender stuff
+20:49:18 | INFO: Blender create Mesh node hand_truck
+20:49:18 | INFO: glTF import finished in 0.11s
+[rf  506s] prop RF_Fix_HandTruck_1: 1 objects from hand_truck.glb
+[rf  507s] patch 30 add_model 2 copies of library ph/hand_truck, 0.71 x 0.76 x 1.25 m: RF_Fix_HandTruck_1, RF_Fix_HandTruck_2
+20:49:19 | INFO: Data are loaded, start creating Blender stuff
+20:49:19 | INFO: Blender create Mesh node low.008
+20:49:19 | INFO: Blender create Mesh node Circle.001
+20:49:19 | INFO: Blender create Mesh node Circle
+20:49:19 | INFO: glTF import finished in 0.33s
+[rf  508s] prop RF_Fix_Plant_1: 3 objects from potted_plant_02.glb
+[rf  510s] patch 31 add_model 7 copies of library ph/potted_plant_02, 1.24 x 1.23 x 1.10 m: RF_Fix_Plant_1, RF_Fix_Plant_2, RF_Fix_Plant_3, RF_Fix_Plant_4 and 3 more
+20:49:22 | INFO: Data are loaded, start creating Blender stuff
+20:49:22 | INFO: Blender create Mesh node Plane.070
+20:49:22 | INFO: Blender create Mesh node Circle.008
+20:49:22 | INFO: Blender create Mesh node Circle.002
+20:49:22 | INFO: Blender create Mesh node potted_plant_01_base_low
+20:49:22 | INFO: glTF import finished in 0.41s
+[rf  511s] prop RF_Fix_SkyPlant_1: 4 objects from potted_plant_01.glb
+[rf  512s] patch 32 add_model 4 copies of library ph/potted_plant_01, 0.70 x 0.72 x 1.15 m: RF_Fix_SkyPlant_1, RF_Fix_SkyPlant_2, RF_Fix_SkyPlant_3, RF_Fix_SkyPlant_4
+20:49:24 | INFO: Data are loaded, start creating Blender stuff
+20:49:24 | INFO: Blender create Mesh node bench.002
+20:49:24 | INFO: glTF import finished in 0.02s
+[rf  513s] prop RF_Fix_SkyBench_1: 1 objects from painted_wooden_bench_1k.gltf
+[rf  513s] patch 33 add_model 2 copies of prop painted_wooden_bench, 0.55 x 1.30 x 0.99 m: RF_Fix_SkyBench_1, RF_Fix_SkyBench_2
+20:49:25 | INFO: Data are loaded, start creating Blender stuff
+20:49:25 | INFO: Blender create Mesh node noticeboard
+20:49:26 | INFO: glTF import finished in 0.85s
+[rf  514s] prop RF_Fix_Board_1: 1 objects from noticeboard.glb
+[rf  517s] patch 34 add_model 6 copies of prop behind-the-peephole/noticeboard, 0.96 x 0.13 x 0.85 m: RF_Fix_Board_1, RF_Fix_Board_2, RF_Fix_Board_3, RF_Fix_Board_4 and 2 more
+20:49:28 | INFO: Data are loaded, start creating Blender stuff
+20:49:28 | INFO: Blender create Mesh node frame.001
+20:49:29 | INFO: Blender create Mesh node hours.001
+20:49:29 | INFO: Blender create Mesh node minutes.001
+20:49:29 | INFO: Blender create Mesh node hub.001
+20:49:29 | INFO: glTF import finished in 0.06s
+[rf  517s] prop RF_Fix_Clock_1: 4 objects from wall_clock.glb
+[rf  518s] patch 35 add_model 2 copies of library ph/wall_clock, 0.40 x 0.06 x 0.40 m: RF_Fix_Clock_1, RF_Fix_Clock_2
+[rf  518s] patch 36 hide 26 objects with what hangs on them (26): kit_L2_SH_Bench_Cabinets, kit_L2_SH_Bench_Frame, kit_L2_SH_Bench_Top, kit_L2_SH_Counter and 22 more
+[rf  519s] patch 37 add_model 1 copies of library ph/metal_office_desk, 0.85 x 1.80 x 0.71 m: RF_Fix_Bench_1
+20:49:30 | INFO: Data are loaded, start creating Blender stuff
+20:49:30 | INFO: Blender create Mesh node Cube.010
+20:49:30 | INFO: Blender create Mesh node Cylinder.009
+20:49:30 | INFO: Blender create Mesh node Cube.008
+20:49:30 | INFO: glTF import finished in 0.07s
+[rf  519s] prop RF_Fix_Tools_1: 3 objects from adjustable_wrench_1k.gltf
+[rf  521s] patch 38 add_model 2 copies of prop adjustable_wrench, 0.09 x 0.08 x 0.30 m: RF_Fix_Tools_1, RF_Fix_Tools_2
+20:49:32 | INFO: Data are loaded, start creating Blender stuff
+20:49:32 | INFO: Blender create Mesh node Cube.012
+20:49:32 | INFO: Blender create Mesh node Cylinder.015
+20:49:32 | INFO: Blender create Mesh node Cylinder.021
+20:49:32 | INFO: Blender create Mesh node Cylinder.003
+20:49:32 | INFO: Blender create Mesh node Cylinder.006
+20:49:32 | INFO: Blender create Mesh node Cube.013
+20:49:32 | INFO: glTF import finished in 0.14s
+[rf  521s] prop RF_Fix_Toolbox_1: 6 objects from metal_toolbox.glb
+[rf  524s] patch 39 add_model 3 copies of library ph/metal_toolbox, 0.38 x 0.47 x 0.36 m: RF_Fix_Toolbox_1, RF_Fix_Toolbox_2, RF_Fix_Toolbox_3
+20:49:35 | INFO: Data are loaded, start creating Blender stuff
+20:49:35 | INFO: Blender create Mesh node heavy-wooden-desk
+20:49:36 | INFO: glTF import finished in 1.08s
+[rf  525s] prop RF_Fix_SaveDesk_1: 1 objects from heavy-wooden-desk.glb
+[rf  525s] patch 40 add_model 1 copies of prop man-eater/heavy-wooden-desk, 1.60 x 0.94 x 0.75 m: RF_Fix_SaveDesk_1
+20:49:37 | INFO: Data are loaded, start creating Blender stuff
+20:49:37 | INFO: Blender create Mesh node office-chair
+20:49:37 | INFO: glTF import finished in 0.61s
+[rf  526s] prop RF_Fix_SaveChair_1: 1 objects from office-chair.glb
+[rf  526s] patch 41 add_model 1 copies of prop man-eater/office-chair, 0.74 x 0.80 x 0.95 m: RF_Fix_SaveChair_1
+20:49:38 | INFO: Data are loaded, start creating Blender stuff
+20:49:38 | INFO: Blender create Mesh node safe
+20:49:39 | INFO: glTF import finished in 1.16s
+[rf  528s] prop RF_Fix_Safe_1: 1 objects from safe.glb
+[rf  528s] patch 42 add_model 1 copies of prop behind-the-peephole/safe, 0.66 x 0.63 x 0.90 m: RF_Fix_Safe_1
+20:49:39 | INFO: Data are loaded, start creating Blender stuff
+20:49:39 | INFO: Blender create Mesh node reception-desk
+20:49:40 | INFO: glTF import finished in 0.70s
+[rf  529s] prop RF_Fix_Counter_1: 1 objects from reception-desk.glb
+[rf  529s] patch 43 add_model 1 copies of prop behind-the-peephole/reception-desk, 2.35 x 0.83 x 0.93 m: RF_Fix_Counter_1
+20:49:41 | INFO: Data are loaded, start creating Blender stuff
+20:49:41 | INFO: Blender create Mesh node mess-shelf-tins
+20:49:42 | INFO: glTF import finished in 0.89s
+[rf  530s] prop RF_Fix_ShopShelf_1: 1 objects from mess-shelf-tins.glb
+[rf  531s] patch 44 add_model 1 copies of prop man-eater/mess-shelf-tins, 1.34 x 0.47 x 1.30 m: RF_Fix_ShopShelf_1
+[rf  531s] prop RF_Fix_Till_1: 2 objects from CashRegister_01_1k.blend
+[rf  532s] patch 45 add_model 1 copies of prop CashRegister_01, 0.33 x 0.34 x 0.34 m: RF_Fix_Till_1
+20:49:44 | INFO: Data are loaded, start creating Blender stuff
+20:49:44 | INFO: Blender create Mesh node coat-stand
+20:49:44 | INFO: glTF import finished in 0.61s
+[rf  533s] prop RF_Fix_Coats_1: 1 objects from coat-stand.glb
+[rf  533s] patch 46 add_model 1 copies of prop behind-the-peephole/coat-stand, 0.64 x 0.63 x 1.70 m: RF_Fix_Coats_1
+[rf  533s] patch 47 light_add RF_Fix_Light_BreakA AREA 100
+[rf  534s] patch 48 light_add RF_Fix_Light_BreakB AREA 100
+[rf  534s] patch 49 light_add RF_Fix_Light_Records AREA 90
+[rf  534s] patch 50 light_add RF_Fix_Light_Plant AREA 90
+[rf  537s] patch 51 camera_pose 1_arrival: position 1 of 3 accepted
+[rf  540s] patch 52 camera_pose 4_night: position 1 of 3 accepted
+[rf  543s] patch 53 camera_pose 2_wide: position 1 of 3 accepted
+[rf  546s] patch 54 camera_pose 3_detail: position 1 of 3 accepted
+[rf  549s] patch 55 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  552s] patch 56 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  559s] patch 57 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  562s] patch 58 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted
+[rf  562s] patch gbi_L2_2.json: 59 of 59 ops done, 0 failed
+Info: Packed 19 file(s)
+[rf  563s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/CashRegister_01/CashRegister_01_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  564s] saved refined.blend: 12906 -> 455846 triangles, 585 objects added
+[rf  564s] REFINE OK gbi_L2_2 in 564s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
