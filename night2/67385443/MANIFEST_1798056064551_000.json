@@ -1,0 +1,74 @@
+[
+{
+"path": "out/wdi/outskirts_union_hall/build.json",
+"size": 183,
+"sha256": "7c2d2809a361e4ecc5627cd53e937f0b35b8cf836c64949ac347f146a509b2fe",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/build.log",
+"size": 1904,
+"sha256": "945b0e110959dfc3ad71a7085aba1ccf14b9b01e1c9b6dfc0f13077a980fc625",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/contract_built.json",
+"size": 215490,
+"sha256": "8907c3ef78e65d40a7584b475a186d30053e143a6ee9c327b6bc3e3bdef60a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/build.log",
+"size": 227,
+"sha256": "3c234b51a570366ad76e14caf767a56ba8b259bcac2893957cc05eb1e1f36e98",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/refine.log",
+"size": 2191,
+"sha256": "df450537949007cf92d32a21f402f9a405789ed30d0dbed1a73b3be5cfb3ebe7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/stills_r1.log",
+"size": 1273,
+"sha256": "753a3275e46b8c214be44bc04e6d2d28b11563bdadafa03419a6d9d0cf571a0c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/logs/support.log",
+"size": 1553,
+"sha256": "d71cda410275ee52627fe4a60bac6f9c420d394753907febee35e8762f8a5d99",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/outskirts_union_hall.fail",
+"size": 146,
+"sha256": "3efc7a1578b80693a5c657fbb446ac66e184a9e0086a5cd3036ceeccb7ad3ba8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/refine.json",
+"size": 46181,
+"sha256": "573cdef181209cd65b541b95ccdff3f6a67edcf70f400958d49ca5b218189c4d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/refined.blend",
+"size": 616816639,
+"sha256": "ac105a4e2981fbee812057b06de37f295f64892a7be6cca5922802786a2c60ad",
+"parts": 7
+},
+{
+"path": "out/wdi/outskirts_union_hall/shotlist.json",
+"size": 5934,
+"sha256": "b4e0f995be3d7381c95a0ba9778648e10b50075d5c42e73f827bb95d9927bc5f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_union_hall/support.json",
+"size": 2924838,
+"sha256": "3c9e01c55dd8857a3e2c25f6452bc52d071d7b6ee38002f60bfc8532c6772608",
+"parts": 0
+}
+]

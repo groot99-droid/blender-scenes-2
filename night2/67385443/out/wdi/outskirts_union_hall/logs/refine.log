@@ -1,0 +1,36 @@
+00:02.694  blend            | Read blend: "/workspace/job/out/wdi/outskirts_union_hall/built.blend"
+[rf    1s] built scene: 1475 objects, 6673642 triangles, 16 cameras
+[rf    4s] site outskirts_union_hall: the Union Hall, centre (np.float64(79.0), np.float64(30.0)), radius 34.0, 1 hero objects, front (np.float64(0.0), np.float64(1.0))
+[rf    9s] step ok: isolate
+[rf   10s] step ok: trees
+[rf   10s] step ok: night sky
+[rf   10s] step ok: still cam
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   10s] ph_texture weathered_planks: ao, arm, diff, disp, nor_gl, rough
+[rf   10s] ph_texture rock_boulder_dry: ao, arm, diff, disp, nor_gl, rough
+[rf   10s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] ph_texture grey_plaster_02: ao, arm, diff, disp, nor_gl, rough
+[rf   12s] step ok: rebuild
+[rf   12s] step ok: detail bump
+14:30:37 | INFO: Data are loaded, start creating Blender stuff
+14:30:37 | INFO: Blender create Mesh node 0
+14:30:37 | INFO: glTF import finished in 0.35s
+[rf   12s] prop RF_outskirts_union_hall_crates_sacks: 1 objects from crates_sacks.glb
+[rf   14s] step ok: dress
+[rf   14s] step ok: film light
+[rf   14s] step ok: mist
+[rf   16s] storycam: plan: 14 shots (5 cameras kept: RF_Cam_Approach, RF_Cam_Door, RF_Cam_Hero, RF_Cam_Reverse, RF_Cam_Wide)
+[rf   16s] storycam: set 210.1 x 168.8 x 39.2 m, exterior, floor 2.99; 2 doors, 0 entries, 15 lights, 4 lamps, 0 mirrors
+[rf   51s] storycam: placed 6 of 14 shots (35233 rays)
+[rf   54s] note: storycam placed 6 story cameras (11 RF_Cam_* in all)
+[rf   54s] step ok: cameras
+[rf   57s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf   57s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 40 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   64s] saved refined.blend: 6673642 -> 3943237 triangles, 193 objects added
+[rf   64s] REFINE OK outskirts_union_hall in 64s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
