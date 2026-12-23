@@ -1,0 +1,14 @@
+00:01.906  blend            | Read blend: "/workspace/job/out/lot/maze_03/refined.blend"
+[sc 0s] instancers: 1 instances: 5357
+[sc 4s] gathered 1095 objects, 1936 islands, 240618 tris; skipped hang/scatter/hidden: 0 7 120
+[sc 5s] BVH built over 240618 tris
+[sc 50s] contacts done in 45s
+[sc 63s] rigid bodies: 694 from 1892 islands
+[sc 63s] support resolved in 2 rounds; 0 unsupported bodies of 694
+[sc 64s] supported-only BVH built
+[sc 65s] findings: 1047 {'floating': 0, 'leaning on air': 0, 'overlapping': 1047}
+[sc 65s] wrote /workspace/job/out/lot/maze_03/support.json
+[sc 65s] wrote /workspace/job/out/lot/maze_03/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

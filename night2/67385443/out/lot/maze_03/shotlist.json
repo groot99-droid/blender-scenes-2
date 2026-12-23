@@ -1,0 +1,205 @@
+{
+ "scene": "maze_03",
+ "kept": [
+  "1_arrival",
+  "2_wide",
+  "3_detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Wide",
+  "plan"
+ ],
+ "story": [
+  {
+   "shot": 1,
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: maze_03, its geography and ways out.",
+   "status": "not placed: too few things in frame x11, foreground covers 29% of the frame x4, foreground covers 40% of the frame x2",
+   "candidates": 32
+  },
+  {
+   "camera": "RF_Cam_Story_01_entrance",
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first look at Anomaly maze: The wallpaper that repeats.",
+   "lens_mm": 26.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    0.0,
+    0.9,
+    1.6
+   ],
+   "look_at": [
+    0.0,
+    6.9,
+    1.35
+   ],
+   "roll_deg": 0.0,
+   "why": "Entrance POV at eye height (1.6 m): the first thing a visitor sees coming in.",
+   "subject": "the set",
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 4,
+    "near": 1.0,
+    "share": 0.0,
+    "blank_top": 0.57,
+    "openness": 1.56,
+    "pitch": -2.4,
+    "up_m": 1.6,
+    "lens": 26.0,
+    "foreground": 0.11,
+    "lit": 1.0
+   },
+   "score": 7.1,
+   "candidates": 30,
+   "status": "placed"
+  },
+  {
+   "shot": 3,
+   "kind": "reveal",
+   "beat": "wrong",
+   "what": "What is wrong here: Olive damask repeating every 12 cm; the same print at the same height in every bay, a switch beside each.",
+   "status": "not placed: subject blocked x34, outside the set x22, against or inside geometry x14",
+   "candidates": 120
+  },
+  {
+   "camera": "RF_Cam_Story_02_low",
+   "shot": 4,
+   "kind": "low",
+   "beat": "wrong",
+   "what": "What is wrong here: Olive damask repeating every 12 cm; the same print at the same height in every bay, a switch beside each.",
+   "lens_mm": 18.1,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -5.427,
+    7.05,
+    0.55
+   ],
+   "look_at": [
+    -7.385,
+    7.05,
+    1.465
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale.",
+   "subject": "Picture_0_0_Frame, Switch_0_0, Picture_54_74_Frame",
+   "frame_share": 0.306,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 5,
+    "near": 0.55,
+    "share": 0.306,
+    "blank_top": 0.5,
+    "openness": 1.17,
+    "pitch": 25.0,
+    "up_m": 0.55,
+    "lens": 18.14,
+    "foreground": 0.0,
+    "lit": 0.96
+   },
+   "score": 6.57,
+   "candidates": 192,
+   "status": "placed"
+  },
+  {
+   "shot": 5,
+   "kind": "high",
+   "beat": "puzzle",
+   "what": "The puzzle spot: the only way on.",
+   "status": "not placed: subject blocked x64",
+   "candidates": 64
+  },
+  {
+   "shot": 6,
+   "kind": "insert",
+   "beat": "puzzle",
+   "what": "The puzzle spot: the only way on.",
+   "status": "own: no spot with the whole clue in plain view"
+  },
+  {
+   "shot": 6,
+   "kind": "insert",
+   "beat": "puzzle",
+   "what": "The puzzle spot: the only way on.",
+   "status": "not placed: subject cut by the frame edge x56, in the floor x24, something in front of the clue x8",
+   "candidates": 240
+  },
+  {
+   "shot": 7,
+   "kind": "insert",
+   "beat": "note",
+   "what": "A note from the last one through.",
+   "status": "placed",
+   "by": "lotstory_kit insert",
+   "lens_mm": 36.2,
+   "fstop": 9.9,
+   "focus_m": 0.659,
+   "location": [
+    -1.07,
+    1.708,
+    0.563
+   ],
+   "look_at": [
+    -1.176,
+    2.041,
+    0.004
+   ],
+   "why": "insert: 100% of the clue in plain view from 0.66 m (fit 36 mm, frame ['0.28', '0.69', '0.11', '0.81'], box ['0.21', '0.25', '0.01'])",
+   "subject": "RF_maze_03_Story_note",
+   "camera": "RF_Cam_Story_03_insert"
+  },
+  {
+   "camera": "RF_Cam_Story_04_leading",
+   "shot": 8,
+   "kind": "leading",
+   "beat": "walls",
+   "what": "The maze walls closing the view.",
+   "lens_mm": 28.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -7.493,
+    0.847,
+    1.4
+   ],
+   "look_at": [
+    -4.304,
+    8.548,
+    1.25
+   ],
+   "roll_deg": 0.0,
+   "why": "Leading lines: the corridor draws the eye to its end.",
+   "subject": "collider Maze_Wall_1",
+   "frame_share": 0.319,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 8,
+    "near": 0.51,
+    "share": 0.319,
+    "blank_top": 0.54,
+    "openness": 1.66,
+    "pitch": -1.0,
+    "up_m": 1.4,
+    "lens": 28.0,
+    "foreground": 0.11,
+    "lit": 0.96
+   },
+   "score": 10.93,
+   "candidates": 38,
+   "status": "placed"
+  },
+  {
+   "shot": 9,
+   "kind": "ots",
+   "beat": "door",
+   "what": "The way you came in: it does not open from this side.",
+   "status": "not placed: subject blocked x57, against or inside geometry x54, outside the set x22",
+   "candidates": 240
+  }
+ ],
+ "total_rf_cameras": 6
+}
