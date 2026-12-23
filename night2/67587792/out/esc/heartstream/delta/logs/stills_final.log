@@ -1,0 +1,31 @@
+00:00.646  blend            | Read blend: "/workspace/job/out/esc/heartstream/delta/refined.blend"
+00:01.332  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.802  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+02:53.083  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 172s
+02:54.357  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+05:32.626  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 159s
+05:34.503  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+07:47.510  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Fix_Fork.jpg'
+RENDERED RF_Cam_Fix_Fork in 135s
+07:49.720  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+10:25.076  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Fix_Shore.jpg'
+RENDERED RF_Cam_Fix_Shore in 158s
+10:26.691  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+13:05.910  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 161s
+13:07.663  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+15:03.707  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 118s
+15:04.715  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+17:39.296  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 156s
+17:41.485  render           | Saved: '/tmp/cat_probe_8bjrrbhp/probe.jpg'
+20:28.881  render           | Saved: '/workspace/job/out/esc/heartstream/delta/stills_final/s3_delta.jpg'
+RENDERED s3_delta in 170s
+CAT DONE /workspace/job/out/esc/heartstream/delta/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

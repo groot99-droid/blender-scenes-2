@@ -1,0 +1,80 @@
+[
+{
+"path": "out/esc/heartstream/delta/delta.final.ok",
+"size": 69,
+"sha256": "ee514d6ac856445fad0130e5b7af25bc9e0e49f7499a5fa05a0e1425ff3b3693",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/logs/sheet.log",
+"size": 175,
+"sha256": "5d7bf862bce74267aff591ce7037912dfce3e7ccbb35d1eb732dbe717bfb89d9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/logs/stills_final.log",
+"size": 2132,
+"sha256": "8ac46e68661006cbb445736481eb4f2973f35df7258703549b4b701e398d18ea",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/sheet.jpg",
+"size": 964838,
+"sha256": "f89b54fa9fad5200f6772565bc06f4c718501280636cb8081d763d0a3a27e9f0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Detail.jpg",
+"size": 409943,
+"sha256": "fa6c669dea349a63c87bccad7cebe6885cff244809c251d0686718c740b2835c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Entrance.jpg",
+"size": 447177,
+"sha256": "d962c3c072e705e66978d7a9b854f938c6fdefd87921e55a6374d982a559012a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Fix_Fork.jpg",
+"size": 395342,
+"sha256": "2dee049c7b4a4da2baffcd6da22725eafc90eed9aee752c1b65e137bcc8e41c3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Fix_Shore.jpg",
+"size": 361648,
+"sha256": "318f98bdf87e8fd74ab30e11d5284d52feb42bdf5e989a293edc1842214f4519",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 405279,
+"sha256": "fbd5552fac27a4d3533badb034ce1c48d9f07b09bb549713082fde4c3562298f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 425516,
+"sha256": "c38ab930a0a7abeb2afb42a886ed2940df04f32b90b777fb947b612b3e4b5fbb",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/RF_Cam_Wide.jpg",
+"size": 441402,
+"sha256": "3d2f7e3cac2501609296226ec2133871904663a812831d9162c9798b66955724",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/s3_delta.jpg",
+"size": 433842,
+"sha256": "54a94e2c480d7c0a248d46c8e7efd9a7b5bf8c63db396027a48544808a325c24",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/delta/stills_final/stills.json",
+"size": 1127,
+"sha256": "11cf90317a06ec0a3be3beef71e0948a3eec85bc5a90566fa812809c0001bb3a",
+"parts": 0
+}
+]
