@@ -1,0 +1,104 @@
+[
+{
+"path": "out/esc/heartstream/shaft-foot/logs/sheet.log",
+"size": 181,
+"sha256": "91ec4acc2a0952a6f03940bf169a8e8922ab8ca3db8f2055baaa43dfdb8740d9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/logs/stills_final.log",
+"size": 3152,
+"sha256": "332bfe96beb617425a501587d8fb28f22fc574985bfe8522466292fdcbade797",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/shaft-foot.final.ok",
+"size": 70,
+"sha256": "38f502cb3ea7fa72f320c84061cbd141ef527fca3a99a21da9ba033560a5b845",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/sheet.jpg",
+"size": 1593392,
+"sha256": "897a652077742236300f46e43d471b0f3a8f5f00d0bf5ccf701d5bc4eba9212e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Detail.jpg",
+"size": 371031,
+"sha256": "0cfd342446879a4bd719513847cbadfbbc9d852f5d4c8e4283bf43ca89394f78",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Entrance.jpg",
+"size": 443530,
+"sha256": "3b5acf1a76047829bbd445238400e3b8b1fd0fd7ead68b417bdbf3c0a8c3ad9c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Group.jpg",
+"size": 411745,
+"sha256": "169931b1d55ba98c23588047a137ff7afd8af8e69314faa948267837e0f8dc92",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 451173,
+"sha256": "33d7728762768923b9f8809b80355df336d79d7feaf7bcf00d81c3d44b8e8ccd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 552070,
+"sha256": "4f2115dbdd809dacfa54cb7f96981f45304c5d528a550efbd2612bebe8432d2d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 420522,
+"sha256": "746a0910316e887ebea4ab20b0bcb2f2ad0e6c4b9f70ec9d0358d747467e9137",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 516813,
+"sha256": "7b1032a430db6718be3bc0d3de9ad30faf2ad422d207d5d7795853e35cd19b86",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_05_leading.jpg",
+"size": 408742,
+"sha256": "06351dfaf00d9063312eec6e00e3b201ad8d517dd39eaa475d69a3d93e81390c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 499240,
+"sha256": "fd48d319436145fc028a213f954583e916f72d9ac535badcce38f4c1a9dd9c26",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Story_07_dutch.jpg",
+"size": 414338,
+"sha256": "5fde74b562989b7521f8e84a823f8ecf88d330ef6a1bd192e1ab4f563754cce1",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/RF_Cam_Wide.jpg",
+"size": 477792,
+"sha256": "bf537024658f2344761f16046c34126e19c5b7293a2623df402ebfdf40e431af",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/s3_shaft.jpg",
+"size": 468934,
+"sha256": "afeaa998d56d233b0a8323c0b9930b14387d028a9f1ef5fa90deb257891b9b07",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shaft-foot/stills_final/stills.json",
+"size": 1715,
+"sha256": "42767d1b4331c6afc56cb18f5683724dc42df80d768f4316032468b5b2a1ea70",
+"parts": 0
+}
+]
