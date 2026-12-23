@@ -1,0 +1,156 @@
+00:01.830  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/harvest-terrace/built.blend"
+[rf    0s] built scene: 29 objects, 364 triangles, 1 cameras
+[rf    0s] esc lira-calyx/harvest-terrace: exterior, 17 pieces, 4 props, 1 scenes, tier 2
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    3s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    3s] ph_texture gravel: diff, disp, nor_gl, rough
+[rf    4s] ground: 485 x 299 lines, 132664 quads, fine 0.10 m within 9 m of the cameras, coarse 0.35 m
+18:53:05 | INFO: Data are loaded, start creating Blender stuff
+18:53:05 | INFO: Blender create Mesh node folding-field-table
+18:53:06 | INFO: glTF import finished in 1.19s
+[rf   10s] prop RF_harvest_terrace_Prop_table: 1 objects from folding-field-table.glb
+18:53:06 | INFO: Data are loaded, start creating Blender stuff
+18:53:06 | INFO: Blender create Mesh node field-recorder
+18:53:07 | INFO: glTF import finished in 0.77s
+[rf   11s] prop RF_harvest_terrace_Prop_recorder: 1 objects from field-recorder.glb
+[rf   12s] props: 2 swapped, 2 without a usable model
+[rf  142s] interface: found 0 devices: 
+[rf  142s] storycam: plan: 14 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  143s] storycam: set 100.6 x 40.6 x 25.6 m, exterior, floor 14.95; 0 doors, 1 entries, 2 lights, 0 lamps, 0 mirrors
+[rf  873s] storycam: placed 6 of 14 shots (18190 rays)
+[rf  942s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf  942s] checks: 0 images relinked, 0 missing, 8 objects given a fallback material, 0 black materials
+[rf  942s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  942s] patch 0 texture aerial_grass_rock, 6 m, on RF_harvest_terrace_Ground
+[rf  942s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  942s] patch 1 texture aerial_grass_rock, 17 m, on RF_harvest_terrace_Ground_Apron
+[rf  942s] ph_texture monastery_stone_floor: ao, arm, diff, disp, nor_gl, rough
+[rf  942s] patch 2 texture monastery_stone_floor, 3 m, on RF_harvest_terrace_Solid_threshing-floor
+[rf  942s] ph_texture aerial_rocks_02: ao, arm, diff, disp, nor_gl, rough
+[rf  942s] patch 3 texture aerial_rocks_02, 9 m, on RF_harvest_terrace_Solid_far-bank
+[rf  942s] patch 4 hide 7 objects with what hangs on them (7): RF_harvest_terrace_Solid_grain-1, RF_harvest_terrace_Solid_grain-2, RF_harvest_terrace_Solid_sluice-house, RF_harvest_terrace_Solid_drowned-hut and 3 more
+19:08:38 | INFO: Data are loaded, start creating Blender stuff
+19:08:38 | INFO: Blender create Mesh node rock_face_section_1_proxy
+19:08:38 | INFO: glTF import finished in 0.22s
+[rf  942s] prop RF_Fix_CragA_1: 1 objects from rock_face_01_1k.gltf
+[rf  942s] patch 5 add_model 3 copies of prop rock_face_01, 17.66 x 14.01 x 12.23 m: RF_Fix_CragA_1, RF_Fix_CragA_2, RF_Fix_CragA_3
+19:08:38 | INFO: Data are loaded, start creating Blender stuff
+19:08:38 | INFO: Blender create Mesh node rock_face_section_2_proxy
+19:08:39 | INFO: glTF import finished in 0.35s
+[rf  943s] prop RF_Fix_CragB_1: 1 objects from rock_face_02_1k.gltf
+[rf  943s] patch 6 add_model 2 copies of prop rock_face_02, 14.56 x 11.70 x 12.76 m: RF_Fix_CragB_1, RF_Fix_CragB_2
+[rf  943s] patch 7 add_model 1 copies of prop rock_face_01, 18.28 x 14.84 x 12.23 m: RF_Fix_CragEast_1
+[rf  943s] patch 8 add_model 1 copies of prop rock_face_02, 13.52 x 10.86 x 11.85 m: RF_Fix_CragFar_1
+[rf  943s] patch 9 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_0: RF_Fix_Retain0_1, RF_Fix_Retain0_2, RF_Fix_Retain0_3, RF_Fix_Retain0_4
+[rf  943s] patch 10 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_1: RF_Fix_Retain1_1, RF_Fix_Retain1_2, RF_Fix_Retain1_3, RF_Fix_Retain1_4
+[rf  943s] patch 11 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_2: RF_Fix_Retain2_1, RF_Fix_Retain2_2, RF_Fix_Retain2_3, RF_Fix_Retain2_4
+[rf  943s] patch 12 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_3: RF_Fix_Retain3_1, RF_Fix_Retain3_2, RF_Fix_Retain3_3, RF_Fix_Retain3_4
+[rf  943s] patch 13 duplicate 4 copies of RF_harvest_terrace_Dyke_wall-east_4: RF_Fix_Retain4_1, RF_Fix_Retain4_2, RF_Fix_Retain4_3, RF_Fix_Retain4_4
+[rf  943s] patch 14 add_model 2 copies of prop rock_face_01, 8.50 x 11.00 x 7.91 m: RF_Fix_GorgeA_1, RF_Fix_GorgeA_2
+[rf  944s] patch 15 add_model 2 copies of prop rock_face_02, 9.37 x 11.58 x 10.03 m: RF_Fix_GorgeB_1, RF_Fix_GorgeB_2
+[rf  944s] patch 16 add_model 2 copies of prop rock_face_01, 15.45 x 20.00 x 14.39 m: RF_Fix_GorgeEnd_1, RF_Fix_GorgeEnd_2
+[rf  944s] patch 17 add_model 6 copies of prop rock_face_01, 23.13 x 18.49 x 15.83 m: RF_Fix_WestCragA_1, RF_Fix_WestCragA_2, RF_Fix_WestCragA_3, RF_Fix_WestCragA_4 and 2 more
+[rf  944s] patch 18 add_model 5 copies of prop rock_face_01, 19.36 x 15.71 x 12.95 m: RF_Fix_CragFill_1, RF_Fix_CragFill_2, RF_Fix_CragFill_3, RF_Fix_CragFill_4 and 1 more
+[rf  945s] patch 19 add_model 7 copies of prop rock_face_02, 19.99 x 16.19 x 17.32 m: RF_Fix_WestCragB_1, RF_Fix_WestCragB_2, RF_Fix_WestCragB_3, RF_Fix_WestCragB_4 and 3 more
+[rf  945s] patch 20 duplicate 1 copies of RF_harvest_terrace_Dyke_wall-west_0: RF_Fix_FarWall0_1
+[rf  945s] patch 21 duplicate 1 copies of RF_harvest_terrace_Dyke_wall-west_1: RF_Fix_FarWall1_1
+[rf  945s] patch 22 duplicate 1 copies of RF_harvest_terrace_Dyke_wall-west_2: RF_Fix_FarWall2_1
+[rf  945s] patch 23 duplicate 1 copies of RF_harvest_terrace_Dyke_wall-west_3: RF_Fix_FarWall3_1
+[rf  945s] patch 24 duplicate 1 copies of RF_harvest_terrace_Dyke_wall-west_4: RF_Fix_FarWall4_1
+19:08:41 | INFO: Data are loaded, start creating Blender stuff
+19:08:41 | INFO: Blender create Mesh node 0
+19:08:43 | INFO: glTF import finished in 1.72s
+[rf  947s] prop RF_Fix_SluiceHouse_1: 1 objects from fisher_cottage.glb
+[rf  947s] patch 25 add_model 1 copies of prop fisher_cottage, 5.18 x 7.00 x 4.37 m: RF_Fix_SluiceHouse_1
+[rf  947s] patch 26 add_model 1 copies of prop fisher_cottage, 5.00 x 3.70 x 3.12 m: RF_Fix_DrownedHut_1
+19:08:43 | INFO: Data are loaded, start creating Blender stuff
+19:08:43 | INFO: Blender create Mesh node hay_heap
+19:08:43 | INFO: glTF import finished in 0.12s
+[rf  948s] prop RF_Fix_Stook_1: 1 objects from hay_heap.glb
+[rf  950s] patch 27 add_model 25 copies of library wdi_ext/hay_heap, 1.76 x 1.71 x 1.45 m: RF_Fix_Stook_1, RF_Fix_Stook_2, RF_Fix_Stook_3, RF_Fix_Stook_4 and 21 more
+[rf  950s] patch 28 add_model 4 copies of library wdi_ext/hay_heap, 3.64 x 3.53 x 3.00 m: RF_Fix_Rick_1, RF_Fix_Rick_2, RF_Fix_Rick_3, RF_Fix_Rick_4
+[rf  955s] patch 29 add_model 10 copies of library wdi_ext/hay_heap, 2.47 x 2.43 x 1.60 m: RF_Fix_WestStook_1, RF_Fix_WestStook_2, RF_Fix_WestStook_3, RF_Fix_WestStook_4 and 6 more
+[rf  955s] prop RF_Fix_WestShrub_1: 12 objects from shrub_02_1k.blend
+[rf  958s] patch 30 add_model 8 copies of prop shrub_02, 4.87 x 2.11 x 1.90 m: RF_Fix_WestShrub_1, RF_Fix_WestShrub_2, RF_Fix_WestShrub_3, RF_Fix_WestShrub_4 and 4 more
+19:08:53 | INFO: Data are loaded, start creating Blender stuff
+19:08:53 | INFO: Blender create Mesh node hay_loose
+19:08:53 | INFO: glTF import finished in 0.06s
+[rf  958s] prop RF_Fix_Straw_1: 1 objects from hay_loose.glb
+[rf  958s] patch 31 add_model 6 copies of library wdi_ext/hay_loose, 3.68 x 2.93 x 0.68 m: RF_Fix_Straw_1, RF_Fix_Straw_2, RF_Fix_Straw_3, RF_Fix_Straw_4 and 2 more
+19:08:54 | INFO: Data are loaded, start creating Blender stuff
+19:08:54 | INFO: Blender create Mesh node 0
+19:08:54 | INFO: glTF import finished in 0.44s
+[rf  959s] prop RF_Fix_HayCart_1: 1 objects from hay_cart.glb
+[rf  959s] patch 32 add_model 2 copies of prop hay_cart, 4.90 x 3.17 x 1.90 m: RF_Fix_HayCart_1, RF_Fix_HayCart_2
+19:08:55 | INFO: Data are loaded, start creating Blender stuff
+19:08:55 | INFO: Blender create Mesh node Mesh_0.001
+19:08:55 | INFO: glTF import finished in 0.11s
+[rf  959s] prop RF_Fix_GrainSacks_1: 1 objects from flour_sack_pile.glb
+[rf  959s] patch 33 add_model 3 copies of library wdi_ext/flour_sack_pile, 1.42 x 1.31 x 1.15 m: RF_Fix_GrainSacks_1, RF_Fix_GrainSacks_2, RF_Fix_GrainSacks_3
+19:08:55 | INFO: Data are loaded, start creating Blender stuff
+19:08:55 | INFO: Blender create Mesh node Vert.001
+19:08:55 | INFO: glTF import finished in 0.13s
+[rf  959s] prop RF_Fix_Basket_1: 1 objects from wicker_basket_01_1k.gltf
+[rf  960s] patch 34 add_model 4 copies of prop wicker_basket_01, 0.60 x 0.46 x 0.18 m: RF_Fix_Basket_1, RF_Fix_Basket_2, RF_Fix_Basket_3, RF_Fix_Basket_4
+19:08:55 | INFO: Data are loaded, start creating Blender stuff
+19:08:55 | INFO: Blender create Mesh node pilgrim-handcart
+19:08:56 | INFO: glTF import finished in 0.69s
+[rf  960s] prop RF_Fix_Handcart_1: 1 objects from pilgrim-handcart.glb
+[rf  960s] patch 35 add_model 1 copies of prop dr-tox-altrulan/pilgrim-handcart, 2.44 x 2.37 x 1.49 m: RF_Fix_Handcart_1
+19:08:56 | INFO: Data are loaded, start creating Blender stuff
+19:08:56 | INFO: Blender create Mesh node DiameterSmall.012
+19:08:56 | INFO: Blender create Mesh node Cylinder.014
+19:08:56 | INFO: Blender create Mesh node Plane.006
+19:08:56 | INFO: Blender create Mesh node DiameterSmall.004
+19:08:56 | INFO: glTF import finished in 0.09s
+[rf  960s] prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf  961s] patch 36 add_model 2 copies of prop wine_barrel_01, 0.77 x 0.78 x 0.90 m: RF_Fix_Barrel_1, RF_Fix_Barrel_2
+19:08:56 | INFO: Data are loaded, start creating Blender stuff
+19:08:56 | INFO: Blender create Mesh node ladder-back-chair
+19:08:57 | INFO: glTF import finished in 1.14s
+[rf  962s] prop RF_Fix_Chair_1: 1 objects from ladder-back-chair.glb
+[rf  962s] patch 37 add_model 1 copies of prop stuffed-ones/ladder-back-chair, 0.49 x 0.42 x 0.95 m: RF_Fix_Chair_1
+19:08:58 | INFO: Data are loaded, start creating Blender stuff
+19:08:58 | INFO: Blender create Mesh node notebook
+19:08:59 | INFO: glTF import finished in 1.17s
+[rf  963s] prop RF_Fix_Journal_1: 1 objects from notebook.glb
+[rf  963s] patch 38 add_model 1 copies of prop missing-campsites/notebook, 0.17 x 0.24 x 0.05 m: RF_Fix_Journal_1
+[rf  963s] patch 39 duplicate 1 copies of RF_harvest_terrace_PropFit_table: RF_Fix_SluiceDesk_1
+19:08:59 | INFO: Data are loaded, start creating Blender stuff
+19:08:59 | INFO: Blender create Mesh node guestbook
+19:09:01 | INFO: glTF import finished in 1.96s
+[rf  965s] prop RF_Fix_SluiceBook_1: 1 objects from guestbook.glb
+[rf  966s] patch 40 add_model 1 copies of prop stuffed-ones/guestbook, 0.33 x 0.26 x 0.06 m: RF_Fix_SluiceBook_1
+19:09:01 | INFO: Data are loaded, start creating Blender stuff
+19:09:01 | INFO: Blender create Mesh node hand-lamp
+19:09:02 | INFO: glTF import finished in 1.12s
+[rf  967s] prop RF_Fix_HandLamp_1: 1 objects from hand-lamp.glb
+[rf  967s] patch 41 add_model 1 copies of prop lira-calyx/hand-lamp, 0.20 x 0.19 x 0.32 m: RF_Fix_HandLamp_1
+[rf  969s] patch 42 add_model 8 copies of prop shrub_02, 3.10 x 1.19 x 1.20 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 4 more
+[rf  971s] patch 43 add_model 11 copies of prop shrub_02, 5.67 x 2.19 x 2.20 m: RF_Fix_SkyShrub_1, RF_Fix_SkyShrub_2, RF_Fix_SkyShrub_3, RF_Fix_SkyShrub_4 and 7 more
+[rf  972s] patch 44 add_model 6 copies of prop shrub_02, 3.99 x 2.38 x 1.60 m: RF_Fix_SlopeShrub_1, RF_Fix_SlopeShrub_2, RF_Fix_SlopeShrub_3, RF_Fix_SlopeShrub_4 and 2 more
+[rf  972s] patch 45 light_add RF_Fix_Light_LowSun SUN 5
+[rf  972s] patch 46 light_set lt-b3-midlander-harvest-sun
+[rf  972s] patch 47 light_set lt-b3-midlander-river-glow
+[rf  972s] patch 48 light_add RF_Fix_Light_SluiceDoor POINT 60
+[rf  972s] patch 49 exposure -1.60 -> -0.40
+[rf  977s] patch 50 camera_pose b3-midlander: position 1 of 3 accepted
+[rf  982s] patch 51 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  986s] patch 52 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  991s] patch 53 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf  998s] patch 54 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf 1008s] patch 55 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf 1018s] patch 56 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted
+[rf 1018s] patch 57 camera_skip RF_Cam_Story_04_reveal: camera on the bare top of the far bank, nothing to see
+[rf 1029s] patch 58 camera_add RF_Cam_Fix_SluiceHouse: position 1 of 4 accepted
+[rf 1034s] patch 59 camera_add RF_Cam_Fix_HayCart: position 1 of 3 accepted
+[rf 1034s] patch harvest-terrace.json: 60 of 60 ops done, 0 failed
+Info: Packed 22 file(s)
+[rf 1035s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf 1036s] saved refined.blend: 364 -> 520086 triangles, 111 objects added
+[rf 1036s] REFINE OK lira-calyx/harvest-terrace in 1036s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

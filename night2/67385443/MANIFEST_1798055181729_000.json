@@ -1,0 +1,134 @@
+[
+{
+"path": "out/esc/lira-calyx/harvest-terrace/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/harvest-terrace.ok",
+"size": 187,
+"sha256": "e2916c0d419d95e8f00febdf3a09f11ee1ac6af1ac7e58c0fa3e31d825c021d2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/logs/refine.log",
+"size": 13045,
+"sha256": "7948c4962223901f592238202ee13525678df15a1baa104274537e0346ef0d01",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/logs/stills_r1.log",
+"size": 3255,
+"sha256": "7f77b3c745541ef5dd6c6b72923c5298219a4327d66b31ef9f5b936b5cb2079f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/refine.json",
+"size": 26901,
+"sha256": "3252c8bb6dd02b2989610caffe0bb9f693c1d54f3342a7006e6c6e2461f96871",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/refined.blend",
+"size": 129355859,
+"sha256": "e9c8895acf89307560af01d9fdec64d544202531a8aa49268c80211a13dd1c8b",
+"parts": 2
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/sheet_r1.jpg",
+"size": 2101550,
+"sha256": "172881960e76e0e7022d92c1e2c53a2d3f90670077b5b3725d81066b7ff0bac4",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/shotlist.json",
+"size": 5185,
+"sha256": "126b466f27f1ffff6db65834cd3fc49ed1216fdfc103fc61b9dedfea4ca24ede",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Detail.jpg",
+"size": 797983,
+"sha256": "6516d099e48f849b8a637856a652d5929ba8a836c82029a5470f7110a9b95511",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Entrance.jpg",
+"size": 702474,
+"sha256": "74c150cb4c923035fcb0e61fa9d18ee38ebd988adfd1e36f80ca205dfd7f57bb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Fix_HayCart.jpg",
+"size": 768733,
+"sha256": "1977f8aba4309d7a9687a66febf1d7c5deeb44f79ea69bab6b59b64e44395ab2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Fix_SluiceHouse.jpg",
+"size": 624761,
+"sha256": "b80e3fe27298693d651683b0e3e42cf1b3dca37981d429e0bc7d94f2dbc1a232",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Group.jpg",
+"size": 731794,
+"sha256": "17ebba275b82122574f9d57cae7839097faa2cef4cdcd05400dc8e277f629a64",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 707968,
+"sha256": "451ff704bab096b51c4e4e056e8c3713bd82b2473d096cb0ec0712ad4fc4c86e",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 680323,
+"sha256": "d684f6a84308437f3e02d66ffa65784859b66d34d6e42ff91fe931e9d95460eb",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 478704,
+"sha256": "347fb978c4a6f0722bfc3b87814073267bc63ee3d62f1a3943532f7b55eccbbe",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 279238,
+"sha256": "d30368485983022416839b0a6395a6d67c63a0fde8cfbc6c772ca5d3b89c071c",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 800713,
+"sha256": "9b4c531c3b3d91203aaa8f7dc8f8510630b9cabab62067cb22fc5d18f9da59f0",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/RF_Cam_Wide.jpg",
+"size": 745438,
+"sha256": "d15da7f178c71da0b4a7a57940bbf86e01fc401f59a19b4bc83beaf95fe642f2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/b3-midlander.jpg",
+"size": 703037,
+"sha256": "81c00f9d683c474dcc73b3cd4472835155936b60966905e970ff11ce0b8a661f",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/stills_r1/stills.json",
+"size": 2902,
+"sha256": "e49c08707da78ec3eb7c1e90fa9162cfd361750aac878d89c1209b7f67d172b2",
+"parts": 0
+},
+{
+"path": "out/esc/lira-calyx/harvest-terrace/support.json",
+"size": 79,
+"sha256": "11a332ab3523d7a57bd4cadffe27c0b7a5ff91e1384f2bd48378af1d12281b54",
+"parts": 0
+}
+]
