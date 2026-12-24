@@ -1,0 +1,74 @@
+[
+{
+"path": "out/lot/store_rdw_house/logs/sheet.log",
+"size": 173,
+"sha256": "b9d5535a864051524447bccf49cf8f2187cc0d5cb1c3dfecf68403322d596629",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/logs/stills_final.log",
+"size": 2227,
+"sha256": "e13bf09dbf42768cb6b5e14904c30ec1e1774803877b7aad288203ecb93d82ef",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/sheet.jpg",
+"size": 662242,
+"sha256": "45dd8ef0703930232f8dc8f554ce4f5173696061977d665c2ee4cdd3728ff865",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Beat_exit.jpg",
+"size": 348347,
+"sha256": "ce020a61a384ffdaeff6403b1b5f33adbf5d5eac20795123f67bd03ed38d54e7",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Beat_house.jpg",
+"size": 372491,
+"sha256": "27fab30dad7797ee982ad1435a5b1da52a2cae77c6d0c18f72cbcf8881be49ac",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 399544,
+"sha256": "ab27208b3b05c10b7e3681a6467500ec960c97359906f47fe8a7235a3e2f46d9",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 310677,
+"sha256": "e033fad2895b5925cc8d07d10da2611b975b83b9211ede6cbd844eff7925ac80",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 246656,
+"sha256": "40a4a9bb6743d2042cf68446cc4b3135e34726a538b22eaf52d9c32cd473c3f5",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 187380,
+"sha256": "ed8afada8b42f87f19dbaab5f0b91234718a7312cdadf94f96b851b726b7cf61",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/RF_Cam_Story_06_dutch.jpg",
+"size": 389600,
+"sha256": "5e0319160d5bc29e00cb50de36981287dd4ca03300d3aa117f43966588923378",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/stills_final/stills.json",
+"size": 1494,
+"sha256": "2f0b2c7b06b08a3ba63cc200566feae469c27d87ccab7307cee176d45dcd07b9",
+"parts": 0
+},
+{
+"path": "out/lot/store_rdw_house/store_rdw_house.final.ok",
+"size": 69,
+"sha256": "31789fbc8748ca6c24758d68afe4d9a40894027c339fead50500abf4715dab15",
+"parts": 0
+}
+]
