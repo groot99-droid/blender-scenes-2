@@ -1,0 +1,86 @@
+[
+{
+"path": "out/lot/maze_02/logs/stills_final.log",
+"size": 2640,
+"sha256": "1da4e1da2719ed52979d32de5c33f23402d89f114ff30401366731ca3f7edc58",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/maze_02.final.ok",
+"size": 70,
+"sha256": "bccffe2ebfcbbfbb2ee1bda01c96bc6ade27fe14692fa901ca92d6a2691f3874",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/sheet.jpg",
+"size": 951924,
+"sha256": "189a5ecca49041b3793b677d87f1f06e1190bf89cb87293ddc631ee9e3df5cbf",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/1_arrival.jpg",
+"size": 301593,
+"sha256": "a26f68cd3f32c77cafde58fa1b04bd89d926e38a7d4d357143cc835c90825418",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/3_detail.jpg",
+"size": 338072,
+"sha256": "46d49fc4ed1aaaab4c3efa944b7a2fc249c210e97549becf0a8865976990b91e",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Entrance.jpg",
+"size": 300154,
+"sha256": "33969cbf570362f7633cc42e130181c7e1017f7060aaa6632dd1da2d095ad7df",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Fix_NoteRoom.jpg",
+"size": 318196,
+"sha256": "931815832550809772f839445a7b0682f0868c252f0ecd132ce6d837a97cbd79",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Story_01_high.jpg",
+"size": 316828,
+"sha256": "1d54417c785fcd2cecc5c378ceaf6a083fbe3e6d35c7a6b7f149824c79bcc028",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 247130,
+"sha256": "c06a8632882374d628f76c88e3d69677cb217cb0c5af275753b99fc2d7ee7542",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 157802,
+"sha256": "ed3ac6d9f546b31ea999da3367f04d764ad348782443d7ceedc685475af9224a",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 311082,
+"sha256": "bc9fafb473ee48a11105083110ffa118c319b6c5a5dfc38122b874266f53319f",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Story_05_ots.jpg",
+"size": 234525,
+"sha256": "ae11ba061d314de8f4b7b945d1bf6b2c0d54c4bd2dddbb460a0b563e0155962e",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/RF_Cam_Wide.jpg",
+"size": 388915,
+"sha256": "eeb14ab011a1bee9b885f57c119164242fb05e66641a1802d5222aeb03ea97a6",
+"parts": 0
+},
+{
+"path": "out/lot/maze_02/stills_final/stills.json",
+"size": 1769,
+"sha256": "0df21a0db24ad931326a272a91571174d486fa164ce69367e5243a3ecd31db6c",
+"parts": 0
+}
+]
