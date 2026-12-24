@@ -1,0 +1,46 @@
+00:01.799  blend            | Read blend: "/workspace/job/out/wdi/widow_parlour/refined.blend"
+00:07.576  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:27.195  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+06:35.684  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 388s
+06:53.777  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+13:25.532  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 410s
+13:42.400  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+19:47.470  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Fix_Piano.jpg'
+RENDERED RF_Cam_Fix_Piano in 382s
+20:04.401  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+26:00.404  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Fix_SecondTable.jpg'
+RENDERED RF_Cam_Fix_SecondTable in 373s
+26:17.321  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+32:34.657  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 394s
+32:50.270  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+39:15.233  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 401s
+SKIPPED RF_Cam_Story_02_insert: fix: close-ups of a blank backing board, its label, and a plain box
+39:33.598  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+46:06.170  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 411s
+SKIPPED RF_Cam_Story_04_insert: fix: close-ups of a blank backing board, its label, and a plain box
+46:22.542  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+53:02.301  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 416s
+53:18.565  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+58:02.216  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 300s
+SKIPPED RF_Cam_Story_07_low: fix: close-ups of a blank backing board, its label, and a plain box
+58:16.756  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+01:03:42.498  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_08_silhouette.jpg'
+RENDERED RF_Cam_Story_08_silhouette in 340s
+01:03:57.567  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+01:09:17.170  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Story_09_ots.jpg'
+RENDERED RF_Cam_Story_09_ots in 335s
+01:09:30.580  render           | Saved: '/tmp/cat_probe_066flfjz/probe.jpg'
+01:15:10.007  render           | Saved: '/workspace/job/out/wdi/widow_parlour/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 353s
+CAT DONE /workspace/job/out/wdi/widow_parlour/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
