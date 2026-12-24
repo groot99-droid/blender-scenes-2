@@ -1,0 +1,48 @@
+00:00.596  blend            | Read blend: "/workspace/job/out/lot/motel_a/refined.blend"
+00:01.165  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.336  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+02:01.249  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 120s
+02:05.561  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+03:53.263  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/2_wide.jpg'
+RENDERED 2_wide in 112s
+03:55.471  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+05:40.531  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/3_detail.jpg'
+RENDERED 3_detail in 107s
+05:43.217  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+07:22.712  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 102s
+07:24.306  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+08:51.892  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 89s
+08:55.103  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+10:25.715  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Fix_Window.jpg'
+RENDERED RF_Cam_Fix_Window in 94s
+10:28.631  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+11:57.060  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 91s
+11:59.117  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+13:50.931  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 114s
+13:54.408  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+16:01.942  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 131s
+SKIPPED RF_Cam_Story_03_high: fix: outside the set, shows the backs of the walls in the void
+16:06.220  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+18:17.577  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 136s
+18:20.641  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+20:22.004  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 125s
+20:25.904  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+22:19.514  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 117s
+22:21.500  render           | Saved: '/tmp/cat_probe_e6nig8iy/probe.jpg'
+24:17.785  render           | Saved: '/workspace/job/out/lot/motel_a/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 118s
+SKIPPED plan: fix: outside the set, shows the backs of the walls in the void
+CAT DONE /workspace/job/out/lot/motel_a/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
