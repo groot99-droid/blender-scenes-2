@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/dr-tox-fall/bloom-district/bloom-district.final.ok",
+"size": 70,
+"sha256": "0da7cd7e917917a4ecef4e37ea74a03dce93df7a186e4e22bb8726cd95e2101d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/logs/sheet.log",
+"size": 185,
+"sha256": "357cd3a48411be50f7e60eaad874afd19589e82ebe644f18876645c0006d32c1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/logs/stills_final.log",
+"size": 3963,
+"sha256": "3eb5376c5f38ccb2928c7077bbeb196023323be097184f75dac2d08434d73fb2",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/sheet.jpg",
+"size": 1580068,
+"sha256": "7065a3a8437ef121457ee3d5f04dcf3b8f2bafb179ed6f3686177b35486a2319",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Detail.jpg",
+"size": 567091,
+"sha256": "e19bdbb0c74789558de38519612a0dc64cd4a531836fa9c443a22318a1fe27dc",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Entrance.jpg",
+"size": 431851,
+"sha256": "696791fb6553fe2b1de7fccc2331be0c1ef89deb98ea7b10ff57e60f18d53361",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Fix_StreetHigh.jpg",
+"size": 402561,
+"sha256": "87a06ab9c6206cc5261a53fd71fb6b82466efaa8db25e744b3db121683502a77",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Group.jpg",
+"size": 456320,
+"sha256": "1a8846e3ef909b0d978ebc28ac72587d17480308debc9423e68cea21e21af1c4",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 401422,
+"sha256": "e67864e8593d62ce68a1c47965c4efc2fa95960511c2bbeb75b262595132ab90",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 390449,
+"sha256": "e402dabeeb56c6186a4996a02795e2f1f7d8d39a8049ab8722f807483b39f8e0",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 362458,
+"sha256": "b586dc23074ae7915a6859dbcb9ea0545256d8c3bc7bb24e6739fcf40a643c65",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 306595,
+"sha256": "218cb206f5c22cd4243a15a8dbaa4004fbcd9de99856f809ccd1772774a782e3",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 240575,
+"sha256": "3d6050da53bddefadf519090d9551fdecd26b5fc854be0b615dc996ae107c26f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_07_dutch.jpg",
+"size": 432353,
+"sha256": "75a9c55c892cf9360bc8ecfe2efef07fb149f8a14ca394e76edc7d8648a0549d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 309774,
+"sha256": "d7743ba9ec569ac46492184e75cd229227bc3328c316b974085a943533f4277c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/RF_Cam_Wide.jpg",
+"size": 457745,
+"sha256": "688a84ad3311523b4a6c687119987c1bd59b72d481b9463beaa68be06c32ed86",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/s3_bloom_after.jpg",
+"size": 423430,
+"sha256": "14023e15c3351ba159a2f3ab7ab3f47916880371ef25a65c8abd03946b35f148",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/s3_bloom_morning.jpg",
+"size": 426138,
+"sha256": "6ae2e3ba5b31b360fdc8dc6c6550485c43f8d49e3e275024fdddd36a85ad1d11",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/s3_bloom_rooftop.jpg",
+"size": 428044,
+"sha256": "762731e5563e77f20b60b342452ccfcc18ddef358c40b9f64a94c4d48e98d13f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/bloom-district/stills_final/stills.json",
+"size": 2301,
+"sha256": "948ab4c382003cb9390ded538895ebed4617380ec20dcb3ececb61aa2ee9722c",
+"parts": 0
+}
+]
