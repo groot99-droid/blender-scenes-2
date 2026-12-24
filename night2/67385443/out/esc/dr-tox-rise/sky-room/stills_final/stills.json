@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3802,
+   "dark_share": 0.0031,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3267,
+   "dark_share": 0.0009,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_DoorWall": {
+   "mean_luma": 0.3328,
+   "dark_share": 0.0009,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_TableCorner": {
+   "mean_luma": 0.3042,
+   "dark_share": 0.0094,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3478,
+   "dark_share": 0.0017,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3504,
+   "dark_share": 0.0023,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_high": {
+   "mean_luma": 0.3898,
+   "dark_share": 0.0008,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_reveal": {
+   "mean_luma": 0.3394,
+   "dark_share": 0.0317,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.3504,
+   "dark_share": 0.004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_leading": {
+   "mean_luma": 0.3416,
+   "dark_share": 0.0009,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_silhouette": {
+   "mean_luma": 0.3318,
+   "dark_share": 0.0018,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_low": {
+   "mean_luma": 0.2737,
+   "dark_share": 0.009,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_09_insert": {
+   "mean_luma": 0.4293,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.276,
+   "dark_share": 0.0352,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_skyroom_evening": {
+   "mean_luma": 0.313,
+   "dark_share": 0.0001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_skyroom_small": {
+   "mean_luma": 0.358,
+   "dark_share": 0.0083,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
