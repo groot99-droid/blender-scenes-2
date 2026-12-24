@@ -1,0 +1,104 @@
+[
+{
+"path": "out/wdi/widow_bedroom/logs/sheet.log",
+"size": 172,
+"sha256": "9ab6110eac34608fcdf743792f3cbc218be0f0bdd8ceb61aa7991479903b14b7",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/logs/stills_final.log",
+"size": 3067,
+"sha256": "65cc3e15e6151c9582c5fc91b3fdb596bceff627dcb38558dd0fe93297fecf96",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/sheet.jpg",
+"size": 985015,
+"sha256": "cd7cbf4cb9544a3eb248b6939583a0f598ff0cd8085554bc3d23b42cb964d0a8",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Detail.jpg",
+"size": 327184,
+"sha256": "cabd66e40d01d69ae33d23b7e3d52d2030cfed9194077c9b0348679002fd8407",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Entrance.jpg",
+"size": 329160,
+"sha256": "8afbff150284a15236d5840caffda1ca01c2baeae5fc28b94cd920e14e888c4c",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Group.jpg",
+"size": 302868,
+"sha256": "f6b9be2cd813533502864cd9472b9089bb49d2a2e36f2ff0625aed02963e1f15",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 325493,
+"sha256": "0817fb8b0f471ac977892846da61d3b0fb6eee59a663bba2b3af23e2bb972a6e",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_02_silhouette.jpg",
+"size": 254760,
+"sha256": "c8c55f77fe8b411f3ec0659f1ca84b29f485aa44fc05c307632790568f65af60",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 112489,
+"sha256": "e6869db005420c4e669aa84562406c5577b3048d5dc7aaf09be98f171437ace8",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 238369,
+"sha256": "27b5128961b7a350afd79c81827f87f8491f019b98e74f453ac04b880d5ba232",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 311614,
+"sha256": "ec477d4487d496c5269910eb74ec2dde0f38c031b3fb97067cd65c09e22cff28",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_06_dutch.jpg",
+"size": 325990,
+"sha256": "724a38ca6f8c135ae2fe25b608bc671f695fa01c3f257f2d0ed5374acfe77084",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_07_reflection.jpg",
+"size": 294036,
+"sha256": "50268ce0ae6d80d6b17e701d25823d7e8e0f92a0fc15a37d21245b3a67cdc6e2",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Story_08_insert.jpg",
+"size": 139653,
+"sha256": "fde57275fd74053f6be52c9daa413f8c7a1c2f755ab0773f49eac1147f556582",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/RF_Cam_Wide.jpg",
+"size": 280155,
+"sha256": "045318a4fba76506013a728fda2cc78cb43e94eb0d993d585d1a498f017266a2",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/stills_final/stills.json",
+"size": 1735,
+"sha256": "831dcdadfb19de12c919c07bdd66710368acb88b294e13ddd3ca8098bd959384",
+"parts": 0
+},
+{
+"path": "out/wdi/widow_bedroom/widow_bedroom.final.ok",
+"size": 70,
+"sha256": "1074bf4fff6e47e225df3e0c7ec33567655c1f50e760b747419e3fcd82bd33df",
+"parts": 0
+}
+]
