@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/outskirts_railyard/logs/sheet.log",
+"size": 177,
+"sha256": "612e69ebac7eb1ec43e5e12ddc10d4943d9cacb00ac2d078cde445371abfec4c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/logs/stills_final.log",
+"size": 4150,
+"sha256": "1d547e540632113b59857117a8a563d1d2c6f99e6956898f1b934c4cf1120642",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/outskirts_railyard.final.ok",
+"size": 70,
+"sha256": "08a25fae1ae09102a74a77c251fea97adff2b147d94a176c2836562c1fe11e9a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/sheet.jpg",
+"size": 1334952,
+"sha256": "258be0727bdbddadc6eadd0a02e2220972142a7837d7d2f1539707e68d7973af",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Approach.jpg",
+"size": 516832,
+"sha256": "6f30e06df28892fbd06ca535bf17b9f0c4a844fe9a39fdf72e09ff6a84d6e263",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Door.jpg",
+"size": 184157,
+"sha256": "348788450051f86778ba855b6d2476ffc2446b984859a97e435500d367627efd",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Hero.jpg",
+"size": 487279,
+"sha256": "30ac3e7c423a2123656c7a38adf44eeced20dcee64380e4905762920a1dc2f3f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Reverse.jpg",
+"size": 582055,
+"sha256": "c757febbd06ac5e6e379116fe29c2e36734e5e47e9b4517b6ea7b19a99bd31d8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 534259,
+"sha256": "1db65d6130d65fa364df475a2e35f4723c909396ca1d7a3739f05027273080f3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 523414,
+"sha256": "c27cd6168e0e8549523730d6b4bea289c3e0a616d381709e32a691d0dc57f45d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 361290,
+"sha256": "71c96b0e29434da33550f84a77aad204570c55742eb1ce67a79cafb8aa1085ff",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_04_silhouette.jpg",
+"size": 411038,
+"sha256": "199484d322d0297cbab084884b0f663a1e2688a17095d75e7ed381cc1438fd87",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 284418,
+"sha256": "d69599f301075b85cb70360213275fb9a45dca020419d533662e64a75542d910",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 226097,
+"sha256": "8ed2c4a1675127c6749b483c2bd541ede27ff2c779e7d64c946317137b40ab5a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/RF_Cam_Wide.jpg",
+"size": 632045,
+"sha256": "0a898ef34334bb5f996461bf4a08f440c5a31136edabdcf5a1096a5ce1fe494d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_railyard/stills_final/stills.json",
+"size": 4542,
+"sha256": "2cb9ac3f176e66c3b0e128bacfb05bc452918fab7ca71257d459ae7f226bf72a",
+"parts": 0
+}
+]
