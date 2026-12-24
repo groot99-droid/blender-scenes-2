@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/missing-campsites/other-entrance/logs/sheet.log",
+"size": 191,
+"sha256": "83519548e995ea2d1a85b44d168c3736412a5b075b1b0ed0b074f33da7ae000d",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/logs/stills_final.log",
+"size": 2804,
+"sha256": "db0a0acd5d3d4afeeb76e7402022a34469c90bc0666df36001211c26de366e65",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/other-entrance.final.ok",
+"size": 70,
+"sha256": "a02625bbd7cb35666f6fafa1a2444257e58bddc8fbf83502a392d07f3d3042d0",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/sheet.jpg",
+"size": 1549395,
+"sha256": "6a540cf726785b422d2fcac17363f8e42c9a49e1e968b4a67d458f04aecfba52",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Detail.jpg",
+"size": 445765,
+"sha256": "2e77ba4e6f90f96cae80ea26db03ed24245ea5466637aac1aca838e0646622ed",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Entrance.jpg",
+"size": 632213,
+"sha256": "83f78563aa14316685b391877a50bcd41db346eb1f02231e56450a9d8a0cbaf1",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Group.jpg",
+"size": 517725,
+"sha256": "d101d5fbc407a3e4f57490ccf5b2b5b6b7ef6ecc146e9d57a9ef208253819971",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 618121,
+"sha256": "18bc0a227c01b5132427671f60681ce7a55afe484b603ea399d6c7a5ff1b53bf",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 678322,
+"sha256": "3779c3fa071f56ab2a239a7a9d52d355bc364a3b919b83990d538bac282847e7",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 561348,
+"sha256": "b60a720ed4f04a12f136d38bf2a8ae1ae82119047fd8843ddd9934abfc2ff63c",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 626854,
+"sha256": "d64ca98f998f4d7315f876c002d9a959258450a3a1f4df0555e6eaddbaf794e3",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Wide.jpg",
+"size": 629817,
+"sha256": "6491fb9a6b80b57b56821f4122921ae3ce43ec6eabccbd215e40f8d6113d61ad",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/other_entrance.jpg",
+"size": 615664,
+"sha256": "4306a0cfdc67621d95735a16a88b4f66d64ae60a12a8c1b5d23b21371e7b6b32",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/past_the_window.jpg",
+"size": 636268,
+"sha256": "87487401752ccd34c7d1df9fb9d6c8cc4365a252f1ed2e4d861175921fb72e65",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/other-entrance/stills_final/stills.json",
+"size": 1433,
+"sha256": "8ee1b0ef213965c844bc8403221594a6bd41cca0d6edfb6b726301964b006e4b",
+"parts": 0
+}
+]

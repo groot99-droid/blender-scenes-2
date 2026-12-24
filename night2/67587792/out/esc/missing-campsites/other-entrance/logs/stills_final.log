@@ -1,0 +1,37 @@
+00:00.611  blend            | Read blend: "/workspace/job/out/esc/missing-campsites/other-entrance/refined.blend"
+00:01.708  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.688  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+02:07.803  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 126s
+02:12.276  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+03:44.205  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 96s
+03:48.678  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+05:39.960  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 116s
+05:44.507  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+07:28.496  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 109s
+07:32.944  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+09:14.349  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 106s
+09:18.757  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+10:59.601  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 105s
+11:04.102  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+12:40.595  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 101s
+12:44.885  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+14:19.941  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 99s
+14:24.139  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+16:10.229  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/other_entrance.jpg'
+RENDERED other_entrance in 110s
+16:14.791  render           | Saved: '/tmp/cat_probe_kyd5d5c4/probe.jpg'
+17:51.891  render           | Saved: '/workspace/job/out/esc/missing-campsites/other-entrance/stills_final/past_the_window.jpg'
+RENDERED past_the_window in 102s
+CAT DONE /workspace/job/out/esc/missing-campsites/other-entrance/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
