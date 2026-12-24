@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/missing-campsites/the-clearing/logs/sheet.log",
+"size": 189,
+"sha256": "049c4c06efd1ae5cca27a87f8b9aa1ad3f60f3fef9acf9b35beda3452a46e443",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/logs/stills_final.log",
+"size": 2768,
+"sha256": "78369212ae99859cc48edab17e916560b0479b7796609bc9d96aa935d059c045",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/sheet.jpg",
+"size": 1703181,
+"sha256": "f228663ef2f0d124777538e179a89b3c9d104c9c13667f7cad7237237894e908",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Detail.jpg",
+"size": 740805,
+"sha256": "1b837223e5380f0dc96dd5cabedfe46d24793b7493ab6224fa9edb8ad190a6d6",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Entrance.jpg",
+"size": 757614,
+"sha256": "6c43d92b729fe5b2f5e28eb116c19c3d3a997c5361dddbc341dd6f236fb1ea9a",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Fix_Creek.jpg",
+"size": 699409,
+"sha256": "9fb2d045a019e8cbfd019c609e635485f1d89121c0e258d76d9d6d7b4cd412f4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Fix_FarSide.jpg",
+"size": 740646,
+"sha256": "237161d73929bf0ed58693d1e8d2e701dd6ec8a9e733f37e711120f9792553b9",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 677711,
+"sha256": "69db58a6cff77cb3fec5c1852dcf6f5caaab426380afd2603199492e945a13dd",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 371073,
+"sha256": "a8c3bc8ff0e829c04cc7910e0fd9d74c4b5dd6702669ae78574ab721890f7ec2",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 556490,
+"sha256": "1024b22727c919b3c79998b7db28826cfd400365a7386302e2f513efa1264828",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 743510,
+"sha256": "51628bc8f8177b72a0adda4b18aadc4f9ce7ee0aea924fa279aabb91e719ce75",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/RF_Cam_Wide.jpg",
+"size": 765730,
+"sha256": "28a386d67bba83188a19d9ca86d7d8a18497e52546264ee24d8c2a755356f98f",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/stills.json",
+"size": 1419,
+"sha256": "ffd0c3cfc2b4aedbb6e1735c7d1ceee50b9cb6710ba3459cffe3950c7d2a1da4",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/stills_final/the_clearing.jpg",
+"size": 735282,
+"sha256": "128364c6d9b73e7780cc02866a9d037ba5ec7d0faef0fe3731be998140eb36fb",
+"parts": 0
+},
+{
+"path": "out/esc/missing-campsites/the-clearing/the-clearing.final.ok",
+"size": 70,
+"sha256": "2d3e5265a3e05fa5e2fe5bd848e7e224622f464656ea30316211079b16887e8b",
+"parts": 0
+}
+]
