@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/store_l4/logs/sheet.log",
+"size": 166,
+"sha256": "62379d453669dc1f889e5b11a90b15c4a09b8c772251b2df5c978b0af810450e",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/logs/stills_final.log",
+"size": 29131,
+"sha256": "e7f0a47e791d8bb044aa05674e9b8907049de043213d38886648dfc0c4f619b7",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/sheet.jpg",
+"size": 981584,
+"sha256": "97d70cd9222d1bc55329e066e6ef6c342db7ba4be7be25c3105c719fe3727758",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Bedroom.jpg",
+"size": 488462,
+"sha256": "1676c42c2489ef86f3aa2f0f2a36dc48fe1db51a2f8f0a8763f5fca590ac8bbe",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Dining.jpg",
+"size": 394479,
+"sha256": "92db62f309c9c074e3256b368b891465dd7cf1ab114f08dde181bca3af27700e",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Entrance.jpg",
+"size": 514802,
+"sha256": "46c6aef64cb508748eab36b491711a5e99b6f79c9ee80f852fa817c480360997",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Living.jpg",
+"size": 456207,
+"sha256": "ddb99824512af23d5399b35c7978307e12975e2afb3f89f63961377bbbc59bca",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Lounge.jpg",
+"size": 468853,
+"sha256": "029a04781b635b7ed75f896797d5372a2d8f10d085c53787d4104f328616944d",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Fix_Showroom.jpg",
+"size": 511735,
+"sha256": "5311bd7869c83281e59c7b96bdc7d7f4cd4a9de056828e428fdfe77c27aadb9c",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 248255,
+"sha256": "62de1d7b00280a1f171ff5e13575240c682d4585cd192869cca88357b7e0f4e1",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/RF_Cam_Wide.jpg",
+"size": 505884,
+"sha256": "19dfc364e93a36781e901f87cbf8205ee73e3f26be85255d85007b155848ad08",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/stills_final/stills.json",
+"size": 1310,
+"sha256": "de486720f80a29ce376792a37cc3b15e994b3d7738eff47115bf9cf53a25d964",
+"parts": 0
+},
+{
+"path": "out/lot/store_l4/store_l4.final.ok",
+"size": 69,
+"sha256": "52fed8168814f111431853e618eea6f045c0507508b46cfb19a65cb0e2f4b014",
+"parts": 0
+}
+]

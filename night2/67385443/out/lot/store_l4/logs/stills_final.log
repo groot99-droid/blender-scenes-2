@@ -1,0 +1,362 @@
+00:01.775  blend            | Read blend: "/workspace/job/out/lot/store_l4/refined.blend"
+00:03.853  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+00:03.853  depsgraph        | WARNING Detected 1 dependency cycles
+00:04.694  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.867  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+00:04.867  depsgraph        | WARNING Detected 1 dependency cycles
+00:05.075  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+00:05.075  depsgraph        | WARNING Detected 1 dependency cycles
+00:21.292  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+00:21.538  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+00:21.539  depsgraph        | WARNING Detected 1 dependency cycles
+00:21.630  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+00:21.630  depsgraph        | WARNING Detected 1 dependency cycles
+06:01.348  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Bedroom.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_Bedroom in 357s
+06:01.627  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+06:01.628  depsgraph        | WARNING Detected 1 dependency cycles
+06:01.796  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+06:01.796  depsgraph        | WARNING Detected 1 dependency cycles
+06:07.519  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+06:07.695  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+06:07.699  depsgraph        | WARNING Detected 1 dependency cycles
+06:07.898  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+06:07.899  depsgraph        | WARNING Detected 1 dependency cycles
+12:33.101  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Dining.jpg'
+RENDERED RF_Cam_Fix_Dining in 392s
+12:33.359  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+12:33.360  depsgraph        | WARNING Detected 1 dependency cycles
+12:33.510  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+12:33.510  depsgraph        | WARNING Detected 1 dependency cycles
+12:42.046  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+12:42.201  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+12:42.204  depsgraph        | WARNING Detected 1 dependency cycles
+12:42.375  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+12:42.376  depsgraph        | WARNING Detected 1 dependency cycles
+18:53.868  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Entrance.jpg'
+RENDERED RF_Cam_Fix_Entrance in 381s
+18:54.128  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+18:54.133  depsgraph        | WARNING Detected 1 dependency cycles
+18:54.303  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+18:54.303  depsgraph        | WARNING Detected 1 dependency cycles
+19:00.345  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+19:00.505  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+19:00.505  depsgraph        | WARNING Detected 1 dependency cycles
+19:00.680  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+19:00.680  depsgraph        | WARNING Detected 1 dependency cycles
+25:22.366  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Living.jpg'
+RENDERED RF_Cam_Fix_Living in 389s
+25:22.754  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+25:22.754  depsgraph        | WARNING Detected 1 dependency cycles
+25:22.927  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+25:22.928  depsgraph        | WARNING Detected 1 dependency cycles
+25:30.405  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+25:30.556  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+25:30.557  depsgraph        | WARNING Detected 1 dependency cycles
+25:30.641  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+25:30.641  depsgraph        | WARNING Detected 1 dependency cycles
+31:06.152  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Lounge.jpg'
+RENDERED RF_Cam_Fix_Lounge in 344s
+31:06.406  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+31:06.407  depsgraph        | WARNING Detected 1 dependency cycles
+31:06.580  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+31:06.581  depsgraph        | WARNING Detected 1 dependency cycles
+31:14.496  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+31:14.741  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+31:14.741  depsgraph        | WARNING Detected 1 dependency cycles
+31:14.912  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+31:14.912  depsgraph        | WARNING Detected 1 dependency cycles
+37:01.334  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Fix_Showroom.jpg'
+RENDERED RF_Cam_Fix_Showroom in 355s
+37:01.581  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+37:01.581  depsgraph        | WARNING Detected 1 dependency cycles
+37:01.788  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+37:01.792  depsgraph        | WARNING Detected 1 dependency cycles
+37:08.050  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+37:08.202  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+37:08.206  depsgraph        | WARNING Detected 1 dependency cycles
+37:08.378  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+37:08.379  depsgraph        | WARNING Detected 1 dependency cycles
+39:08.289  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 127s
+SKIPPED RF_Cam_Story_03_dutch: fix: dark slabs on the roof
+39:08.536  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+39:08.537  depsgraph        | WARNING Detected 1 dependency cycles
+39:08.706  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+39:08.707  depsgraph        | WARNING Detected 1 dependency cycles
+39:16.342  render           | Saved: '/tmp/cat_probe_6e7x5qux/probe.jpg'
+39:16.503  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+39:16.504  depsgraph        | WARNING Detected 1 dependency cycles
+39:16.646  depsgraph        | WARNING Dependency cycle detected:
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() depends on
+                            |   OBSecCam_03_rig/tgt_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/tgt_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/tgt_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            |   OBSecCam_03_rig/def_root/BONE_DONE() via 'Copy Transforms'
+                            |   OBSecCam_03_rig/def_root/BONE_READY() via 'Ready -> Done'
+                            |   OBSecCam_03_rig/def_root/BONE_CONSTRAINTS() via 'Constraints -> Ready'
+                            | 
+39:16.647  depsgraph        | WARNING Detected 1 dependency cycles
+45:27.479  render           | Saved: '/workspace/job/out/lot/store_l4/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 379s
+CAT DONE /workspace/job/out/lot/store_l4/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
