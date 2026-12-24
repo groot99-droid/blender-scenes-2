@@ -1,0 +1,42 @@
+00:00.624  blend            | Read blend: "/workspace/job/out/lot/maze_04/refined.blend"
+00:01.963  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+01:25.261  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+05:11.673  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 310s
+SKIPPED 2_wide: cutaway camera above the roof, and the roof is on
+06:21.861  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+09:23.652  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/3_detail.jpg'
+RENDERED 3_detail in 252s
+10:28.510  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+13:09.455  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 226s
+14:12.151  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+17:31.945  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 263s
+18:53.060  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+21:28.814  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 237s
+22:50.844  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+26:10.201  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Story_02_high.jpg'
+RENDERED RF_Cam_Story_02_high in 281s
+27:35.447  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+30:36.211  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 266s
+31:43.309  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+35:01.124  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 265s
+36:08.480  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+39:09.575  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Story_05_ots.jpg'
+RENDERED RF_Cam_Story_05_ots in 248s
+39:47.480  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+42:45.741  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 216s
+PLAN plan: floor -0.23, cut at 2.07, near clip 27.93
+44:16.068  render           | Saved: '/tmp/cat_probe__0rjakhr/probe.jpg'
+47:56.393  render           | Saved: '/workspace/job/out/lot/maze_04/stills_final/plan.jpg'
+RENDERED plan in 311s
+CAT DONE /workspace/job/out/lot/maze_04/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
