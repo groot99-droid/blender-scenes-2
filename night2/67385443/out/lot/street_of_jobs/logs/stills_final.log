@@ -1,0 +1,37 @@
+00:00.518  blend            | Read blend: "/workspace/job/out/lot/street_of_jobs/refined.blend"
+00:04.180  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.289  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+01:45.425  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 101s
+01:51.676  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+03:29.239  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 104s
+03:35.588  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+04:39.069  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Fix_Camper.jpg'
+RENDERED RF_Cam_Fix_Camper in 70s
+04:47.654  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+05:47.663  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Fix_StreetNorth.jpg'
+RENDERED RF_Cam_Fix_StreetNorth in 69s
+05:59.482  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+07:34.672  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 107s
+07:50.964  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+10:21.664  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 167s
+10:40.292  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+13:27.075  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 185s
+13:45.136  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+15:55.279  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 148s
+16:03.535  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+17:06.251  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 71s
+17:14.195  render           | Saved: '/tmp/cat_probe_8ml2089i/probe.jpg'
+18:40.039  render           | Saved: '/workspace/job/out/lot/street_of_jobs/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 94s
+CAT DONE /workspace/job/out/lot/street_of_jobs/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,92 @@
+[
+{
+"path": "out/lot/street_of_jobs/logs/sheet.log",
+"size": 173,
+"sha256": "3a6ecffcf57ecbf29ea7416ea431c4bb6e0fe1d528f21aca00043cff114a153f",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/logs/stills_final.log",
+"size": 2598,
+"sha256": "642f797d70c65a32c762735cb2afd109146fe1b77f12159de6c6c411430501a5",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/sheet.jpg",
+"size": 1589002,
+"sha256": "8016caf1de546318628e8cc72bea1fffc841c34bd199e9ad7cdcbf5919a4dfed",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Detail.jpg",
+"size": 477386,
+"sha256": "b04f3e5238f6965a5799ca91be71b42cc021cbeae551cbd9c98d84b88ed8d72f",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Entrance.jpg",
+"size": 584428,
+"sha256": "0952b7aee5d64d1c2e4de37d7bffdf4dd306e57dbb003a6c829ade05a5b2e963",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Fix_Camper.jpg",
+"size": 670470,
+"sha256": "f3cda69df1e7bacad77d89bcda4f3a402a06846665aaa199d112741dbc6a51f2",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Fix_StreetNorth.jpg",
+"size": 640948,
+"sha256": "038faf3d2f590f17bf4b92b5bb2124d5f8439d3e899858cbbb1c57d77d7a0d38",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Group.jpg",
+"size": 571329,
+"sha256": "c732fba6650894b6bf2aebc1f70ef4621865655bc9305b1d6e9272f75cf72d5a",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 626049,
+"sha256": "3e8b64b234df4af51ec96e55f0fb37777438c316c558b1b990f5e5bf64e16b63",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 696794,
+"sha256": "c2bb2ba1afe5a1400a68e65668de3a573ea3cb87edf74b13fd634a22bf8d28c2",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 481690,
+"sha256": "ac1bdc44a1811585b8b7f223f61df0580cfbff09f61e059958bc58b7d984c499",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 650347,
+"sha256": "e8d810cdfe181770d666c243a49b49d8bc658f23fba6d94dfe16656442114a8a",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/RF_Cam_Wide.jpg",
+"size": 591834,
+"sha256": "c8465b44d0fc6e4bc275db72ec2d3c41e682d8e9ac6b57572cbc3ad877e9263e",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_final/stills.json",
+"size": 1439,
+"sha256": "3fe08474195d5103b5af7edbae4890a31274427f199258b014c2e74b6c8320eb",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/street_of_jobs.final.ok",
+"size": 70,
+"sha256": "02d54e69250ac0fa562dbc7cc3239101bd93379018221929f48dd12d26bb681e",
+"parts": 0
+}
+]
