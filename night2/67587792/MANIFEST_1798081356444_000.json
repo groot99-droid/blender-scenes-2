@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/outskirts_trapper/logs/sheet.log",
+"size": 176,
+"sha256": "3a612a8da723a004462988a13d3b4ab050445f07fc06bab61d43dad8c5f5329d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/logs/stills_final.log",
+"size": 3905,
+"sha256": "307ed88d9c5dac1508f1ee33a810604a2c1ea850b698c4855bcfea6a1155f454",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/outskirts_trapper.final.ok",
+"size": 70,
+"sha256": "46a51925521c1413f68e4d591a940601790ef1cd2fc2396974a4c85098662b8a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/sheet.jpg",
+"size": 1084615,
+"sha256": "c73442ccf4f2dceea542a18b94063ab86a4b439212c3437a274f7a0b3f3ffd1e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Approach.jpg",
+"size": 363210,
+"sha256": "84e649f317b64f32d99102ff161eac9502e9833c6a1d4dcb8adee2a0619a696a",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Door.jpg",
+"size": 526929,
+"sha256": "b3623513971d5539dccdbeb0ad5916db1155e4e7ac67d80fe3c9c675ff70a6a1",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Hero.jpg",
+"size": 383791,
+"sha256": "d48818b2998034fca3af4012aa3708ba4114722f473367d2f94ca9f4d480252c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Reverse.jpg",
+"size": 533997,
+"sha256": "79c8e769dca66052d05dfc32f0d101b2721aaf32f6737b784a865d62e2e71fd2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 548696,
+"sha256": "c021ffc63fec9e53333655e1ae7c90863c0bd5455e35091c10de1c1af0dbf42b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 413552,
+"sha256": "a9ff5976690ad0201acc30c227a16e7b644785c25a17902c86e05b08f5139494",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 302854,
+"sha256": "b9a538eabc8b5c0b4c1ce9336929ee7ae03b40f11db34b593690a39e324abe5e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 288418,
+"sha256": "e1c6ca73e0291a807ca267d6d63856d6be51aa9af1f2516041172bbf949d4f23",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Story_05_silhouette.jpg",
+"size": 200764,
+"sha256": "cea2f6709d8f524c6e288849805921acb91010511cbc29c1f6a89d53b8f4f189",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/RF_Cam_Wide.jpg",
+"size": 373750,
+"sha256": "27c131e09790001756c6bceeef844ac3840ce574a3409b4a6717dc1a789ddaeb",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trapper/stills_final/stills.json",
+"size": 4392,
+"sha256": "82a49e4405b5e10786bf27bc7e27c2e21c1bb0d563de1557923c2256308b2d98",
+"parts": 0
+}
+]
