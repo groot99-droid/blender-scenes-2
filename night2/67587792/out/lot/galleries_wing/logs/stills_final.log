@@ -1,0 +1,43 @@
+00:00.612  blend            | Read blend: "/workspace/job/out/lot/galleries_wing/refined.blend"
+00:01.541  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:31.909  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+04:35.681  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 274s
+05:06.963  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+08:48.832  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 253s
+09:13.146  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+12:28.052  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Fix_NatHist_Wide.jpg'
+RENDERED RF_Cam_Fix_NatHist_Wide in 219s
+12:49.812  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+16:18.739  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Fix_Rome_Case.jpg'
+RENDERED RF_Cam_Fix_Rome_Case in 231s
+16:46.846  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+20:01.981  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Fix_Samurai_Case.jpg'
+RENDERED RF_Cam_Fix_Samurai_Case in 223s
+20:31.326  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+23:50.579  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 229s
+24:22.031  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+27:51.525  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 241s
+28:18.344  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+31:59.562  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 248s
+32:13.340  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+35:05.014  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 185s
+35:36.157  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+38:59.758  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 235s
+39:23.846  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+43:05.908  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 246s
+43:32.732  render           | Saved: '/tmp/cat_probe_6fy9k0f3/probe.jpg'
+47:30.737  render           | Saved: '/workspace/job/out/lot/galleries_wing/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 265s
+CAT DONE /workspace/job/out/lot/galleries_wing/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
