@@ -1,0 +1,152 @@
+[
+{
+"path": "out/lot/bus_station/build.json",
+"size": 1550,
+"sha256": "2b86a6018c494200ca68be77f33047b8fe81864b9841d72ff207c04b67458414",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/build.log",
+"size": 421,
+"sha256": "297cca159a0417260ea09e3228e3d6bee5fc4c1694fffffb0b6949709c1dfb28",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/built_layout.json",
+"size": 15425,
+"sha256": "29370a9e12a8e7e0e6ac23b4020393e12bed86feb546db3d523458e2b60aa530",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/bus_station.ok",
+"size": 157,
+"sha256": "47ba8dd44915c2826344fa667fb81d4a6450f3bba7d0ddc9f7f8915f2b38413f",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/build.log",
+"size": 509,
+"sha256": "9ab06b15d20263f708c81970a045436235d9f5d5bb9642f9d0b2bc963e83fcff",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/refine.log",
+"size": 5425,
+"sha256": "2dc26ea0a7da2bda2f76c0b6659e4f4f3f58e7e3152b81b1951a82f0d96b9079",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/sheet_r1.log",
+"size": 173,
+"sha256": "dd9a137d97cc43f1a6f86cfe287c462772c63e2e6fdba3fff37a905ef1732fa2",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/stills_r1.log",
+"size": 2545,
+"sha256": "cd7de759810f274b56b1cafc41da4535741cc8d5ed925f7675907ace12b1af54",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/support.log",
+"size": 707,
+"sha256": "dcc4a0822b00a39b3c09c422e1da68925a19b520b730c7627962edd446680055",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/refine.json",
+"size": 15440,
+"sha256": "4cdae6f8a5ee0520d17414a0f3fe55008e382ccb1e75bb2b9bef7c61b34495cc",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/refined.blend",
+"size": 33310969,
+"sha256": "65dfb54d67beb15c80e6ab76a594473e362639eabf861a47a0648da57f1b13d8",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/sheet_r1.jpg",
+"size": 1146697,
+"sha256": "852645753d4cf58b73e7b246c36799c623af4fe267cd50e48bf0545a0528c578",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/shotlist.json",
+"size": 5793,
+"sha256": "83b41d23cab76400d738a779e77cc824c553e9d863449687b27bfcf808f2d2ef",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Entrance.jpg",
+"size": 356647,
+"sha256": "b5b92e84ae8bb034a68db75e3abe04e38a0599a569ee6088dd1bf3037bec547e",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Group.jpg",
+"size": 412963,
+"sha256": "4ad6ac9019201b88d63763f87b8f59048e154a413c617a6a60ca41cc41f42614",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 421116,
+"sha256": "9aee1822402a7f0886063668ec98e0a03571942cd0a6e3da2fb13109cda3922e",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_02_high.jpg",
+"size": 597270,
+"sha256": "0d872629a7eab0dfafb3b96506816a37dcf2cbf8896361b2a5aad19ca9509baa",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 310655,
+"sha256": "d108c642e39f6c4c3819c18e7aeb10bfc611f9410a6a1cdbe01d21449628dcf0",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 778184,
+"sha256": "d3abfe9931b1e2ede44ef46b03e5eac03155206c4f58d01f4ba9b29ba5209af4",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_05_silhouette.jpg",
+"size": 160526,
+"sha256": "ce83aee88260aaaab676da55324ddd17b8d5c84eddb2023859e2e76130a3e405",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_06_insert.jpg",
+"size": 125517,
+"sha256": "5f750703e28083709e83c65756de19569bcb9b568af010be24aec117b278ca90",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 353748,
+"sha256": "812fe0a3fe1f566f1856368624551b6bc5688da2623059ba271edc5da5ce106c",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/RF_Cam_Wide.jpg",
+"size": 769137,
+"sha256": "78c76d8e2d7a89b2ab99ddf1229ada7d7af6535ddf5b11853782208e19ad15b9",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_r1/stills.json",
+"size": 1427,
+"sha256": "2c0124a450cb81e7e78a6045741790cabb7e3d55975276cfb4142c5e1232b8ce",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/support.json",
+"size": 67594,
+"sha256": "1f719a8b98def8d90f23e194611b233dee8c825dd0a29951f42a2b6d2179f20e",
+"parts": 0
+}
+]

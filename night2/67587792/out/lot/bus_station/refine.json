@@ -1,0 +1,449 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "bus_station",
+ "tag": "bus_station",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/bus_station/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 00:07:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.1,
+  "refine": 9.6,
+  "measure_after": 0.0,
+  "checks": 1.0,
+  "patch": 0.0,
+  "pack": 0.2,
+  "save": 0.4,
+  "total": 11.4
+ },
+ "tris_before": {
+  "objects": 30,
+  "tris": 3864,
+  "tris_with_instances": 3864
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+   "80 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the paths relaid in 164 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+   "the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots",
+   "1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)",
+   "story prop notice (poster) on decor_Shelter_Back_Glass: A notice on the glass: the last bus comes when you are ready. (invented) [0.0 mm into anything, 1 tries]",
+   "story prop stubs (notes) on RF_BusStation_PavingFlags_1: Single tickets to Hallam Row dropped by the machine. (invented) [0.0 mm into anything, 13 tries]",
+   "story round: 2 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/bus_station.json"
+  ],
+  "kept": [
+   "10 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail",
+   "story devices found: screen/board:decor_Timetable_Face",
+   "story beat stubs (insert) has no shot: insert: against or inside geometry x63, straight up or down x35, subject not met by the centre ray x7; reveal: subject share 0.00 off x59, subject blocked x31, subject share 0.01 off x25; high: subject share 0.00 off x46, subject blocked x18",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 1.2,
+   "litter": 0.0,
+   "paving": 0.7,
+   "real ground": 0.0,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  },
+  "checks": {
+   "story_props": {
+    "notice": {
+     "label": "notice",
+     "surface": "decor_Shelter_Back_Glass",
+     "z": 1.71,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "stubs": {
+     "label": "stubs",
+     "surface": "RF_BusStation_PavingFlags_1",
+     "z": 0.1648,
+     "depth_mm": 0.0,
+     "tries": 13,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 2,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_high",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_high",
+     "RF_Cam_Story_05_silhouette",
+     "RF_Cam_Story_06_insert",
+     "RF_Cam_Story_07_low"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 106,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_high",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Story_05_silhouette",
+   "RF_Cam_Story_06_insert",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 123,
+  "tris": 43124,
+  "tris_with_instances": 44804
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.458,
+     "objects": 13,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.16,
+     "plane_share": 0.424,
+     "thing_share": 0.16,
+     "one_plane": false,
+     "median_m": 6.43
+    },
+    "RF_Cam_Group": {
+     "miss": 0.333,
+     "objects": 14,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.181,
+     "plane_share": 0.507,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 6.14
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.326,
+     "plane_share": 0.854,
+     "thing_share": 0.326,
+     "one_plane": false,
+     "median_m": 6.97
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.326,
+     "objects": 15,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.153,
+     "plane_share": 0.486,
+     "thing_share": 0.153,
+     "one_plane": false,
+     "median_m": 5.42
+    },
+    "RF_Cam_Story_02_high": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.264,
+     "plane_share": 0.75,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 8.19
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "decor_Timetable_Face",
+     "top_share": 0.403,
+     "plane_share": 0.514,
+     "thing_share": 0.403,
+     "one_plane": false,
+     "median_m": 4.15
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 11,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.375,
+     "plane_share": 0.84,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 6.88
+    },
+    "RF_Cam_Story_05_silhouette": {
+     "miss": 0.368,
+     "objects": 5,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.264,
+     "plane_share": 0.264,
+     "thing_share": 0.264,
+     "one_plane": false,
+     "median_m": 4.34
+    },
+    "RF_Cam_Story_06_insert": {
+     "miss": 0.326,
+     "objects": 5,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.333,
+     "plane_share": 0.354,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 6.41
+    },
+    "RF_Cam_Story_07_low": {
+     "miss": 0.389,
+     "objects": 7,
+     "top_object": "RF_BusStation_PavingFlags_0",
+     "top_share": 0.139,
+     "plane_share": 0.326,
+     "thing_share": 0.139,
+     "one_plane": false,
+     "median_m": 1.38
+    }
+   }
+  },
+  "materials": {
+   "objects": 126,
+   "materials": 40,
+   "fallback_given": {
+    "count": 3,
+    "list": [
+     {
+      "object": "RF_BusStation_Gravel_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_BusStation_Gravel_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_BusStation_Gravel_2",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.9
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 33310969,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 61 objects, 3864 triangles, 0 cameras",
+  "0s note: scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail",
+  "1s changed: ground cover within 30 m of the arrival point: 21 pebbles on the paths",
+  "1s changed: 80 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "1s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: the paths relaid in 164 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+  "2s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "2s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots",
+  "2s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+  "2s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "2s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "2s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "2s changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "2s changed: arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)",
+  "2s interface: found 1 devices: screen/board",
+  "2s note: story devices found: screen/board:decor_Timetable_Face",
+  "3s changed: story prop notice (poster) on decor_Shelter_Back_Glass: A notice on the glass: the last bus comes when you are ready. (invented) [0.0 mm into anything, 1 tries]",
+  "3s changed: story prop stubs (notes) on RF_BusStation_PavingFlags_1: Single tickets to Hallam Row dropped by the machine. (invented) [0.0 mm into anything, 13 tries]",
+  "5s story: camera try place/establishing: 240 candidates, placed, 1.6s",
+  "6s story: camera try shelter/reveal: 120 candidates, none, 0.9s",
+  "6s story: camera try shelter/high: 64 candidates, placed, 0.5s",
+  "7s story: camera try timetable/insert: 105 candidates, placed, 0.7s",
+  "7s story: camera try machine/insert: 105 candidates, none, 0.1s",
+  "7s story: camera try machine/reveal: 120 candidates, none, 0.6s",
+  "8s story: camera try machine/high: 64 candidates, placed, 0.2s",
+  "8s story: camera try dest/silhouette: 12 candidates, placed, 0.1s",
+  "8s story: camera try notice/insert: 105 candidates, placed, 0.7s",
+  "9s story: camera try stubs/insert: 105 candidates, none, 0.1s",
+  "9s story: camera try stubs/reveal: 120 candidates, none, 0.3s",
+  "9s story: camera try stubs/high: 64 candidates, none, 0.2s",
+  "9s note: story beat stubs (insert) has no shot: insert: against or inside geometry x63, straight up or down x35, subject not met by the centre ray x7; reveal: subject share 0.00 off x59, subject blocked x31, subject share 0.01 off x25; high: subject share 0.00 off x46, subject blocked x18",
+  "10s story: camera try shelter/low: 192 candidates, placed, 0.6s",
+  "10s story: camera try stubs/high: 64 candidates, none, 0.2s",
+  "10s story: cameras: 7 story shots placed (budget 11, 3 kept)",
+  "10s changed: story round: 2 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/bus_station.json",
+  "10s note: no Poly Haven asset was added by this script",
+  "10s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "11s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "11s checks: 0 images relinked, 0 missing, 3 objects given a fallback material, 0 black materials",
+  "11s saved refined.blend: 3864 -> 43124 triangles, 106 objects added"
+ ]
+}

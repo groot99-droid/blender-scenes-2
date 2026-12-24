@@ -1,0 +1,68 @@
+00:01.007  blend            | Read blend: "/workspace/job/out/lot/bus_station/built.blend"
+[rf    0s] built scene: 61 objects, 3864 triangles, 0 cameras
+[rf    0s] note: scene read: 27 Art meshes, 18 materials, 10 colliders from COL_ objects (2 ground, 3 standing, 4 wall, 0 edge boxes), 2 layout points, 1 lights that render, 0 cameras
+[rf    0s] note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene
+[rf    0s] note: cameras not placed (no clear spot found): RF_Cam_Detail
+RF_TIMING cameras 0.0
+RF_TIMING ground cover 1.2
+[rf    1s] changed: ground cover within 30 m of the arrival point: 21 pebbles on the paths
+[rf    1s] changed: 80 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf    2s] changed: the paths relaid in 164 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 0.7
+[rf    2s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real ground 0.0
+[rf    2s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+[rf    2s] changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots
+RF_TIMING real tarmac 0.0
+[rf    2s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf    2s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf    2s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.0
+RF_TIMING hedge leaves 0.0
+RF_TIMING crowns 0.0
+RF_TIMING signs 0.0
+[rf    2s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf    2s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf    2s] changed: surface life spliced into 16 of the scene's 18 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf    2s] changed: arrises rounded on 8 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 19 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf    2s] interface: found 1 devices: screen/board
+[rf    2s] note: story devices found: screen/board:decor_Timetable_Face
+[rf    3s] changed: story prop notice (poster) on decor_Shelter_Back_Glass: A notice on the glass: the last bus comes when you are ready. (invented) [0.0 mm into anything, 1 tries]
+[rf    3s] changed: story prop stubs (notes) on RF_BusStation_PavingFlags_1: Single tickets to Hallam Row dropped by the machine. (invented) [0.0 mm into anything, 13 tries]
+[rf    5s] story: camera try place/establishing: 240 candidates, placed, 1.6s
+[rf    6s] story: camera try shelter/reveal: 120 candidates, none, 0.9s
+[rf    6s] story: camera try shelter/high: 64 candidates, placed, 0.5s
+[rf    7s] story: camera try timetable/insert: 105 candidates, placed, 0.7s
+[rf    7s] story: camera try machine/insert: 105 candidates, none, 0.1s
+[rf    7s] story: camera try machine/reveal: 120 candidates, none, 0.6s
+[rf    8s] story: camera try machine/high: 64 candidates, placed, 0.2s
+[rf    8s] story: camera try dest/silhouette: 12 candidates, placed, 0.1s
+[rf    8s] story: camera try notice/insert: 105 candidates, placed, 0.7s
+[rf    9s] story: camera try stubs/insert: 105 candidates, none, 0.1s
+[rf    9s] story: camera try stubs/reveal: 120 candidates, none, 0.3s
+[rf    9s] story: camera try stubs/high: 64 candidates, none, 0.2s
+[rf    9s] note: story beat stubs (insert) has no shot: insert: against or inside geometry x63, straight up or down x35, subject not met by the centre ray x7; reveal: subject share 0.00 off x59, subject blocked x31, subject share 0.01 off x25; high: subject share 0.00 off x46, subject blocked x18
+[rf   10s] story: camera try shelter/low: 192 candidates, placed, 0.6s
+[rf   10s] story: camera try stubs/high: 64 candidates, none, 0.2s
+[rf   10s] story: cameras: 7 story shots placed (budget 11, 3 kept)
+[rf   10s] changed: story round: 2 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/bus_station.json
+[rf   10s] note: no Poly Haven asset was added by this script
+[rf   10s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf   11s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf   11s] checks: 0 images relinked, 0 missing, 3 objects given a fallback material, 0 black materials
+Info: Packed 20 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   11s] saved refined.blend: 3864 -> 43124 triangles, 106 objects added
+[rf   11s] REFINE OK bus_station in 11s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,292 @@
+{
+ "scene": "bus_station",
+ "kept": [
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "kind": "establishing",
+   "asked": "establishing",
+   "beat": "place",
+   "what": "Where we are: bus_station, its geography and ways out.",
+   "lens_mm": 24.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -3.527,
+    -3.979,
+    2.166
+   ],
+   "look_at": [
+    0.0,
+    0.875,
+    1.066
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out.",
+   "subject": "the set",
+   "frame_share": 0.066,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 12,
+    "near": 2.17,
+    "share": 0.066,
+    "blank_top": 0.14,
+    "openness": 2.41,
+    "pitch": -10.4,
+    "up_m": 2.17,
+    "lens": 24.0,
+    "foreground": 0.0,
+    "lit": 0.94
+   },
+   "score": 10.14,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_02_high",
+   "kind": "high",
+   "asked": "reveal",
+   "beat": "shelter",
+   "what": "The shelter, its bench empty under the lamp.",
+   "lens_mm": 35,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    2.75,
+    -5.764,
+    5.166
+   ],
+   "look_at": [
+    0.0,
+    0.875,
+    0.375
+   ],
+   "roll_deg": 0.0,
+   "why": "High angle: looking down on it; vulnerability, overview.",
+   "subject": "Shelter_Bench",
+   "frame_share": 0.092,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 12,
+    "near": 99.0,
+    "share": 0.092,
+    "blank_top": 0.25,
+    "openness": 2.2,
+    "pitch": -33.7,
+    "up_m": 5.17,
+    "lens": 35,
+    "foreground": 0.0,
+    "lit": 0.91
+   },
+   "score": 10.09,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_03_insert",
+   "kind": "insert",
+   "asked": "insert",
+   "beat": "timetable",
+   "what": "The timetable: one stop, Hallam Row.",
+   "lens_mm": 41.7,
+   "fstop": 1.8,
+   "focus_m": 2.874,
+   "location": [
+    4.0,
+    2.539,
+    2.937
+   ],
+   "look_at": [
+    4.0,
+    0.05,
+    1.5
+   ],
+   "roll_deg": 0.0,
+   "why": "Insert: a macro look at the clue, shallow focus on it.",
+   "subject": "decor_Timetable_Face",
+   "frame_share": 0.411,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 8,
+    "near": 2.42,
+    "share": 0.411,
+    "blank_top": 0.32,
+    "openness": 1.73,
+    "pitch": -30.0,
+    "up_m": 2.94,
+    "lens": 41.72,
+    "foreground": 0.0,
+    "lit": 0.96
+   },
+   "score": 9.54,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_04_high",
+   "kind": "high",
+   "asked": "insert",
+   "beat": "machine",
+   "what": "The ticket machine.",
+   "lens_mm": 35,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -4.25,
+    -3.801,
+    5.167
+   ],
+   "look_at": [
+    -4.25,
+    0.396,
+    0.97
+   ],
+   "roll_deg": 0.0,
+   "why": "High angle: looking down on it; vulnerability, overview.",
+   "subject": "decor_Ticket_Machine_Face",
+   "frame_share": 0.023,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 8,
+    "near": 99.0,
+    "share": 0.023,
+    "blank_top": 0.36,
+    "openness": 2.08,
+    "pitch": -45.0,
+    "up_m": 5.17,
+    "lens": 35,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 7.5,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_05_silhouette",
+   "kind": "silhouette",
+   "asked": "silhouette",
+   "beat": "dest",
+   "what": "The destination board over the shelter.",
+   "lens_mm": 32,
+   "fstop": 4.0,
+   "focus_m": 2.22,
+   "location": [
+    0.0,
+    -3.08,
+    2.11
+   ],
+   "look_at": [
+    0.0,
+    -0.748,
+    2.048
+   ],
+   "roll_deg": 0.0,
+   "why": "Silhouette: the subject dark against its light.",
+   "subject": "decor_Shelter_Dest",
+   "frame_share": 0.158,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 3,
+    "near": 2.11,
+    "share": 0.158,
+    "blank_top": 0.57,
+    "openness": 1.58,
+    "pitch": -1.5,
+    "up_m": 2.11,
+    "lens": 32,
+    "foreground": 0.0,
+    "lit": 0.96,
+    "front": 0.0,
+    "behind": 4.0
+   },
+   "score": 6.92,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_06_insert",
+   "kind": "insert",
+   "asked": "insert",
+   "beat": "notice",
+   "what": "A notice on the shelter glass.",
+   "lens_mm": 44.7,
+   "fstop": 9.6,
+   "focus_m": 0.85,
+   "location": [
+    0.004,
+    2.077,
+    1.799
+   ],
+   "look_at": [
+    0.004,
+    1.232,
+    1.71
+   ],
+   "roll_deg": 0.0,
+   "why": "Insert: a macro look at the clue, shallow focus on it.",
+   "subject": "notice",
+   "frame_share": 0.352,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 3,
+    "near": 0.85,
+    "share": 0.352,
+    "blank_top": 0.75,
+    "openness": 0.63,
+    "pitch": -6.0,
+    "up_m": 1.8,
+    "lens": 44.66,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 8.09,
+   "status": "placed"
+  },
+  {
+   "beat": "stubs",
+   "what": "Ticket stubs on the platform.",
+   "kind": "insert",
+   "status": "not placed: insert: against or inside geometry x63, straight up or down x35, subject not met by the centre ray x7; reveal: subject share 0.00 off x59, subject blocked x31, subject share 0.01 off x25; high: subject share 0.00 off x46, subject blocked x18"
+  },
+  {
+   "camera": "RF_Cam_Story_07_low",
+   "kind": "low",
+   "asked": "low",
+   "beat": "shelter",
+   "what": "The shelter, its bench empty under the lamp.",
+   "lens_mm": 18,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -0.0,
+    -0.275,
+    0.516
+   ],
+   "look_at": [
+    0.0,
+    0.875,
+    0.491
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale.",
+   "subject": "Shelter_Bench",
+   "frame_share": 0.43,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 6,
+    "near": 0.28,
+    "share": 0.43,
+    "blank_top": 0.36,
+    "openness": 0.9,
+    "pitch": -1.2,
+    "up_m": 0.35,
+    "lens": 18,
+    "foreground": 0.0,
+    "lit": 0.78
+   },
+   "score": 6.44,
+   "status": "placed"
+  }
+ ],
+ "total_rf_cameras": 10
+}
