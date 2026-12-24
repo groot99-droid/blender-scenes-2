@@ -1,0 +1,4 @@
+lot.sh: playground from /workspace/job/src/lot/Farway-rdwe-gods-scenes/blender/scenes/playground.blend (worktree Farway-rdwe-gods-scenes), 16 threads
+LOT_BUILD playground: 400 objects, 232 Art meshes, 108 COL_, 1 lights, 0 cameras, greybox False, relinked 0, packed 7, missing 0
+LOT_BUILD saved /workspace/job/out/lot/playground/built.blend
+lot.sh: wrote /workspace/job/out/lot/playground/built.blend (3052927 bytes), /workspace/job/out/lot/playground/built_layout.json, /workspace/job/out/lot/playground/build.json

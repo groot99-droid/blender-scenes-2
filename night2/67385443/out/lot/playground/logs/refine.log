@@ -1,0 +1,63 @@
+00:00.864  blend            | Read blend: "/workspace/job/out/lot/playground/built.blend"
+[rf    0s] built scene: 400 objects, 82648 triangles, 0 cameras
+[rf    0s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped
+[rf    0s] note: scene read: 232 Art meshes, 29 materials, 108 colliders from COL_ objects (5 ground, 58 standing, 12 wall, 4 edge boxes), 20 layout points, 1 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 10.2
+[rf   11s] changed: ground cover within 45 m of the arrival point: 19635 short grass clumps (a sward) round the arrival and the group, 8274 grass tufts, 3839 of them at the feet of hedges, trunks and posts, 68 pebbles on the paths
+[rf   11s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   11s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf   27s] changed: the paths relaid in 1169 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 16.1
+[rf   27s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   27s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.0
+[rf   27s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf   27s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf   27s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf   27s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf   27s] changed: equipment boxes rebuilt: 10 moulded plastic parts (rounded, grooved treads), 1 timber decks as separate planks with gaps and screw heads
+RF_TIMING equipment boxes 0.2
+[rf   75s] changed: 236674 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 47.9
+[rf   75s] changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_
+RF_TIMING turf ring 0.2
+RF_TIMING crowns 0.0
+[rf   76s] changed: 8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: MORE TO COME, PLAYGROUND, SPORTS
+RF_TIMING signs 0.5
+[rf   76s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf   76s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf   76s] changed: surface life spliced into 28 of the scene's 29 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf   76s] changed: arrises rounded on 78 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 154 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf   76s] note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'
+Traceback (most recent call last):
+  File "/workspace/job/refine/lot/lotkit.py", line 77, in guarded
+    return fn(*a, **kw)
+  File "/workspace/job/refine/lot/lot_story.py", line 2088, in run
+    with Hidden(spec), storycam.Rays() as R:
+         ~~~~~~^^^^^^
+  File "/workspace/job/refine/lot/lot_story.py", line 1460, in __enter__
+    if o.type != "MESH" or o.hide_viewport:
+       ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'type'
+[rf   76s] note: no Poly Haven asset was added by this script
+[rf   76s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf  257s] checks: 3 cameras looked through, 0 re-aimed, 0 left out
+[rf  257s] checks: 0 images relinked, 0 missing, 14 objects given a fallback material, 0 black materials
+[rf  257s] WARNING checks: camera check stopped at its time limit: 3 of 4 cameras checked, the rest left as they are
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  258s] saved refined.blend: 82648 -> 393898 triangles, 403 objects added
+[rf  258s] REFINE OK playground in 258s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
