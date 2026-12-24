@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/pal_wharf/logs/sheet.log",
+"size": 167,
+"sha256": "1b9c2bc0b6730292fd87d7860193d9b16ace929e8e08ec10a8011dda75b97472",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/logs/stills_final.log",
+"size": 2535,
+"sha256": "be53945dedc290ef5726874db5c65615936bca3c3358244ae59d95b10e15e676",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/pal_wharf.final.ok",
+"size": 69,
+"sha256": "a2eeb5f7ab9f5a27442fa56aebb4a4f63eceb9ed325100e303e4f2874867f131",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/sheet.jpg",
+"size": 954570,
+"sha256": "c2e259d3bed05eb2041d186df6b7851cb48f6b36b6e5fc429ca0fbbbc8a1174b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_01_down_the_wharf_steps.jpg",
+"size": 602908,
+"sha256": "1a18051b4f2cac57e3e35870faa5cf8f6f2385d3a98125084f8286afd7d4f193",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_02_twelve.jpg",
+"size": 369990,
+"sha256": "f7f69f9e476bb68d34f807b51e2ea0117b842fb73af7b6d9133b89e7522881bc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_03_the_silver_piece.jpg",
+"size": 335984,
+"sha256": "3bbf11fcebfdbe19b10d190e10bce5823247efe909fc451a4d0c2d812eafda9c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_04_the_ledger.jpg",
+"size": 195276,
+"sha256": "ee35a7599d100ad50695b6f53b6a770f32da96da09115b4a48d3e111942f1758",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_05_the_morning_ferry.jpg",
+"size": 239762,
+"sha256": "334b6d69f2f1aad676280b2178c6b2d77e5647847e0486c64f66faef222b5267",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_06_the_lamps.jpg",
+"size": 294360,
+"sha256": "63283cf67a139b18d3255dc2524ab21d79d4df9043567e9c01aa3c42a89f7730",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_07_foot_of_the_steps.jpg",
+"size": 401930,
+"sha256": "8020560d56cdc4ffb29c79d6635f96716a1e86014e27143bc100da70783de23c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_08_the_water_stairs.jpg",
+"size": 303332,
+"sha256": "0a1beb647eff91b2b0114efbaed82581e6cd2f68f08be9da7a7da4e54ece36db",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/RF_Cam_Story_09_1793__the_crate.jpg",
+"size": 526876,
+"sha256": "8d642d73ae43f9699645c87f8dad1d527fae70b8dcc7b66505071597415e1296",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_final/stills.json",
+"size": 1400,
+"sha256": "71af34bafd09e204bc2281bac57e4efcffb1841a0f63aeb38c41bc70d04c5049",
+"parts": 0
+}
+]

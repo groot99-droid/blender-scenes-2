@@ -1,0 +1,34 @@
+00:00.464  blend            | Read blend: "/workspace/job/out/wdi/pal_wharf/refined.blend"
+00:01.599  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.341  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+03:01.647  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_01_down_the_wharf_steps.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Story_01_down_the_wharf_steps in 180s
+03:03.152  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+05:45.329  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_02_twelve.jpg'
+RENDERED RF_Cam_Story_02_twelve in 164s
+05:46.669  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+07:29.189  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_03_the_silver_piece.jpg'
+RENDERED RF_Cam_Story_03_the_silver_piece in 104s
+07:30.510  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+09:09.050  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_04_the_ledger.jpg'
+RENDERED RF_Cam_Story_04_the_ledger in 100s
+09:10.529  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+11:56.130  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_05_the_morning_ferry.jpg'
+RENDERED RF_Cam_Story_05_the_morning_ferry in 167s
+11:57.636  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+14:18.846  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_06_the_lamps.jpg'
+RENDERED RF_Cam_Story_06_the_lamps in 143s
+14:20.297  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+16:50.363  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_07_foot_of_the_steps.jpg'
+RENDERED RF_Cam_Story_07_foot_of_the_steps in 152s
+16:51.856  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+19:13.093  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_08_the_water_stairs.jpg'
+RENDERED RF_Cam_Story_08_the_water_stairs in 143s
+19:14.590  render           | Saved: '/tmp/cat_probe_a05cv_a5/probe.jpg'
+21:52.815  render           | Saved: '/workspace/job/out/wdi/pal_wharf/stills_final/RF_Cam_Story_09_1793__the_crate.jpg'
+RENDERED RF_Cam_Story_09_1793__the_crate in 160s
+CAT DONE /workspace/job/out/wdi/pal_wharf/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

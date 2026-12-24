@@ -1,0 +1,68 @@
+{
+ "cameras": {
+  "RF_Cam_Story_01_down_the_wharf_steps": {
+   "mean_luma": 0.2827,
+   "dark_share": 0.0174,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_twelve": {
+   "mean_luma": 0.2793,
+   "dark_share": 0.0095,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_the_silver_piece": {
+   "mean_luma": 0.3434,
+   "dark_share": 0.0308,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_the_ledger": {
+   "mean_luma": 0.1105,
+   "dark_share": 0.2021,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_the_morning_ferry": {
+   "mean_luma": 0.4498,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_the_lamps": {
+   "mean_luma": 0.2671,
+   "dark_share": 0.0008,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_foot_of_the_steps": {
+   "mean_luma": 0.1533,
+   "dark_share": 0.122,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_the_water_stairs": {
+   "mean_luma": 0.158,
+   "dark_share": 0.0024,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_09_1793__the_crate": {
+   "mean_luma": 0.1885,
+   "dark_share": 0.0836,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
