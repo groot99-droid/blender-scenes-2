@@ -1,0 +1,110 @@
+[
+{
+"path": "out/lot/gbi_B1_3/gbi_B1_3.final.ok",
+"size": 70,
+"sha256": "29703a4aededb8cc839ef912f93667782963f6d1eb5884f5aed4defec6acd5df",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/logs/sheet.log",
+"size": 167,
+"sha256": "6e14c266aad3e332dcffc6c9210e49fc417f66284075d95df604cedfbf137466",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/logs/stills_final.log",
+"size": 3517,
+"sha256": "732650d238f0d2a6bbdce3911e76d0ae528cd60ff3488cca4391ad2cebb936ef",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/sheet.jpg",
+"size": 1478259,
+"sha256": "c972dfe8fb8e3e66c3bb4127b0180dd3f8e7da298be3a0b5f79917a510600529",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/1_arrival.jpg",
+"size": 543034,
+"sha256": "3287e050d2d667f4fbe77d2a747db82456b0e0f55b59b4756c0b6887908b7322",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/2_wide.jpg",
+"size": 421946,
+"sha256": "16851b5cf0f304649b3a1b3455469f8e0558f0e164f729eea2007a86d886d7a2",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Entrance.jpg",
+"size": 240341,
+"sha256": "5caefef37a4ba57047d784b449ca51dc5373fc062f76376a819c6f98bd8634dd",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Fix_SouthDeck.jpg",
+"size": 555366,
+"sha256": "0162515ac12ce02fe52dbe1842779efefb6e14ffe333fb2b388e2acedcb61682",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Fix_SouthEastBath.jpg",
+"size": 506281,
+"sha256": "18cc850027d8bb9935886f363527cc5dd0d831186ab59ed0ee4b75cc389f2733",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Group.jpg",
+"size": 556257,
+"sha256": "920d2e766c31cb8999c4f4ffb9ada50b814845ebabccc60750fbb3a2f6336660",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_01_high.jpg",
+"size": 555607,
+"sha256": "98d882b58f5dbb1feac6a5f192e324ef5b9d4ad5980dfa69e6bbaf2695f24692",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 282456,
+"sha256": "3f24309d902dd5a69355a439f19ff03180cc66c53c7512ad9765dcb274d42d68",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 254590,
+"sha256": "a12314f630e53fe408ca6d8ccf24ef823619acc12047b98f7db1491bd697eea4",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 130229,
+"sha256": "374655a3f448c0c267d71b0873d9d0baf12cce7b030736a0773cfb3973d0efb7",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_07_low.jpg",
+"size": 514230,
+"sha256": "3aac6b34c0dbab5c8cb8a64f2ed8cb416af0e3049840a0e90de609cc72d8e3a5",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Story_09_leading.jpg",
+"size": 249349,
+"sha256": "1f0d70db9516326b5d2c52f42c70ffd7592e121c032a35298b80c20ecc06a19f",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/RF_Cam_Wide.jpg",
+"size": 493633,
+"sha256": "26cadff6b03e16f65cf63e979d4fb86ae7f796bdfde88140e4dbd996bedbd0cc",
+"parts": 0
+},
+{
+"path": "out/lot/gbi_B1_3/stills_final/stills.json",
+"size": 2840,
+"sha256": "ca0469d2cd4c5824de8203dd5743763268e582cc5e5606a0f1889709ea24c4db",
+"parts": 0
+}
+]
