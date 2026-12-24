@@ -1,0 +1,49 @@
+00:00.883  blend            | Read blend: "/workspace/job/out/wdi/bp_camp/refined.blend"
+00:01.798  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.650  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+05:58.294  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/BP_Cam_Bpcamp_Overview.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED BP_Cam_Bpcamp_Overview in 357s
+06:07.987  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+13:07.840  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Adit.jpg'
+RENDERED RF_Cam_Adit in 430s
+13:15.973  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+18:24.988  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Bell.jpg'
+RENDERED RF_Cam_Bell in 317s
+18:31.573  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+23:20.484  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Bunkhouse.jpg'
+RENDERED RF_Cam_Bunkhouse in 295s
+23:27.620  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+28:24.344  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Flume.jpg'
+RENDERED RF_Cam_Flume in 304s
+28:30.906  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+34:49.702  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Forge.jpg'
+RENDERED RF_Cam_Forge in 385s
+34:55.819  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+39:00.021  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Gate.jpg'
+RENDERED RF_Cam_Gate in 250s
+39:07.260  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+45:12.995  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Office.jpg'
+RENDERED RF_Cam_Office in 373s
+45:24.256  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+50:32.866  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Sawmill.jpg'
+RENDERED RF_Cam_Sawmill in 320s
+50:39.903  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+56:44.980  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Telegram.jpg'
+RENDERED RF_Cam_Telegram in 372s
+56:51.708  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+01:00:54.652  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Trestle.jpg'
+RENDERED RF_Cam_Trestle in 250s
+01:01:02.010  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+01:04:10.623  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Wheel.jpg'
+RENDERED RF_Cam_Wheel in 196s
+01:04:16.389  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+01:07:33.835  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 203s
+01:07:37.017  render           | Saved: '/tmp/cat_probe_uthrvpam/probe.jpg'
+01:09:45.361  render           | Saved: '/workspace/job/out/wdi/bp_camp/stills_final/RF_Cam_Yard.jpg'
+RENDERED RF_Cam_Yard in 131s
+CAT DONE /workspace/job/out/wdi/bp_camp/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

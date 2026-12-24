@@ -1,0 +1,116 @@
+[
+{
+"path": "out/wdi/bp_camp/bp_camp.final.ok",
+"size": 70,
+"sha256": "b7e931fc87f65f03c860dd4f75db7dea43040937cdb9509a419ae975aa46ef28",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/logs/sheet.log",
+"size": 166,
+"sha256": "96f8cf5ddba9889d680cbdb7f0558943cfadb6165484642859a42ac22f28ff4f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/logs/stills_final.log",
+"size": 3259,
+"sha256": "4889c6de1fefd0dc5588c935b9ceeeb6acee233e432510f8aa54fda4d8ba8cdc",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/sheet.jpg",
+"size": 2091397,
+"sha256": "7a831afab766b82be75ab156cad34288214eca47b0236c366a0c1b41bb61772d",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/BP_Cam_Bpcamp_Overview.jpg",
+"size": 577669,
+"sha256": "8619232a0aae6be9c080d26c46e993155564920158ebf0de72397175d8f54aac",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Adit.jpg",
+"size": 642771,
+"sha256": "a9caf597b1764ceaee9e847fa0e19454720a684224e3adf708ece09efac94351",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Bell.jpg",
+"size": 615862,
+"sha256": "1f7a71f78a26a0d61e55e4e22200bfb9e1d15d092db15efee70905c109cab882",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Bunkhouse.jpg",
+"size": 571829,
+"sha256": "f331b924bc6f2af12d1c3d0de9b11bcef9f4c7bb525d67cfb75bfb14f4f35cf4",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Flume.jpg",
+"size": 563364,
+"sha256": "c901fbc8a1fd643130b66c48db71814ce575e4192f63dfc64df1675fdf9e427f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Forge.jpg",
+"size": 505061,
+"sha256": "95bff3eb6bc5311e5252b32048b3a478ab17a9270002a88bde34e836f0fc21c2",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Gate.jpg",
+"size": 838465,
+"sha256": "5dd4dbcfb6caa26b922efac9be53d13353cdcc0b1d963a43b6550c9fd527f7cf",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Office.jpg",
+"size": 516176,
+"sha256": "e619fcba3550fd3e68bf9f50a13a3da0dde9b452b26a7adb1bbe4607b8c11fc0",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Sawmill.jpg",
+"size": 564693,
+"sha256": "9f0cd3195b42a1d054fa307eeb827f1869cd630a7ef06ab37973d1f426b96093",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Telegram.jpg",
+"size": 332258,
+"sha256": "b972cfa29e23067eb6b5ec7ae270d5b2b225b3d06d6b23f414afdd326d32871d",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Trestle.jpg",
+"size": 512570,
+"sha256": "40863cab9197eaf59d5359efff1a87c2e82f97a412a78e97b3ba433a13f38962",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Wheel.jpg",
+"size": 476272,
+"sha256": "bdfeb39c49cc412ab03260e6793ff5ec6e6aba6d7ca28e92da5d3708899f01ea",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Wide.jpg",
+"size": 676359,
+"sha256": "41af70eb5f821bc239f5b07bf786acb09064bc532347541c28cd87839c59e3fa",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/RF_Cam_Yard.jpg",
+"size": 605418,
+"sha256": "9b383e95d820fd509da8c01fd5d99edb8272ceb558679b955ba777c19b673f0a",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_camp/stills_final/stills.json",
+"size": 1926,
+"sha256": "ef31ad67a9a9c066482f5608ba1074a6186e24b178751ea77d882f32e91f0472",
+"parts": 0
+}
+]
