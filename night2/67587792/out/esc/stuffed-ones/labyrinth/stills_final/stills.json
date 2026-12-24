@@ -1,0 +1,82 @@
+{
+ "cameras": {
+  "RF_Cam_Fix_Corridor": {
+   "mean_luma": 0.1563,
+   "dark_share": 0.1705,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Vault": {
+   "mean_luma": 0.1629,
+   "dark_share": 0.0185,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2718,
+   "dark_share": 0.0055,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.4819,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_ots": {
+   "mean_luma": 0.2381,
+   "dark_share": 0.0005,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_dutch": {
+   "mean_luma": 0.3092,
+   "dark_share": 0.0014,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.2069,
+   "dark_share": 0.0928,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_reveal": {
+   "mean_luma": 0.2438,
+   "dark_share": 0.0004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2989,
+   "dark_share": 0.0123,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "view: one object (RF_labyrinth_WallCore_ring1-corridor-e) fills 96% of the frame"
+  },
+  "a5_labyrinth": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "view: one object (RF_labyrinth_Wall_y-2090_-2098_n_Paper) fills 100% of the frame"
+  }
+ },
+ "warnings": []
+}
