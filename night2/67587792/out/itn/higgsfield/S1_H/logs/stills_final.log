@@ -1,0 +1,48 @@
+00:00.927  blend            | Read blend: "/workspace/job/out/itn/higgsfield/S1_H/refined.blend"
+00:01.614  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.307  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+03:27.402  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_ClockWall.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_ClockWall in 206s
+03:32.368  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+06:55.536  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_EastSeats.jpg'
+RENDERED RF_Cam_Fix_EastSeats in 208s
+07:00.704  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+10:19.760  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_Reverse.jpg'
+RENDERED RF_Cam_Fix_Reverse in 204s
+10:25.151  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+13:50.771  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 211s
+13:55.265  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+18:31.881  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 281s
+18:37.719  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+22:33.752  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_03_ots.jpg'
+RENDERED RF_Cam_Story_03_ots in 242s
+SKIPPED RF_Cam_Story_04_insert: fix: close-up of the plain box dispenser
+22:39.218  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+26:19.403  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 226s
+26:23.165  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+29:07.909  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 169s
+29:15.187  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+33:14.924  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 247s
+33:18.443  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+36:47.000  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_08_high.jpg'
+RENDERED RF_Cam_Story_08_high in 212s
+36:53.023  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+40:52.465  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_09_insert.jpg'
+RENDERED RF_Cam_Story_09_insert in 245s
+SKIPPED RF_Cam_Story_10_insert: fix: twelve-sided clock fills the frame
+40:57.720  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+44:38.144  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_11_low.jpg'
+RENDERED RF_Cam_Story_11_low in 226s
+44:43.944  render           | Saved: '/tmp/cat_probe_oqg3emqy/probe.jpg'
+48:31.243  render           | Saved: '/workspace/job/out/itn/higgsfield/S1_H/stills_final/ShotCam.jpg'
+RENDERED ShotCam in 233s
+CAT DONE /workspace/job/out/itn/higgsfield/S1_H/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

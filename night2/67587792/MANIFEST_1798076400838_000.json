@@ -1,0 +1,110 @@
+[
+{
+"path": "out/itn/higgsfield/S1_H/S1_H.final.ok",
+"size": 70,
+"sha256": "3a42a1e47e5b5d8a5e2720b04a5aad5d622483e4c89bf5c0464a50652d092318",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/logs/sheet.log",
+"size": 174,
+"sha256": "e7c8dcfeaabaf8d8ef742bfbe333dd5e81ace1aa580fbd096f75ee9e152b809a",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/logs/stills_final.log",
+"size": 3470,
+"sha256": "a562ce0f737b000df5863883d2948b06842c40fb427e9d5f228cecfc8622ac88",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/sheet.jpg",
+"size": 1430525,
+"sha256": "2d7e53a0d00512647a793b8d4a603574ca32b3d1531b2de544661e278e9e7271",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_ClockWall.jpg",
+"size": 278649,
+"sha256": "70d07cfc7c1490e60cfb5995eb9e959ed378e1b846991e502945d997df7455dd",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_EastSeats.jpg",
+"size": 334502,
+"sha256": "2456405a18bc6c58555b52cee550924c8f0a54fb2a27f55b224eb94771323a9b",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Fix_Reverse.jpg",
+"size": 353303,
+"sha256": "2349d8f469e03d7ce049f66412e2ae2c9d0f53f7d0edd9b913fa9c368e5864b5",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 400106,
+"sha256": "194db91fde3a68a9c26aae0bef52d682ad8afd1065e553d88ba717eb5a1101f1",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 404650,
+"sha256": "650e4d5abf630a00696f3085419fa774a308858918c9cccb0f85b66abb77b2a3",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_03_ots.jpg",
+"size": 369019,
+"sha256": "29ad2836b10e639675541d8266573414814b8acdbc4e5f0bc45d5dd93bc5b35f",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 323389,
+"sha256": "50829e7a86bc3d538acb913d49388af89cab2cb1ad39bf87783275d58de19494",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 310415,
+"sha256": "19b06807203c4d74d549880fe2b92388fb35730f26c1c2fd9d4a3307b40df3e6",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_07_dutch.jpg",
+"size": 370648,
+"sha256": "bc4b703a885f6dd8d55935cf8d7b466ab6bb528617e78e99a989faca02ee180f",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_08_high.jpg",
+"size": 430118,
+"sha256": "c5dea1977accf28cc8db659e3bfd2128b13369fc3d2a49a991741928eff07635",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_09_insert.jpg",
+"size": 176977,
+"sha256": "b49c753579cbb738a79b94cf8a8bd6a5bd3ba3dbffeed6448089d7b2717ed875",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/RF_Cam_Story_11_low.jpg",
+"size": 263966,
+"sha256": "84088c3cec237994408ac72ee6635907951284bbfe62fc0a4ca2d7f4961b3105",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/ShotCam.jpg",
+"size": 374092,
+"sha256": "1a6273706e3f8ab77ce6aa0c1a3d9e799db92b5fe696d66cca85278b0a94f5f5",
+"parts": 0
+},
+{
+"path": "out/itn/higgsfield/S1_H/stills_final/stills.json",
+"size": 2228,
+"sha256": "aeab5f938b7430bd16e235d5e33706b6e87488f2913441e6ece3d7de9efc0e8d",
+"parts": 0
+}
+]
