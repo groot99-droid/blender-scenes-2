@@ -1,0 +1,74 @@
+[
+{
+"path": "out/lot/market/logs/sheet.log",
+"size": 164,
+"sha256": "bd4648f538bf75be44b8c00323ed454e780fc0d912868ccc35519f590c90c950",
+"parts": 0
+},
+{
+"path": "out/lot/market/logs/stills_final.log",
+"size": 1817,
+"sha256": "26dc3f2a0bdf519403e1139e5a0064b2f95b5fdacda8010e8d421344fe636dc9",
+"parts": 0
+},
+{
+"path": "out/lot/market/market.final.ok",
+"size": 69,
+"sha256": "f6eab982b894d6ab5104a43560f3f909b87dd2a5ed87cfd221ce44f49570d584",
+"parts": 0
+},
+{
+"path": "out/lot/market/sheet.jpg",
+"size": 1008515,
+"sha256": "89a9931fb3a19de4e7b2c2a8a9dda56bcee0316989a50a4154e68f4690671970",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Detail.jpg",
+"size": 345633,
+"sha256": "fdb9a1562578240d12ed89e23e079696634f53ec012378085f95668c7daebf01",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Entrance.jpg",
+"size": 609333,
+"sha256": "f49b8d941d1ddad3e333308939148efa72cc7077d1039b95893618bf1f6f6be0",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Fix_Keycards.jpg",
+"size": 604998,
+"sha256": "5ac2eb07d2381f425f39e85d007dc37e2e396078e372a183c36649e3894c319c",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Fix_StreetWest.jpg",
+"size": 648096,
+"sha256": "c54a5823381f5c3dd27060238e433085b640fd5a59f52037b3c54f520c61ccc8",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Fix_Weapons.jpg",
+"size": 421697,
+"sha256": "38ed783fa9874f037b959b190f2b27bd6d006c594d33fda589beca9d5350529c",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Group.jpg",
+"size": 470153,
+"sha256": "b32c7b690c3cf064a0e585f82ca859903384750c33547768e259a53981ddb153",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/RF_Cam_Wide.jpg",
+"size": 640242,
+"sha256": "66fc8f9463fd591e5ca6f6ebaf663cc593e48cb58b796c744a2f13ca7afd705b",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_final/stills.json",
+"size": 999,
+"sha256": "5617af7c75dc5dd74dff4522f1a0869ba92ef5c0a6845383abdc763a3d539fdb",
+"parts": 0
+}
+]

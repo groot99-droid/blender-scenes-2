@@ -1,0 +1,54 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.133,
+   "dark_share": 0.1877,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.4172,
+   "dark_share": 0.0147,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Keycards": {
+   "mean_luma": 0.4034,
+   "dark_share": 0.0824,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_StreetWest": {
+   "mean_luma": 0.4417,
+   "dark_share": 0.0143,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Weapons": {
+   "mean_luma": 0.2595,
+   "dark_share": 0.1262,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2746,
+   "dark_share": 0.0675,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4198,
+   "dark_share": 0.0138,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
