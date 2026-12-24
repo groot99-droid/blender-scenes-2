@@ -1,0 +1,194 @@
+00:00.830  blend            | Read blend: "/workspace/job/out/lot/endless_hills/built.blend"
+[rf    0s] built scene: 2569 objects, 75048 triangles, 0 cameras
+[rf    0s] note: scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras
+[rf    0s] note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene
+[rf    0s] note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group
+RF_TIMING cameras 0.0
+RF_TIMING ground cover 2.3
+[rf    3s] changed: ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts
+RF_TIMING litter 0.0
+RF_TIMING paving 0.0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    3s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    3s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.1
+[rf    3s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf    3s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment finish 0.0
+[rf    3s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.0
+RF_TIMING hedge leaves 0.0
+RF_TIMING crowns 0.0
+RF_TIMING signs 0.0
+[rf    3s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf    3s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf    3s] changed: surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.0
+[rf    3s] changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf    3s] interface: found 0 devices: 
+[rf    3s] note: story devices found: 
+[rf    4s] changed: story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]
+[rf    5s] changed: story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]
+[rf    5s] changed: story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]
+[rf    5s] changed: story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]
+[rf    5s] changed: story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]
+[rf  141s] story: camera try place/establishing: 240 candidates, placed, 135.2s
+[rf  141s] story: camera try frame/silhouette: 0 candidates, none, 0.0s
+[rf  188s] story: camera try frame/low: 192 candidates, none, 46.4s
+[rf  190s] story: camera try frame/reveal: 120 candidates, none, 2.1s
+[rf  190s] note: story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17
+[rf  194s] story: camera try facade/low: 192 candidates, none, 4.5s
+[rf  290s] story: camera try facade/reveal: 120 candidates, placed, 96.0s
+[rf  351s] story: camera try die/low: 192 candidates, none, 60.6s
+[rf  353s] story: camera try die/reveal: 120 candidates, none, 1.7s
+[rf  417s] story: camera try die/high: 64 candidates, placed, 64.1s
+[rf  632s] story: camera try duck/insert: 240 candidates, placed, 214.9s
+[rf  705s] story: camera try hopscotch/high: 64 candidates, placed, 73.0s
+[rf  800s] story: camera try sign/reveal: 120 candidates, none, 94.4s
+[rf  850s] story: camera try sign/high: 64 candidates, placed, 50.2s
+[rf  851s] story: camera try frame/reveal: 120 candidates, none, 1.4s
+[rf  851s] story: cameras: 6 story shots placed (budget 12, 2 kept)
+[rf  851s] changed: story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json
+[rf  852s] note: no Poly Haven asset was added by this script
+[rf  852s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf  879s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf  879s] checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials
+[rf  879s] patch 0 hide 20 objects with what hangs on them (20): decor_Hill_Flowers_1_Flower_Blue, decor_Hill_Flowers_1_Flower_Pink, decor_Hill_Flowers_1_Flower_White, decor_Hill_Flowers_1_Flower_Yellow and 16 more
+[rf  879s] patch 1 hide 1 objects with what hangs on them (1): decor_Puzzle_Door_Frame
+[rf  879s] patch 2 hide 1 objects with what hangs on them (1): decor_Facade_1_Door
+[rf  879s] patch 3 hide 1 objects with what hangs on them (1): RF_endless_hills_Story_duck
+[rf  880s] patch 4 material_new RF_Fix_Meadow on decor_Hills_Surface
+[rf  880s] ph_texture pine_bark: ao, arm, diff, disp, nor_gl, rough
+[rf  880s] patch 5 texture pine_bark, 0.9 m, on Signpost_Lot
+[rf  880s] patch 6 material_set MAT_rf_overworld_sward: base_color
+[rf  880s] patch 7 material_set MAT_rf_overworld_grass: base_color
+[rf  880s] patch 8 duplicate 1 copies of decor_Hills_Surface: RF_Fix_FarHills_1
+[rf  880s] patch 9 scale RF_Fix_FarHills_1 by [3.5, 3.5, 18.0]
+[rf  880s] patch 10 rotate Facade_1 yaw -72
+[rf  880s] patch 11 move Facade_1 by [41.73, -42.33, -0.511]
+[rf  880s] patch 12 rotate decor_Facade_1_Sign yaw -72
+[rf  880s] patch 13 move decor_Facade_1_Sign by [41.644, -42.358, -0.961]
+[rf  880s] patch 14 move RF_endless_hills_Story_die to [-1.8, 12.2, -0.028]
+[rf  880s] patch 15 move RF_endless_hills_Story_ball to [1.2, 8.6, 0.007]
+[rf  880s] patch 16 move RF_endless_hills_Story_beach to [-7.2, 12.0, 0.077]
+[rf  880s] patch 17 move RF_endless_hills_Story_cone to [24.0, -36.6, 0.959]
+[rf  880s] patch 18 move decor_Puzzle_Hopscotch by [0, 0, -0.035]
+02:56:08 | INFO: Data are loaded, start creating Blender stuff
+02:56:08 | INFO: Blender create Mesh node P2_gate_ivory
+02:56:08 | INFO: glTF import finished in 0.08s
+[rf  880s] prop RF_Fix_GateIvory_1: 1 objects from P2_gate_ivory.glb
+[rf  881s] patch 19 add_model 1 copies of library rdwe/oneiros/P2_gate_ivory, 2.23 x 1.02 x 3.10 m: RF_Fix_GateIvory_1
+02:56:09 | INFO: Data are loaded, start creating Blender stuff
+02:56:09 | INFO: Blender create Mesh node P1_gate_horn
+02:56:09 | INFO: glTF import finished in 0.07s
+[rf  881s] prop RF_Fix_GateHorn_1: 1 objects from P1_gate_horn.glb
+[rf  881s] patch 20 add_model 1 copies of library rdwe/oneiros/P1_gate_horn, 2.86 x 1.58 x 3.40 m: RF_Fix_GateHorn_1
+02:56:09 | INFO: Data are loaded, start creating Blender stuff
+02:56:09 | INFO: Blender create Mesh node picnic-table
+02:56:10 | INFO: glTF import finished in 0.49s
+[rf  882s] prop RF_Fix_Picnic_1: 1 objects from picnic-table.glb
+[rf  882s] patch 21 add_model 1 copies of prop missing-campsites/picnic-table, 2.45 x 2.20 x 0.88 m: RF_Fix_Picnic_1
+02:56:10 | INFO: Data are loaded, start creating Blender stuff
+02:56:10 | INFO: Blender create Mesh node rubberduck
+02:56:10 | INFO: glTF import finished in 0.02s
+[rf  882s] prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb
+[rf  882s] patch 22 add_model 1 copies of library ph/rubber_duck_toy, 0.62 x 0.64 x 0.50 m: RF_Fix_Duck_1
+02:56:11 | INFO: Data are loaded, start creating Blender stuff
+02:56:11 | INFO: Blender create Mesh node Cube.007
+02:56:11 | INFO: glTF import finished in 0.05s
+[rf  883s] prop RF_Fix_Armchair_1: 1 objects from modern_arm_chair_01.glb
+[rf  883s] patch 23 add_model 1 copies of library ph/modern_arm_chair_01, 1.25 x 1.23 x 1.00 m: RF_Fix_Armchair_1
+02:56:11 | INFO: Data are loaded, start creating Blender stuff
+02:56:11 | INFO: Blender create Mesh node street_lamp_01_post_mesh
+02:56:11 | INFO: glTF import finished in 0.13s
+[rf  883s] prop RF_Fix_StreetLamp_1: 1 objects from street_lamp_01.glb
+[rf  883s] patch 24 add_model 1 copies of library ph/street_lamp_01, 0.82 x 0.45 x 4.50 m: RF_Fix_StreetLamp_1
+02:56:12 | INFO: Data are loaded, start creating Blender stuff
+02:56:12 | INFO: Blender create Mesh node Cube.021
+02:56:12 | INFO: glTF import finished in 0.02s
+[rf  884s] prop RF_Fix_Television_1: 1 objects from Television_01.glb
+[rf  884s] patch 25 add_model 1 copies of library ph/Television_01, 1.02 x 0.99 x 0.61 m: RF_Fix_Television_1
+02:56:12 | INFO: Data are loaded, start creating Blender stuff
+02:56:12 | INFO: Blender create Mesh node garden_gnome_01
+02:56:12 | INFO: glTF import finished in 0.11s
+[rf  884s] prop RF_Fix_Gnome_1: 1 objects from garden_gnome.glb
+[rf  885s] patch 26 add_model 2 copies of library ph/garden_gnome, 0.21 x 0.18 x 0.45 m: RF_Fix_Gnome_1, RF_Fix_Gnome_2
+02:56:13 | INFO: Data are loaded, start creating Blender stuff
+02:56:13 | INFO: Blender create Mesh node child-bicycle
+02:56:13 | INFO: glTF import finished in 0.40s
+[rf  885s] prop RF_Fix_Bicycle_1: 1 objects from child-bicycle.glb
+[rf  886s] patch 27 add_model 2 copies of prop dr-tox-rise/child-bicycle, 1.45 x 1.56 x 0.89 m: RF_Fix_Bicycle_1, RF_Fix_Bicycle_2
+02:56:14 | INFO: Data are loaded, start creating Blender stuff
+02:56:14 | INFO: Blender create Mesh node Cube.011
+02:56:14 | INFO: glTF import finished in 0.03s
+[rf  886s] prop RF_Fix_Football_1: 1 objects from american_football.glb
+[rf  887s] patch 28 add_model 2 copies of library ph/american_football, 0.34 x 0.32 x 0.17 m: RF_Fix_Football_1, RF_Fix_Football_2
+02:56:15 | INFO: Data are loaded, start creating Blender stuff
+02:56:15 | INFO: Blender create Mesh node Plane.002
+02:56:15 | INFO: glTF import finished in 0.02s
+[rf  887s] prop RF_Fix_GardenChair_1: 1 objects from plastic_monobloc_chair_01.glb
+[rf  887s] patch 29 add_model 1 copies of library ph/plastic_monobloc_chair_01, 0.88 x 0.89 x 0.90 m: RF_Fix_GardenChair_1
+02:56:15 | INFO: Data are loaded, start creating Blender stuff
+02:56:15 | INFO: Blender create Mesh node BezierCurve.002
+02:56:16 | INFO: glTF import finished in 0.56s
+[rf  888s] prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb
+[rf  893s] patch 30 add_model 18 copies of library ph/tree_small_02, 8.26 x 9.03 x 8.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 14 more
+[rf  910s] patch 31 add_model 58 copies of library ph/tree_small_02, 10.40 x 7.99 x 10.00 m: RF_Fix_TreeMid_1, RF_Fix_TreeMid_2, RF_Fix_TreeMid_3, RF_Fix_TreeMid_4 and 54 more
+[rf  928s] patch 32 add_model 58 copies of library ph/tree_small_02, 13.26 x 13.35 x 12.00 m: RF_Fix_Pine_1, RF_Fix_Pine_2, RF_Fix_Pine_3, RF_Fix_Pine_4 and 54 more
+[rf  928s] prop RF_Fix_Bush_1: 12 objects from shrub_02_1k.blend
+[rf  931s] patch 33 add_model 9 copies of prop shrub_02, 3.87 x 2.30 x 1.55 m: RF_Fix_Bush_1, RF_Fix_Bush_2, RF_Fix_Bush_3, RF_Fix_Bush_4 and 5 more
+02:56:59 | INFO: Data are loaded, start creating Blender stuff
+02:56:59 | INFO: Blender create Mesh node split-boulder
+02:57:00 | INFO: glTF import finished in 0.30s
+[rf  932s] prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb
+[rf  934s] patch 34 add_model 6 copies of prop missing-campsites/split-boulder, 2.19 x 2.27 x 0.64 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 2 more
+02:57:02 | INFO: Data are loaded, start creating Blender stuff
+02:57:02 | INFO: Blender create Mesh node realCap_Model_3
+02:57:02 | INFO: glTF import finished in 0.06s
+[rf  934s] prop RF_Fix_Stone_1: 1 objects from rock_07_1k.gltf
+[rf  937s] patch 35 add_model 9 copies of prop rock_07, 0.79 x 0.69 x 0.31 m: RF_Fix_Stone_1, RF_Fix_Stone_2, RF_Fix_Stone_3, RF_Fix_Stone_4 and 5 more
+[rf  937s] prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend
+[rf  952s] patch 36 add_model 44 copies of prop fern_02, 2.54 x 2.82 x 0.60 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 40 more
+[rf  952s] prop RF_Fix_LongGrass_1: 11 objects from grass_medium_02_1k.blend
+[rf  977s] patch 37 add_model 60 copies of prop grass_medium_02, 2.13 x 3.32 x 0.84 m: RF_Fix_LongGrass_1, RF_Fix_LongGrass_2, RF_Fix_LongGrass_3, RF_Fix_LongGrass_4 and 56 more
+02:57:46 | INFO: Data are loaded, start creating Blender stuff
+02:57:46 | INFO: Blender create Mesh node split-rail-fence-section
+02:57:46 | INFO: glTF import finished in 0.33s
+[rf  978s] prop RF_Fix_Fence_1: 1 objects from split-rail-fence-section.glb
+[rf  979s] patch 38 add_model 3 copies of prop man-eater/split-rail-fence-section, 3.16 x 1.87 x 1.54 m: RF_Fix_Fence_1, RF_Fix_Fence_2, RF_Fix_Fence_3
+[rf 1061s] patch 39 drop 225 of 265 objects stand: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 261 more
+[rf 1071s] patch 40 drop 6 of 18 objects stand: RF_Fix_Armchair_1, RF_Fix_Bicycle_1, RF_Fix_Bicycle_2, RF_Fix_Duck_1 and 14 more
+[rf 1071s] ph_texture red_plaster_weathered: ao, arm, diff, disp, nor_gl, rough
+[rf 1071s] patch 41 facade RF_Fix_Facade_Facade_1, wall red_plaster_weathered
+[rf 1071s] patch 42 light_set Sun
+[rf 1075s] patch 43 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf 1079s] patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf 1084s] patch 45 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf 1087s] patch 46 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted
+[rf 1092s] patch 47 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted
+[rf 1096s] patch 48 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted
+[rf 1100s] patch 49 camera_pose RF_Cam_Story_05_high: position 1 of 3 accepted
+[rf 1105s] patch 50 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted
+[rf 1109s] patch 51 camera_add RF_Cam_Fix_Gates: position 1 of 3 accepted
+[rf 1114s] patch 52 camera_add RF_Cam_Fix_Lamp: position 1 of 3 accepted
+[rf 1114s] patch 53 duplicate 4 copies of RF_EndlessHills_Grass_Sward_0: RF_Fix_Sward0_1, RF_Fix_Sward0_2, RF_Fix_Sward0_3, RF_Fix_Sward0_4
+[rf 1114s] patch 54 duplicate 4 copies of RF_EndlessHills_Grass_Sward_1: RF_Fix_Sward1_1, RF_Fix_Sward1_2, RF_Fix_Sward1_3, RF_Fix_Sward1_4
+[rf 1114s] patch 55 duplicate 4 copies of RF_EndlessHills_Grass_Sward_2: RF_Fix_Sward2_1, RF_Fix_Sward2_2, RF_Fix_Sward2_3, RF_Fix_Sward2_4
+[rf 1115s] patch 56 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_0: RF_Fix_Tufts0_1, RF_Fix_Tufts0_2, RF_Fix_Tufts0_3, RF_Fix_Tufts0_4 and 4 more
+[rf 1115s] patch 57 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_1: RF_Fix_Tufts1_1, RF_Fix_Tufts1_2, RF_Fix_Tufts1_3, RF_Fix_Tufts1_4 and 4 more
+[rf 1115s] patch 58 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_2: RF_Fix_Tufts2_1, RF_Fix_Tufts2_2, RF_Fix_Tufts2_3, RF_Fix_Tufts2_4 and 4 more
+[rf 1115s] patch 59 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_3: RF_Fix_Tufts3_1, RF_Fix_Tufts3_2, RF_Fix_Tufts3_3, RF_Fix_Tufts3_4 and 4 more
+[rf 1115s] patch endless_hills.json: 60 of 60 ops done, 0 failed
+Info: Packed 38 file(s)
+[rf 1115s] WARNING the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf 1116s] saved refined.blend: 75048 -> 79026 triangles, 27 objects added
+[rf 1116s] REFINE OK endless_hills in 1116s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

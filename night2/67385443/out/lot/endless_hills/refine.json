@@ -1,0 +1,836 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "endless_hills",
+ "tag": "endless_hills",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/endless_hills/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 02:41:28",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 851.6,
+  "measure_after": 0.1,
+  "checks": 27.2,
+  "patch": 236.4,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 1115.8
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 75048,
+  "tris_with_instances": 75048
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts",
+   "the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)",
+   "story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]",
+   "story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]",
+   "story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]",
+   "story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]",
+   "story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]",
+   "story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json"
+  ],
+  "kept": [
+   "2502 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+   "story devices found: ",
+   "story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 2.3,
+   "litter": 0.0,
+   "paving": 0.0,
+   "real ground": 0.1,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.0,
+   "bevels": 0.0
+  },
+  "checks": {
+   "story_props": {
+    "ball": {
+     "label": "ball",
+     "surface": "decor_Hills_Surface",
+     "z": 0.4319,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "beach": {
+     "label": "beach",
+     "surface": "RF_EndlessHills_Grass_Tufts_3",
+     "z": 1.1766,
+     "depth_mm": 0.0,
+     "tries": 8,
+     "against": "-"
+    },
+    "cone": {
+     "label": "cone",
+     "surface": "decor_Hills_Surface",
+     "z": 1.8041,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "die": {
+     "label": "die",
+     "surface": "decor_Hills_Surface",
+     "z": 1.9884,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "duck": {
+     "label": "duck",
+     "surface": "decor_Hills_Surface",
+     "z": 2.3256,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 5,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_reveal",
+     "RF_Cam_Story_03_high",
+     "RF_Cam_Story_04_insert",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_high"
+    ],
+    "rf_cameras": 8,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 27,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 79026,
+  "tris_with_instances": 5186466
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.431,
+     "objects": 11,
+     "top_object": "RF_EndlessHills_Grass_Sward_0",
+     "top_share": 0.097,
+     "plane_share": 0.556,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 7.27
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.444,
+     "objects": 13,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.181,
+     "plane_share": 0.549,
+     "thing_share": 0.181,
+     "one_plane": true,
+     "median_m": 19.37
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.333,
+     "objects": 1,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.667,
+     "plane_share": 0.667,
+     "thing_share": 0.667,
+     "one_plane": true,
+     "median_m": 8.4
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.188,
+     "objects": 5,
+     "top_object": "Facade_1",
+     "top_share": 0.396,
+     "plane_share": 0.465,
+     "thing_share": 0.306,
+     "one_plane": false,
+     "median_m": 5.53
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.16,
+     "objects": 3,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.792,
+     "plane_share": 0.799,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 5.59
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.486,
+     "plane_share": 0.521,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 0.74
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.785,
+     "plane_share": 1.0,
+     "thing_share": 0.785,
+     "one_plane": true,
+     "median_m": 12.46
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.007,
+     "objects": 12,
+     "top_object": "RF_EndlessHills_Grass_Sward_0",
+     "top_share": 0.271,
+     "plane_share": 0.938,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.31
+    }
+   }
+  },
+  "materials": {
+   "objects": 50,
+   "materials": 29,
+   "fallback_given": {
+    "count": 7,
+    "list": [
+     {
+      "object": "RF_EndlessHills_Grass_Sward_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Sward_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Sward_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_3",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 27.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/endless_hills.json",
+  "ops": 60,
+  "done": 60,
+  "failed": [],
+  "notes": [
+   "op 37: grass_medium_02: 1 helper part(s) of the model file kept out of the render (RF_Fix_LongGrass_1_grass_medium_02_geometry_nodes)",
+   "op 39: RF_Fix_LongGrass_47: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_37: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_59: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_50: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_52: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_22: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_5: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_54: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_7: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_40: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_1: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_48: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_41: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_14: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_17: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_10: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_24: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_43: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_16: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Stone_3: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_38: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_55: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_23: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Stone_5: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_8: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_39: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_31: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_21: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Stone_6: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_46: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Boulder_6: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_6: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_3: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_36: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Fern_18: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Fern_17: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Bush_6: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_LongGrass_27: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Tree_14: nothing below it within 8 m, not moved",
+   "op 39: RF_Fix_Tree_15: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_GateIvory_1: nothing below it within 8 m, not moved",
+   "op 40: RF_endless_hills_Story_die: nothing below it within 8 m, not moved",
+   "op 40: RF_endless_hills_Story_ball: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Football_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Picnic_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Gnome_1: nothing below it within 8 m, not moved",
+   "op 40: RF_endless_hills_Story_beach: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Bicycle_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Duck_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Television_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_Armchair_1: nothing below it within 8 m, not moved",
+   "op 40: RF_Fix_StreetLamp_1: nothing below it within 8 m, not moved"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_Gates",
+   "RF_Cam_Fix_Lamp",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 236.4
+ },
+ "unpacked_images": [],
+ "linked_libraries": [
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend",
+  "/workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "refined_bytes": 113920714,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "fern_02",
+   "type": "model",
+   "title": "Fern 02",
+   "authors": "Rob Tuytel, Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/fern_02",
+   "in_catalogue": true,
+   "files": [
+    "fern_02_1k.blend"
+   ]
+  },
+  {
+   "id": "grass_medium_02",
+   "type": "model",
+   "title": "Grass Medium 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/grass_medium_02",
+   "in_catalogue": true,
+   "files": [
+    "grass_medium_02_1k.blend"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "pine_bark",
+   "type": "texture",
+   "title": "Pine Bark",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/pine_bark",
+   "in_catalogue": true,
+   "files": [
+    "pine_bark_ao_2k.jpg",
+    "pine_bark_arm_2k.jpg",
+    "pine_bark_diff_2k.jpg",
+    "pine_bark_disp_2k.jpg",
+    "pine_bark_nor_gl_2k.jpg",
+    "pine_bark_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "red_plaster_weathered",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/red_plaster_weathered",
+   "in_catalogue": false,
+   "files": [
+    "red_plaster_weathered_ao_2k.jpg",
+    "red_plaster_weathered_arm_2k.jpg",
+    "red_plaster_weathered_diff_2k.jpg",
+    "red_plaster_weathered_disp_2k.jpg",
+    "red_plaster_weathered_nor_gl_2k.jpg",
+    "red_plaster_weathered_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "shrub_02",
+   "type": "model",
+   "title": "Shrub 02",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/shrub_02",
+   "in_catalogue": true,
+   "files": [
+    "shrub_02_1k.blend"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "dr-tox-rise/child-bicycle",
+   "section": "esc_comfy",
+   "file": "child-bicycle.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "fern_02",
+   "section": "polyhaven",
+   "file": "fern_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 44
+  },
+  {
+   "id": "grass_medium_02",
+   "section": "polyhaven",
+   "file": "grass_medium_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 60
+  },
+  {
+   "id": "man-eater/split-rail-fence-section",
+   "section": "esc_comfy",
+   "file": "split-rail-fence-section.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "missing-campsites/picnic-table",
+   "section": "esc_comfy",
+   "file": "picnic-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/split-boulder",
+   "section": "esc_comfy",
+   "file": "split-boulder.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 6
+  },
+  {
+   "id": "ph/Television_01",
+   "section": "library",
+   "file": "Television_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/american_football",
+   "section": "library",
+   "file": "american_football.glb",
+   "source": "Khronos glTF Blender I/O v3.6.27",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/garden_gnome",
+   "section": "library",
+   "file": "garden_gnome.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/modern_arm_chair_01",
+   "section": "library",
+   "file": "modern_arm_chair_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/plastic_monobloc_chair_01",
+   "section": "library",
+   "file": "plastic_monobloc_chair_01.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/rubber_duck_toy",
+   "section": "library",
+   "file": "rubber_duck_toy.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/street_lamp_01",
+   "section": "library",
+   "file": "street_lamp_01.glb",
+   "source": "Khronos glTF Blender I/O v4.0.44",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/tree_small_02",
+   "section": "library",
+   "file": "tree_small_02.glb",
+   "source": "Khronos glTF Blender I/O v4.4.56",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 134
+  },
+  {
+   "id": "rdwe/oneiros/P1_gate_horn",
+   "section": "library",
+   "file": "P1_gate_horn.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 1
+  },
+  {
+   "id": "rdwe/oneiros/P2_gate_ivory",
+   "section": "library",
+   "file": "P2_gate_ivory.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Higgsfield 3D)",
+   "count": 1
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 9
+  },
+  {
+   "id": "shrub_02",
+   "section": "polyhaven",
+   "file": "shrub_02_1k.blend",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 9
+  }
+ ],
+ "warnings": [
+  "the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend"
+ ],
+ "log": [
+  "0s built scene: 2569 objects, 75048 triangles, 0 cameras",
+  "0s note: scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+  "3s changed: ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts",
+  "3s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "3s changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+  "3s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "3s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "3s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "3s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "3s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "3s changed: surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "3s changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)",
+  "3s interface: found 0 devices: ",
+  "3s note: story devices found: ",
+  "4s changed: story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]",
+  "5s changed: story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]",
+  "5s changed: story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]",
+  "5s changed: story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]",
+  "5s changed: story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]",
+  "141s story: camera try place/establishing: 240 candidates, placed, 135.2s",
+  "141s story: camera try frame/silhouette: 0 candidates, none, 0.0s",
+  "188s story: camera try frame/low: 192 candidates, none, 46.4s",
+  "190s story: camera try frame/reveal: 120 candidates, none, 2.1s",
+  "190s note: story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17",
+  "194s story: camera try facade/low: 192 candidates, none, 4.5s",
+  "290s story: camera try facade/reveal: 120 candidates, placed, 96.0s",
+  "351s story: camera try die/low: 192 candidates, none, 60.6s",
+  "353s story: camera try die/reveal: 120 candidates, none, 1.7s",
+  "417s story: camera try die/high: 64 candidates, placed, 64.1s",
+  "632s story: camera try duck/insert: 240 candidates, placed, 214.9s",
+  "705s story: camera try hopscotch/high: 64 candidates, placed, 73.0s",
+  "800s story: camera try sign/reveal: 120 candidates, none, 94.4s",
+  "850s story: camera try sign/high: 64 candidates, placed, 50.2s",
+  "851s story: camera try frame/reveal: 120 candidates, none, 1.4s",
+  "851s story: cameras: 6 story shots placed (budget 12, 2 kept)",
+  "851s changed: story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json",
+  "852s note: no Poly Haven asset was added by this script",
+  "852s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "879s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "879s checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials",
+  "879s patch 0 hide 20 objects with what hangs on them (20): decor_Hill_Flowers_1_Flower_Blue, decor_Hill_Flowers_1_Flower_Pink, decor_Hill_Flowers_1_Flower_White, decor_Hill_Flowers_1_Flower_Yellow and 16 more",
+  "879s patch 1 hide 1 objects with what hangs on them (1): decor_Puzzle_Door_Frame",
+  "879s patch 2 hide 1 objects with what hangs on them (1): decor_Facade_1_Door",
+  "879s patch 3 hide 1 objects with what hangs on them (1): RF_endless_hills_Story_duck",
+  "880s patch 4 material_new RF_Fix_Meadow on decor_Hills_Surface",
+  "880s ph_texture pine_bark: ao, arm, diff, disp, nor_gl, rough",
+  "880s patch 5 texture pine_bark, 0.9 m, on Signpost_Lot",
+  "880s patch 6 material_set MAT_rf_overworld_sward: base_color",
+  "880s patch 7 material_set MAT_rf_overworld_grass: base_color",
+  "880s patch 8 duplicate 1 copies of decor_Hills_Surface: RF_Fix_FarHills_1",
+  "880s patch 9 scale RF_Fix_FarHills_1 by [3.5, 3.5, 18.0]",
+  "880s patch 10 rotate Facade_1 yaw -72",
+  "880s patch 11 move Facade_1 by [41.73, -42.33, -0.511]",
+  "880s patch 12 rotate decor_Facade_1_Sign yaw -72",
+  "880s patch 13 move decor_Facade_1_Sign by [41.644, -42.358, -0.961]",
+  "880s patch 14 move RF_endless_hills_Story_die to [-1.8, 12.2, -0.028]",
+  "880s patch 15 move RF_endless_hills_Story_ball to [1.2, 8.6, 0.007]",
+  "880s patch 16 move RF_endless_hills_Story_beach to [-7.2, 12.0, 0.077]",
+  "880s patch 17 move RF_endless_hills_Story_cone to [24.0, -36.6, 0.959]",
+  "880s patch 18 move decor_Puzzle_Hopscotch by [0, 0, -0.035]",
+  "880s prop RF_Fix_GateIvory_1: 1 objects from P2_gate_ivory.glb",
+  "881s patch 19 add_model 1 copies of library rdwe/oneiros/P2_gate_ivory, 2.23 x 1.02 x 3.10 m: RF_Fix_GateIvory_1",
+  "881s prop RF_Fix_GateHorn_1: 1 objects from P1_gate_horn.glb",
+  "881s patch 20 add_model 1 copies of library rdwe/oneiros/P1_gate_horn, 2.86 x 1.58 x 3.40 m: RF_Fix_GateHorn_1",
+  "882s prop RF_Fix_Picnic_1: 1 objects from picnic-table.glb",
+  "882s patch 21 add_model 1 copies of prop missing-campsites/picnic-table, 2.45 x 2.20 x 0.88 m: RF_Fix_Picnic_1",
+  "882s prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb",
+  "882s patch 22 add_model 1 copies of library ph/rubber_duck_toy, 0.62 x 0.64 x 0.50 m: RF_Fix_Duck_1",
+  "883s prop RF_Fix_Armchair_1: 1 objects from modern_arm_chair_01.glb",
+  "883s patch 23 add_model 1 copies of library ph/modern_arm_chair_01, 1.25 x 1.23 x 1.00 m: RF_Fix_Armchair_1",
+  "883s prop RF_Fix_StreetLamp_1: 1 objects from street_lamp_01.glb",
+  "883s patch 24 add_model 1 copies of library ph/street_lamp_01, 0.82 x 0.45 x 4.50 m: RF_Fix_StreetLamp_1",
+  "884s prop RF_Fix_Television_1: 1 objects from Television_01.glb",
+  "884s patch 25 add_model 1 copies of library ph/Television_01, 1.02 x 0.99 x 0.61 m: RF_Fix_Television_1",
+  "884s prop RF_Fix_Gnome_1: 1 objects from garden_gnome.glb",
+  "885s patch 26 add_model 2 copies of library ph/garden_gnome, 0.21 x 0.18 x 0.45 m: RF_Fix_Gnome_1, RF_Fix_Gnome_2",
+  "885s prop RF_Fix_Bicycle_1: 1 objects from child-bicycle.glb",
+  "886s patch 27 add_model 2 copies of prop dr-tox-rise/child-bicycle, 1.45 x 1.56 x 0.89 m: RF_Fix_Bicycle_1, RF_Fix_Bicycle_2",
+  "886s prop RF_Fix_Football_1: 1 objects from american_football.glb",
+  "887s patch 28 add_model 2 copies of library ph/american_football, 0.34 x 0.32 x 0.17 m: RF_Fix_Football_1, RF_Fix_Football_2",
+  "887s prop RF_Fix_GardenChair_1: 1 objects from plastic_monobloc_chair_01.glb",
+  "887s patch 29 add_model 1 copies of library ph/plastic_monobloc_chair_01, 0.88 x 0.89 x 0.90 m: RF_Fix_GardenChair_1",
+  "888s prop RF_Fix_Tree_1: 1 objects from tree_small_02.glb",
+  "893s patch 30 add_model 18 copies of library ph/tree_small_02, 8.26 x 9.03 x 8.00 m: RF_Fix_Tree_1, RF_Fix_Tree_2, RF_Fix_Tree_3, RF_Fix_Tree_4 and 14 more",
+  "910s patch 31 add_model 58 copies of library ph/tree_small_02, 10.40 x 7.99 x 10.00 m: RF_Fix_TreeMid_1, RF_Fix_TreeMid_2, RF_Fix_TreeMid_3, RF_Fix_TreeMid_4 and 54 more",
+  "928s patch 32 add_model 58 copies of library ph/tree_small_02, 13.26 x 13.35 x 12.00 m: RF_Fix_Pine_1, RF_Fix_Pine_2, RF_Fix_Pine_3, RF_Fix_Pine_4 and 54 more",
+  "928s prop RF_Fix_Bush_1: 12 objects from shrub_02_1k.blend",
+  "931s patch 33 add_model 9 copies of prop shrub_02, 3.87 x 2.30 x 1.55 m: RF_Fix_Bush_1, RF_Fix_Bush_2, RF_Fix_Bush_3, RF_Fix_Bush_4 and 5 more",
+  "932s prop RF_Fix_Boulder_1: 1 objects from split-boulder.glb",
+  "934s patch 34 add_model 6 copies of prop missing-campsites/split-boulder, 2.19 x 2.27 x 0.64 m: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 2 more",
+  "934s prop RF_Fix_Stone_1: 1 objects from rock_07_1k.gltf",
+  "937s patch 35 add_model 9 copies of prop rock_07, 0.79 x 0.69 x 0.31 m: RF_Fix_Stone_1, RF_Fix_Stone_2, RF_Fix_Stone_3, RF_Fix_Stone_4 and 5 more",
+  "937s prop RF_Fix_Fern_1: 4 objects from fern_02_1k.blend",
+  "952s patch 36 add_model 44 copies of prop fern_02, 2.54 x 2.82 x 0.60 m: RF_Fix_Fern_1, RF_Fix_Fern_2, RF_Fix_Fern_3, RF_Fix_Fern_4 and 40 more",
+  "952s prop RF_Fix_LongGrass_1: 11 objects from grass_medium_02_1k.blend",
+  "977s patch 37 add_model 60 copies of prop grass_medium_02, 2.13 x 3.32 x 0.84 m: RF_Fix_LongGrass_1, RF_Fix_LongGrass_2, RF_Fix_LongGrass_3, RF_Fix_LongGrass_4 and 56 more",
+  "978s prop RF_Fix_Fence_1: 1 objects from split-rail-fence-section.glb",
+  "979s patch 38 add_model 3 copies of prop man-eater/split-rail-fence-section, 3.16 x 1.87 x 1.54 m: RF_Fix_Fence_1, RF_Fix_Fence_2, RF_Fix_Fence_3",
+  "1061s patch 39 drop 225 of 265 objects stand: RF_Fix_Boulder_1, RF_Fix_Boulder_2, RF_Fix_Boulder_3, RF_Fix_Boulder_4 and 261 more",
+  "1071s patch 40 drop 6 of 18 objects stand: RF_Fix_Armchair_1, RF_Fix_Bicycle_1, RF_Fix_Bicycle_2, RF_Fix_Duck_1 and 14 more",
+  "1071s ph_texture red_plaster_weathered: ao, arm, diff, disp, nor_gl, rough",
+  "1071s patch 41 facade RF_Fix_Facade_Facade_1, wall red_plaster_weathered",
+  "1071s patch 42 light_set Sun",
+  "1075s patch 43 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "1079s patch 44 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "1084s patch 45 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted",
+  "1087s patch 46 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted",
+  "1092s patch 47 camera_pose RF_Cam_Story_03_high: position 1 of 3 accepted",
+  "1096s patch 48 camera_pose RF_Cam_Story_04_insert: position 1 of 3 accepted",
+  "1100s patch 49 camera_pose RF_Cam_Story_05_high: position 1 of 3 accepted",
+  "1105s patch 50 camera_pose RF_Cam_Story_06_high: position 1 of 3 accepted",
+  "1109s patch 51 camera_add RF_Cam_Fix_Gates: position 1 of 3 accepted",
+  "1114s patch 52 camera_add RF_Cam_Fix_Lamp: position 1 of 3 accepted",
+  "1114s patch 53 duplicate 4 copies of RF_EndlessHills_Grass_Sward_0: RF_Fix_Sward0_1, RF_Fix_Sward0_2, RF_Fix_Sward0_3, RF_Fix_Sward0_4",
+  "1114s patch 54 duplicate 4 copies of RF_EndlessHills_Grass_Sward_1: RF_Fix_Sward1_1, RF_Fix_Sward1_2, RF_Fix_Sward1_3, RF_Fix_Sward1_4",
+  "1114s patch 55 duplicate 4 copies of RF_EndlessHills_Grass_Sward_2: RF_Fix_Sward2_1, RF_Fix_Sward2_2, RF_Fix_Sward2_3, RF_Fix_Sward2_4",
+  "1115s patch 56 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_0: RF_Fix_Tufts0_1, RF_Fix_Tufts0_2, RF_Fix_Tufts0_3, RF_Fix_Tufts0_4 and 4 more",
+  "1115s patch 57 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_1: RF_Fix_Tufts1_1, RF_Fix_Tufts1_2, RF_Fix_Tufts1_3, RF_Fix_Tufts1_4 and 4 more",
+  "1115s patch 58 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_2: RF_Fix_Tufts2_1, RF_Fix_Tufts2_2, RF_Fix_Tufts2_3, RF_Fix_Tufts2_4 and 4 more",
+  "1115s patch 59 duplicate 8 copies of RF_EndlessHills_Grass_Tufts_3: RF_Fix_Tufts3_1, RF_Fix_Tufts3_2, RF_Fix_Tufts3_3, RF_Fix_Tufts3_4 and 4 more",
+  "1115s patch endless_hills.json: 60 of 60 ops done, 0 failed",
+  "1115s WARNING the file links 3 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/fern_02/fern_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/grass_medium_02/grass_medium_02_1k.blend; /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend",
+  "1116s saved refined.blend: 75048 -> 79026 triangles, 27 objects added"
+ ]
+}
