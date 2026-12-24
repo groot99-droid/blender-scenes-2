@@ -1,0 +1,74 @@
+[
+{
+"path": "out/wdi/under_highlevel/logs/sheet.log",
+"size": 173,
+"sha256": "940cb03a7a5e5d7d2f96cf4adb2ee170ffbdbd73dd92d1e0df6366cb9616dc71",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/logs/stills_final.log",
+"size": 2109,
+"sha256": "0b372fc2d2687ed5cf661f9415a5f7a1941833213bb7476dc7677af25a54aaca",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/sheet.jpg",
+"size": 890054,
+"sha256": "9af0e27c77271b8de1b13ff38b9e97d87cd38d48013601513688a2c0e8cd75a8",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Entrance.jpg",
+"size": 515873,
+"sha256": "18b7071f6ceeec4ee62073fb41c0fe9f3ddfc19777f33955e69558a284981ab8",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Fix_GrateBack.jpg",
+"size": 400528,
+"sha256": "8069e830999186641b8a75c7d152bc1882d2c88f38d7fbe7cabe873cd22d26c1",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Group.jpg",
+"size": 608670,
+"sha256": "8b233b8556eb61132265b7266e6d6abcc9a674306af51e64736d3825da090e04",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 453437,
+"sha256": "9993eeb493668f6853fff25bcc1d4b0058f973384eeab4eca4e7af2c2aff7eaa",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_02_leading.jpg",
+"size": 612689,
+"sha256": "656c2dbe779fcc94a11cc9c91a4b590282f3ab7e6863d2888cf4c7269217b471",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_03_ots.jpg",
+"size": 550449,
+"sha256": "85d1c456b0edc4d27bca050ae607704d96127230fbdaa9ed9d737ffe04a7426a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Wide.jpg",
+"size": 588976,
+"sha256": "f18e356039427b5301e36b278e45f8a39dd7a3da3cc662c36cea71cb38f44c15",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/stills.json",
+"size": 1167,
+"sha256": "c3f2fed104fedf6d2501d5e80a798ba40862a1d8328bd5bf98326da69f131afa",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/under_highlevel.final.ok",
+"size": 69,
+"sha256": "babac5dc70ca3718fe54949a98ccb5513355f031a1ddfb561b1d3e52e33cb2b2",
+"parts": 0
+}
+]
