@@ -1,0 +1,134 @@
+[
+{
+"path": "out/lot/street_of_jobs/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/logs/refine.log",
+"size": 14811,
+"sha256": "f98e399526326af01e6f762079dfef6ce889974b7fccdf7ee2eb7bb417ca3a77",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/logs/sheet_r1.log",
+"size": 176,
+"sha256": "549b2e358d9d51608c9835ec48466ddf3254900cd3b7e5ef11c36efd784fe426",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/logs/stills_r1.log",
+"size": 2562,
+"sha256": "4b5f9832abb96f389fd5e0437dfa4c755c4e0177bb50ecdf110c32c12f46c80e",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/refine.json",
+"size": 30390,
+"sha256": "e6f401d11be5f5eb7fbc5ec8ff03fdf0736d58bbc680ae0cd6865db2a2f90001",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/refined.blend",
+"size": 523859638,
+"sha256": "83d8cf99b9cdad68a634521038690c077e5a456fc9bf0624fa5b867d5a070eb6",
+"parts": 6
+},
+{
+"path": "out/lot/street_of_jobs/sheet_r1.jpg",
+"size": 1579192,
+"sha256": "a059ed2d142e2277905475f8aacab9a7f9f8a8a4c1d72236aa510afac8e47f40",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/shotlist.json",
+"size": 4674,
+"sha256": "3ec6261220a521b1324bd53c5cf966aab86d2b2a0454c3333a7bd87856b22666",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Detail.jpg",
+"size": 472555,
+"sha256": "221a280d49b23240fbbcf97b449f5381b116a395a064b42211f37511a9d77c1c",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Entrance.jpg",
+"size": 576372,
+"sha256": "1cd55ce4262b56c2a8d9180b12bd7d2e4617545d341cb9c06683c3d11a70e5f6",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Fix_Camper.jpg",
+"size": 668665,
+"sha256": "99f23a6ac8cd793242187906b18a65c042e95d8d9b2744761a15ae098d7b3527",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Fix_StreetNorth.jpg",
+"size": 635664,
+"sha256": "95c83a40aea8e9d415c0e430397ea00c66e1db0a2c764a88bb4b737fc2b4d829",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Group.jpg",
+"size": 566133,
+"sha256": "fc4cac641d6a2973b7db381a18e0701a64f859f7d788ad9c13624c1d4a1ece11",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 620594,
+"sha256": "2014fc3bec3555dbc82440936b3a6230e0c6c07a2b92f254bf3d8e4e4e3b5e0f",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 690271,
+"sha256": "56eb9c3a9802fedfad9fc14b56b0304468589ae4d3e94fc96157b80befa96714",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Story_03_low.jpg",
+"size": 480702,
+"sha256": "0c321bc20c94efe72add8459f6ff8f77aa37f8b6593511520f3ba6d926a43a98",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 645524,
+"sha256": "ccf9209ba0204dac35889a956779314b428e690eac7b2aea2d83078d01d54c5c",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/RF_Cam_Wide.jpg",
+"size": 585417,
+"sha256": "60d9527ed5c8cb47881236a3dce9fa08a59adab8aca46100717b8c334dff71c9",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/stills_r1/stills.json",
+"size": 1438,
+"sha256": "cc5fe4c1d44d6d1aa71c5bc997524d5349d3a85983e246b5610932e1c1cb7cc4",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/story.json",
+"size": 2340,
+"sha256": "c3e05b368585b951ce7134ad521f2294d25188c9e7ff485eccb4937e58d33035",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/street_of_jobs.ok",
+"size": 142,
+"sha256": "e34f8c3ba3c79265d4d6176d6e5219c4c106311722396eb4d301cc3fcc76995a",
+"parts": 0
+},
+{
+"path": "out/lot/street_of_jobs/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

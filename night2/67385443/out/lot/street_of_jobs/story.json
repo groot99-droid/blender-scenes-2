@@ -1,0 +1,129 @@
+{
+ "scene": "street_of_jobs",
+ "family": "city",
+ "title": "Hallam Row goes on north: the depot at 41",
+ "fixes": [],
+ "added": [],
+ "props": [
+  {
+   "id": "rota",
+   "type": "poster",
+   "status": "placed",
+   "objects": [
+    "RF_street_of_jobs_Story_rota"
+   ],
+   "mode": "wall",
+   "at": [
+    -52.36,
+    168.36,
+    1.5
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.0,
+   "tried": 1,
+   "what": "the depot rota",
+   "seconds": 0.8
+  },
+  {
+   "id": "clip",
+   "type": "clipboard",
+   "status": "placed",
+   "objects": [
+    "RF_street_of_jobs_Story_clip"
+   ],
+   "mode": "on",
+   "at": [
+    -49.885,
+    170.728,
+    0.13
+   ],
+   "penetration_mm": 0.0,
+   "gap_mm": 0.2,
+   "tried": 2,
+   "what": "route sheet on the office steps",
+   "seconds": 1.9
+  },
+  {
+   "id": "cone",
+   "type": "cone",
+   "status": "dropped: no spot passed the contact and 5 mm tests (0 tried, 0 spots)",
+   "why": {}
+  }
+ ],
+ "devices": [
+  {
+   "kind": "screen",
+   "sub": "board",
+   "obj": "decor_Sign_Timetable_north",
+   "made": 0,
+   "center": [
+    5.45,
+    175.77,
+    1.5
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "truck",
+   "focus": [
+    "Truck_parked",
+    "~^Truck_parked($|[_.])",
+    "col:Truck_parked"
+   ],
+   "resolved": "{'min': [-47.099998474121094, 182.0500030517578, 0.4000000059604645], 'max': [-38.34000015258789, 184.9499969482422, 3.450000047683716], 'label': 'collider Truc"
+  },
+  {
+   "id": "bins",
+   "focus": [
+    "Bins_1",
+    "col:Bins_1"
+   ],
+   "resolved": "{'min': [-40.099998474121094, 190.77999877929688, 0.0], 'max': [-33.89999771118164, 191.63999938964844, 1.059999942779541], 'label': 'collider Bins_1'}"
+  },
+  {
+   "id": "office",
+   "focus": [
+    "Office",
+    "~^Office($|[_.])",
+    "col:Office"
+   ],
+   "resolved": "['Office_41', 'Office_Trim_41', 'Office_Win_0_41', 'Office_Win_1_41']"
+  },
+  {
+   "id": "gate",
+   "focus": [
+    "Viaduct_Gate",
+    "~^Viaduct_Gate($|[_.])",
+    "col:Viaduct_Gate"
+   ],
+   "resolved": "['Viaduct_Gate']"
+  },
+  {
+   "id": "rota",
+   "focus": [
+    "@prop:rota"
+   ],
+   "resolved": "['RF_street_of_jobs_Story_rota']"
+  }
+ ],
+ "core": [
+  [
+   -54.0,
+   168.0,
+   -1.5
+  ],
+  [
+   -30.0,
+   192.0,
+   19.0
+  ]
+ ],
+ "cameras": [
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_02_entrance",
+  "RF_Cam_Story_03_low",
+  "RF_Cam_Story_04_insert"
+ ],
+ "seconds": 246.8
+}
