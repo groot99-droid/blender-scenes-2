@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3289,
+   "dark_share": 0.0402,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3278,
+   "dark_share": 0.0369,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Square": {
+   "mean_luma": 0.2942,
+   "dark_share": 0.0176,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Terraces": {
+   "mean_luma": 0.3604,
+   "dark_share": 0.0171,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.3435,
+   "dark_share": 0.0189,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.3477,
+   "dark_share": 0.0174,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.4056,
+   "dark_share": 0.0001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.3264,
+   "dark_share": 0.0345,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.2189,
+   "dark_share": 0.0626,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.2211,
+   "dark_share": 0.0088,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3046,
+   "dark_share": 0.0883,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "b3-city": {
+   "mean_luma": 0.3059,
+   "dark_share": 0.0233,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "end-resilience": {
+   "mean_luma": 0.2415,
+   "dark_share": 0.0758,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "ep-vault": {
+   "mean_luma": 0.3138,
+   "dark_share": 0.0254,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
