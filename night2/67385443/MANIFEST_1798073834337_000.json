@@ -1,0 +1,110 @@
+[
+{
+"path": "out/lot/clue_room/clue_room.final.ok",
+"size": 70,
+"sha256": "5f89dc238e591f8f3dc4326cc499e0d543165003ad19713c4a4d3f7293c381ee",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/sheet.log",
+"size": 168,
+"sha256": "6b042321417040b4f996b386326d4f58cd8210b65beec99ee41157c49720d719",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/logs/stills_final.log",
+"size": 3206,
+"sha256": "1eb4b4e052746bc60f741f94148b284c0113eb2851be2c2437c039a991c3c545",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/sheet.jpg",
+"size": 1513739,
+"sha256": "a8c450fc297d931a664df1d233ef8f0a37de14976aaee74f0705df6c66c52c16",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/1_arrival.jpg",
+"size": 406055,
+"sha256": "446d53a70243102c0c87163b705e2691d1c8e6f14ac8bd91070930a7251e5aed",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/2_wide.jpg",
+"size": 448339,
+"sha256": "3bd25acce2787160731112a2fe060f44df853390eafede5fa4fcdcc511097d06",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/3_detail.jpg",
+"size": 469633,
+"sha256": "2fd29b46e2b0a0c082b982e1e0eb1ae9e2dd773b96b233e7d0f264701032ae28",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Detail.jpg",
+"size": 399062,
+"sha256": "599caedec24b91fcac1f10e50eb5c7928906fb4b25b5ab5fee462cba825d8cf5",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Entrance.jpg",
+"size": 406809,
+"sha256": "dff92b0acb925007bc3dd466eaaf14620707d67caf02eff43177065f6be58107",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Group.jpg",
+"size": 426106,
+"sha256": "61a112ed1dfd36425436976468d539ec5625b3a13b33a3324331a9228c802758",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 412014,
+"sha256": "d3f6f0a8354d4d146cc0802700ec08a9974ee3c23a75f86d5cb7f4c640e88be5",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 363251,
+"sha256": "d62ea9af1d1cea6acc46f3a8a796c2d49c8d67e3829e00a3d84e38ce3892ed63",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 475519,
+"sha256": "54ea1465b29d44272b9e6e84790dc4927aa37eb9d3770eaf95e8e57ad8e38352",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 287091,
+"sha256": "71a57e1a25e225b7a04e29911b7596bc66e7f0dcfb155c70c2222e16d752fb46",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 291211,
+"sha256": "4f8026e756c5448ecb0a6e87d2b6bc853ea83ca1adb953c51efab3e1b4c5583d",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 241582,
+"sha256": "d6e0c6141578720f8e06042b1f7256f9c74728d939850373eca258b4e9afa828",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/RF_Cam_Wide.jpg",
+"size": 442595,
+"sha256": "3f7d036a189e51488bd95a35c238902c9c899b92df8b768c8be76a34e7cb9a17",
+"parts": 0
+},
+{
+"path": "out/lot/clue_room/stills_final/stills.json",
+"size": 2005,
+"sha256": "a8b11fceeac491543ddf83101f42367efaec79dabb69dccb988cc33e3ca99785",
+"parts": 0
+}
+]
