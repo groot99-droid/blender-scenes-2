@@ -1,0 +1,43 @@
+00:00.738  blend            | Read blend: "/workspace/job/out/esc/stuffed-ones/upstairs-hall/refined.blend"
+00:01.665  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.388  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+03:17.575  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Fix_LampEnd.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_LampEnd in 196s
+03:23.203  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+06:48.941  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 211s
+06:54.410  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+09:26.915  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Story_02_ots.jpg'
+RENDERED RF_Cam_Story_02_ots in 158s
+09:32.288  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+12:10.473  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 164s
+12:16.632  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+15:28.154  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Story_04_dutch.jpg'
+RENDERED RF_Cam_Story_04_dutch in 198s
+SKIPPED RF_Cam_Story_05_high: fix: black stairwell, nothing to see below the second step
+15:32.168  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+18:44.991  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 197s
+18:50.697  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+21:53.796  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 189s
+SKIPPED a2_gerald: fix: no clear view
+SKIPPED a2_night_hall: fix: no clear view
+21:59.722  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+24:45.699  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/a4_night_sounds.jpg'
+RENDERED a4_night_sounds in 172s
+24:53.160  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+28:01.684  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/a4_sixty_knots.jpg'
+RENDERED a4_sixty_knots in 196s
+28:08.574  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+30:44.228  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/b8_the_door.jpg'
+RENDERED b8_the_door in 162s
+30:49.284  render           | Saved: '/tmp/cat_probe_0cmslook/probe.jpg'
+33:47.817  render           | Saved: '/workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final/c11_cupboard_shut.jpg'
+RENDERED c11_cupboard_shut in 184s
+CAT DONE /workspace/job/out/esc/stuffed-ones/upstairs-hall/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

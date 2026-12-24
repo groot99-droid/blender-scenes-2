@@ -1,0 +1,103 @@
+{
+ "cameras": {
+  "RF_Cam_Fix_LampEnd": {
+   "mean_luma": 0.7324,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.2953,
+   "dark_share": 0.0323,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_ots": {
+   "mean_luma": 0.3994,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.3392,
+   "dark_share": 0.0001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_dutch": {
+   "mean_luma": 0.1914,
+   "dark_share": 0.032,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_low": {
+   "mean_luma": 0.2058,
+   "dark_share": 0.0513,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.5094,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a4_night_sounds": {
+   "mean_luma": 0.5071,
+   "dark_share": 0.0001,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "a4_sixty_knots": {
+   "mean_luma": 0.2915,
+   "dark_share": 0.0042,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "b8_the_door": {
+   "mean_luma": 0.264,
+   "dark_share": 0.0037,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c11_cupboard_shut": {
+   "mean_luma": 0.127,
+   "dark_share": 0.0333,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: black stairwell, nothing to see below the second step"
+  },
+  "a2_gerald": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: no clear view"
+  },
+  "a2_night_hall": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: no clear view"
+  }
+ },
+ "warnings": []
+}
