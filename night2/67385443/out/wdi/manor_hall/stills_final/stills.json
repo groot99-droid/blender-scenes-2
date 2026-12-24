@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2786,
+   "dark_share": 0.0044,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2563,
+   "dark_share": 0.0618,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_ClockHall": {
+   "mean_luma": 0.2473,
+   "dark_share": 0.0685,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_EastWall": {
+   "mean_luma": 0.2169,
+   "dark_share": 0.0826,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2411,
+   "dark_share": 0.0417,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.3878,
+   "dark_share": 0.1849,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.3043,
+   "dark_share": 0.0793,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.1959,
+   "dark_share": 0.0827,
+   "exposure_added": 2.01,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_leading": {
+   "mean_luma": 0.2544,
+   "dark_share": 0.0269,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.1667,
+   "dark_share": 0.0455,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_reveal": {
+   "mean_luma": 0.3426,
+   "dark_share": 0.0115,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_low": {
+   "mean_luma": 0.2727,
+   "dark_share": 0.0198,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_10_dutch": {
+   "mean_luma": 0.2976,
+   "dark_share": 0.0239,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2332,
+   "dark_share": 0.0742,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: almost only floor; Story_05 shows the same prints"
+  },
+  "RF_Cam_Story_09_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: dark bare floor close-up"
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,116 @@
+[
+{
+"path": "out/wdi/manor_hall/logs/sheet.log",
+"size": 169,
+"sha256": "d9c82823605ac36be843e29f3b247fb3576cfdb73b47eda2280ee9c86bbc1d98",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/logs/stills_final.log",
+"size": 3720,
+"sha256": "0d297f42ce75adfb8577543cc057f70aa5599ac87ee7802de07556ba8b1f8b45",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/manor_hall.final.ok",
+"size": 70,
+"sha256": "a3b818c0f9dce506b896d151e21cef18fc27ecc85a14cb8034a3ad24b909c5b9",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/sheet.jpg",
+"size": 1401425,
+"sha256": "283473093f558aa6618a3e2dfe52f1d271beb22d177b5c50665d076b7871a0a4",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Detail.jpg",
+"size": 408896,
+"sha256": "98413e177a884f965db1d15871ef96602f569553dbbf3525c0fa089ce5781e5f",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Entrance.jpg",
+"size": 396333,
+"sha256": "2d4d4c92acb4c5e21855146910e32b7b8548a326236d0a35970d1090af53ab80",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Fix_ClockHall.jpg",
+"size": 367571,
+"sha256": "45acde1e35daf048b62d6c84e1711d839bc4ce5f8ca8180c26058596ace70992",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Fix_EastWall.jpg",
+"size": 305871,
+"sha256": "4dace9b3db07d4287b2b10351ed7b9a2296b284e23d6e82d9be0e080a88291ae",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Group.jpg",
+"size": 443223,
+"sha256": "9a24d2f58498408e2004aceaadece9ab3bcf3a756606841d16ea26fc12d7281d",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 230969,
+"sha256": "23f4d0f89e1728462d34ae5bd92ea25dc8b191bee59cb9180375b1979098a40c",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 313136,
+"sha256": "5a7c60b6b7863f20a30e903df95d5384abc925425bbeaef444e40517d3f4780d",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 252024,
+"sha256": "84fdcf8ba09f54f9f4c99990e671bd28db6f2eb7249d5a5d104d30bf62e5ccd9",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_05_leading.jpg",
+"size": 405251,
+"sha256": "f2df7538c3bd55f241ec3822524a6309fcb38a67e1dba05a1c15d9e83d5303cd",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 149838,
+"sha256": "5dc5affff37421ff256557d6a194484e5a7e8a51572dad74db67be3052bff2ac",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_07_reveal.jpg",
+"size": 270148,
+"sha256": "ff472a29c9046bb6f3da07ad92efe6e43e1b50123902e182cce03b1e583ed712",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 358874,
+"sha256": "aceefaedf67815af1e8a40f36f45f8cbdab8bddf6bb922194fc325d049abadec",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Story_10_dutch.jpg",
+"size": 412481,
+"sha256": "de7bcf1e72096622fccb055afbdccd7731f79e6ad9dba214c65390b3dec3a153",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/RF_Cam_Wide.jpg",
+"size": 382307,
+"sha256": "a667fb2a2c58322e28a6e7f19d964c22e722a4bf0c025a589f8fec683abcda5a",
+"parts": 0
+},
+{
+"path": "out/wdi/manor_hall/stills_final/stills.json",
+"size": 2365,
+"sha256": "efc92dc4717fb8f2cfe516ba5666765f05292770270a4e2ba6fe7922c51272e5",
+"parts": 0
+}
+]
