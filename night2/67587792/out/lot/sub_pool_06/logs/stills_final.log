@@ -1,0 +1,38 @@
+00:00.653  blend            | Read blend: "/workspace/job/out/lot/sub_pool_06/refined.blend"
+00:01.177  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.224  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+05:00.374  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 299s
+05:07.324  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+10:29.948  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 330s
+10:38.159  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+16:29.322  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Fix_Duck.jpg'
+RENDERED RF_Cam_Fix_Duck in 359s
+16:36.873  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+21:48.196  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Fix_EastRow.jpg'
+RENDERED RF_Cam_Fix_EastRow in 319s
+21:56.565  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+26:51.365  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 303s
+26:59.407  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+32:44.503  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 353s
+32:52.881  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+38:50.647  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 366s
+38:59.438  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+44:01.297  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 311s
+SKIPPED RF_Cam_Story_04_insert: fix: bare floor and the foot of a door
+44:09.687  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+50:05.222  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Story_05_leading.jpg'
+RENDERED RF_Cam_Story_05_leading in 364s
+50:12.867  render           | Saved: '/tmp/cat_probe_tpsezizk/probe.jpg'
+55:36.657  render           | Saved: '/workspace/job/out/lot/sub_pool_06/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 331s
+CAT DONE /workspace/job/out/lot/sub_pool_06/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
