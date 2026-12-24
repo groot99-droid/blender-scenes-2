@@ -1,0 +1,121 @@
+00:00.580  blend            | Read blend: "/workspace/job/out/wdi/sea_exit/built.blend"
+[rf    0s] built scene: 262 objects, 636397 triangles, 3 cameras
+[rf    0s] scene sea_exit (cave): map 18 x 10, 122 standing things, 3 still cameras
+[rf    0s] step ok: rubble
+[rf    0s] note: cave-biome woods scene: no trees or undergrowth added under the rock
+[rf    1s] step ok: cameras
+[rf    1s] view HM_StillCam: eye (-9.0, -25.5, 32.0), first hit 2.71 m (HM_Fog), open 2.5 m, inside volumes [], clip 0.08-900
+[rf    1s] view WDI_Cam_arch: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    1s] view WDI_Cam_se_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    1s] step ok: project views
+[rf    5s] interface: found 0 devices: 
+[rf    5s] storycam: plan: 3 shots (6 cameras kept: RF_Cam_Entrance, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_silhouette, RF_Cam_StoryW_04_establishing, RF_Cam_Wide)
+[rf    5s] storycam: set 133.4 x 166.4 x 28.4 m, exterior, floor -0.06; 8 doors, 0 entries, 5 lights, 0 lamps, 0 mirrors
+[rf    6s] storycam: placed 2 of 2 shots (11444 rays)
+[rf    6s] note: story: not placed: keel (rejected: pen 0.0 mm into , gap 1000.0 mm)
+[rf    6s] step ok: story
+[rf    6s] step ok: mist
+[rf    6s] note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks
+[rf    6s] project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_arch (moved or lens changed), WDI_Cam_se_overview (moved or lens changed)
+[rf    6s] checks: 11 cameras looked through, 0 re-aimed, 0 left out
+[rf    6s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+01:15:47 | INFO: Data are loaded, start creating Blender stuff
+01:15:47 | INFO: Blender create Mesh node 0
+01:15:47 | INFO: glTF import finished in 0.31s
+[rf    7s] prop RF_Fix_CliffSide_1: 1 objects from cliff_section.glb
+[rf    7s] patch 0 add_model 2 copies of prop cliff_section, 2.93 x 17.60 x 11.16 m: RF_Fix_CliffSide_1, RF_Fix_CliffSide_2
+[rf    7s] patch 1 add_model 1 copies of prop cliff_section, 1.33 x 8.00 x 5.07 m: RF_Fix_CliffBrow_1
+01:15:47 | INFO: Data are loaded, start creating Blender stuff
+01:15:47 | INFO: Blender create Mesh node Mesh_0
+01:15:48 | INFO: glTF import finished in 0.37s
+[rf    7s] prop RF_Fix_Post_1: 1 objects from Frozen_Lantern_Post.glb
+[rf    7s] patch 2 add_model 1 copies of prop Frozen_Lantern_Post, 1.46 x 1.50 x 3.20 m: RF_Fix_Post_1
+[rf    7s] patch 3 light_add RF_Fix_Light_PostLamp POINT 70
+01:15:48 | INFO: Data are loaded, start creating Blender stuff
+01:15:48 | INFO: Blender create Mesh node dinghy
+01:15:48 | INFO: glTF import finished in 0.38s
+[rf    8s] prop RF_Fix_Boat_1: 1 objects from dinghy.glb
+[rf    8s] patch 4 add_model 1 copies of prop lord-of-the-sea/dinghy, 3.87 x 2.48 x 1.55 m: RF_Fix_Boat_1
+01:15:48 | INFO: Data are loaded, start creating Blender stuff
+01:15:48 | INFO: Blender create Mesh node 0
+01:15:48 | INFO: glTF import finished in 0.07s
+[rf    8s] prop RF_Fix_Chest_1: 1 objects from kit_chest.glb
+[rf    8s] patch 5 add_model 1 copies of prop kit_chest, 1.11 x 0.98 x 0.63 m: RF_Fix_Chest_1
+01:15:48 | INFO: Data are loaded, start creating Blender stuff
+01:15:48 | INFO: Blender create Mesh node rope-coil
+01:15:49 | INFO: glTF import finished in 0.45s
+[rf    8s] prop RF_Fix_Rope_1: 1 objects from rope-coil.glb
+[rf    8s] patch 6 add_model 1 copies of prop lord-of-the-sea/rope-coil, 0.60 x 0.57 x 0.07 m: RF_Fix_Rope_1
+01:15:49 | INFO: Data are loaded, start creating Blender stuff
+01:15:49 | INFO: Blender create Mesh node 0
+01:15:49 | INFO: glTF import finished in 0.33s
+[rf    9s] prop RF_Fix_Crib_1: 1 objects from timber_crib.glb
+[rf    9s] patch 7 add_model 1 copies of prop timber_crib, 2.34 x 2.28 x 2.20 m: RF_Fix_Crib_1
+[rf    9s] patch 8 drop 4 of 4 objects stand: RF_Fix_Boat_1, RF_Fix_Chest_1, RF_Fix_Rope_1, RF_Fix_Crib_1
+01:15:49 | INFO: Data are loaded, start creating Blender stuff
+01:15:49 | INFO: Blender create Mesh node 0
+01:15:50 | INFO: glTF import finished in 0.26s
+[rf    9s] prop RF_Fix_Stores_1: 1 objects from crates_barrels.glb
+[rf    9s] patch 9 add_model 1 copies of prop crates_barrels, 1.80 x 1.34 x 1.23 m: RF_Fix_Stores_1
+01:15:50 | INFO: Data are loaded, start creating Blender stuff
+01:15:50 | INFO: Blender create Mesh node DiameterSmall.012
+01:15:50 | INFO: Blender create Mesh node Cylinder.014
+01:15:50 | INFO: Blender create Mesh node Plane.006
+01:15:50 | INFO: Blender create Mesh node DiameterSmall.004
+01:15:50 | INFO: glTF import finished in 0.08s
+[rf    9s] prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf   10s] patch 10 add_model 2 copies of prop wine_barrel_01, 0.81 x 0.82 x 0.95 m: RF_Fix_Barrel_1, RF_Fix_Barrel_2
+01:15:50 | INFO: Data are loaded, start creating Blender stuff
+01:15:50 | INFO: Blender create Mesh node Cube.006
+01:15:50 | INFO: Blender create Mesh node Cube.008
+01:15:50 | INFO: glTF import finished in 0.03s
+[rf   10s] prop RF_Fix_Crate_1: 2 objects from wooden_crate_02_1k.gltf
+[rf   10s] patch 11 add_model 2 copies of prop wooden_crate_02, 0.52 x 0.86 x 0.32 m: RF_Fix_Crate_1, RF_Fix_Crate_2
+01:15:50 | INFO: Data are loaded, start creating Blender stuff
+01:15:50 | INFO: Blender create Mesh node 0
+01:15:50 | INFO: glTF import finished in 0.17s
+[rf   10s] prop RF_Fix_Boulders_1: 1 objects from boulder_set.glb
+[rf   10s] patch 12 add_model 1 copies of prop boulder_set, 2.65 x 2.59 x 0.96 m: RF_Fix_Boulders_1
+01:15:50 | INFO: Data are loaded, start creating Blender stuff
+01:15:50 | INFO: Blender create Mesh node 0
+01:15:51 | INFO: glTF import finished in 0.27s
+[rf   10s] prop RF_Fix_Cart_1: 1 objects from ore_cart.glb
+[rf   10s] patch 13 add_model 1 copies of prop ore_cart, 1.87 x 1.33 x 1.07 m: RF_Fix_Cart_1
+01:15:51 | INFO: Data are loaded, start creating Blender stuff
+01:15:51 | INFO: Blender create Mesh node 0
+01:15:51 | INFO: glTF import finished in 0.30s
+[rf   11s] prop RF_Fix_Kegs_1: 1 objects from powder_kegs.glb
+[rf   11s] patch 14 add_model 1 copies of prop powder_kegs, 0.67 x 1.35 x 0.86 m: RF_Fix_Kegs_1
+[rf   11s] prop RF_Fix_Lantern_1: 2 objects from Lantern_01_1k.blend
+[rf   11s] patch 15 add_model 4 copies of prop Lantern_01, 0.18 x 0.16 x 0.36 m: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4
+[rf   11s] patch 16 drop 11 of 11 objects stand: RF_Fix_Stores_1, RF_Fix_Barrel_1, RF_Fix_Barrel_2, RF_Fix_Crate_1 and 7 more
+[rf   11s] patch 17 drop 1 of 1 objects stand: RF_Fix_Lantern_1
+[rf   11s] patch 18 light_add RF_Fix_Light_ChestLamp POINT 45
+[rf   11s] patch 19 light_add RF_Fix_Light_BoatLamp POINT 45
+[rf   11s] patch 20 light_add RF_Fix_Light_CartLamp POINT 45
+[rf   11s] patch 21 light_add RF_Fix_Light_DoorLamp POINT 45
+[rf   11s] patch 22 light_add RF_Fix_Light_CribLamp POINT 40
+[rf   11s] patch 23 light_add RF_Fix_Light_StoresLamp POINT 45
+[rf   11s] patch 24 light_add RF_Fix_Light_FillWest POINT 180
+[rf   11s] patch 25 light_add RF_Fix_Light_FillEast POINT 180
+[rf   11s] patch 26 light_set L_moon_pool_se.lt_moon
+[rf   11s] patch 27 light_set RF_Seaexit_L_Story_kickfill_StoryW_01_insert, RF_Seaexit_L_Story_kickfill_StoryW_02_insert
+[rf   11s] patch 28 camera_pose HM_StillCam: position 1 of 3 accepted
+[rf   11s] patch 29 camera_pose WDI_Cam_se_overview: position 1 of 3 accepted
+[rf   12s] patch 30 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf   12s] patch 31 camera_pose RF_Cam_Story_01_establishing: position 1 of 3 accepted
+[rf   12s] patch 32 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   12s] patch 33 camera_pose RF_Cam_Story_03_insert: position 1 of 3 accepted
+[rf   12s] patch 34 camera_pose FAILED: no clear view: position 1: RF_Fix_Boat_1_dinghy in the way at 3.08 of 4.02 m; position 2: RF_Fix_Boat_1_dinghy in the way at 3.10 of 4.02 m; position 3: RF_Fix_Boat_1_dinghy in the way at 3.03 of 3.99 m; RF_Cam_Story_04_insert is left where it was and its still is skipped
+[rf   12s] patch 35 camera_pose RF_Cam_Story_05_silhouette: position 1 of 3 accepted
+[rf   12s] patch 36 camera_pose RF_Cam_Story_06_low: position 1 of 3 accepted
+[rf   12s] patch sea_exit.json: 36 of 37 ops done, 1 failed
+[rf   12s] WARNING patch: op 34 (camera_pose): no clear view: position 1: RF_Fix_Boat_1_dinghy in the way at 3.08 of 4.02 m; position 2: RF_Fix_Boat_1_dinghy in the way at 3.10 of 4.02 m; position 3: RF_Fix_Boat_1_dinghy in the way at 3.03 of 3.99 m; RF_Cam_Story_04_insert is left where it was and its still is skipped
+Info: Packed 20 file(s)
+[rf   12s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/Lantern_01/Lantern_01_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf   12s] saved refined.blend: 636397 -> 637465 triangles, 21 objects added
+[rf   12s] REFINE OK sea_exit in 12s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
