@@ -1,0 +1,41 @@
+00:00.599  blend            | Read blend: "/workspace/job/out/itn/S0X_Apartment/refined.blend"
+00:01.195  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.355  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+01:14.574  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/AP_Cam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED AP_Cam in 73s
+01:16.899  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+02:26.914  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Fix_BedCorner.jpg'
+RENDERED RF_Cam_Fix_BedCorner in 72s
+02:29.159  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+03:34.854  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 68s
+03:37.217  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+04:59.810  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 85s
+05:02.234  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+06:10.358  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 71s
+06:12.218  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+07:17.438  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 67s
+07:19.522  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+08:08.429  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 51s
+08:10.621  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+09:17.324  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_08_low.jpg'
+RENDERED RF_Cam_Story_08_low in 69s
+09:19.139  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+10:33.491  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_70_accepted.jpg'
+RENDERED RF_Cam_Story_70_accepted in 76s
+10:35.916  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+11:36.299  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_71_flat.jpg'
+RENDERED RF_Cam_Story_71_flat in 63s
+11:38.618  render           | Saved: '/tmp/cat_probe_mq5lm_5p/probe.jpg'
+12:54.454  render           | Saved: '/workspace/job/out/itn/S0X_Apartment/stills_final/RF_Cam_Story_72_alarm.jpg'
+RENDERED RF_Cam_Story_72_alarm in 78s
+SKIPPED RF_Cam_Story_73_window: fix: near-black flat pane; Story_07 shows the same window better
+CAT DONE /workspace/job/out/itn/S0X_Apartment/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
