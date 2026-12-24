@@ -1,0 +1,146 @@
+[
+{
+"path": "out/wdi/forest/forest.final.ok",
+"size": 70,
+"sha256": "61df8430ffd8a22496c43281bc6f54d54308bd80b89bfcebb1804e7384576dc3",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/logs/sheet.log",
+"size": 165,
+"sha256": "658da53370883a277d665a332dd8b920104f5cbfca684ebe8bdc9c00662c5f09",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/logs/stills_final.log",
+"size": 4837,
+"sha256": "e928299fdec6764bce438302ca34b582a44ce4b5c4b68d6beffd2802854e6e8e",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/sheet.jpg",
+"size": 2495174,
+"sha256": "2f7a154ed0092f8175dd949d64687fc70414a74c7a343302f44c60646f2b701c",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Detail.jpg",
+"size": 328033,
+"sha256": "35b1c7f3804d1e8d003d94be1400e6e3fbed4f865bb39bfc1fb8fd6f4fc09241",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Entrance.jpg",
+"size": 369716,
+"sha256": "2586965d07a129ea7a03c0490ccd3559af42d6aa72936a6432969a2e701dfc92",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Group.jpg",
+"size": 485279,
+"sha256": "0794c755d8c29b8855b584d4bf9c8e3f089480d0120f715c00918328548bbb7e",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 575361,
+"sha256": "46825f2dd1bdb7769c11c117b21063a30930563bf483ce7f8c22170a1ae2e471",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 387070,
+"sha256": "f4d175daa4512990400b57dab699780c345f39b9340e24a2e94089df2cab0bc2",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_03_reveal.jpg",
+"size": 447183,
+"sha256": "8f5dc2ac74d00787921401578881c57188b98bc63a85c1a282e0daa4ef319d5a",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 381042,
+"sha256": "172868ee6fdb9971d470d0dd084fc23e731f7c3208bb5895cd099227f354e4a8",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 432462,
+"sha256": "3828d544b95b68bb0b1e762849efe7bdf2af049d3d7112870def19ebeb5cb0f8",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 272166,
+"sha256": "c9bbf0a5fd7f80403c871e59e9f85581ba1a294f3ed9eb01225b1f6c2d816de3",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_07_low.jpg",
+"size": 419911,
+"sha256": "16bd35ab4676be2422adb345a9f5f0fd2eb9adee806913331160f4fff8f5c660",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Story_09_dutch.jpg",
+"size": 434864,
+"sha256": "eed5001b173f31f589ba9a44aeb71bb7ab36d29a9da990bd0c48a34d2cf34e43",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/RF_Cam_Wide.jpg",
+"size": 454532,
+"sha256": "48e8902643781941b8d367daffb54205c409b17f746e515d0387f9977e283836",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_cross_trail_fork.jpg",
+"size": 479947,
+"sha256": "6c68cbd6a685caa8233ead601cf023db2800f69e34a94bb6b55d9ed453a8552b",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_fenwood_gate.jpg",
+"size": 376093,
+"sha256": "56d73c161575bc5164b008d7d54e003b104996b3560128c02a8a34ca37dfeac7",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_gate_clearing.jpg",
+"size": 528149,
+"sha256": "4815103ed7c4374dd196127969e9e772c80950aa01ff9501c1183d555b5387c6",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_last_lantern.jpg",
+"size": 543655,
+"sha256": "665a5681c135595a33ffe64b79d6142a0bea5a5ec87575db766ade50dd7dddfa",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_overview.jpg",
+"size": 358983,
+"sha256": "6d083732457ab29a590f73d0718fb5da6eeab02b11d0c8b710751cecc8fc437f",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_overview_map.jpg",
+"size": 370385,
+"sha256": "95ba7d07bf5c55d0a7670d880ce3d1f9981952a26eac92731bbab58c95513adb",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/WDI_Cam_tin_gallery_mouth.jpg",
+"size": 410751,
+"sha256": "e89a2a4aaf0b22d8d55975ea0146c27327204b98b36ba896d9db49d8e809c3fe",
+"parts": 0
+},
+{
+"path": "out/wdi/forest/stills_final/stills.json",
+"size": 2990,
+"sha256": "d6f74d8399527b8a102c6290d0695aca70329a77188d8ecee3bc0c0dd7d4e9c7",
+"parts": 0
+}
+]
