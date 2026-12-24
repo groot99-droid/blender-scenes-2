@@ -1,0 +1,37 @@
+00:00.634  blend            | Read blend: "/workspace/job/out/esc/heartstream/narrow-vessel/refined.blend"
+00:01.171  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.177  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+06:54.695  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 414s
+06:57.456  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+12:02.322  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 308s
+12:04.697  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+17:44.216  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Fix_Deep.jpg'
+RENDERED RF_Cam_Fix_Deep in 342s
+17:47.949  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+23:43.164  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Fix_LookBack.jpg'
+RENDERED RF_Cam_Fix_LookBack in 359s
+23:46.341  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+29:43.091  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 360s
+29:46.249  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+36:00.527  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Story_01_insert.jpg'
+RENDERED RF_Cam_Story_01_insert in 377s
+36:03.402  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+42:14.236  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Story_02_high.jpg'
+RENDERED RF_Cam_Story_02_high in 374s
+42:17.162  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+48:26.160  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 372s
+48:29.398  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+54:57.662  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/s3_vessel.jpg'
+RENDERED s3_vessel in 391s
+55:00.654  render           | Saved: '/tmp/cat_probe_i6mf82__/probe.jpg'
+01:01:30.926  render           | Saved: '/workspace/job/out/esc/heartstream/narrow-vessel/stills_final/s3_vessel_open.jpg'
+RENDERED s3_vessel_open in 393s
+CAT DONE /workspace/job/out/esc/heartstream/narrow-vessel/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

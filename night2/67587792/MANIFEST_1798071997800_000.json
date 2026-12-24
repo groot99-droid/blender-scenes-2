@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/heartstream/narrow-vessel/logs/sheet.log",
+"size": 184,
+"sha256": "e7b02acee2aa895b1f447ce4e120b2c3e311927e4c2177a7e2bdec0d8caa7fc8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/logs/stills_final.log",
+"size": 2671,
+"sha256": "0140638ed57e7f268540c98054b97887f2b88414f262941483bb9030333adba6",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/narrow-vessel.final.ok",
+"size": 70,
+"sha256": "d7b5e8fc56b80544534ded39d48fb765b1043f9d54094c7761ca1afd51ec4e6f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/sheet.jpg",
+"size": 1142503,
+"sha256": "ef130b3339fbf9c007ad577091364422b8b1be50c0901eb9a41538ee2d8cf923",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Detail.jpg",
+"size": 318917,
+"sha256": "069b1a2194da3d41ef9a7fda9799d4dc430be3383109597d4f969302eded3233",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Entrance.jpg",
+"size": 469128,
+"sha256": "a29088d25a02254930f5fe7c3ab3f85a7b2658901cdef15126d5b1dae5353271",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Fix_Deep.jpg",
+"size": 423522,
+"sha256": "5094b5f00d92bd5515335eb99f30c169f4dceb487e1188cabb5f48df949231fa",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Fix_LookBack.jpg",
+"size": 400835,
+"sha256": "f1bdf7a9db591c29976c240b4f9ee0daf7116729e66a8a57550081637c623476",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Group.jpg",
+"size": 498401,
+"sha256": "b5b51c018dbbf8bb0ef64ea2ed3e8de39518a0ff46fb5882db4b1bbe87023077",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 249609,
+"sha256": "da25e23f29e607527c153c2d2671b273205d4b870646e915a00c94221c20fb1b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 232307,
+"sha256": "b4711115e89d4bf1ff57b6a126d58301a2d4fe45ef878ad8914895ac8ba55a4b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/RF_Cam_Wide.jpg",
+"size": 404644,
+"sha256": "b2fcb8cab20800758c8190af47105fc03ddf9d88a975d9257dbe6517003b32f0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/s3_vessel.jpg",
+"size": 469838,
+"sha256": "9a31d2d341079e33a21e364eebe673659815752e76a74025efb747edcb1b3316",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/s3_vessel_open.jpg",
+"size": 471534,
+"sha256": "f6e42fb126ded1e956b0779c116f5a8a4447a3ee5e0cadece203bc5679b3a66e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/narrow-vessel/stills_final/stills.json",
+"size": 1406,
+"sha256": "9403c36102b25014538cf9239ff516399fe5cf844ddd97ae0b5db028925788f3",
+"parts": 0
+}
+]
