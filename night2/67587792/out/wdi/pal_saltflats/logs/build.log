@@ -1,0 +1,14 @@
+00:00.925  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+PAL [    0.3s] start pal_saltflats
+PAL [   11.5s] ground
+00:54.908  reports          | ERROR Unable to pack file, source path '/workspace/job/fonts/Cinzel[wght].ttf' not found
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+PAL font missing /workspace/job/fonts/Cinzel[wght].ttf Error: Cannot read '/workspace/job/fonts/Cinzel[wght].ttf': No such file or directory
+
+PAL [   54.6s] props
+PAL [   55.2s] built 213 objects, 1,329,988 tris in 55s
+Info: Saved as "refined.blend"
+PAL [   55.4s] saved /workspace/job/out/wdi/pal_saltflats/refined.blend
+PAL [   55.4s] done
+
+Blender quit

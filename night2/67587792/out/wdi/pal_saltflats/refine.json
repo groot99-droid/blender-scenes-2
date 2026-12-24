@@ -1,0 +1,32 @@
+{
+ "status": "ok",
+ "project": "wdi",
+ "family": "port_au_levain",
+ "scene": "pal_saltflats",
+ "notes": [
+  "refine.json written by pal_job.sh: this builder writes none"
+ ],
+ "script": "/workspace/job/refine/wdi/port_au_levain/build_pal_saltflats.py",
+ "warnings": [],
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/pal_saltflats.json",
+  "ops": 37,
+  "done": 37,
+  "failed": [],
+  "notes": [
+   "op 7: 3 objects that were not named share these meshes and change too: RF_Fix_Gallery_1, RF_Fix_LanternSill_1, RF_Fix_TowerRound_1"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Fix_Hut",
+   "RF_Cam_Story_01_last_of_the_light",
+   "RF_Cam_Story_02_her_husband_s_rake",
+   "RF_Cam_Story_03_brine",
+   "RF_Cam_Story_04_the_tide_pools",
+   "RF_Cam_Story_05_kelp_trails",
+   "RF_Cam_Story_06_two_sets_or_one",
+   "RF_Cam_Story_07_the_shuttered_lantern",
+   "RF_Cam_Story_08_edge_of_the_beam"
+  ],
+  "seconds": 8.1
+ }
+}
