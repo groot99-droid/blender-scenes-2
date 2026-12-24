@@ -1,0 +1,104 @@
+[
+{
+"path": "out/lot/maze_06/logs/sheet.log",
+"size": 166,
+"sha256": "345e38ea1d6bf46782f92d76c004aa73946f02b074329b08507f0cdaf2ca9af7",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/logs/stills_final.log",
+"size": 3299,
+"sha256": "46e9cb794f59ac9a6818924a35ea59dfc0c04d4f24a56400d0cc7860f1aa0ab2",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/maze_06.final.ok",
+"size": 70,
+"sha256": "5ad7cf52cbfffb20d4094f420476ff6c41cb9bd57dcb10f8973360c967aa0545",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/sheet.jpg",
+"size": 1088167,
+"sha256": "776b2a2b023f009119845f6c9f737b2f3588feabf76d330e7d1a93df19dd4182",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/1_arrival.jpg",
+"size": 358630,
+"sha256": "8adbf133d1334089968fb7debec628cdb61710750db6032865b01cde2997c82c",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/3_detail.jpg",
+"size": 324077,
+"sha256": "8d3c9f5c1441daf8cb54f686a9669c7501632da4d81bd7603a5ccd9e6cf1ae96",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Entrance.jpg",
+"size": 323828,
+"sha256": "2a9c7e19626a5d501437b98a940c577fd7a85f367693355e410e26ad288fb2d3",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Fix_GuestRoom.jpg",
+"size": 339930,
+"sha256": "d7aa6d45feec84b685f03a628735a32026c2a7e0eba83958f9987ecb7fbae1eb",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Fix_GuestRoomSide.jpg",
+"size": 353877,
+"sha256": "0415cc4bb9060709a6e3e3dd18f99b0a3e63ced09f7dd8806b5fd56dbe9863ce",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Fix_LuggageNook.jpg",
+"size": 416343,
+"sha256": "fbdcb2a66d182450af68dbdf0fcb3af00c75df5b5f1c58b2a3901225df5109b3",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Fix_MaidsTrolley.jpg",
+"size": 338118,
+"sha256": "bc5361bd8964936ad60430f0744b6f6b89452e3fd12380a0f5e07465797451ef",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 376926,
+"sha256": "7824df7069165bb95094458051654c3279fd0ce1c2ca013b97233a512def25bd",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 287693,
+"sha256": "35e90f1f8a181a3da5f5bc3513e5515111c9e09f5e4cbee80cb064e98cc908b8",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 310943,
+"sha256": "2acf066ab4b7c04fe2a259eaf059d8fe54771ac1f3f0a36c18c80b956f3601af",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 197672,
+"sha256": "617c46c0e8833a83614d2519daf8c795c2cbeab3c6b82cf0735877a485af3839",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/RF_Cam_Wide.jpg",
+"size": 362228,
+"sha256": "9a3f4625f5c6e83ed3119cd99eb5033cb0542abca34eb186b1967e1e0a726561",
+"parts": 0
+},
+{
+"path": "out/lot/maze_06/stills_final/stills.json",
+"size": 2701,
+"sha256": "36bffad08b9336ce57ae37116929d8aa96f7355eb036809cf6b498da270c1fe2",
+"parts": 0
+}
+]

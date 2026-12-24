@@ -1,0 +1,49 @@
+00:00.604  blend            | Read blend: "/workspace/job/out/lot/maze_06/refined.blend"
+00:01.158  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:15.827  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+01:53.728  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 113s
+SKIPPED 2_wide: cutaway camera above the roof, and the roof is on
+02:07.569  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+03:49.522  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/3_detail.jpg'
+RENDERED 3_detail in 116s
+SKIPPED RF_Cam_Detail: fix: only bare wall or floor
+03:58.520  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+05:41.894  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 112s
+05:55.372  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+07:54.481  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Fix_GuestRoom.jpg'
+RENDERED RF_Cam_Fix_GuestRoom in 133s
+08:08.369  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+09:54.741  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Fix_GuestRoomSide.jpg'
+RENDERED RF_Cam_Fix_GuestRoomSide in 120s
+10:09.768  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+12:07.314  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Fix_LuggageNook.jpg'
+RENDERED RF_Cam_Fix_LuggageNook in 133s
+12:21.990  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+13:57.304  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Fix_MaidsTrolley.jpg'
+RENDERED RF_Cam_Fix_MaidsTrolley in 110s
+14:08.148  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+15:43.481  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 106s
+15:52.306  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+17:20.041  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 97s
+17:29.803  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+19:07.082  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 107s
+SKIPPED RF_Cam_Story_04_high: fix: only bare wall or floor
+SKIPPED RF_Cam_Story_05_insert: fix: only bare wall or floor
+19:17.953  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+20:20.801  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 74s
+SKIPPED RF_Cam_Story_07_ots: fix: only bare wall or floor
+20:32.083  render           | Saved: '/tmp/cat_probe_xi7ztpix/probe.jpg'
+22:47.741  render           | Saved: '/workspace/job/out/lot/maze_06/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 147s
+SKIPPED plan: fix: looks down on the closed roof
+CAT DONE /workspace/job/out/lot/maze_06/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
