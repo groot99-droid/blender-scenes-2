@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_north/logs/sheet.log",
+"size": 169,
+"sha256": "6abb7e3a964531db010814a3803acf97d434c86f6717c075c59c289f3c2feafc",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/logs/stills_final.log",
+"size": 2241,
+"sha256": "1c5936e0b77c4716796cbfaefb18dd7c62be25ffeac732afc2422719d04ddae0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/sheet.jpg",
+"size": 1134980,
+"sha256": "cf93a39df54747c3751d1a09b4e8bf4e3396d820a80c378831e3426a5a7c2460",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Detail.jpg",
+"size": 707745,
+"sha256": "bf14b0145e8ed3bc795be7667b6e3e6520de9b1d95b2c6f6bf20512f0260ea69",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Entrance.jpg",
+"size": 583616,
+"sha256": "55fc6142812b35f0a60f74fe301a50e3cbcfbdd0f85a26e05ae3c534461b16b9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Group.jpg",
+"size": 615075,
+"sha256": "2fb8b17b65a2e8ac34b8db2af2a3a3e56a8451cd9479a5961fe77319b7923803",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 563442,
+"sha256": "00426add1be2c9c4e335aed5224da42c9017a91d71fbf1fd998e500f84aaf35e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Story_02_leading.jpg",
+"size": 519482,
+"sha256": "5db98c2355f88b12ffa29ca019e447e7490b1fa0c744c336d2350051ead91779",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 597907,
+"sha256": "17605b4300eaa69b5e7d265d90951358667e9d67b8b91cc61d035020a6c70ae0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Story_04_ots.jpg",
+"size": 435348,
+"sha256": "58ad5c4541792a623eae4d3f6441842124c1a4ed11d61026e2a5e78864dd792d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/RF_Cam_Wide.jpg",
+"size": 499257,
+"sha256": "c30608dd01b779ac6270de679fc2554c16f25e3f8c1904662cb6a5efe57ae19e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/stills_final/stills.json",
+"size": 1153,
+"sha256": "b873e661fc800671bf6aea2e997295747f4a23e9e5b388c913f489437c309121",
+"parts": 0
+},
+{
+"path": "out/wdi/under_north/under_north.final.ok",
+"size": 69,
+"sha256": "5c51dc2bc942e1bf1310c687ea18436fdc942019f6bdc4f74367c855e6ca09e6",
+"parts": 0
+}
+]
