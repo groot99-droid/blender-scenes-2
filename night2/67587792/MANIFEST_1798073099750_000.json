@@ -1,0 +1,104 @@
+[
+{
+"path": "out/esc/man-eater/boiler-room/boiler-room.final.ok",
+"size": 70,
+"sha256": "30e1af5c2dab091aa2f0a4a96313bd088c2854eadd4aa53052b2886b1f766ea1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/logs/sheet.log",
+"size": 180,
+"sha256": "119582954df679c06c9a84d4de3d465d92a113ce9efa195d4627153c443c89f1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/logs/stills_final.log",
+"size": 3224,
+"sha256": "4344fe935e94979d9c37b5af90eaa4a97aaaa9e958a3d37dae8edc7d0cc70513",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/sheet.jpg",
+"size": 1378905,
+"sha256": "3184ed96f3220586b94c43216c6514dc87b0b7b2c9f2d6cfc15770baa0e96097",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Detail.jpg",
+"size": 362163,
+"sha256": "9a67a0157f20b19fb47dc864a33fd7959fcc4e3f36f1721799797392671c41a8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Entrance.jpg",
+"size": 396017,
+"sha256": "83f596e0191f02a67c09ab6ba53e2d00162dd3ec9eb2d3672ee675475d542937",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Fix_DutyDesk.jpg",
+"size": 373556,
+"sha256": "97a5fa19d2231c4e19880ca78211d1ade71b5688c264046781d22defb32a4064",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 446207,
+"sha256": "d27bf281c5bb7f36bbd3142f44202a25c1d451d2257da36d6a2b070a3ccb09f1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 390909,
+"sha256": "ff255add0b353d67635553d880a7eab93e68460ddd437520bb2e036d184d412d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 395909,
+"sha256": "610ffcb96fb5108ca975fa092ecbe5275a118c0266fa3ca7a7ba88e27ba6a5b8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 399879,
+"sha256": "daa1ef3fc4573f8f99508ab53b3b511fb05a476456301f90246c8beaa46d7618",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 404568,
+"sha256": "429711d116b00d306ef93c6f601aa3ad77d11d5d8916098314d640c43c34f06c",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 494191,
+"sha256": "995e02e4d74e2f5eac010d36c1115061fd5955bc9bca01c5d3a8a79034380fe6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 122907,
+"sha256": "f9e631745895580fd6ad6eea6b42ee7f40eb7bc9d585d8883bbf51b88b18c34a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_08_ots.jpg",
+"size": 760881,
+"sha256": "512469aafc813be1e389a481627caf5e6b304bc381c3a118e6ec0667aede4a23",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/RF_Cam_Wide.jpg",
+"size": 430117,
+"sha256": "8887aac409c10edb1ae4264df9bd3841b2990c4edf1d5788724d32b5a3f4fc35",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/boiler-room/stills_final/stills.json",
+"size": 1892,
+"sha256": "236e981767b2c200bf115394f64ce19323ba78e0a637c1a64b9c63e8119120d8",
+"parts": 0
+}
+]

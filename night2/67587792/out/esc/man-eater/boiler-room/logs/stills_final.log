@@ -1,0 +1,44 @@
+00:00.612  blend            | Read blend: "/workspace/job/out/esc/man-eater/boiler-room/refined.blend"
+00:02.375  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.768  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+01:16.997  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 75s
+01:24.404  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+02:32.304  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 75s
+02:38.893  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+03:31.427  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Fix_DutyDesk.jpg'
+RENDERED RF_Cam_Fix_DutyDesk in 59s
+03:38.376  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+04:59.614  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 88s
+05:06.177  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+06:26.708  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 87s
+06:32.815  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+07:44.157  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 77s
+07:50.895  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+09:35.711  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 112s
+09:43.340  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+10:55.496  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 80s
+11:02.187  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+12:22.434  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 87s
+12:29.025  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+14:10.830  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 108s
+14:17.575  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+15:55.842  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Story_08_ots.jpg'
+RENDERED RF_Cam_Story_08_ots in 105s
+16:02.520  render           | Saved: '/tmp/cat_probe_y26gwllz/probe.jpg'
+17:22.861  render           | Saved: '/workspace/job/out/esc/man-eater/boiler-room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 87s
+SKIPPED d4_duty_boiler: fix: same frame as RF_Cam_Entrance
+CAT DONE /workspace/job/out/esc/man-eater/boiler-room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
