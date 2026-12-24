@@ -1,0 +1,85 @@
+00:00.577  blend            | Read blend: "/workspace/job/out/wdi/outskirts_sawmill/refined.blend"
+00:04.424  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.789  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+02:16.794  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 132s
+02:20.874  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+04:34.056  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Approach.jpg'
+RENDERED RF_Cam_Approach in 137s
+04:35.776  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+07:32.006  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Door.jpg'
+RENDERED RF_Cam_Door in 178s
+07:35.941  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+10:26.740  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Hero.jpg'
+RENDERED RF_Cam_Hero in 175s
+10:30.666  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+14:15.619  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Reverse.jpg'
+RENDERED RF_Cam_Reverse in 229s
+14:18.900  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+16:58.917  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_SawBay.jpg'
+RENDERED RF_Cam_SawBay in 163s
+17:02.148  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+18:45.428  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 107s
+18:49.057  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+21:46.980  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 182s
+21:51.330  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+23:51.135  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 124s
+23:52.828  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+25:36.698  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 106s
+25:38.403  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+26:46.204  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 69s
+26:47.720  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+27:38.274  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_aerial_east.jpg'
+RENDERED WDI_Cam_aerial_east in 52s
+27:40.103  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+28:30.837  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_aerial_west.jpg'
+RENDERED WDI_Cam_aerial_west in 53s
+28:32.626  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+28:52.775  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_crypt.jpg'
+RENDERED WDI_Cam_crypt in 22s
+28:54.200  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+29:45.767  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_dark_mass_chapel.jpg'
+RENDERED WDI_Cam_dark_mass_chapel in 53s
+29:47.274  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+30:36.837  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hermit.jpg'
+RENDERED WDI_Cam_hermit in 51s
+30:38.403  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+31:59.444  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hideout_close.jpg'
+RENDERED WDI_Cam_hideout_close in 83s
+32:00.911  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+32:24.597  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hideout_far.jpg'
+RENDERED WDI_Cam_hideout_far in 25s
+32:25.903  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+32:32.321  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_mill_front.jpg'
+RENDERED WDI_Cam_mill_front in 8s
+32:33.805  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+33:45.735  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_mill_wide.jpg'
+RENDERED WDI_Cam_mill_wide in 73s
+33:47.326  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+34:59.944  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_railyard.jpg'
+RENDERED WDI_Cam_railyard in 74s
+35:01.445  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+35:30.780  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_station_street.jpg'
+RENDERED WDI_Cam_station_street in 31s
+35:33.357  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+36:15.702  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_trapper.jpg'
+RENDERED WDI_Cam_trapper in 45s
+36:17.222  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+37:09.841  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_trestle.jpg'
+RENDERED WDI_Cam_trestle in 54s
+37:11.518  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+37:56.248  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_union_hall.jpg'
+RENDERED WDI_Cam_union_hall in 46s
+37:57.859  render           | Saved: '/tmp/cat_probe_vubhzg3f/probe.jpg'
+38:39.041  render           | Saved: '/workspace/job/out/wdi/outskirts_sawmill/stills_final/WDI_Cam_waystation.jpg'
+RENDERED WDI_Cam_waystation in 43s
+CAT DONE /workspace/job/out/wdi/outskirts_sawmill/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

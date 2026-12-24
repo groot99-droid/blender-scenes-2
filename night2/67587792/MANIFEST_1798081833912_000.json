@@ -1,0 +1,188 @@
+[
+{
+"path": "out/wdi/outskirts_sawmill/logs/sheet.log",
+"size": 176,
+"sha256": "028455aeebfd80d9c77228d2bed19adab7d6da0aac7d1ac198824c51bba017c3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/logs/stills_final.log",
+"size": 6175,
+"sha256": "3839854b084e78d6509bb5a034ada67e0357d81d1cc41166e5c102b498abb3df",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/outskirts_sawmill.final.ok",
+"size": 70,
+"sha256": "d4a901ec1663e4b82d524628ee5a9a182978661c2079663708949e1f611d7ff7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/sheet.jpg",
+"size": 2421075,
+"sha256": "5c7d0477f002c745d20ae3cc55d880217af7f9b77b1a6e0d430869cf3ee63626",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/HM_StillCam.jpg",
+"size": 392708,
+"sha256": "490ae3ef228b1acff27fa03afca1e1fb8c6064ef56f29738b1f002a1e44feef7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Approach.jpg",
+"size": 196729,
+"sha256": "4bb16bbb7211a59b7d1d644b8b14c664be4cadad162e46e6fef9900e65f6903f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Door.jpg",
+"size": 309066,
+"sha256": "bf00215f922850914b3c4d76e5c04e03b44d69c6834e6471d1f6f73a43afca50",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Hero.jpg",
+"size": 273335,
+"sha256": "a4ba90fb51ce24dd529ca2b8cbab2abf00ca92a96ad7725262bfcf1a1a742e91",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Reverse.jpg",
+"size": 383979,
+"sha256": "229c1b488cc839623f7c53bbd2f577571f641fa081f0fbe85f6235bdeb7753c4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_SawBay.jpg",
+"size": 318573,
+"sha256": "6b1e2aeaad498dc0bd19d2212919c98556890230b8262daac8e858b3ce7f5bc5",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 429476,
+"sha256": "79083e3f2ffdbe32445a6aab4bbbbb119c1ddaba9dfa0b8060fb48f3541bee70",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 243498,
+"sha256": "2e897459ea2d649b13805ee27edecff49c0f688009792acbca03e3f4a5aa3c0c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 382896,
+"sha256": "a6075caaca2d3fc823fca473a4d241e37d939d7ad7de9e202775d72f562719b4",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 370688,
+"sha256": "f3287c1646e9998abe3083a650ad3a248bd596220fef6e614359b415cf8ea114",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/RF_Cam_Wide.jpg",
+"size": 322239,
+"sha256": "50e409f8b21175ab23a362e8d663f83f69596132f1f8f52201355dda6e7dcef2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_aerial_east.jpg",
+"size": 334919,
+"sha256": "c947313f4410a0c2a84c39a89ba9c1e105619706c78976c9c8e9b11c97eb3739",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_aerial_west.jpg",
+"size": 334998,
+"sha256": "128ee3d8b5744f47d36059a33c3ba84602e18c500c8010ded054581f56757387",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_crypt.jpg",
+"size": 215023,
+"sha256": "a823a3b1b621f2d2647a1bae5448d15e2f922ae33e1feca207eaf1676864394e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_dark_mass_chapel.jpg",
+"size": 325224,
+"sha256": "dbff71c06b82f53014dd760dab9f51bdfb4bfecc402964964b421102490d2823",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hermit.jpg",
+"size": 323282,
+"sha256": "d5a0d23a20cbc74f23fefc801b50b8bf2ca0a5470ae6c65014b56d13c9544361",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hideout_close.jpg",
+"size": 495748,
+"sha256": "0e994518d4c61f43938ffdcac3c6e9d59b0b9e23173c0a2d296eb67d67c9d469",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_hideout_far.jpg",
+"size": 360859,
+"sha256": "ace9292f44b73b72ad124cf1ac67f1db72c29da23c8fdfba54616dd524979d04",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_mill_front.jpg",
+"size": 94244,
+"sha256": "151a098b00854659a268cf03e4461264210732b10da3fdbb5bb2f4ae7c0dcb18",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_mill_wide.jpg",
+"size": 339174,
+"sha256": "a27374b0e08c5f583bdf4115b25034a7f367e752523ac98d03157faf14a215f7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_railyard.jpg",
+"size": 480258,
+"sha256": "a827caf1536c915764eb2fc13bd234c3b78e6444a0984dbe0b835af10e905e10",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_station_street.jpg",
+"size": 368570,
+"sha256": "b9a9f47b5a92790d96f58e34a55bd5eb8e47510f2e16ab9cace22f01d417718d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_trapper.jpg",
+"size": 242608,
+"sha256": "dc58230f6ad0d286128677d218b98ab216e50a158383b4c03862bafeb5a83ee8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_trestle.jpg",
+"size": 340024,
+"sha256": "6544efb8e20873f4ede781e32d94ef3f7169e448702381f847ddf3ea2eabc2a5",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_union_hall.jpg",
+"size": 429327,
+"sha256": "fa454e5d5af90db32c2763ed781b26e013114ef158c63976a560b36d3b4d1411",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/WDI_Cam_waystation.jpg",
+"size": 468864,
+"sha256": "9039b0835ed1233470a152156aa8b3f0f1a5a766d86a51ab58d0a9bf1485f071",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_sawmill/stills_final/stills.json",
+"size": 3602,
+"sha256": "501a0c3ba8476c153fa51e89a787744b4aa54ad2559f3175ff24032ee9d77903",
+"parts": 0
+}
+]
