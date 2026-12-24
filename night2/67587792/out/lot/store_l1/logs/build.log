@@ -1,0 +1,5 @@
+STORE_SPLIT store_l1 <- L1 553 objects, 24 CCTV cameras dropped []
+lot.sh: store_l1 from /workspace/job/src/lot/store_master/scenes/store_l1.blend (worktree store_master), 70 threads
+LOT_BUILD store_l1: 557 objects, 0 Art meshes, 65 COL_, 0 lights, 0 cameras, greybox False, relinked 0, packed 0, missing 0
+LOT_BUILD saved /workspace/job/out/lot/store_l1/built.blend
+lot.sh: wrote /workspace/job/out/lot/store_l1/built.blend (40642649 bytes), /workspace/job/out/lot/store_l1/built_layout.json, /workspace/job/out/lot/store_l1/build.json
