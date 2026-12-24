@@ -1,0 +1,26 @@
+[
+{
+"path": "out/lot/store_b1/cast.blend",
+"size": 181867437,
+"sha256": "c4d2fa89c793a31475ac1dc6ba7183dfa27c86a8d83f458a9149076bf7b4ba42",
+"parts": 2
+},
+{
+"path": "out/lot/store_b1/cast.json",
+"size": 1884,
+"sha256": "dea6e6d7dad80c054563eda5b47c7a76e6bc4cadb6032d9d66d8c04e95677aaa",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/cast.log",
+"size": 137412,
+"sha256": "afb742184c9d5ca51a05827902cca5313608fed48d0fc8641894b26ef8d6ed21",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/store_b1.cast.ok",
+"size": 89,
+"sha256": "98793263908f9bdb960d55bbe7b22a4f062de10dd276a0a912bcebcee8810f5e",
+"parts": 0
+}
+]
