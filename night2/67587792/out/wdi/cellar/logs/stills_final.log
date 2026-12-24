@@ -1,0 +1,42 @@
+00:00.894  blend            | Read blend: "/workspace/job/out/wdi/cellar/refined.blend"
+00:05.778  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:19.195  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+02:02.312  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 117s
+02:10.656  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+03:31.684  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 89s
+03:40.967  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+05:24.214  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Fix_NorthAisle.jpg'
+RENDERED RF_Cam_Fix_NorthAisle in 113s
+05:31.527  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+07:01.172  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Fix_SouthAisle.jpg'
+RENDERED RF_Cam_Fix_SouthAisle in 97s
+07:08.592  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+08:34.369  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 93s
+08:42.254  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+10:20.399  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 106s
+10:28.257  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+12:09.689  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 109s
+12:18.313  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+14:11.828  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 122s
+SKIPPED RF_Cam_Story_04_insert: fix: close-ups of a bare chalk cylinder and a plain stone block
+14:19.379  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+15:59.572  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 108s
+16:08.320  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+17:43.824  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Story_06_dutch.jpg'
+RENDERED RF_Cam_Story_06_dutch in 104s
+SKIPPED RF_Cam_Story_07_insert: fix: close-ups of a bare chalk cylinder and a plain stone block
+17:50.985  render           | Saved: '/tmp/cat_probe_ajahicpq/probe.jpg'
+19:16.285  render           | Saved: '/workspace/job/out/wdi/cellar/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 92s
+CAT DONE /workspace/job/out/wdi/cellar/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
