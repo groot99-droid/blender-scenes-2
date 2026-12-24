@@ -1,0 +1,463 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "cave_gallery",
+ "tag": "cave_gallery",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/cave_gallery/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 03:32:44",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 6.5,
+  "measure_after": 0.1,
+  "checks": 2.0,
+  "patch": 2.2,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 11.3
+ },
+ "tris_before": {
+  "objects": 473,
+  "tris": 2254654,
+  "tris_with_instances": 2254654
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "rubble at the foot of the rock along the walk: 312 stones (instanced)",
+    "objects": 8
+   },
+   {
+    "what": "view WDI_Cam_collapse_crib: shut in by HM_StopeMist at 2.32 m; moved 2.0 m to an open eye, same aim"
+   },
+   {
+    "what": "view WDI_Cam_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/cave_gallery.json at (9.75, -32.25, 62.0)"
+   },
+   {
+    "what": "story round: 1 lore props placed and contact-checked (<= 5 mm), 0 period devices, 4 story cameras",
+    "objects": 6
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_collapse_crib, WDI_Cam_engine_shaft, WDI_Cam_entry_north, WDI_Cam_ore_chamber, WDI_Cam_overview, WDI_Cam_stope",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     0.75,
+     -19.75,
+     1.61
+    ],
+    "target": [
+     0.75,
+     -7.75,
+     1.321
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     26.25,
+     9.75,
+     2.569
+    ],
+    "target": [
+     1.85,
+     2.657,
+     0.917
+    ],
+    "lens": 18.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     -0.446,
+     8.2,
+     1.337
+    ],
+    "target": [
+     1.85,
+     2.657,
+     0.417
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     -2.548,
+     -6.805,
+     1.635
+    ],
+    "target": [
+     3.192,
+     7.053,
+     1.369
+    ],
+    "lens": 24.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Cavegallery_L_Story_kickfill_StoryW_01_insert",
+    "watts": 1.5,
+    "at": [
+     -6.208,
+     15.771,
+     0.472
+    ]
+   },
+   {
+    "name": "RF_Cavegallery_L_Story_kickfill_StoryW_03_insert",
+    "watts": 1.5,
+    "at": [
+     0.395,
+     15.499,
+     12.361
+    ]
+   }
+  ],
+  "notes": [
+   "cave-biome woods scene: no trees or undergrowth added under the rock",
+   "storycam: shot 1 (establishing, place) not placed: a blank wall x32, a dark frame x6, too few things in frame x3",
+   "storycam: shot 2 (entrance, arrival) not placed: subject blocked x12",
+   "storycam: shot 3 (silhouette, engine) not placed: outside the set x48",
+   "story: not placed: case_file (lost); ticket (lost); rot (lost); gauge (lost)",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 2829003",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_collapse_crib (moved or lens changed), WDI_Cam_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_collapse_crib (moved or lens changed)",
+  "WDI_Cam_overview (moved or lens changed)"
+ ],
+ "added_objects": 26,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_collapse_crib",
+   "WDI_Cam_engine_shaft",
+   "WDI_Cam_entry_north",
+   "WDI_Cam_ore_chamber",
+   "WDI_Cam_overview",
+   "WDI_Cam_stope"
+  ],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 484,
+  "tris": 2256722,
+  "tris_with_instances": 2356562
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 15,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "HM_Ground",
+     "top_share": 0.382,
+     "plane_share": 0.521,
+     "thing_share": 0.271,
+     "one_plane": false,
+     "median_m": 5.47
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "HM_Rock",
+     "top_share": 0.382,
+     "plane_share": 0.222,
+     "thing_share": 0.382,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "HM_Rock",
+     "top_share": 0.5,
+     "plane_share": 0.389,
+     "thing_share": 0.5,
+     "one_plane": false,
+     "median_m": 8.16
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "HM_Rock",
+     "top_share": 0.507,
+     "plane_share": 0.312,
+     "thing_share": 0.507,
+     "one_plane": false,
+     "median_m": 10.59
+    },
+    "HM_StillCam": {
+     "miss": 0.0,
+     "objects": 12,
+     "top_object": "HM_Ground",
+     "top_share": 0.438,
+     "plane_share": 0.326,
+     "thing_share": 0.417,
+     "one_plane": false,
+     "median_m": 6.49
+    },
+    "RF_Cam_Story_01_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "HM_Ground",
+     "top_share": 0.944,
+     "plane_share": 0.993,
+     "thing_share": 0.014,
+     "one_plane": true,
+     "median_m": 0.96,
+     "nearly_blank": "one object (HM_Ground) fills 94% of the frame"
+    },
+    "RF_Cam_Story_02_low": {
+     "miss": 0.986,
+     "objects": 2,
+     "top_object": "HM_CutLand",
+     "top_share": 0.007,
+     "plane_share": 0.007,
+     "thing_share": 0.007,
+     "one_plane": false,
+     "median_m": 131.38
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "HM_Rock",
+     "top_share": 0.708,
+     "plane_share": 0.458,
+     "thing_share": 0.708,
+     "one_plane": false,
+     "median_m": 14.88
+    },
+    "RF_Cam_Story_04_high": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "HM_Rock",
+     "top_share": 0.597,
+     "plane_share": 0.549,
+     "thing_share": 0.597,
+     "one_plane": false,
+     "median_m": 15.8
+    },
+    "WDI_Cam_collapse_crib": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "HM_Mere",
+     "top_share": 0.465,
+     "plane_share": 0.556,
+     "thing_share": 0.465,
+     "one_plane": false,
+     "median_m": 16.84
+    },
+    "WDI_Cam_engine_shaft": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "HM_Ground",
+     "top_share": 0.465,
+     "plane_share": 0.507,
+     "thing_share": 0.451,
+     "one_plane": false,
+     "median_m": 9.93
+    },
+    "WDI_Cam_entry_north": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "HM_CutLand",
+     "top_share": 0.458,
+     "plane_share": 0.694,
+     "thing_share": 0.229,
+     "one_plane": false,
+     "median_m": 75.89
+    },
+    "WDI_Cam_ore_chamber": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "HM_Rock",
+     "top_share": 0.639,
+     "plane_share": 0.243,
+     "thing_share": 0.639,
+     "one_plane": false,
+     "median_m": 5.48
+    },
+    "WDI_Cam_overview": {
+     "miss": 0.0,
+     "objects": 16,
+     "top_object": "HM_CutLand",
+     "top_share": 0.444,
+     "plane_share": 0.688,
+     "thing_share": 0.236,
+     "one_plane": false,
+     "median_m": 72.56
+    },
+    "WDI_Cam_stope": {
+     "miss": 0.0,
+     "objects": 10,
+     "top_object": "HM_Rock",
+     "top_share": 0.688,
+     "plane_share": 0.292,
+     "thing_share": 0.688,
+     "one_plane": false,
+     "median_m": 13.26
+    }
+   }
+  },
+  "materials": {
+   "objects": 488,
+   "materials": 61,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 1.9
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/cave_gallery.json",
+  "ops": 25,
+  "done": 25,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "HM_StillCam",
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_insert",
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_high",
+   "RF_Cam_Wide",
+   "WDI_Cam_collapse_crib",
+   "WDI_Cam_engine_shaft",
+   "WDI_Cam_ore_chamber",
+   "WDI_Cam_stope"
+  ],
+  "seconds": 2.2
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 101123446,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 558 objects, 2254654 triangles, 7 cameras",
+  "1s scene cave_gallery (cave): map 40 x 28, 403 standing things, 7 still cameras",
+  "1s step ok: rubble",
+  "1s note: cave-biome woods scene: no trees or undergrowth added under the rock",
+  "3s step ok: cameras",
+  "3s view HM_StillCam: eye (9.15, -4.95, 1.56), first hit 5.99 m (timber_crib.001), open 6.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s view WDI_Cam_collapse_crib: eye (-7.35, -2.55, 1.68), first hit 2.32 m (HM_StopeMist), open 2.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s view WDI_Cam_engine_shaft: eye (0.3, 8.4, 1.56), first hit 9.66 m (PH_rock_07_1@0.143), open 5.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s view WDI_Cam_entry_north: eye (9.75, -32.25, 65.0), first hit 99.00 m (-), open 12.0 m, inside volumes [], clip 0.08-900",
+  "3s view WDI_Cam_ore_chamber: eye (0.75, -17.17, 1.74), first hit 99.00 m (-), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s view WDI_Cam_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s view WDI_Cam_stope: eye (17.25, 3.45, 1.77), first hit 6.21 m (HM_ShaftHaze), open 5.7 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "3s step ok: project views",
+  "4s interface: found 0 devices: ",
+  "4s storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_high, RF_Cam_Wide)",
+  "4s storycam: set 70.5 x 56.0 x 15.0 m, interior, floor -3.50; 0 doors, 0 entries, 13 lights, 2 lamps, 0 mirrors",
+  "7s storycam: placed 0 of 3 shots (6622 rays)",
+  "7s note: story: not placed: case_file (lost); ticket (lost); rot (lost); gauge (lost)",
+  "7s step ok: story",
+  "7s step ok: mist",
+  "7s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "7s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_collapse_crib (moved or lens changed), WDI_Cam_overview (moved or lens changed)",
+  "9s checks: 15 cameras looked through, 0 re-aimed, 0 left out",
+  "9s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "9s patch 0 camera_skip WDI_Cam_entry_north, WDI_Cam_overview: outside the cave, 60 m up in fog: a flat silhouette of the section cap",
+  "9s patch 1 hide 1 objects with what hangs on them (1): RF_Cavegallery_Mist",
+  "9s patch 2 duplicate 6 copies of PH_wooden_lantern_01_1.001: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 2 more",
+  "9s patch 3 rotate RF_Fix_Lantern_1 euler [0, 0, 20]",
+  "9s patch 4 rotate RF_Fix_Lantern_2 euler [0, 0, 50]",
+  "9s patch 5 rotate RF_Fix_Lantern_3 euler [0, 0, 10]",
+  "9s patch 6 rotate RF_Fix_Lantern_4 euler [0, 0, 70]",
+  "9s patch 7 rotate RF_Fix_Lantern_5 euler [0, 0, 35]",
+  "9s patch 8 rotate RF_Fix_Lantern_6 euler [0, 0, 15]",
+  "9s patch 9 drop 6 of 6 objects stand: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 2 more",
+  "9s patch 10 duplicate 6 copies of WP_lamp_flame: RF_Fix_Flame_1, RF_Fix_Flame_2, RF_Fix_Flame_3, RF_Fix_Flame_4 and 2 more",
+  "9s patch 11 light_add RF_Fix_Light_Tunnel POINT 130",
+  "9s patch 12 light_add RF_Fix_Light_Junction POINT 160",
+  "9s patch 13 light_add RF_Fix_Light_Rails POINT 120",
+  "9s patch 14 light_add RF_Fix_Light_Chute POINT 140",
+  "9s patch 15 light_add RF_Fix_Light_Engine POINT 180",
+  "9s patch 16 light_add RF_Fix_Light_Crib POINT 100",
+  "9s patch 17 light_add RF_Fix_Light_CrateLamp POINT 90",
+  "9s patch 18 light_add RF_Fix_Light_StopeFill POINT 350",
+  "10s patch 19 camera_pose RF_Cam_Wide: position 1 of 4 accepted",
+  "10s patch 20 camera_pose RF_Cam_Group: position 1 of 4 accepted",
+  "10s patch 21 camera_pose RF_Cam_Detail: position 1 of 4 accepted",
+  "11s patch 22 camera_pose RF_Cam_Story_02_low: position 1 of 4 accepted",
+  "11s patch 23 camera_pose RF_Cam_Story_03_insert: position 1 of 4 accepted",
+  "11s patch 24 camera_pose RF_Cam_Story_04_high: position 4 of 4 accepted",
+  "11s patch cave_gallery.json: 25 of 25 ops done, 0 failed",
+  "11s saved refined.blend: 2254654 -> 2256722 triangles, 26 objects added"
+ ]
+}

@@ -1,0 +1,140 @@
+[
+{
+"path": "out/wdi/cave_gallery/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/cave_gallery.ok",
+"size": 142,
+"sha256": "c9da06bb10daba98f9f865ee3d53a3e1fea7140a813b0408ece0159866d0f591",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/logs/refine.log",
+"size": 4701,
+"sha256": "06492c4d601d9994244740c4a3e0fa8e8400a7ce8416a1a168392c9f2b0d7dcb",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/logs/sheet_r1.log",
+"size": 174,
+"sha256": "c97de035441a0288907ef3c75c8f1f135a24a85c366edb470b1140b3e2fe1db9",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/logs/stills_r1.log",
+"size": 3362,
+"sha256": "9ddf6d80585f55779fd3d9522c15faaaa875ff03ca853d40ed5bd0e322b68706",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/refine.json",
+"size": 13391,
+"sha256": "4deaec01593850f7d1efb4bd2f6cfc0ac706789de5d19730994891a3dc92c13e",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/refined.blend",
+"size": 101123446,
+"sha256": "990ff9113208112cc0110257fea586e1a4749154aabab9e32248fb5cbd1a631c",
+"parts": 2
+},
+{
+"path": "out/wdi/cave_gallery/sheet_r1.jpg",
+"size": 1408877,
+"sha256": "cbd81fc9d82d25293f60b35ba27f669eeb1374e51e587d535290effa500f8bad",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/HM_StillCam.jpg",
+"size": 469220,
+"sha256": "56ab776dec7826eab1fd5f4c845151fee626b2334d893bfc6114580f12ca38e7",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Detail.jpg",
+"size": 503256,
+"sha256": "db38c171f6d4f1355f8bfac3acb66d65b66d82d784b31b2e16ddf389df1edec4",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Entrance.jpg",
+"size": 486725,
+"sha256": "7fea1cdbc2101415cd46b4eecda3f3d0bcc3ff9dcbb61778bf6880fce75afc90",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Group.jpg",
+"size": 614936,
+"sha256": "3916349c818a473026d5274560cf880e3fab53234a08134d88884a3d0b7698cb",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Story_01_insert.jpg",
+"size": 320452,
+"sha256": "c81bffbd0d2ebe45cf6dc43c3ce6b138356d35a3d8fd16850ab1a9f8518a5c6b",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Story_02_low.jpg",
+"size": 260773,
+"sha256": "0415f5e69244ad17d4f3d07d03da59d67539d0f0a37497f905a18d6673d7028e",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 439352,
+"sha256": "3021bea6a046661f15f2f2e5e62f4ff22f3c94b625bad411dbc33c2f7c3d0907",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Story_04_high.jpg",
+"size": 193507,
+"sha256": "9d0c269f68333837c6c0c5017ffdff293ab7124a1d473143b1866a628b25e210",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/RF_Cam_Wide.jpg",
+"size": 402039,
+"sha256": "e591fd88d1f8c2e5e769b9c40414c5d448f1f73eeebb1b657b814b98ff70e5aa",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/WDI_Cam_collapse_crib.jpg",
+"size": 203525,
+"sha256": "b580df0c851bc0de20ca1ce36fc201b94452738ace7d42fb88c17c00c4601fcf",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/WDI_Cam_engine_shaft.jpg",
+"size": 536857,
+"sha256": "826e3b8511964c0dbd6dd635dd2c876581cba0861d7d6dd65a77e9de41513af3",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/WDI_Cam_ore_chamber.jpg",
+"size": 495704,
+"sha256": "71e58d45bb1afec2780073edc61c850e38580e5a67ef1c47baa5c1192720b1b8",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/WDI_Cam_stope.jpg",
+"size": 306946,
+"sha256": "ac3608d5f128c7e26c37faa355cf87ec7a4c12c20afa372cfc025b6934dbaf45",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/stills_r1/stills.json",
+"size": 2221,
+"sha256": "19041dadd0ba1abda9b444059693d8295ba09ef26e9c211aedafd9bd3d14b698",
+"parts": 0
+},
+{
+"path": "out/wdi/cave_gallery/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

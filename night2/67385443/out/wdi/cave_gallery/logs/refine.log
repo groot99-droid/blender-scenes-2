@@ -1,0 +1,58 @@
+00:00.761  blend            | Read blend: "/workspace/job/out/wdi/cave_gallery/built.blend"
+[rf    0s] built scene: 558 objects, 2254654 triangles, 7 cameras
+[rf    1s] scene cave_gallery (cave): map 40 x 28, 403 standing things, 7 still cameras
+[rf    1s] step ok: rubble
+[rf    1s] note: cave-biome woods scene: no trees or undergrowth added under the rock
+[rf    3s] step ok: cameras
+[rf    3s] view HM_StillCam: eye (9.15, -4.95, 1.56), first hit 5.99 m (timber_crib.001), open 6.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] view WDI_Cam_collapse_crib: eye (-7.35, -2.55, 1.68), first hit 2.32 m (HM_StopeMist), open 2.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] view WDI_Cam_engine_shaft: eye (0.3, 8.4, 1.56), first hit 9.66 m (PH_rock_07_1@0.143), open 5.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] view WDI_Cam_entry_north: eye (9.75, -32.25, 65.0), first hit 99.00 m (-), open 12.0 m, inside volumes [], clip 0.08-900
+[rf    3s] view WDI_Cam_ore_chamber: eye (0.75, -17.17, 1.74), first hit 99.00 m (-), open 12.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] view WDI_Cam_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] view WDI_Cam_stope: eye (17.25, 3.45, 1.77), first hit 6.21 m (HM_ShaftHaze), open 5.7 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf    3s] step ok: project views
+[rf    4s] interface: found 0 devices: 
+[rf    4s] storycam: plan: 3 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_high, RF_Cam_Wide)
+[rf    4s] storycam: set 70.5 x 56.0 x 15.0 m, interior, floor -3.50; 0 doors, 0 entries, 13 lights, 2 lamps, 0 mirrors
+[rf    7s] storycam: placed 0 of 3 shots (6622 rays)
+[rf    7s] note: story: not placed: case_file (lost); ticket (lost); rot (lost); gauge (lost)
+[rf    7s] step ok: story
+[rf    7s] step ok: mist
+[rf    7s] note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks
+[rf    7s] project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_collapse_crib (moved or lens changed), WDI_Cam_overview (moved or lens changed)
+[rf    9s] checks: 15 cameras looked through, 0 re-aimed, 0 left out
+[rf    9s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf    9s] patch 0 camera_skip WDI_Cam_entry_north, WDI_Cam_overview: outside the cave, 60 m up in fog: a flat silhouette of the section cap
+[rf    9s] patch 1 hide 1 objects with what hangs on them (1): RF_Cavegallery_Mist
+[rf    9s] patch 2 duplicate 6 copies of PH_wooden_lantern_01_1.001: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 2 more
+[rf    9s] patch 3 rotate RF_Fix_Lantern_1 euler [0, 0, 20]
+[rf    9s] patch 4 rotate RF_Fix_Lantern_2 euler [0, 0, 50]
+[rf    9s] patch 5 rotate RF_Fix_Lantern_3 euler [0, 0, 10]
+[rf    9s] patch 6 rotate RF_Fix_Lantern_4 euler [0, 0, 70]
+[rf    9s] patch 7 rotate RF_Fix_Lantern_5 euler [0, 0, 35]
+[rf    9s] patch 8 rotate RF_Fix_Lantern_6 euler [0, 0, 15]
+[rf    9s] patch 9 drop 6 of 6 objects stand: RF_Fix_Lantern_1, RF_Fix_Lantern_2, RF_Fix_Lantern_3, RF_Fix_Lantern_4 and 2 more
+[rf    9s] patch 10 duplicate 6 copies of WP_lamp_flame: RF_Fix_Flame_1, RF_Fix_Flame_2, RF_Fix_Flame_3, RF_Fix_Flame_4 and 2 more
+[rf    9s] patch 11 light_add RF_Fix_Light_Tunnel POINT 130
+[rf    9s] patch 12 light_add RF_Fix_Light_Junction POINT 160
+[rf    9s] patch 13 light_add RF_Fix_Light_Rails POINT 120
+[rf    9s] patch 14 light_add RF_Fix_Light_Chute POINT 140
+[rf    9s] patch 15 light_add RF_Fix_Light_Engine POINT 180
+[rf    9s] patch 16 light_add RF_Fix_Light_Crib POINT 100
+[rf    9s] patch 17 light_add RF_Fix_Light_CrateLamp POINT 90
+[rf    9s] patch 18 light_add RF_Fix_Light_StopeFill POINT 350
+[rf   10s] patch 19 camera_pose RF_Cam_Wide: position 1 of 4 accepted
+[rf   10s] patch 20 camera_pose RF_Cam_Group: position 1 of 4 accepted
+[rf   10s] patch 21 camera_pose RF_Cam_Detail: position 1 of 4 accepted
+[rf   11s] patch 22 camera_pose RF_Cam_Story_02_low: position 1 of 4 accepted
+[rf   11s] patch 23 camera_pose RF_Cam_Story_03_insert: position 1 of 4 accepted
+[rf   11s] patch 24 camera_pose RF_Cam_Story_04_high: position 4 of 4 accepted
+[rf   11s] patch cave_gallery.json: 25 of 25 ops done, 0 failed
+Info: Packed 36 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   11s] saved refined.blend: 2254654 -> 2256722 triangles, 26 objects added
+[rf   11s] REFINE OK cave_gallery in 11s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
