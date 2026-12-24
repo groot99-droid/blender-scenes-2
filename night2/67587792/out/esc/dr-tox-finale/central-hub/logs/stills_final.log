@@ -1,0 +1,65 @@
+00:00.655  blend            | Read blend: "/workspace/job/out/esc/dr-tox-finale/central-hub/refined.blend"
+00:02.352  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:14.372  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+02:14.166  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 132s
+02:21.594  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+05:09.347  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 175s
+05:18.074  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+07:26.774  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Fix_CoreEast.jpg'
+RENDERED RF_Cam_Fix_CoreEast in 137s
+07:34.143  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+09:28.143  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 121s
+09:33.053  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+12:16.812  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 169s
+SKIPPED RF_Cam_Story_02_insert: fix: macro on the broken back of the door
+12:25.180  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+14:18.174  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 121s
+14:23.722  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+16:51.776  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 154s
+16:58.751  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+18:22.803  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 91s
+18:29.627  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+20:16.283  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 113s
+20:23.321  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+22:33.025  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 137s
+22:40.224  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+24:30.595  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Story_08_dutch.jpg'
+RENDERED RF_Cam_Story_08_dutch in 118s
+24:37.908  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+27:02.277  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 152s
+27:10.230  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+29:07.857  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_first_word_core.jpg'
+RENDERED s3_first_word_core in 126s
+29:14.907  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+31:54.125  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_green_core.jpg'
+RENDERED s3_green_core in 166s
+32:01.945  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+33:56.067  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_hub_core.jpg'
+RENDERED s3_hub_core in 122s
+34:02.517  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+37:11.838  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_hub_door.jpg'
+RENDERED s3_hub_door in 196s
+37:19.965  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+40:24.237  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_hub_gallery.jpg'
+RENDERED s3_hub_gallery in 192s
+40:31.644  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+42:31.880  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_reset_heart.jpg'
+RENDERED s3_reset_heart in 128s
+42:39.809  render           | Saved: '/tmp/cat_probe_6kr0f83d/probe.jpg'
+45:15.341  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/central-hub/stills_final/s3_wall_outside.jpg'
+RENDERED s3_wall_outside in 163s
+CAT DONE /workspace/job/out/esc/dr-tox-finale/central-hub/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
