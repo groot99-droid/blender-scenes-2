@@ -1,0 +1,54 @@
+00:00.926  blend            | Read blend: "/workspace/job/out/wdi/forest/built.blend"
+[rf    0s] built scene: 1307 objects, 5228824 triangles, 8 cameras
+[rf    1s] scene forest (forest): map 40 x 30, 704 standing things, 8 still cameras
+[rf    2s] step ok: windfalls
+[rf    2s] step ok: boulders
+[rf    2s] step ok: saplings
+[rf    2s] step ok: branches
+[rf    2s] step ok: undergrowth
+01:25:46 | INFO: Data are loaded, start creating Blender stuff
+01:25:46 | INFO: Blender create Mesh node 0
+01:25:46 | INFO: glTF import finished in 0.17s
+[rf    3s] prop RF_forest_split_rail_fence: 1 objects from split_rail_fence.glb
+01:25:46 | INFO: Data are loaded, start creating Blender stuff
+01:25:46 | INFO: Blender create Mesh node 0
+01:25:47 | INFO: glTF import finished in 0.20s
+[rf    4s] prop RF_forest_hollow_log: 1 objects from hollow_log.glb
+01:25:47 | INFO: Data are loaded, start creating Blender stuff
+01:25:47 | INFO: Blender create Mesh node tt_01_rep.001
+01:25:47 | INFO: glTF import finished in 0.22s
+[rf    4s] prop RF_forest_tree_stump_01: 1 objects from tree_stump_01_1k.gltf
+[rf    5s] step ok: catalogue models
+[rf    5s] step ok: bark life
+[rf    5s] step ok: snow
+[rf    5s] step ok: frost
+[rf   63s] step ok: cameras
+[rf   64s] view HM_StillCam: eye (0.75, -32.0, 55.0), first hit 10.54 m (HM_Fog), open 10.0 m, inside volumes [], clip 0.08-900
+[rf   64s] view WDI_Cam_cross_trail_fork: eye (0.0, 0.3, 1.71), first hit 0.23 m (RF_Forest_Saplings_piece), open 0.2 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_fenwood_gate: eye (-19.5, 13.95, 1.69), first hit 13.93 m (Abandoned_Tin_Mine@0.001), open 7.7 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_gate_clearing: eye (0.0, 0.0, 0.0), first hit 0.00 m (RF_Forest_Undergrowth_Bracken0_piece), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_last_lantern: eye (-1.35, -20.0, 1.73), first hit 99.00 m (-), open 9.3 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_overview: eye (-19.5, 13.95, 1.69), first hit 13.93 m (Abandoned_Tin_Mine@0.001), open 7.7 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_overview_map: eye (-19.5, 13.95, 1.69), first hit 13.93 m (Abandoned_Tin_Mine@0.001), open 7.7 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] view WDI_Cam_tin_gallery_mouth: eye (-7.5, 1.95, 1.53), first hit 9.89 m (Frostbound_Waymarker@0.001), open 9.7 m, inside volumes ['HM_Fog'], clip 0.08-900
+[rf   64s] step ok: project views
+[rf   69s] step ok: snow skin
+[rf   70s] step ok: snow litter
+[rf   70s] step ok: film light
+[rf  224s] interface: found 0 devices: 
+[rf  318s] storycam: plan: 2 shots (13 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_establishing, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_insert, RF_Cam_StoryW_04_high, RF_Cam_StoryW_05_insert, RF_Cam_StoryW_06_low, RF_Cam_StoryW_07_high, RF_Cam_StoryW_08_dutch, RF_Cam_StoryW_09_reveal, RF_Cam_Wide)
+[rf  319s] storycam: set 380.3 x 378.3 x 51.2 m, exterior, floor 4.97; 2 doors, 0 entries, 5 lights, 97 lamps, 0 mirrors
+[rf  319s] storycam: placed 0 of 1 shots (27 rays)
+[rf  319s] step ok: story
+[rf  319s] step ok: mist
+[rf  319s] note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks
+[rf  320s] project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_cross_trail_fork (moved or lens changed), WDI_Cam_gate_clearing (moved or lens changed)
+[rf  350s] checks: 21 cameras looked through, 0 re-aimed, 1 left out
+[rf  350s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 41 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  352s] saved refined.blend: 5228824 -> 6403142 triangles, 107 objects added
+[rf  352s] REFINE OK forest in 352s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,68 @@
+00:01.222  blend            | Read blend: "/workspace/job/out/wdi/forest/refined.blend"
+00:03.644  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:15.398  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+02:59.082  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 175s
+03:14.942  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+06:28.972  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 210s
+06:33.098  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+09:13.381  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 164s
+09:20.261  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+11:27.195  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 134s
+11:34.485  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+15:11.761  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 225s
+15:23.194  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+18:29.450  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 198s
+18:35.672  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+22:01.954  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 212s
+22:05.561  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+24:07.930  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 126s
+24:15.524  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+27:57.681  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 230s
+28:00.848  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+30:32.868  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 155s
+30:36.186  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+31:50.832  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 78s
+SKIPPED RF_Cam_Story_08_high: view: one flat surface (HM_Ground) fills 99% of the frame
+31:52.052  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+32:54.607  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Story_09_dutch.jpg'
+RENDERED RF_Cam_Story_09_dutch in 64s
+32:55.834  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+34:02.562  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 68s
+34:03.844  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+35:25.519  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_cross_trail_fork.jpg'
+RENDERED WDI_Cam_cross_trail_fork in 83s
+35:26.710  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+36:32.257  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_fenwood_gate.jpg'
+RENDERED WDI_Cam_fenwood_gate in 67s
+36:33.429  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+37:54.915  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_gate_clearing.jpg'
+RENDERED WDI_Cam_gate_clearing in 83s
+37:56.077  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+39:20.777  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_last_lantern.jpg'
+RENDERED WDI_Cam_last_lantern in 86s
+39:21.881  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+40:23.269  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_overview.jpg'
+RENDERED WDI_Cam_overview in 62s
+40:24.393  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+41:28.178  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_overview_map.jpg'
+RENDERED WDI_Cam_overview_map in 65s
+41:29.311  render           | Saved: '/tmp/cat_probe_qy6befws/probe.jpg'
+42:39.546  render           | Saved: '/workspace/job/out/wdi/forest/stills_r1/WDI_Cam_tin_gallery_mouth.jpg'
+RENDERED WDI_Cam_tin_gallery_mouth in 71s
+CAT DONE /workspace/job/out/wdi/forest/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
