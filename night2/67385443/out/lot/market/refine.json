@@ -1,0 +1,346 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "market",
+ "tag": "market",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/market/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 01:21:44",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1205.6,
+  "measure_after": 1.4,
+  "checks": 174.5,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.5,
+  "total": 1382.2
+ },
+ "tris_before": {
+  "objects": 200,
+  "tris": 75722,
+  "tris_with_instances": 75722
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped",
+   "ground cover within 45 m of the arrival point: 891 pebbles on the paths",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the paths relaid in 9080 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+   "1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+   "equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads",
+   "192467 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+   "beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+   "12 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BUY-BACK, COSMETICS, FOOD, GEAR, KEYCARDS, MARKET, MORE TO COME, WEAPONS",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 31 of the scene's 33 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 88 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 112 left: scaled, smooth or soft things)"
+  ],
+  "kept": [
+   "76 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 200 Art meshes, 33 materials, 76 colliders from COL_ objects (1 ground, 39 standing, 20 wall, 4 edge boxes), 14 layout points, 1 lights that render, 0 cameras",
+   "story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.1,
+   "ground cover": 8.0,
+   "litter": 0.1,
+   "paving": 1152.5,
+   "real ground": 0.0,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.1,
+   "hedge leaves": 43.2,
+   "turf ring": 0.2,
+   "crowns": 0.0,
+   "signs": 0.8,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  }
+ },
+ "added_objects": 387,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 483,
+  "tris": 1209508,
+  "tris_with_instances": 14064114
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 4,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.042,
+     "objects": 12,
+     "top_object": "RF_Market_PavingFlags_0",
+     "top_share": 0.194,
+     "plane_share": 0.514,
+     "thing_share": 0.194,
+     "one_plane": false,
+     "median_m": 2.71
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.326,
+     "objects": 23,
+     "top_object": "RF_Market_PavingFlags_1",
+     "top_share": 0.188,
+     "plane_share": 0.556,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 11.71
+    },
+    "RF_Cam_Group": {
+     "miss": 0.083,
+     "objects": 19,
+     "top_object": "RF_Market_PavingFlags_2",
+     "top_share": 0.181,
+     "plane_share": 0.528,
+     "thing_share": 0.181,
+     "one_plane": false,
+     "median_m": 5.89
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.34,
+     "objects": 24,
+     "top_object": "RF_Market_PavingFlags_0",
+     "top_share": 0.167,
+     "plane_share": 0.542,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 19.09
+    }
+   }
+  },
+  "materials": {
+   "objects": 490,
+   "materials": 62,
+   "fallback_given": {
+    "count": 7,
+    "list": [
+     {
+      "object": "RF_Market_Gravel_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_Gravel_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_Gravel_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_decor_Grass_Tufts_Ring",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_decor_Hedge_Flakes_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_decor_Hedge_Flakes_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_Market_decor_Hedge_Flakes_2",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 174.4
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 67197044,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/concrete_floor_02",
+   "in_catalogue": true,
+   "files": [
+    "concrete_floor_02_ao_2k.jpg",
+    "concrete_floor_02_arm_2k.jpg",
+    "concrete_floor_02_diff_2k.jpg",
+    "concrete_floor_02_disp_2k.jpg",
+    "concrete_floor_02_nor_gl_2k.jpg",
+    "concrete_floor_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 324 objects, 75722 triangles, 0 cameras",
+  "0s changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped",
+  "0s note: scene read: 200 Art meshes, 33 materials, 76 colliders from COL_ objects (1 ground, 39 standing, 20 wall, 4 edge boxes), 14 layout points, 1 lights that render, 0 cameras",
+  "8s changed: ground cover within 45 m of the arrival point: 891 pebbles on the paths",
+  "8s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "9s ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough",
+  "1161s changed: the paths relaid in 9080 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face",
+  "1161s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "1161s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "1161s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "1161s changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+  "1161s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "1161s changed: equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads",
+  "1204s changed: 192467 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+  "1204s changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+  "1205s changed: 12 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BUY-BACK, COSMETICS, FOOD, GEAR, KEYCARDS, MARKET, MORE TO COME, WEAPONS",
+  "1205s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "1205s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "1206s changed: surface life spliced into 31 of the scene's 33 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1206s changed: arrises rounded on 88 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 112 left: scaled, smooth or soft things)",
+  "1206s note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'",
+  "1206s note: no Poly Haven asset was added by this script",
+  "1206s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "1382s checks: 4 cameras looked through, 0 re-aimed, 0 left out",
+  "1382s checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials",
+  "1382s saved refined.blend: 75722 -> 1209508 triangles, 387 objects added"
+ ]
+}

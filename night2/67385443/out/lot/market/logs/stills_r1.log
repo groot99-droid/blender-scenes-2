@@ -1,0 +1,19 @@
+00:00.829  blend            | Read blend: "/workspace/job/out/lot/market/refined.blend"
+00:01.512  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.580  render           | Saved: '/tmp/cat_probe_et6zm8mu/probe.jpg'
+01:02.538  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 61s
+01:11.092  render           | Saved: '/tmp/cat_probe_et6zm8mu/probe.jpg'
+01:45.320  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 43s
+01:52.551  render           | Saved: '/tmp/cat_probe_et6zm8mu/probe.jpg'
+02:43.229  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 58s
+02:51.825  render           | Saved: '/tmp/cat_probe_et6zm8mu/probe.jpg'
+03:31.642  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 48s
+CAT DONE /workspace/job/out/lot/market/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

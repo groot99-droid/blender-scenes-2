@@ -1,0 +1,61 @@
+00:00.831  blend            | Read blend: "/workspace/job/out/lot/market/built.blend"
+[rf    0s] built scene: 324 objects, 75722 triangles, 0 cameras
+[rf    0s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped
+[rf    0s] note: scene read: 200 Art meshes, 33 materials, 76 colliders from COL_ objects (1 ground, 39 standing, 20 wall, 4 edge boxes), 14 layout points, 1 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 8.0
+[rf    8s] changed: ground cover within 45 m of the arrival point: 891 pebbles on the paths
+[rf    8s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    9s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf 1161s] changed: the paths relaid in 9080 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 1152.5
+[rf 1161s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real ground 0.0
+[rf 1161s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf 1161s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf 1161s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf 1161s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf 1161s] changed: equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads
+RF_TIMING equipment boxes 0.1
+[rf 1204s] changed: 192467 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 43.2
+[rf 1204s] changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_
+RF_TIMING turf ring 0.2
+RF_TIMING crowns 0.0
+[rf 1205s] changed: 12 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: BUY-BACK, COSMETICS, FOOD, GEAR, KEYCARDS, MARKET, MORE TO COME, WEAPONS
+RF_TIMING signs 0.8
+[rf 1205s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf 1205s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf 1206s] changed: surface life spliced into 31 of the scene's 33 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf 1206s] changed: arrises rounded on 88 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 112 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf 1206s] note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'
+Traceback (most recent call last):
+  File "/workspace/job/refine/lot/lotkit.py", line 77, in guarded
+    return fn(*a, **kw)
+  File "/workspace/job/refine/lot/lot_story.py", line 2088, in run
+    with Hidden(spec), storycam.Rays() as R:
+         ~~~~~~^^^^^^
+  File "/workspace/job/refine/lot/lot_story.py", line 1460, in __enter__
+    if o.type != "MESH" or o.hide_viewport:
+       ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'type'
+[rf 1206s] note: no Poly Haven asset was added by this script
+[rf 1206s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 1382s] checks: 4 cameras looked through, 0 re-aimed, 0 left out
+[rf 1382s] checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials
+Info: Packed 22 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1382s] saved refined.blend: 75722 -> 1209508 triangles, 387 objects added
+[rf 1382s] REFINE OK market in 1382s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
