@@ -1,0 +1,140 @@
+[
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/logs/sheet.log",
+"size": 188,
+"sha256": "accf0ce37736509f8a6ce9d76520b0ff8c3def02740ca67593b6d623762822f5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/logs/stills_final.log",
+"size": 4723,
+"sha256": "5aeabfc8d10b4b5d4b49080a3dcc622dbcc06ede6719704c67978d6cdc7ab26e",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/sheet.jpg",
+"size": 1935709,
+"sha256": "7ff63aaf318817a3b90b0c295af2cbe8bbe60a83140d5ebaacd238285ef3720b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/snakehead-archive.final.ok",
+"size": 70,
+"sha256": "c09f854c0d6f3ef3ed55504214a47b076f67743718d6cb19a0c041c0e81bd8ce",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Detail.jpg",
+"size": 349165,
+"sha256": "2dd68b630480e88a018420259a0f2127de8db052c7a4d563a9decac7fae5773f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Entrance.jpg",
+"size": 446583,
+"sha256": "9bfc3994c14e671857486958fd260521bb34c55ff73b3faccfcb777fb3027bac",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 484998,
+"sha256": "45e53b7f5c3d2087872bf18b975d332fa3c2b1063c27846557477977cebd6142",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Group.jpg",
+"size": 481341,
+"sha256": "e362005dfa2f1e9f3e1cabde746f66903797ee001fb6c207c99cadc6d483a22c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 341237,
+"sha256": "e46a33c7bcf4b318755765f1d9b65d638900384a8da460b1d25cf674aeecc4be",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 353744,
+"sha256": "5d29f90109a76e6cdfce5f70376f00fadb37c4e6c27e5de83b34fb8651538705",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_04_leading.jpg",
+"size": 443984,
+"sha256": "6af6562896eaa31865e3b8b9ba72efbd31b72de0997c4827f5049f42e384e2f1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 495909,
+"sha256": "0e8f3af7ef3b14eb0d0beb52fdc35f4e7864e2e122774d72949bea4c43fadb6a",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 388444,
+"sha256": "47cd02bdb9c59c095600e3bb2be85f0824de70ae21a52b9debda11079cdc775f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 298486,
+"sha256": "47e3f70f4e714cc7f6fd7a7b7980524e7614471f916f73a293f1fb8249beed33",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Story_08_dutch.jpg",
+"size": 388077,
+"sha256": "f08a783699bbe9954805410f7de810cf110f5c3325155909bab551c28e505a61",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/RF_Cam_Wide.jpg",
+"size": 372069,
+"sha256": "11470b866113268657dc435287df6b79d90bd69a392190a8defe3559ed9118e9",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_archive_alarm.jpg",
+"size": 259815,
+"sha256": "18666dd6571c10055579a99281424246c66eb07e5f86a117ff79c58679d6f8d1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_archive_claimed.jpg",
+"size": 326676,
+"sha256": "1de3043140d5901a3dbf9215600d345a0f0f43ae0299fdd7a86e3662f281073f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_archive_empty.jpg",
+"size": 398640,
+"sha256": "1c85e8e77e0193569d869068d87740a5e9958a9961c5df1e1922f5b1636dd921",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_archive_fall.jpg",
+"size": 379054,
+"sha256": "54d759957623c749f6eea40fb8438709cabf968375d89cb0d06ccbc7a0fb41a0",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_archive_green.jpg",
+"size": 363529,
+"sha256": "814dd55d44192fb3d9ffd07e7f38b0de5344dc6bf1ba1f9d4cb53c0e04bae410",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/s3_bunker_injection.jpg",
+"size": 318997,
+"sha256": "5917b883acb184d8711b9915e2722ff8bec71fbea1306b7c00a30decb3ee25e7",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/snakehead-archive/stills_final/stills.json",
+"size": 2692,
+"sha256": "5f60b54853d1db4691e6c7b9fbdedbd5becd2e3a80786c140c32cf6231037bfb",
+"parts": 0
+}
+]
