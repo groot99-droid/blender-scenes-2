@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/crumb_oven/crumb_oven.final.ok",
+"size": 69,
+"sha256": "023c776294b3064bb51044a2779de967c604f2480befee6eccc0f3c0d82289e5",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/logs/sheet.log",
+"size": 168,
+"sha256": "c47286b0c4db7208f75e26b6d7a049c8137bd2016be0ecd3d5ef92781be94b5a",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/logs/stills_final.log",
+"size": 2334,
+"sha256": "3daee1f61b18f290e934e4fddbf9867112cc02e8d4d11ff24ee7274e6b99602e",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/sheet.jpg",
+"size": 933528,
+"sha256": "b1af21a4f78d6bc0530fe1dd3da21816e49bdd5a67c844ada078a5e5cc3e04d2",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Detail.jpg",
+"size": 397031,
+"sha256": "50666fe60a86066a5c65a41691ea0102753a03f6b28c576fd710e991a211d05e",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Entrance.jpg",
+"size": 374211,
+"sha256": "a36ac95fdfd6263215ced2705e7a99be5cd4f46033df9652eaa83fbf3f3404d7",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Group.jpg",
+"size": 396383,
+"sha256": "dfa86d0ecf4a125363210fcfd3e7f4c6302d83e5ec6dd4b3216ee6f2d8e099bc",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 402204,
+"sha256": "687a1844985ce27f88bd11285d7b67cee0846b96e5c15d5dabc6dcde96040dc8",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 348662,
+"sha256": "ba5d21e9742c608fccae80174c2a0203c0367e99117135f918285758112ce199",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 353839,
+"sha256": "c14921312bfcdcdb4e9667f53dd68ba9d4146556916c5a35919f28c11375dd5e",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 301551,
+"sha256": "4317032c63da1f7f4c4b66f39380846e803786545336a623aa7854727411802b",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Story_05_dutch.jpg",
+"size": 333324,
+"sha256": "a2c70ee487da76daeb3988c972378cfd36a0dfa8d5d8441b4805c0d9efb86a94",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/RF_Cam_Wide.jpg",
+"size": 361758,
+"sha256": "7c05b8466045a52b1c06cd47f9afca10f0056eee1d98e3e3eff8826dd6fb7182",
+"parts": 0
+},
+{
+"path": "out/wdi/crumb_oven/stills_final/stills.json",
+"size": 1300,
+"sha256": "f169ee99afc62d78876a37950ffd815585d4fb04b89fe52e10b7c3b77bf35fce",
+"parts": 0
+}
+]
