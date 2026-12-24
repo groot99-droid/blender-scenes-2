@@ -1,0 +1,41 @@
+00:00.488  blend            | Read blend: "/workspace/job/out/wdi/pal_kitchen/refined.blend"
+00:02.018  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.933  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+00:25.524  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_01_DownTheCorridor.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_01_DownTheCorridor in 24s
+00:27.403  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+00:42.959  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_02_TheRelic.jpg'
+RENDERED RF_Cam_02_TheRelic in 17s
+00:44.851  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+00:46.677  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+EXPOSURE RF_Cam_03_TheCriticSChair: mean 0.088, +1.73 EV gives 0.204
+01:01.865  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_03_TheCriticSChair.jpg'
+RENDERED RF_Cam_03_TheCriticSChair in 19s
+01:03.862  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+01:24.150  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_04_LockedFromOutside.jpg'
+RENDERED RF_Cam_04_LockedFromOutside in 22s
+01:26.163  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+01:28.176  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+EXPOSURE RF_Cam_05_LeLevainLeChampignon: mean 0.096, +1.53 EV gives 0.211
+01:52.622  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_05_LeLevainLeChampignon.jpg'
+RENDERED RF_Cam_05_LeLevainLeChampignon in 28s
+01:54.583  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+02:15.996  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_06_TheDoorAboveTheVault.jpg'
+RENDERED RF_Cam_06_TheDoorAboveTheVault in 23s
+02:18.079  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+03:04.712  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_07_WhereALoafBecomesAPersonS.jpg'
+RENDERED RF_Cam_07_WhereALoafBecomesAPersonS in 49s
+03:06.714  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+03:22.915  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_08_ThePass.jpg'
+RENDERED RF_Cam_08_ThePass in 18s
+03:24.922  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+04:11.803  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_09_ThePit.jpg'
+RENDERED RF_Cam_09_ThePit in 49s
+04:13.763  render           | Saved: '/tmp/cat_probe_5ta0gm3l/probe.jpg'
+04:30.346  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/stills_r1/RF_Cam_10_ALampLate.jpg'
+RENDERED RF_Cam_10_ALampLate in 19s
+CAT DONE /workspace/job/out/wdi/pal_kitchen/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

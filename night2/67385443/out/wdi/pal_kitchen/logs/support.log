@@ -1,0 +1,70 @@
+00:00.477  blend            | Read blend: "/workspace/job/out/wdi/pal_kitchen/refined.blend"
+[sc 0s] instancers: 67 instances: 4233
+[sc 4s] gathered 1514 objects, 4800 islands, 3381209 tris; skipped hang/scatter/hidden: 13 15 14
+[sc 7s] BVH built over 3381209 tris
+[sc 29s] contacts 2000 / 4103
+[sc 57s] contacts 4000 / 4103
+[sc 58s] contacts done in 51s
+[sc 74s] rigid bodies: 1273 from 4103 islands
+[sc 74s] support resolved in 5 rounds; 369 unsupported bodies of 1273
+[sc 78s] supported-only BVH built
+[sc 79s] findings: 465 {'floating': 264, 'leaning on air': 102, 'overlapping': 99}
+[sc 79s] wrote /workspace/job/out/wdi/pal_kitchen/support.json
+01:20.732  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/workspace/job/sets/box/support_check.py:676: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/workspace/job/sets/box/support_check.py:681: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+01:27.658  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s00.png'
+[sc 86s] rendered 1/24  6.9s  PAL_K_Hyg_Rail
+01:35.558  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s01.png'
+[sc 94s] rendered 2/24  7.9s  PAL_K_Pantry_Rail2
+01:42.608  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s02.png'
+[sc 101s] rendered 3/24  7.1s  PAL_K_PassShelf
+01:49.722  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s03.png'
+[sc 108s] rendered 4/24  7.1s  PAL_K_Pantry_Rail
+01:56.380  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s04.png'
+[sc 115s] rendered 5/24  6.7s  PAL_K_PlateRack
+02:02.587  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s05.png'
+[sc 121s] rendered 6/24  6.2s  PAL_K_PlateRack
+02:09.373  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s06.png'
+[sc 128s] rendered 7/24  6.8s  PAL_K_PlateRack
+02:15.772  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s07.png'
+[sc 134s] rendered 8/24  6.4s  PAL_K_PlateRack
+02:21.939  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s08.png'
+[sc 140s] rendered 9/24  6.2s  PAL_K_PlateRack
+02:29.113  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s09.png'
+[sc 147s] rendered 10/24  7.2s  PAL_K_PlateRack
+02:34.690  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s10.png'
+[sc 153s] rendered 11/24  5.6s  PAL_K_PlateRack
+02:40.287  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s11.png'
+[sc 158s] rendered 12/24  5.6s  PAL_K_PlateRack
+02:45.643  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s12.png'
+[sc 164s] rendered 13/24  5.4s  PAL_K_FOH_Counter
+02:50.210  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s13.png'
+[sc 168s] rendered 14/24  4.6s  PAL_K_Case_Panels
+02:55.101  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s14.png'
+[sc 173s] rendered 15/24  4.9s  PAL_K_CellarBroom
+02:59.820  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s15.png'
+[sc 178s] rendered 16/24  4.7s  PAL_K_Board_FOH
+03:04.840  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s16.png'
+[sc 183s] rendered 17/24  5.0s  PAL_K_Pallet_2
+03:09.843  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s17.png'
+[sc 188s] rendered 18/24  5.0s  PAL_K_Pallet_2
+03:14.876  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s18.png'
+[sc 193s] rendered 19/24  5.0s  PAL_K_Pallet_2
+03:19.680  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s19.png'
+[sc 198s] rendered 20/24  4.8s  PAL_K_CriticBoard_Frame
+03:24.651  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s20.png'
+[sc 203s] rendered 21/24  5.0s  PAL_K_Pallet_1
+03:29.547  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s21.png'
+[sc 208s] rendered 22/24  4.9s  PAL_K_Pallet_2
+03:34.470  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s22.png'
+[sc 213s] rendered 23/24  4.9s  PAL_K_Pallet_1
+03:39.381  render           | Saved: '/workspace/job/out/wdi/pal_kitchen/support_stills/s23.png'
+[sc 218s] rendered 24/24  4.9s  PAL_K_Pallet_1
+[sc 218s] contact sheet /workspace/job/out/wdi/pal_kitchen/support_sheet.png
+[sc 218s] wrote /workspace/job/out/wdi/pal_kitchen/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

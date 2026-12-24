@@ -1,0 +1,46 @@
+00:00.470  blend            | Read blend: "/workspace/job/out/wdi/pal_kitchen/refined.blend"
+[rf    0s] patch 0 hide 1 objects with what hangs on them (1): PAL_K_Shape_FlourBench
+[rf    0s] patch 1 hide 2 objects with what hangs on them (2): PAL_K_Shaped_0, PAL_K_Shaped_6
+[rf    0s] patch 2 scale PAL_K_Couche by [0.8382, 1, 1]
+[rf    0s] patch 3 move PAL_K_Couche by [1.2458, 0, 0]
+[rf    0s] patch 4 move PAL_K_Shape_Candle, PAL_K_Shape_Candle_Stick by [0.12, -0.6, -0.006]
+[rf    0s] patch 5 move PAL_K_Scraper, PAL_K_ScraperGrip by [0.02, -1.0, -0.006]
+[rf    0s] patch 6 light_set L_K_PAL_K_Shape_Candle
+[rf    0s] patch 7 light_add RF_Fix_Light_BenchCandle POINT 9
+[rf    0s] patch 8 move PAL_K_IronCloche to [8.62, 39.4, -4.5]
+[rf    0s] patch 9 move PAL_K_Banneton_3_0, PAL_K_Banneton_3_1, PAL_K_Banneton_3_2, PAL_K_ShapeBowl2_3 and 1 more by [0.82, 0, 0]
+[rf    0s] patch 10 move PAL_K_Banneton_2_0, PAL_K_Banneton_2_1, PAL_K_Banneton_2_2, PAL_K_ShapeBowl2_2 and 1 more by [0.7, 0, 0]
+[rf    0s] patch 11 move PAL_K_Banneton_1_0, PAL_K_Banneton_1_1, PAL_K_Banneton_1_2, PAL_K_ShapeBowl2_1 and 1 more by [0.58, 0, 0]
+[rf    0s] patch 12 move PAL_K_Banneton_0_0, PAL_K_Banneton_0_1, PAL_K_Banneton_0_2, PAL_K_ShapeBowl2_0 and 1 more by [0.46, 0, 0]
+[rf    1s] patch 13 hide 4 objects with what hangs on them (4): PAL_K_PeelBlade_2, PAL_K_PeelBlade_3, PAL_K_PeelHandle_2, PAL_K_PeelHandle_3
+[rf    1s] patch 14 move PAL_K_CorrHookW_0, PAL_K_CorrHookW_1, PAL_K_CorrHookW_2, PAL_K_CorrHookW_3 and 3 more by [0, 0, -0.21]
+[rf    1s] patch 15 duplicate 1 copies of PAL_K_StairThreshold: RF_Fix_SillA_1
+[rf    1s] patch 16 scale RF_Fix_SillA_1 by [0.3333, 0.8667, 1]
+[rf    1s] patch 17 duplicate 9 copies of RF_Fix_SillA_1: RF_Fix_Sill_1, RF_Fix_Sill_2, RF_Fix_Sill_3, RF_Fix_Sill_4 and 5 more
+[rf    1s] patch 18 move PAL_K_CriticBoard_Post to [-6.505, 21.794, -4.5]
+[rf    1s] patch 19 hide 1 objects with what hangs on them (1): PAL_K_Case_Glass
+[rf    1s] patch 20 move PAL_K_SB_Lantern2, PAL_K_SB_Lantern2_Horn, PAL_K_SB_Lantern2_Ring by [-0.4, 0.2, -0.03]
+[rf    1s] patch 21 light_set L_PAL_K_SB_Lantern2
+[rf    1s] patch 22 light_add RF_Fix_Light_BarrelLantern POINT 18
+[rf    1s] patch 23 scale PAL_K_SB_Barrel_Hoops by [1.035, 1.035, 1]
+[rf    1s] patch 24 hide 5 objects with what hangs on them (5): PAL_K_Pit_Puddle_0, PAL_K_Pit_Puddle_1, PAL_K_Pit_Puddle_2, PAL_K_Pit_Puddle_3 and 1 more
+[rf    1s] patch 25 rotate PAL_K_DryClocheFloor_0 euler [0, 0, 0]
+[rf    1s] patch 26 rotate PAL_K_DryClocheFloor_1 euler [0, 0, 40]
+[rf    1s] patch 27 rotate PAL_K_DryClocheFloor_2 euler [0, 0, 80]
+[rf    2s] patch 28 drop 3 of 3 objects stand: PAL_K_DryClocheFloor_0, PAL_K_DryClocheFloor_1, PAL_K_DryClocheFloor_2
+[rf    2s] patch 29 move PAL_K_Order_0 by [0, 0.035, 0.209]
+[rf    2s] patch 30 move PAL_K_Order_1 by [0, 0.202, 1.091]
+[rf    2s] patch 31 move PAL_K_Order_2 by [0, 0.089, 0.535]
+[rf    2s] patch 32 move PAL_K_Order_3 by [0, -0.098, -0.822]
+[rf    2s] patch 33 move PAL_K_Order_4 by [0, 0.113, 0.724]
+[rf    2s] patch 34 move PAL_K_Order_5 by [0, -0.083, -0.706]
+[rf    2s] patch 35 move PAL_K_CD_Sack by [0.64, 0, 0]
+[rf    2s] patch 36 move PAL_K_CD_Crate by [-0.68, 0, 0]
+[rf    2s] patch 37 light_add RF_Fix_Light_DeskFill POINT 14
+[rf    2s] patch 38 light_add RF_Fix_Light_PassFill POINT 12
+[rf    2s] patch pal_kitchen.json: 39 of 39 ops done, 0 failed
+Info: Saved copy as "refined.tmp.blend"
+PAL PATCH OK pal_kitchen: 39 of 39 ops done in 2 s
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

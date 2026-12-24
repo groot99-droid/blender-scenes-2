@@ -1,0 +1,75 @@
+{
+ "cameras": {
+  "RF_Cam_01_DownTheCorridor": {
+   "mean_luma": 0.2642,
+   "dark_share": 0.0268,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_02_TheRelic": {
+   "mean_luma": 0.3154,
+   "dark_share": 0.0771,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_03_TheCriticSChair": {
+   "mean_luma": 0.1971,
+   "dark_share": 0.2133,
+   "exposure_added": 1.73,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_04_LockedFromOutside": {
+   "mean_luma": 0.1383,
+   "dark_share": 0.0612,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_05_LeLevainLeChampignon": {
+   "mean_luma": 0.2032,
+   "dark_share": 0.107,
+   "exposure_added": 1.53,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_06_TheDoorAboveTheVault": {
+   "mean_luma": 0.226,
+   "dark_share": 0.1526,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_07_WhereALoafBecomesAPersonS": {
+   "mean_luma": 0.1995,
+   "dark_share": 0.097,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_08_ThePass": {
+   "mean_luma": 0.1678,
+   "dark_share": 0.3927,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_09_ThePit": {
+   "mean_luma": 0.2907,
+   "dark_share": 0.0025,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_10_ALampLate": {
+   "mean_luma": 0.1343,
+   "dark_share": 0.2322,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

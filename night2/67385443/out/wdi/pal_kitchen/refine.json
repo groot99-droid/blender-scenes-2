@@ -1,0 +1,31 @@
+{
+ "status": "ok",
+ "project": "wdi",
+ "family": "port_au_levain",
+ "scene": "pal_kitchen",
+ "notes": [
+  "refine.json written by pal_job.sh: this builder writes none"
+ ],
+ "script": "/workspace/job/refine/wdi/port_au_levain/build_pal_kitchen.py",
+ "warnings": [],
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/pal_kitchen.json",
+  "ops": 39,
+  "done": 39,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_01_DownTheCorridor",
+   "RF_Cam_02_TheRelic",
+   "RF_Cam_03_TheCriticSChair",
+   "RF_Cam_04_LockedFromOutside",
+   "RF_Cam_05_LeLevainLeChampignon",
+   "RF_Cam_06_TheDoorAboveTheVault",
+   "RF_Cam_07_WhereALoafBecomesAPersonS",
+   "RF_Cam_08_ThePass",
+   "RF_Cam_09_ThePit",
+   "RF_Cam_10_ALampLate"
+  ],
+  "seconds": 2.0
+ }
+}
