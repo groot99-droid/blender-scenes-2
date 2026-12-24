@@ -1,0 +1,667 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "caves",
+ "scene": "under_reach",
+ "tag": "under_reach",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/under_reach/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 02:43:00",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.1,
+  "import_script": 0.0,
+  "refine": 30.6,
+  "measure_after": 0.1,
+  "checks": 0.8,
+  "patch": 16.1,
+  "pack": 0.0,
+  "save": 0.4,
+  "total": 48.2
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 430481,
+  "tris_with_instances": 430481
+ },
+ "script": "/workspace/job/refine/wdi/caves/refine_caves.py",
+ "refine": {
+  "changed": [
+   {
+    "replaced": [
+     "HM_Collision_under_reach"
+    ],
+    "why": "the walk collision mesh (no material); kept, hidden"
+   },
+   {
+    "what": "shell smoothed (Laplacian, 8 iterations): the stripes were the marching-cubes grid; 65% of the sampled shell vertices sat on its 0.125 m levels"
+   },
+   {
+    "what": "builder materials relit (unlit export tree -> Principled, same image and factor)",
+    "materials": 10
+   },
+   {
+    "what": "cave materials: palette albedo (_tint) on the scans' relief, wet gloss from _wet; iron and water fixed",
+    "tinted": 9,
+    "iron": 0,
+    "water": 1,
+    "ph_rock": 6,
+    "wall": "seaside_rock",
+    "floor": "brown_mud_rocks_01"
+   },
+   {
+    "replaced": [
+     "um_reach_form_rock_lakeclay",
+     "um_reach_form_speleothem_flowstone"
+    ],
+    "why": "smooth builder cones and pillars -> rippled stalactites, rimmed stalagmites, columns (rebuilt in place); the rest of each object kept in an RF copy"
+   },
+   {
+    "what": "formations: 255 speleothems rebuilt (0 columns), 135 drops; the rest of 2 formation objects kept as built",
+    "objects": 5
+   },
+   {
+    "what": "rubble and scree at the wall foot: 325 stones, 15 fallen blocks (instanced)",
+    "objects": 14
+   },
+   {
+    "what": "Lamp_0: an oil lamp on an iron crook (Spawn_undermere_reach)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_1: an oil lamp on an iron crook (Spawn_undermere_seam_reach_bottom_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_2: an oil lamp on an iron crook (Spawn_undermere_seam_reach_spar_a_1)",
+    "objects": 2
+   },
+   {
+    "what": "Lamp_3: an oil lamp on an iron crook (Spawn_undermere_seam_river_reach_b_1)",
+    "objects": 2
+   },
+   {
+    "what": "the builder's light points as film lights: the gate lamp and 7 fill points (at most 10 W, a twentieth of a lamp)"
+   },
+   {
+    "what": "true rock displacement: 8 shell chunks near the cameras subdivided (simple, render level 1)"
+   },
+   {
+    "what": "story round: 0 lore props placed and contact-checked (<= 5 mm), 0 period devices, 4 story cameras",
+    "objects": 0
+   },
+   {
+    "what": "a thin damp haze through the section (depth)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     59.248,
+     -25.274,
+     -30.1
+    ],
+    "target": [
+     66.766,
+     -22.537,
+     -30.45
+    ],
+    "lens": 20.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     96.375,
+     -33.9,
+     -33.199
+    ],
+    "target": [
+     101.375,
+     -33.9,
+     -34.0
+    ],
+    "lens": 16.0
+   },
+   {
+    "name": "RF_Cam_Detail",
+    "eye": [
+     61.645,
+     -22.786,
+     -30.378
+    ],
+    "target": [
+     64.936,
+     -24.686,
+     -30.85
+    ],
+    "lens": 35.0
+   },
+   {
+    "name": "RF_Cam_Group",
+    "eye": [
+     99.72,
+     -33.9,
+     -33.4
+    ],
+    "target": [
+     91.72,
+     -33.9,
+     -33.4
+    ],
+    "lens": 22.0
+   }
+  ],
+  "lights": [
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_0",
+    "watts": 260.0,
+    "at": [
+     64.816,
+     -24.478,
+     -30.642
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_1",
+    "watts": 260.0,
+    "at": [
+     94.986,
+     -34.035,
+     -33.647
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_2",
+    "watts": 260.0,
+    "at": [
+     75.831,
+     -21.703,
+     -31.329
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Lamp_Lamp_3",
+    "watts": 260.0,
+    "at": [
+     34.129,
+     -29.6,
+     -28.902
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_0",
+    "watts": 0.76,
+    "at": [
+     34.959,
+     -25.42,
+     -25.648
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_1",
+    "watts": 0.76,
+    "at": [
+     45.192,
+     -26.623,
+     -26.16
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_2",
+    "watts": 0.76,
+    "at": [
+     55.398,
+     -25.959,
+     -26.67
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_3",
+    "watts": 0.76,
+    "at": [
+     65.382,
+     -22.847,
+     -27.223
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_4",
+    "watts": 0.76,
+    "at": [
+     75.449,
+     -20.092,
+     -27.772
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_5",
+    "watts": 0.76,
+    "at": [
+     84.844,
+     -24.528,
+     -28.484
+    ]
+   },
+   {
+    "name": "RF_Underreach_L_Fill_6",
+    "watts": 0.76,
+    "at": [
+     94.041,
+     -29.278,
+     -29.757
+    ]
+   }
+  ],
+  "notes": [
+   "straws: no calcite roof between 2.7 and 11 m over a walking floor",
+   "leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+   "camera Wide: no view open for 10 m; the most open is 5.1 m",
+   "storycam: shot 1 (establishing, place) not placed: outside the set x31, a blank wall x1",
+   "storycam: shot 2 (entrance, arrival) not placed: closed frame x3, outside the set x3, a blank wall x2",
+   "story: not placed: slick (lost)",
+   "triangles in the project's meshes before: 418892",
+   "the section's walk GLB is the builder's own (light baked for the viewer); this file is for stills and film, lit by real lamps on the builder's lit-copy materials"
+  ]
+ },
+ "added_objects": 47,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 662086,
+  "tris_with_instances": 781686
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.0,
+     "objects": 3,
+     "top_object": "um_reach_chunk_15_3_1",
+     "top_share": 0.799,
+     "plane_share": 0.826,
+     "thing_share": 0.799,
+     "one_plane": false,
+     "median_m": 4.09
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "um_reach_chunk_15_3_1",
+     "top_share": 0.819,
+     "plane_share": 0.417,
+     "thing_share": 0.819,
+     "one_plane": false,
+     "median_m": 4.22
+    },
+    "RF_Cam_Group": {
+     "miss": 0.0,
+     "objects": 4,
+     "top_object": "um_reach_chunk_17_2_1",
+     "top_share": 0.542,
+     "plane_share": 0.375,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 4.5
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "um_reach_chunk_18_2_1",
+     "top_share": 0.965,
+     "plane_share": 0.382,
+     "thing_share": 0.965,
+     "one_plane": false,
+     "median_m": 2.1
+    },
+    "RF_Cam_Story_01_low": {
+     "miss": 0.0,
+     "objects": 5,
+     "top_object": "um_reach_chunk_18_2_1",
+     "top_share": 0.667,
+     "plane_share": 0.34,
+     "thing_share": 0.667,
+     "one_plane": false,
+     "median_m": 5.52
+    },
+    "RF_Cam_Story_02_silhouette": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "um_reach_chunk_18_2_1",
+     "top_share": 0.576,
+     "plane_share": 0.271,
+     "thing_share": 0.576,
+     "one_plane": false,
+     "median_m": 5.85
+    },
+    "RF_Cam_Story_03_leading": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "um_reach_water_re_stream",
+     "top_share": 0.424,
+     "plane_share": 0.514,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 3.39
+    },
+    "RF_Cam_Story_04_ots": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "um_reach_chunk_16_3_1",
+     "top_share": 0.694,
+     "plane_share": 0.417,
+     "thing_share": 0.694,
+     "one_plane": false,
+     "median_m": 7.18
+    }
+   }
+  },
+  "materials": {
+   "objects": 51,
+   "materials": 22,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 0.7
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/under_reach.json",
+  "ops": 41,
+  "done": 41,
+  "failed": [],
+  "notes": [
+   "op 40: no surface to give a material (empties?), left alone: RF_Fix_BlA_1, RF_Fix_BlA_10, RF_Fix_BlA_11, RF_Fix_BlA_12 and 141 more"
+  ],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_LowerReach",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_low",
+   "RF_Cam_Story_02_silhouette",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_ots",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 16.1
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 90552144,
+ "polyhaven": [
+  {
+   "id": "brown_mud_rocks_01",
+   "type": "texture",
+   "title": "Brown Mud Rocks 01",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/brown_mud_rocks_01",
+   "in_catalogue": true,
+   "files": [
+    "brown_mud_rocks_01_ao_2k.jpg",
+    "brown_mud_rocks_01_arm_2k.jpg",
+    "brown_mud_rocks_01_diff_2k.jpg",
+    "brown_mud_rocks_01_disp_2k.jpg",
+    "brown_mud_rocks_01_nor_gl_2k.jpg",
+    "brown_mud_rocks_01_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "rock_07",
+   "type": "model",
+   "title": "Rock 07",
+   "authors": "Jenelle van Heerden",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/rock_07",
+   "in_catalogue": true,
+   "files": [
+    "rock_07_1k.gltf"
+   ]
+  },
+  {
+   "id": "seaside_rock",
+   "type": "texture",
+   "title": "Seaside Rock",
+   "authors": "Dimitrios Savva",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/seaside_rock",
+   "in_catalogue": true,
+   "files": [
+    "seaside_rock_ao_2k.jpg",
+    "seaside_rock_arm_2k.jpg",
+    "seaside_rock_diff_2k.jpg",
+    "seaside_rock_disp_2k.jpg",
+    "seaside_rock_nor_gl_2k.jpg",
+    "seaside_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wine_barrel_01",
+   "type": "model",
+   "title": "Wine Barrel 01",
+   "authors": "James Ray Cock",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wine_barrel_01",
+   "in_catalogue": true,
+   "files": [
+    "wine_barrel_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wooden_crate_02",
+   "type": "model",
+   "title": "Wooden Crate 02",
+   "authors": "James Ray Cock, Jurita Burger",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wooden_crate_02",
+   "in_catalogue": true,
+   "files": [
+    "wooden_crate_02_1k.gltf"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "crates_sacks",
+   "section": "scp_sets",
+   "file": "crates_sacks.glb",
+   "source": "Meshy",
+   "licence": "owner's own",
+   "count": 4
+  },
+  {
+   "id": "lord-of-the-sea/dinghy",
+   "section": "esc_comfy",
+   "file": "dinghy.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "lord-of-the-sea/rope-coil",
+   "section": "esc_comfy",
+   "file": "rope-coil.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 3
+  },
+  {
+   "id": "rock_07",
+   "section": "polyhaven",
+   "file": "rock_07_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 145
+  },
+  {
+   "id": "wdi_ext/storm_lantern",
+   "section": "library",
+   "file": "storm_lantern.glb",
+   "source": "Khronos glTF Blender I/O v5.2.40",
+   "licence": "owner's own (Meshy, owner's account); CREDITS row needed",
+   "count": 4
+  },
+  {
+   "id": "wine_barrel_01",
+   "section": "polyhaven",
+   "file": "wine_barrel_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 6
+  },
+  {
+   "id": "wooden_crate_02",
+   "section": "polyhaven",
+   "file": "wooden_crate_02_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 3
+  }
+ ],
+ "warnings": [],
+ "log": [
+  "0s built scene: 46 objects, 430481 triangles, 0 cameras",
+  "0s shell steps: 65% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)",
+  "4s step ok: smooth shell",
+  "6s section reach (lakeclay): 22 shell chunks, 24 solid objects, 4 spawns, 3 portals, 2 traverse zones, 0 mouths",
+  "6s step ok: relight",
+  "6s ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough",
+  "6s ph_texture brown_mud_rocks_01: ao, arm, diff, disp, nor_gl, rough",
+  "10s step ok: cave materials",
+  "10s formation object um_reach_form_rock_lakeclay: 207 pieces",
+  "10s um_reach_form_rock_lakeclay: 816 vertices of flat pools turned to still water",
+  "10s formation object um_reach_form_speleothem_flowstone: 274 pieces",
+  "13s um_reach_form_speleothem_flowstone: 188 vertices of flat pools turned to still water",
+  "13s step ok: formations",
+  "14s step ok: rubble",
+  "14s note: straws: no calcite roof between 2.7 and 11 m over a walking floor",
+  "14s step ok: straws",
+  "14s step ok: drift timber",
+  "14s note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)",
+  "14s step ok: leftovers",
+  "14s step ok: lamps",
+  "14s step ok: project lights",
+  "21s note: camera Wide: no view open for 10 m; the most open is 5.1 m",
+  "21s step ok: cameras",
+  "27s step ok: displacement",
+  "27s interface: found 0 devices: ",
+  "30s storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_low, RF_Cam_Wide)",
+  "30s storycam: set 129.7 x 36.4 x 35.9 m, exterior, floor -35.40; 0 doors, 4 entries, 0 lights, 4 lamps, 0 mirrors",
+  "31s storycam: placed 0 of 2 shots (863 rays)",
+  "31s note: story: not placed: slick (lost)",
+  "31s step ok: story",
+  "31s step ok: haze",
+  "32s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "32s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "32s patch 0 hide 7 objects with what hangs on them (11): RF_Underreach_Speleothems, RF_Underreach_Drops, RF_Underreach_Kept_0, RF_Underreach_Kept_1 and 3 more",
+  "32s patch 1 hide 1 objects with what hangs on them (1): um_reach_water_re_stream",
+  "32s prop RF_Fix_Sacks_1: 1 objects from crates_sacks.glb",
+  "32s patch 2 add_model 4 copies of prop crates_sacks, 1.84 x 1.69 x 1.08 m: RF_Fix_Sacks_1, RF_Fix_Sacks_2, RF_Fix_Sacks_3, RF_Fix_Sacks_4",
+  "32s prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf",
+  "33s patch 3 add_model 6 copies of prop wine_barrel_01, 0.93 x 0.93 x 0.85 m: RF_Fix_Barrel_1, RF_Fix_Barrel_2, RF_Fix_Barrel_3, RF_Fix_Barrel_4 and 2 more",
+  "33s prop RF_Fix_Crate_1: 2 objects from wooden_crate_02_1k.gltf",
+  "33s patch 4 add_model 3 copies of prop wooden_crate_02, 0.74 x 1.09 x 0.40 m: RF_Fix_Crate_1, RF_Fix_Crate_2, RF_Fix_Crate_3",
+  "34s prop RF_Fix_Rope_1: 1 objects from rope-coil.glb",
+  "34s patch 5 add_model 3 copies of prop lord-of-the-sea/rope-coil, 0.60 x 0.57 x 0.07 m: RF_Fix_Rope_1, RF_Fix_Rope_2, RF_Fix_Rope_3",
+  "34s prop RF_Fix_SetLantern_1: 1 objects from storm_lantern.glb",
+  "35s patch 6 add_model 4 copies of library wdi_ext/storm_lantern, 0.27 x 0.26 x 0.42 m: RF_Fix_SetLantern_1, RF_Fix_SetLantern_2, RF_Fix_SetLantern_3, RF_Fix_SetLantern_4",
+  "36s prop RF_Fix_Boat_1: 1 objects from dinghy.glb",
+  "36s patch 7 add_model 1 copies of prop lord-of-the-sea/dinghy, 2.87 x 1.78 x 1.17 m: RF_Fix_Boat_1",
+  "36s patch 8 light_add RF_Fix_Light_SetLamp1 POINT 16",
+  "36s patch 9 light_add RF_Fix_Light_SetLamp2 POINT 16",
+  "36s patch 10 light_add RF_Fix_Light_SetLamp3 POINT 16",
+  "36s patch 11 light_add RF_Fix_Light_SetLamp4 POINT 16",
+  "36s patch 12 light_set RF_Underreach_L_Lamp_Lamp_0, RF_Underreach_L_Lamp_Lamp_1, RF_Underreach_L_Lamp_Lamp_2, RF_Underreach_L_Lamp_Lamp_3",
+  "36s patch 13 light_add RF_Fix_Light_West2 POINT 240",
+  "36s patch 14 light_add RF_Fix_Light_West1 POINT 280",
+  "36s patch 15 light_add RF_Fix_Light_Reach0 POINT 280",
+  "36s patch 16 light_add RF_Fix_Light_Reach1 POINT 320",
+  "36s patch 17 light_add RF_Fix_Light_Reach2 POINT 300",
+  "36s patch 18 light_add RF_Fix_Light_Reach3 POINT 300",
+  "36s patch 19 light_add RF_Fix_Light_Reach4 POINT 280",
+  "36s patch 20 light_add RF_Fix_Light_Down1 POINT 280",
+  "36s patch 21 light_add RF_Fix_Light_Down2 POINT 280",
+  "36s patch 22 light_add RF_Fix_Light_Down3 POINT 300",
+  "36s patch 23 light_add RF_Fix_Light_Cascade POINT 170",
+  "36s patch 24 light_add RF_Fix_Light_BottomWay POINT 22",
+  "36s patch 25 camera_pose RF_Cam_Entrance: position 1 of 3 accepted",
+  "36s patch 26 camera_pose RF_Cam_Wide: position 1 of 3 accepted",
+  "36s patch 27 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "37s patch 28 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "37s patch 29 camera_pose RF_Cam_Story_01_low: position 1 of 3 accepted",
+  "37s patch 30 camera_pose RF_Cam_Story_02_silhouette: position 1 of 3 accepted",
+  "37s patch 31 camera_pose RF_Cam_Story_03_leading: position 1 of 3 accepted",
+  "37s patch 32 camera_pose RF_Cam_Story_04_ots: position 1 of 3 accepted",
+  "37s patch 33 camera_add RF_Cam_Fix_LowerReach: position 1 of 3 accepted",
+  "37s prop RF_Fix_BlA_1: 1 objects from rock_07_1k.gltf",
+  "40s patch 34 add_model 49 copies of prop rock_07, 0.32 x 0.53 x 0.22 m: RF_Fix_BlA_1, RF_Fix_BlA_2, RF_Fix_BlA_3, RF_Fix_BlA_4 and 45 more",
+  "44s patch 35 add_model 57 copies of prop rock_07, 0.26 x 0.34 x 0.13 m: RF_Fix_BlB_1, RF_Fix_BlB_2, RF_Fix_BlB_3, RF_Fix_BlB_4 and 53 more",
+  "46s patch 36 add_model 21 copies of prop rock_07, 0.84 x 0.74 x 0.34 m: RF_Fix_BlC_1, RF_Fix_BlC_2, RF_Fix_BlC_3, RF_Fix_BlC_4 and 17 more",
+  "47s patch 37 add_model 15 copies of prop rock_07, 0.73 x 0.44 x 0.31 m: RF_Fix_BlD_1, RF_Fix_BlD_2, RF_Fix_BlD_3, RF_Fix_BlD_4 and 11 more",
+  "48s patch 38 add_model 3 copies of prop rock_07, 0.65 x 0.42 x 0.27 m: RF_Fix_BlE_1, RF_Fix_BlE_2, RF_Fix_BlE_3",
+  "48s patch 39 move RF_Fix_BlA_1, RF_Fix_BlA_10, RF_Fix_BlA_11, RF_Fix_BlA_12 and 141 more by [0, 0, -0.06]",
+  "48s ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough",
+  "48s patch 40 texture seaside_rock, 1.2 m, on RF_Underreach_Rubble_0_piece, RF_Underreach_Rubble_1_piece, RF_Underreach_Rubble_2_piece, RF_Underreach_Rubble_3_piece and 145 more",
+  "48s patch under_reach.json: 41 of 41 ops done, 0 failed",
+  "48s saved refined.blend: 430481 -> 662086 triangles, 47 objects added"
+ ]
+}
