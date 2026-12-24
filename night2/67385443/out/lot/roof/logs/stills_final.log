@@ -1,0 +1,28 @@
+00:01.551  blend            | Read blend: "/workspace/job/out/lot/roof/refined.blend"
+00:02.394  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.961  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+04:22.766  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Fix_Seating.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_Seating in 260s
+04:29.870  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+07:12.079  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Fix_StairHead.jpg'
+RENDERED RF_Cam_Fix_StairHead in 169s
+07:18.693  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+10:44.291  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 212s
+10:49.534  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+14:37.183  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Story_02_establishing.jpg'
+RENDERED RF_Cam_Story_02_establishing in 233s
+14:44.698  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+17:11.514  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 154s
+17:16.705  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+20:38.608  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 207s
+20:45.621  render           | Saved: '/tmp/cat_probe_m2a5du4p/probe.jpg'
+24:49.737  render           | Saved: '/workspace/job/out/lot/roof/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 251s
+CAT DONE /workspace/job/out/lot/roof/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

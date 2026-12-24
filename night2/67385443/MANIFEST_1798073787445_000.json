@@ -1,0 +1,74 @@
+[
+{
+"path": "out/lot/roof/logs/sheet.log",
+"size": 162,
+"sha256": "c6ecfc07e626bc28b3228fb3c7aa0c23564d5299be7838f40fa0fab2956535b6",
+"parts": 0
+},
+{
+"path": "out/lot/roof/logs/stills_final.log",
+"size": 1902,
+"sha256": "8656427981994d3c48515307018259dfc6a3dcf6df636dcb49cd1a32926eed86",
+"parts": 0
+},
+{
+"path": "out/lot/roof/roof.final.ok",
+"size": 69,
+"sha256": "375a401a6e030422d4d37534927d49fd8adc57ca3ddc974417d275fd7c338908",
+"parts": 0
+},
+{
+"path": "out/lot/roof/sheet.jpg",
+"size": 909290,
+"sha256": "8a86c49c64e80fedfc5a3c5998ce94108a8cf7d3b06cd122e0166b2b40bdaf3a",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Fix_Seating.jpg",
+"size": 546366,
+"sha256": "83712f700b5b6069d1274a4328efdf46f2605c5996bd8634ee29b046029814ef",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Fix_StairHead.jpg",
+"size": 497850,
+"sha256": "8eb8ac321f543b98db757991398562deae880f9653a484a04cc4a98a005bf50f",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 485800,
+"sha256": "19d85922e6f853ad73d45af69aa6ee25768fd20814d5b8057263f618efd74a6c",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Story_02_establishing.jpg",
+"size": 526296,
+"sha256": "76b8b6f5f00305561751e3e16bcc5f0900bbd885a6b7740dde3b6530551e10ee",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 399652,
+"sha256": "ffd90289d9456d08fb081663bb8fa7189a969501e340fff765744e2f0ddc08df",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Story_04_silhouette.jpg",
+"size": 456300,
+"sha256": "6ff3578a9315e0db1045ba8918e693fc4d5f8ba5abcfc4dd0bc54bf1ba73cfef",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 300161,
+"sha256": "451e920c454c018e97564bb9db1a0dc24116285a0e92bdad388bef8d699a1406",
+"parts": 0
+},
+{
+"path": "out/lot/roof/stills_final/stills.json",
+"size": 1041,
+"sha256": "8b5700ac46a73eba2a54b0f70029804c6cd49a93535b4d8a7f29a63d485a7889",
+"parts": 0
+}
+]
