@@ -1,0 +1,71 @@
+00:00.554  blend            | Read blend: "/workspace/job/out/wdi/pal_saltflats/refined.blend"
+[sc 0s] instancers: 9 instances: 7359
+[sc 4s] gathered 330 objects, 138729 islands, 2385787 tris; skipped hang/scatter/hidden: 7 0 1
+[sc 7s] BVH built over 2385787 tris
+[sc 9s] contacts 2000 / 7318
+[sc 14s] contacts 4000 / 7318
+[sc 26s] contacts 6000 / 7318
+[sc 33s] contacts done in 26s
+[sc 39s] rigid bodies: 1395 from 7318 islands
+[sc 40s] support resolved in 7 rounds; 362 unsupported bodies of 1395
+[sc 41s] supported-only BVH built
+[sc 41s] findings: 281 {'floating': 134, 'leaning on air': 116, 'overlapping': 31}
+[sc 41s] wrote /workspace/job/out/wdi/pal_saltflats/support.json
+00:42.347  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+/workspace/job/sets/box/support_check.py:676: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  w.use_nodes = True
+/workspace/job/sets/box/support_check.py:681: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+00:45.877  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s00.png'
+[sc 45s] rendered 1/24  3.5s  PAL_Saltflats_Water00
+00:48.941  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s01.png'
+[sc 48s] rendered 2/24  3.1s  PAL_Saltflats_Water50
+00:52.197  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s02.png'
+[sc 51s] rendered 3/24  3.3s  PAL_Saltflats_Water40
+00:55.351  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s03.png'
+[sc 54s] rendered 4/24  3.2s  PAL_Saltflats_Water42
+00:58.533  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s04.png'
+[sc 58s] rendered 5/24  3.2s  PAL_Saltflats_Water12
+01:01.678  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s05.png'
+[sc 61s] rendered 6/24  3.1s  PAL_Saltflats_Water41
+01:04.997  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s06.png'
+[sc 64s] rendered 7/24  3.3s  PAL_Saltflats_Crust12
+01:08.144  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s07.png'
+[sc 67s] rendered 8/24  3.1s  PAL_Saltflats_Crust41
+01:11.399  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s08.png'
+[sc 70s] rendered 9/24  3.3s  PAL_Saltflats_Water03
+01:14.493  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s09.png'
+[sc 73s] rendered 10/24  3.1s  PAL_Saltflats_Water01
+01:17.707  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s10.png'
+[sc 77s] rendered 11/24  3.2s  PAL_Saltflats_Water10
+01:20.878  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s11.png'
+[sc 80s] rendered 12/24  3.2s  PAL_Saltflats_Crust10
+01:24.265  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s12.png'
+[sc 83s] rendered 13/24  3.4s  PAL_Saltflats_Water30
+01:27.423  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s13.png'
+[sc 86s] rendered 14/24  3.2s  PAL_Saltflats_Crust30
+01:30.576  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s14.png'
+[sc 90s] rendered 15/24  3.2s  PAL_Saltflats_Water23
+01:33.791  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s15.png'
+[sc 93s] rendered 16/24  3.2s  PAL_Saltflats_Water20
+01:36.753  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s16.png'
+[sc 96s] rendered 17/24  3.0s  PAL_Saltflats_Water53
+01:39.665  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s17.png'
+[sc 99s] rendered 18/24  2.9s  RF_Fix_Dinghy_1_dinghy
+01:41.856  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s18.png'
+[sc 101s] rendered 19/24  2.2s  PAL_Saltflats_Boardwalks
+01:44.040  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s19.png'
+[sc 103s] rendered 20/24  2.2s  PAL_Saltflats_Boardwalks
+01:46.655  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s20.png'
+[sc 106s] rendered 21/24  2.6s  PAL_Saltflats_Barrow2
+01:49.116  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s21.png'
+[sc 108s] rendered 22/24  2.5s  PAL_Saltflats_Pool3
+01:51.699  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s22.png'
+[sc 111s] rendered 23/24  2.6s  RF_Fix_Dinghy_2_dinghy
+01:53.926  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/support_stills/s23.png'
+[sc 113s] rendered 24/24  2.2s  RF_Fix_BankBarrow_1
+[sc 114s] contact sheet /workspace/job/out/wdi/pal_saltflats/support_sheet.png
+[sc 114s] wrote /workspace/job/out/wdi/pal_saltflats/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

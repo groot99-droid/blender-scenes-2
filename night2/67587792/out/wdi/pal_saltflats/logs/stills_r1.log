@@ -1,0 +1,34 @@
+00:00.556  blend            | Read blend: "/workspace/job/out/wdi/pal_saltflats/refined.blend"
+00:01.221  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.762  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+00:42.023  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Fix_Hut.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_Hut in 41s
+00:43.683  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+01:25.139  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_01_last_of_the_light.jpg'
+RENDERED RF_Cam_Story_01_last_of_the_light in 43s
+01:26.538  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+02:06.931  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_02_her_husband_s_rake.jpg'
+RENDERED RF_Cam_Story_02_her_husband_s_rake in 42s
+02:08.369  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+02:57.450  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_03_brine.jpg'
+RENDERED RF_Cam_Story_03_brine in 51s
+02:58.989  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+03:51.842  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_04_the_tide_pools.jpg'
+RENDERED RF_Cam_Story_04_the_tide_pools in 54s
+03:53.250  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+04:42.242  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_05_kelp_trails.jpg'
+RENDERED RF_Cam_Story_05_kelp_trails in 50s
+04:43.630  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+05:19.276  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_06_two_sets_or_one.jpg'
+RENDERED RF_Cam_Story_06_two_sets_or_one in 37s
+05:20.551  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+06:03.960  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_07_the_shuttered_lantern.jpg'
+RENDERED RF_Cam_Story_07_the_shuttered_lantern in 45s
+06:05.404  render           | Saved: '/tmp/cat_probe_ackrquqj/probe.jpg'
+06:42.836  render           | Saved: '/workspace/job/out/wdi/pal_saltflats/stills_r1/RF_Cam_Story_08_edge_of_the_beam.jpg'
+RENDERED RF_Cam_Story_08_edge_of_the_beam in 39s
+CAT DONE /workspace/job/out/wdi/pal_saltflats/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,93 @@
+00:00.551  blend            | Read blend: "/workspace/job/out/wdi/pal_saltflats/refined.blend"
+[rf    0s] patch 0 duplicate 1 copies of PAL_Saltflats_FarTower: RF_Fix_Gallery_1
+[rf    0s] patch 1 scale RF_Fix_Gallery_1 by [1.1, 1.1, 0.022]
+[rf    0s] patch 2 duplicate 1 copies of PAL_Saltflats_FarTower: RF_Fix_LanternSill_1
+[rf    0s] patch 3 scale RF_Fix_LanternSill_1 by [0.44, 0.44, 0.045]
+[rf    0s] patch 4 scale PAL_Saltflats_FarTower by [0.85, 0.85, 1.0]
+[rf    0s] patch 5 move PAL_Saltflats_FarTower to [4.5, -22.5, 0.0]
+[rf    0s] patch 6 duplicate 1 copies of PAL_Saltflats_FarTower: RF_Fix_TowerRound_1
+[rf    0s] ph_texture plastered_stone_wall: ao, arm, diff, disp, nor_gl, rough
+[rf    0s] patch 7 texture plastered_stone_wall, 3 m, on PAL_Saltflats_FarTower
+[rf    0s] patch 8 duplicate 18 copies of PAL_Saltflats_Boundary0: RF_Fix_Corbel_1, RF_Fix_Corbel_2, RF_Fix_Corbel_3, RF_Fix_Corbel_4 and 14 more
+[rf    0s] patch 9 duplicate 16 copies of PAL_Saltflats_KnotPost: RF_Fix_RailPost_1, RF_Fix_RailPost_2, RF_Fix_RailPost_3, RF_Fix_RailPost_4 and 12 more
+[rf    0s] patch 10 duplicate 2 copies of PAL_Saltflats_HatBand0: RF_Fix_Rail_1, RF_Fix_Rail_2
+[rf    0s] patch 11 duplicate 10 copies of PAL_Saltflats_KnotPost: RF_Fix_Mullion_1, RF_Fix_Mullion_2, RF_Fix_Mullion_3, RF_Fix_Mullion_4 and 6 more
+[rf    0s] patch 12 material_new RF_Fix_LanternGlow on PAL_Saltflats_FarLantern
+[rf    0s] patch 13 duplicate 1 copies of PAL_Saltflats_LostCap: RF_Fix_Dome_1
+[rf    0s] patch 14 scale RF_Fix_Dome_1 by [14.0, 14.0, 22.0]
+[rf    0s] patch 15 duplicate 1 copies of PAL_Saltflats_KnotPost: RF_Fix_Finial_1
+[rf    0s] patch 16 duplicate 1 copies of PAL_Saltflats_Hut_Win1_Dark: RF_Fix_TowerWin_1
+[rf    0s] patch 17 scale RF_Fix_TowerWin_1 by [1, 0.37, 0.69]
+[rf    0s] patch 18 duplicate 1 copies of PAL_Saltflats_Hut_Win1_Frame: RF_Fix_TowerWinFrame_1
+[rf    0s] patch 19 scale RF_Fix_TowerWinFrame_1 by [1.5, 0.64, 1.45]
+[rf    0s] patch 20 duplicate 3 copies of RF_Fix_TowerWin_1: RF_Fix_TowerOpen_1, RF_Fix_TowerOpen_2, RF_Fix_TowerOpen_3
+[rf    0s] patch 21 duplicate 3 copies of RF_Fix_TowerWinFrame_1: RF_Fix_TowerOpenFrame_1, RF_Fix_TowerOpenFrame_2, RF_Fix_TowerOpenFrame_3
+[rf    0s] patch 22 material_assign MAT_pal_flats_shelf on PAL_Saltflats_FarReef
+05:21:49 | INFO: Data are loaded, start creating Blender stuff
+05:21:49 | INFO: Blender create Mesh node realCap_Model_3
+05:21:49 | INFO: glTF import finished in 0.05s
+[rf    0s] prop RF_Fix_ReefRocks_1: 1 objects from rock_07_1k.gltf
+[rf    1s] patch 23 add_model 6 copies of prop rock_07, 1.69 x 3.20 x 1.44 m: RF_Fix_ReefRocks_1, RF_Fix_ReefRocks_2, RF_Fix_ReefRocks_3, RF_Fix_ReefRocks_4 and 2 more
+[rf    1s] patch 24 add_model 6 copies of prop rock_07, 1.42 x 1.90 x 0.76 m: RF_Fix_ReefRocksHigh_1, RF_Fix_ReefRocksHigh_2, RF_Fix_ReefRocksHigh_3, RF_Fix_ReefRocksHigh_4 and 2 more
+[rf    2s] patch 25 drop 12 of 12 objects stand: RF_Fix_ReefRocksHigh_1, RF_Fix_ReefRocksHigh_2, RF_Fix_ReefRocksHigh_3, RF_Fix_ReefRocksHigh_4 and 8 more
+05:21:50 | INFO: Data are loaded, start creating Blender stuff
+05:21:50 | INFO: Blender create Mesh node 0
+05:21:51 | INFO: glTF import finished in 0.37s
+[rf    2s] prop RF_Fix_KeeperCottage_1: 1 objects from fisher_cottage.glb
+[rf    2s] patch 26 add_model 1 copies of prop fisher_cottage, 6.67 x 9.00 x 5.62 m: RF_Fix_KeeperCottage_1
+[rf    2s] patch 27 drop 1 of 1 objects stand: RF_Fix_KeeperCottage_1
+05:21:51 | INFO: Data are loaded, start creating Blender stuff
+05:21:51 | INFO: Blender create Mesh node dinghy
+05:21:51 | INFO: glTF import finished in 0.26s
+[rf    3s] prop RF_Fix_Dinghy_1: 1 objects from dinghy.glb
+[rf    3s] patch 28 add_model 2 copies of prop lord-of-the-sea/dinghy, 4.29 x 3.41 x 1.64 m: RF_Fix_Dinghy_1, RF_Fix_Dinghy_2
+05:21:51 | INFO: Data are loaded, start creating Blender stuff
+05:21:51 | INFO: Blender create Mesh node lobster-pot
+05:21:51 | INFO: glTF import finished in 0.36s
+[rf    3s] prop RF_Fix_Pots_1: 1 objects from lobster-pot.glb
+[rf    3s] patch 29 add_model 6 copies of prop lord-of-the-sea/lobster-pot, 0.91 x 0.82 x 0.47 m: RF_Fix_Pots_1, RF_Fix_Pots_2, RF_Fix_Pots_3, RF_Fix_Pots_4 and 2 more
+[rf    3s] patch 30 add_model 2 copies of prop lord-of-the-sea/lobster-pot, 0.75 x 0.60 x 0.47 m: RF_Fix_DockPots_1, RF_Fix_DockPots_2
+[rf    3s] patch 31 rotate RF_Fix_DockPots_1 euler [0, 15, 0]
+[rf    3s] patch 32 rotate RF_Fix_DockPots_2 euler [0, -15, 180]
+05:21:52 | INFO: Data are loaded, start creating Blender stuff
+05:21:52 | INFO: Blender create Mesh node DiameterSmall.012
+05:21:52 | INFO: Blender create Mesh node Cylinder.014
+05:21:52 | INFO: Blender create Mesh node Plane.006
+05:21:52 | INFO: Blender create Mesh node DiameterSmall.004
+05:21:52 | INFO: glTF import finished in 0.05s
+[rf    3s] prop RF_Fix_Barrel_1: 4 objects from wine_barrel_01_1k.gltf
+[rf    3s] patch 33 add_model 3 copies of prop wine_barrel_01, 0.77 x 0.78 x 0.90 m: RF_Fix_Barrel_1, RF_Fix_Barrel_2, RF_Fix_Barrel_3
+05:21:52 | INFO: Data are loaded, start creating Blender stuff
+05:21:52 | INFO: Blender create Mesh node Cube.005
+05:21:52 | INFO: Blender create Mesh node Cube.020
+05:21:52 | INFO: Blender create Mesh node Cube.001
+05:21:52 | INFO: glTF import finished in 0.03s
+[rf    4s] prop RF_Fix_Crate_1: 3 objects from wooden_crate_01_1k.gltf
+[rf    4s] patch 34 add_model 1 copies of prop wooden_crate_01, 0.88 x 0.59 x 0.34 m: RF_Fix_Crate_1
+[rf    4s] patch 35 drop 4 of 4 objects stand: RF_Fix_Barrel_1, RF_Fix_Barrel_2, RF_Fix_Barrel_3, RF_Fix_Crate_1
+[rf    4s] patch 36 drop 6 of 6 objects stand: RF_Fix_Pots_1, RF_Fix_Pots_2, RF_Fix_Pots_3, RF_Fix_Pots_4 and 2 more
+[rf    4s] patch 37 drop 2 of 2 objects stand: RF_Fix_Dinghy_1, RF_Fix_Dinghy_2
+[rf    4s] patch 38 rotate RF_Fix_Dinghy_1 euler [0, 20, 65]
+[rf    4s] patch 39 rotate RF_Fix_Dinghy_2 euler [0, -20, 20]
+[rf    4s] patch 40 duplicate 1 copies of PAL_Saltflats_Barrow0: RF_Fix_BankBarrow_1
+[rf    4s] patch 41 duplicate 1 copies of PAL_Saltflats_BarrowSalt0: RF_Fix_BankBarrowSalt_1
+[rf    4s] patch 42 scale RF_Fix_BankBarrowSalt_1 by [1.08, 0.72, 1.7]
+[rf    4s] patch 43 scale PAL_Saltflats_BarrowSalt0 by [1.08, 0.72, 1.7]
+[rf    4s] patch 44 rotate PAL_Saltflats_BarrowSalt0 yaw 17.189
+[rf    4s] patch 45 move PAL_Saltflats_BarrowSalt0 by [5.1985, 4.7648, -0.781]
+[rf    4s] patch 46 scale PAL_Saltflats_BarrowSalt2 by [1.08, 0.72, 1.7]
+[rf    4s] patch 47 rotate PAL_Saltflats_BarrowSalt2 yaw 68.755
+[rf    4s] patch 48 move PAL_Saltflats_BarrowSalt2 by [3.931, -0.0304, -0.795]
+[rf    4s] patch 49 duplicate 1 copies of PAL_Saltflats_RakeHandle2: RF_Fix_RakeTop_1
+[rf    4s] patch 50 scale RF_Fix_RakeTop_1 by [1, 1, 0.76]
+[rf    4s] patch 51 hide 1 objects with what hangs on them (1): PAL_Saltflats_RakeHandle4
+[rf    4s] patch 52 material_set MAT_pal_worn_handle4: base_color, roughness
+[rf    6s] patch 53 camera_pose RF_Cam_Story_03_brine: position 1 of 3 accepted
+[rf    7s] patch 54 camera_pose RF_Cam_Story_04_the_tide_pools: position 1 of 4 accepted
+[rf    8s] patch 55 camera_add RF_Cam_Fix_Hut: position 1 of 3 accepted
+[rf    8s] patch pal_saltflats.json: 56 of 56 ops done, 0 failed
+Info: Saved copy as "refined.tmp.blend"
+PAL PATCH OK pal_saltflats: 56 of 56 ops done in 8 s
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
