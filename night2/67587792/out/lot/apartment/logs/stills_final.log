@@ -1,0 +1,43 @@
+00:00.883  blend            | Read blend: "/workspace/job/out/lot/apartment/refined.blend"
+00:02.255  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.711  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+02:32.376  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 150s
+02:35.558  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+04:45.690  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 133s
+04:48.924  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+06:26.539  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Fix_Bed.jpg'
+RENDERED RF_Cam_Fix_Bed in 101s
+06:29.207  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+08:00.120  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Fix_Couch.jpg'
+RENDERED RF_Cam_Fix_Couch in 94s
+08:02.546  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+09:24.373  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Fix_Kitchen.jpg'
+RENDERED RF_Cam_Fix_Kitchen in 84s
+09:26.552  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+10:30.704  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Fix_Window.jpg'
+RENDERED RF_Cam_Fix_Window in 66s
+10:31.604  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+11:02.594  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 32s
+SKIPPED RF_Cam_Story_01_establishing: fix: outside the set: bare back of the walls
+11:03.238  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+12:23.259  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 81s
+SKIPPED RF_Cam_Story_03_insert: fix: no clear view
+12:25.617  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+13:08.716  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 45s
+SKIPPED RF_Cam_Story_05_silhouette: fix: outside the set: bare back of the walls
+13:09.442  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+14:49.474  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 101s
+14:52.692  render           | Saved: '/tmp/cat_probe_ldoccdos/probe.jpg'
+16:16.253  render           | Saved: '/workspace/job/out/lot/apartment/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 87s
+CAT DONE /workspace/job/out/lot/apartment/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
