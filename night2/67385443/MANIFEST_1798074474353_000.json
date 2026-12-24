@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/bp_office/bp_office.final.ok",
+"size": 70,
+"sha256": "8ab4d680762b0587684e4921680fadac032b52330da6ee16a1e14b1a84130bb4",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/logs/sheet.log",
+"size": 168,
+"sha256": "8ef6acc69be4152e65b30be532d6b7102b98baf69f6ba7a578f3266aac571a2d",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/logs/stills_final.log",
+"size": 2826,
+"sha256": "e75f08277fdfd7c0a3f74388ef98644c68b8bf3027768f13da63df4ca27dedb0",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/sheet.jpg",
+"size": 1342146,
+"sha256": "c380dd3ef34067eb5aa4d5830622c3bd5a5b9be42b68b9d05fb908758db6690d",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/BP_Cam_Bpoffice_Overview.jpg",
+"size": 227148,
+"sha256": "cf986578f6e3afff95d1ff21874771732d2ab2f7ac7aca9ca1b7827c9d90ebfa",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Counter.jpg",
+"size": 473207,
+"sha256": "708b7038ab2bb47e5f09ff31de8303a914ca986b270fa2ca7bef30dc3ac2b71f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_EmptyShelf.jpg",
+"size": 519083,
+"sha256": "ff6660359cff6e7282854c799606b8fdfe99b616589dc99928f9f0a086ef3ce3",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Entrance.jpg",
+"size": 476668,
+"sha256": "95b0e9d5abda318605f1d84a8d26df57072c8bcfdc7384cd269e6dbd03300980",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Ledger.jpg",
+"size": 370136,
+"sha256": "19277b6d7f3a6ff02191e00343b523cb73958c3fc6b8efe8cdb2d14fed969481",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Manager.jpg",
+"size": 593256,
+"sha256": "68bbaeb6099aa8970f0839caa9385dfebb1b0c18ab9bd832e32498210ee71f0e",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_MapTable.jpg",
+"size": 566622,
+"sha256": "cf4ca759dd68ae9bb8001ceb17e2f61ecd046e8630dd222180b9bead1717ab2f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Safe.jpg",
+"size": 490071,
+"sha256": "7a5b58742fa286e36a23bf46f9b65b659e83efc760473f618b3377cd3cbe0afb",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Strongroom.jpg",
+"size": 396764,
+"sha256": "2ccdd144f5406d08bd80ec0e38a75997ffe92eee447ea8880c4fbb17fbf3c85b",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Telephone.jpg",
+"size": 466526,
+"sha256": "4a157417889c05b0a21075343e902461b2bb93f26d5545fd73ad32f60c277d57",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/RF_Cam_Wide.jpg",
+"size": 532559,
+"sha256": "ae1ad5d196d88d0feb2711a8df2c98e84d6fe0cfe8426f8ca1ef1131ab75ace6",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_office/stills_final/stills.json",
+"size": 1539,
+"sha256": "f63f2addacb4665272b01032037e3d5ac5407e0745baa43bbaedf50caa6b2aca",
+"parts": 0
+}
+]

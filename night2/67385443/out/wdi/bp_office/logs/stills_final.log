@@ -1,0 +1,42 @@
+00:01.351  blend            | Read blend: "/workspace/job/out/wdi/bp_office/refined.blend"
+00:02.232  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.404  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+00:09.536  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+EXPOSURE BP_Cam_Bpoffice_Overview: mean 0.026, +3.00 EV gives 0.162
+00:42.429  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/BP_Cam_Bpoffice_Overview.jpg'
+RENDERED BP_Cam_Bpoffice_Overview in 40s
+00:44.925  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+02:58.767  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Counter.jpg'
+RENDERED RF_Cam_Counter in 136s
+03:01.202  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+05:19.352  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_EmptyShelf.jpg'
+RENDERED RF_Cam_EmptyShelf in 141s
+05:21.570  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+07:33.463  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 134s
+07:35.320  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+10:10.059  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Ledger.jpg'
+RENDERED RF_Cam_Ledger in 157s
+10:11.697  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+12:20.884  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Manager.jpg'
+RENDERED RF_Cam_Manager in 131s
+12:21.971  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+13:48.963  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_MapTable.jpg'
+RENDERED RF_Cam_MapTable in 88s
+13:50.003  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+15:26.374  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Safe.jpg'
+RENDERED RF_Cam_Safe in 97s
+15:27.416  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+16:36.420  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Strongroom.jpg'
+RENDERED RF_Cam_Strongroom in 70s
+16:37.434  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+17:30.372  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Telephone.jpg'
+RENDERED RF_Cam_Telephone in 54s
+17:31.377  render           | Saved: '/tmp/cat_probe_cw43070k/probe.jpg'
+18:38.550  render           | Saved: '/workspace/job/out/wdi/bp_office/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 68s
+CAT DONE /workspace/job/out/wdi/bp_office/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

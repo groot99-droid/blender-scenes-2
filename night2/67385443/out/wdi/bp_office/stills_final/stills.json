@@ -1,0 +1,82 @@
+{
+ "cameras": {
+  "BP_Cam_Bpoffice_Overview": {
+   "mean_luma": 0.161,
+   "dark_share": 0.2308,
+   "exposure_added": 3.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Counter": {
+   "mean_luma": 0.2315,
+   "dark_share": 0.1297,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_EmptyShelf": {
+   "mean_luma": 0.2219,
+   "dark_share": 0.1701,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2221,
+   "dark_share": 0.1273,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Ledger": {
+   "mean_luma": 0.2667,
+   "dark_share": 0.3899,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Manager": {
+   "mean_luma": 0.23,
+   "dark_share": 0.1035,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_MapTable": {
+   "mean_luma": 0.2361,
+   "dark_share": 0.1075,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Safe": {
+   "mean_luma": 0.2235,
+   "dark_share": 0.066,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Strongroom": {
+   "mean_luma": 0.2453,
+   "dark_share": 0.2457,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Telephone": {
+   "mean_luma": 0.2076,
+   "dark_share": 0.1648,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2285,
+   "dark_share": 0.1,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
