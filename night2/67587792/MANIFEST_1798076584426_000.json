@@ -1,0 +1,104 @@
+[
+{
+"path": "out/itn/S8C_Mailroom/S8C_Mailroom.final.ok",
+"size": 70,
+"sha256": "2ec2ff66305cb58c0e7c688897ad38673437ebcf26c5962afebe1983a6e7a327",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/logs/sheet.log",
+"size": 171,
+"sha256": "223e863a7a0cbb1bc51ebd0645ffe21a369f181b490874f03e3c59ab1123eddb",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/logs/stills_final.log",
+"size": 3145,
+"sha256": "1c775496d28df59ef5fb4cdb7eb76cabe6260d053881c2de3e27cce72e8af685",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/sheet.jpg",
+"size": 1001077,
+"sha256": "055f1d8ac2654385a500cbf73fee9fdebe0931bebba06f7cdb2543fbb53fe83e",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/MR_Cam.jpg",
+"size": 283232,
+"sha256": "4d969d4709bee742de220adac5dbb9b0dc9966362699b493f3dd7b6df4f6e2ba",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Fix_Dock.jpg",
+"size": 358286,
+"sha256": "7f8fcc46d12e4c2aab7233f4aeb1685b0f3cfb3306e5c8a6a8b73809839e1b5a",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Fix_Sorting.jpg",
+"size": 362564,
+"sha256": "aaacee157d9ebcd4ed7e90bc23030bf51fcfd61fa13c7d14b8f4903d2d0cc25b",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 312820,
+"sha256": "9a2b18d431c2f9b8d1cf40806c7f7632e940dd3ba7ba8e6688b293a896d7dbec",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 174140,
+"sha256": "4a5a32df29fa3910b034768b3b3631c57ca1208bf2acd4a6f34f9d202fea2d0b",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 293163,
+"sha256": "59d8b24d207ceeb34a3591160475de0d9e4bea7206046286e862461e7c834101",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_06_leading.jpg",
+"size": 291058,
+"sha256": "a45c2726620d8828c85adcda98ad059551e2b114a251da61038d111cf0916768",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_07_silhouette.jpg",
+"size": 357150,
+"sha256": "1b6b22c7bd89db83101d9e6504f1435ed598739d04ae9acdb6612263ebb8d710",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_70_ledger.jpg",
+"size": 205549,
+"sha256": "e6dce03ec4faa6737760b7468ef2c8d46bbe74588d1635a1e9e5311f78b795d6",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_71_package.jpg",
+"size": 282929,
+"sha256": "ebf6ab6ef6ec7ad5a8fa71194af4941f7783cf5561d160fdaff3c6724e88f79c",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_72_towers.jpg",
+"size": 295675,
+"sha256": "c1571991978d78a097ad112f49f8b4db83a106335274015d7e9b7970ae7f08ea",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/RF_Cam_Story_91_package.jpg",
+"size": 218878,
+"sha256": "54d0f7b73d9eac82d05448ba79569375b04c3b688db473c6703b77cc9f7917a5",
+"parts": 0
+},
+{
+"path": "out/itn/S8C_Mailroom/stills_final/stills.json",
+"size": 1889,
+"sha256": "7767e4b2b614a9750a05b26dd4e23a46bb3b07e704765d6c6e5cd8fcf48dcae1",
+"parts": 0
+}
+]
