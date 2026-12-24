@@ -1,0 +1,212 @@
+[
+{
+"path": "out/wdi/outskirts_hideout/logs/sheet.log",
+"size": 176,
+"sha256": "f0326782596fb7ea2d5e5df8f83a464009c501ef0f2f4dc5db837eb7031642ee",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/logs/stills_final.log",
+"size": 7169,
+"sha256": "a3a4ea11f799d3c98d7803eae3234c96b9b279c4413b4c768ea3375e1b1fedc2",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/outskirts_hideout.final.ok",
+"size": 70,
+"sha256": "cc8f307d401460944ec39b8ecb6fa0258a45be501e105a703dcbebc37aaa0817",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/sheet.jpg",
+"size": 3073398,
+"sha256": "0349444ea70e71ac9185ba0a25574996441737130efdce748bf94276abd5f003",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/HM_StillCam.jpg",
+"size": 396174,
+"sha256": "8d89147837fbec6157a7b1f2613a0e1203facf6e749749b3c9e5c6f9aa1e6985",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Approach.jpg",
+"size": 279671,
+"sha256": "b703886fb3fd54de871a1a61a032456e6087834e72ab69360b687dd9980ca09d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Crates.jpg",
+"size": 504323,
+"sha256": "a859cfadce10b96c5dbfd9e3caf79ea2bff162b5f0f5f4c16af7575831c61201",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_DetailFire.jpg",
+"size": 444514,
+"sha256": "c88627391367f282c24f44d35aa01898275255502cf6cefb751a40476bdec611",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Door.jpg",
+"size": 470363,
+"sha256": "1bc3cd3f82f3a429dd27e90d59433235b73166ce4db930d5ebab5e54f516c641",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Establish.jpg",
+"size": 326302,
+"sha256": "9e9b8781a688ff632c49158dc4efb91af816687267ca23f14f4ae3e55dd1111b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Flank.jpg",
+"size": 344358,
+"sha256": "6f2333c3eb7af9da6cd81435c88c7f9e153dd33310cb97f8c024a8ecfba4fa98",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Gate.jpg",
+"size": 595150,
+"sha256": "0ceed4575ccd73bcb51e04842a80205494fcda60ef48a92d34b587303d056625",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Hero.jpg",
+"size": 290113,
+"sha256": "a263a2f170f46dcb8f23c71922d441c6ab3c8842affcbe39445db656fff4e108",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_High.jpg",
+"size": 349423,
+"sha256": "3478e6afbe19768f08ff51d984a51ab871743363bf79b048ed6f71bf01675c20",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Reverse.jpg",
+"size": 518602,
+"sha256": "c6d078e5ceb9652cec10309ce8232d0555905337839b13f5161c459e1c80e7ce",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_RewardBill.jpg",
+"size": 403522,
+"sha256": "9b1ada3d5aca645226d11392a409fa3f64bc51fb5c8dbef9552880f9de4fb1c5",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Store.jpg",
+"size": 581025,
+"sha256": "767a492cc9f5c33b6a0fab5725780ceb7abf3063b323a74afebea3eb03a21ac8",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Strongbox.jpg",
+"size": 278673,
+"sha256": "3b712e06f592fb078705f730fa2e505edc6d9b8cad978580c6b08a783275516d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/RF_Cam_Wide.jpg",
+"size": 267525,
+"sha256": "fe9bff0f7681179acc52d1a6884829459ec55ecba928120fb7a2f562c9d2efda",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_aerial_east.jpg",
+"size": 335433,
+"sha256": "42cc098a97e819d15afe8e89b29276a3c2254a338b5312464a9857867302a365",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_aerial_west.jpg",
+"size": 335433,
+"sha256": "b4f8293cc67585b844f14f5b50c2c45c4b91a8de922927b8a03b2a4964ee5381",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_crypt.jpg",
+"size": 373882,
+"sha256": "aea3f77d6b1e55aba6c8f36efa2a7c64f9f7e5808b181713d2b430e296a25e79",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_dark_mass_chapel.jpg",
+"size": 325757,
+"sha256": "a1df794f711d2ff0dd0e30b121e3c673fb2fa76fcfda4b9eeeca2605a63921ba",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_hermit.jpg",
+"size": 323359,
+"sha256": "ee86c421834833bd8e3c59d44db1cb9f35a6bdd47166300c7cf36ffcbd777a96",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_hideout_close.jpg",
+"size": 529733,
+"sha256": "70cddd30b8f778ce65e639a57f5c433d2469a5eea8786a476e957eff1babc1fc",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_hideout_far.jpg",
+"size": 343628,
+"sha256": "e2172d4ba712c545162c0a89e4508ba28b9c4ea7ef406866b8656f6d08660bd7",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_mill_front.jpg",
+"size": 94213,
+"sha256": "b1740c4fed539651dafcb08c09d55c418e1255ea2433f230fc7e8146ac973000",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_mill_wide.jpg",
+"size": 371470,
+"sha256": "885d4a12c07f7058f19b5bb68ecd2ac467a529956cf12fada35e4a266099121c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_railyard.jpg",
+"size": 470427,
+"sha256": "1c121bf76ae2c3aad3c8d3d003de3944d157d6c7ede9e1df065e32bd08060842",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_station_street.jpg",
+"size": 393630,
+"sha256": "4b0f4da0cbdafd674bcd7e35e0fb83d9dbfdd584eeb3637be53a542c882c8d88",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_trapper.jpg",
+"size": 242134,
+"sha256": "d4fe87fafbd141c288a6927f44f8c2b7dc727b188167c467b4b682afc2d7b52c",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_trestle.jpg",
+"size": 344280,
+"sha256": "05034b9c386d3cf04ba1d17ad79a306dbd59e5f7d06bc77713fc1810be867662",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_union_hall.jpg",
+"size": 476012,
+"sha256": "d956fd9a73b511d07100d22278219f4c613e844ed7468eda1100c72b55f7f59e",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/WDI_Cam_waystation.jpg",
+"size": 497257,
+"sha256": "8508890579e2890bfe4623f92eeac1a5e7549b5a2149306e19e5bc852e572b14",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_hideout/stills_final/stills.json",
+"size": 4126,
+"sha256": "5928bd3c5e2ebd21596564de4fd2dc2791dc2eec06481c3a2a4c4afd4eec5230",
+"parts": 0
+}
+]

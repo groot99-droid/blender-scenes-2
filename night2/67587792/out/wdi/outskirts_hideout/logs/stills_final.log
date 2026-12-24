@@ -1,0 +1,100 @@
+00:00.560  blend            | Read blend: "/workspace/job/out/wdi/outskirts_hideout/refined.blend"
+00:04.463  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.385  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+01:21.456  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 77s
+01:23.301  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+01:53.473  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Approach.jpg'
+RENDERED RF_Cam_Approach in 32s
+01:57.005  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+05:04.736  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Crates.jpg'
+RENDERED RF_Cam_Crates in 191s
+05:09.550  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+09:21.319  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_DetailFire.jpg'
+RENDERED RF_Cam_DetailFire in 257s
+09:25.747  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+11:18.417  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Door.jpg'
+RENDERED RF_Cam_Door in 117s
+11:22.814  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+12:38.740  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Establish.jpg'
+RENDERED RF_Cam_Establish in 80s
+12:43.000  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+14:05.104  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Flank.jpg'
+RENDERED RF_Cam_Flank in 86s
+14:07.339  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+16:13.949  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Gate.jpg'
+RENDERED RF_Cam_Gate in 129s
+16:18.316  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+17:30.772  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Hero.jpg'
+RENDERED RF_Cam_Hero in 77s
+17:34.915  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+18:44.981  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_High.jpg'
+RENDERED RF_Cam_High in 74s
+18:49.243  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+21:13.839  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Reverse.jpg'
+RENDERED RF_Cam_Reverse in 149s
+21:16.074  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+23:00.665  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_RewardBill.jpg'
+RENDERED RF_Cam_RewardBill in 107s
+23:04.885  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+26:04.244  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Store.jpg'
+RENDERED RF_Cam_Store in 184s
+26:08.777  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+28:23.959  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Strongbox.jpg'
+RENDERED RF_Cam_Strongbox in 140s
+28:28.235  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+30:10.006  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 106s
+30:13.247  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+31:51.186  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_aerial_east.jpg'
+RENDERED WDI_Cam_aerial_east in 101s
+31:53.649  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+33:49.812  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_aerial_west.jpg'
+RENDERED WDI_Cam_aerial_west in 119s
+33:53.608  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+33:57.528  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+34:01.910  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+EXPOSURE WDI_Cam_crypt: mean 0.097, +0.90 EV gives 0.165
+35:15.235  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_crypt.jpg'
+RENDERED WDI_Cam_crypt in 85s
+35:19.271  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+36:57.623  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_dark_mass_chapel.jpg'
+RENDERED WDI_Cam_dark_mass_chapel in 102s
+37:00.870  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+38:51.696  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_hermit.jpg'
+RENDERED WDI_Cam_hermit in 114s
+38:55.724  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+40:18.955  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_hideout_close.jpg'
+RENDERED WDI_Cam_hideout_close in 87s
+40:20.722  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+41:00.390  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_hideout_far.jpg'
+RENDERED WDI_Cam_hideout_far in 41s
+41:02.109  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+41:07.902  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_mill_front.jpg'
+RENDERED WDI_Cam_mill_front in 8s
+41:09.496  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+42:05.197  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_mill_wide.jpg'
+RENDERED WDI_Cam_mill_wide in 57s
+42:07.043  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+42:54.223  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_railyard.jpg'
+RENDERED WDI_Cam_railyard in 49s
+42:55.897  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+43:39.979  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_station_street.jpg'
+RENDERED WDI_Cam_station_street in 46s
+43:41.579  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+44:22.928  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_trapper.jpg'
+RENDERED WDI_Cam_trapper in 43s
+44:24.482  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+45:20.233  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_trestle.jpg'
+RENDERED WDI_Cam_trestle in 57s
+45:21.796  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+46:19.254  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_union_hall.jpg'
+RENDERED WDI_Cam_union_hall in 59s
+46:20.982  render           | Saved: '/tmp/cat_probe_v72f6s4n/probe.jpg'
+47:06.793  render           | Saved: '/workspace/job/out/wdi/outskirts_hideout/stills_final/WDI_Cam_waystation.jpg'
+RENDERED WDI_Cam_waystation in 48s
+CAT DONE /workspace/job/out/wdi/outskirts_hideout/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

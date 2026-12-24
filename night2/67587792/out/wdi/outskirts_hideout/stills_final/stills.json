@@ -1,0 +1,215 @@
+{
+ "cameras": {
+  "HM_StillCam": {
+   "mean_luma": 0.3852,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Approach": {
+   "mean_luma": 0.209,
+   "dark_share": 0.0719,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Crates": {
+   "mean_luma": 0.2496,
+   "dark_share": 0.0754,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_DetailFire": {
+   "mean_luma": 0.3771,
+   "dark_share": 0.2221,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Door": {
+   "mean_luma": 0.2023,
+   "dark_share": 0.2236,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Establish": {
+   "mean_luma": 0.2528,
+   "dark_share": 0.0361,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Flank": {
+   "mean_luma": 0.1461,
+   "dark_share": 0.2408,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Gate": {
+   "mean_luma": 0.2617,
+   "dark_share": 0.0904,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Hero": {
+   "mean_luma": 0.204,
+   "dark_share": 0.1011,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_High": {
+   "mean_luma": 0.2954,
+   "dark_share": 0.0281,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Reverse": {
+   "mean_luma": 0.1912,
+   "dark_share": 0.0874,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_RewardBill": {
+   "mean_luma": 0.1637,
+   "dark_share": 0.2453,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Store": {
+   "mean_luma": 0.2696,
+   "dark_share": 0.054,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Strongbox": {
+   "mean_luma": 0.2047,
+   "dark_share": 0.1067,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2566,
+   "dark_share": 0.0008,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_aerial_east": {
+   "mean_luma": 0.3454,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_aerial_west": {
+   "mean_luma": 0.3454,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_crypt": {
+   "mean_luma": 0.1616,
+   "dark_share": 0.0163,
+   "exposure_added": 0.9,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_dark_mass_chapel": {
+   "mean_luma": 0.3501,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_hermit": {
+   "mean_luma": 0.3456,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_hideout_close": {
+   "mean_luma": 0.2989,
+   "dark_share": 0.0011,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_hideout_far": {
+   "mean_luma": 0.1081,
+   "dark_share": 0.2814,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_mill_front": {
+   "mean_luma": 0.3127,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_mill_wide": {
+   "mean_luma": 0.3204,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_railyard": {
+   "mean_luma": 0.276,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_station_street": {
+   "mean_luma": 0.2341,
+   "dark_share": 0.0241,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_trapper": {
+   "mean_luma": 0.3077,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_trestle": {
+   "mean_luma": 0.3621,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_union_hall": {
+   "mean_luma": 0.3131,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_waystation": {
+   "mean_luma": 0.2298,
+   "dark_share": 0.0017,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
