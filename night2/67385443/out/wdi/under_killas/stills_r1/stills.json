@@ -1,0 +1,54 @@
+{
+ "cameras": {
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1716,
+   "dark_share": 0.041,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1965,
+   "dark_share": 0.0,
+   "exposure_added": 1.57,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.1953,
+   "dark_share": 0.0,
+   "exposure_added": 1.56,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.1932,
+   "dark_share": 0.0008,
+   "exposure_added": 1.46,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_high": {
+   "mean_luma": 0.1081,
+   "dark_share": 0.0138,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1317,
+   "dark_share": 0.0495,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "view: one object (um_killas_chunk_1_8_2) fills 98% of the frame"
+  }
+ },
+ "warnings": []
+}
