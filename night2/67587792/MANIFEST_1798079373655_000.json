@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_bottom/logs/sheet.log",
+"size": 170,
+"sha256": "765cf324b6545ce3ae0f858b9bb3ff3c6a13b1faea749a447db1a81e519d7df7",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/logs/stills_final.log",
+"size": 2129,
+"sha256": "0f43d35c81d1c246292361b726b87af39266dc0acb87935e247388cba6f2e28f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/sheet.jpg",
+"size": 829815,
+"sha256": "630c00b27651d45832496d2481a2fb596f56cdff598e5d05b10964b52b2ac810",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Detail.jpg",
+"size": 532984,
+"sha256": "8706c5131654feee1719f718358f6b24dada28b571ca0b80f87e5e7fc442abab",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Entrance.jpg",
+"size": 410991,
+"sha256": "24b471f46d5bf7d499e3d3f2ce7def2bd8b8736fb09559c83f496c4765ddad3e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Fix_EastStores.jpg",
+"size": 584243,
+"sha256": "4a9583b85cc4735ce0503a63397912609bfe0b90707f004ee4c7af57fe6a30fc",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Group.jpg",
+"size": 373580,
+"sha256": "fd42cf344852e5005b6e76962d71367415f71bed71294cdf56d61385970d31d9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 377156,
+"sha256": "ebd04a7d10884b61bbe9e49d2e7ede53c5f06f68429456c4e76bcc558f55d090",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 453001,
+"sha256": "1d359114ddcd94f80762206080e05724d5a886da0f5bab45aaf6e7a2f39f711b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 321628,
+"sha256": "46a0ae248943beb8cf22ca2725236cbd235d72e1de5bd0ef2e6c7c5eb771af77",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/RF_Cam_Wide.jpg",
+"size": 379036,
+"sha256": "0d94da286566c93c93090ff4c91e9103a76bb27f6321ed7a0f746c978702c6b3",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/stills_final/stills.json",
+"size": 1152,
+"sha256": "a8c35eaebfc9c590121c9a27dc39ed107a77d06e7a0fbb6c71e20de7ef5a0ce9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_bottom/under_bottom.final.ok",
+"size": 69,
+"sha256": "634106820cf21ad7d4abff634c87b0d69b1e69fed4027bbab98958856f198ee0",
+"parts": 0
+}
+]

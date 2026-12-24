@@ -1,0 +1,31 @@
+00:00.600  blend            | Read blend: "/workspace/job/out/wdi/under_bottom/refined.blend"
+00:02.720  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:21.155  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+02:06.363  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 124s
+02:08.057  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+03:45.876  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 99s
+03:48.317  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+05:57.026  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Fix_EastStores.jpg'
+RENDERED RF_Cam_Fix_EastStores in 131s
+06:00.100  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+07:59.571  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 123s
+08:01.793  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+09:51.145  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 112s
+09:54.078  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+12:01.446  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 130s
+12:04.543  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+13:53.636  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 112s
+13:56.629  render           | Saved: '/tmp/cat_probe_7arxj8el/probe.jpg'
+15:52.863  render           | Saved: '/workspace/job/out/wdi/under_bottom/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 119s
+CAT DONE /workspace/job/out/wdi/under_bottom/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
