@@ -1,0 +1,92 @@
+[
+{
+"path": "out/lot/bus_station/bus_station.final.ok",
+"size": 70,
+"sha256": "938b60f22b251ac9d0603f58583dd7b69b7bb0d1298939287849b1e16420f6d3",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/sheet.log",
+"size": 170,
+"sha256": "dafc9e15864e81d578984db283291378e581b7b577c1f23519f6e8fe5cf7c337",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/logs/stills_final.log",
+"size": 2580,
+"sha256": "b0569ea7cb3c18a66e0fd9ea2ed2aca12d98db50b392a8e8bbe6014948817062",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/sheet.jpg",
+"size": 1148228,
+"sha256": "9e75fd9bd56ba10b1e5ecd0e418349fd3c94aa2f032135774ccbbf6bff6d8d2a",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Entrance.jpg",
+"size": 356874,
+"sha256": "64ad58ca1a938679e88cd2b14da4c10a55ef74677afa5c21e2ef81bc17528785",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Group.jpg",
+"size": 414993,
+"sha256": "2aec0eb19eaedf1877ce872f5460d572fd186a6b156da7d9eca1be6288406ca6",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 422037,
+"sha256": "c63dbdb13d581a3a3400a7ad17e777e5959d6f57d6590ba371d192554d8bbd55",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 598066,
+"sha256": "eaff4af6a416521d886d50d77235118ac38e083cb61d12fe3d57424dd2d4902f",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 311646,
+"sha256": "fe155f9570c20bf817560479f0689fd93512ee90537b78d95fc96e0711281d49",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 777826,
+"sha256": "1ebbe198cf0730dd10f955be3ccce32cf4a590a2e2035d2149f313c277cf3b71",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_05_silhouette.jpg",
+"size": 161785,
+"sha256": "5cfe040ccd6b6774536c477cb9a3afc508c1e08a623894d9d4e07869106509af",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 125841,
+"sha256": "593b0c41caafe68474e4bd8f7c417a9c6a06d093c2edd425f435423a1d257b30",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Story_07_low.jpg",
+"size": 355094,
+"sha256": "237691b3af1c4f935fe62bee88c33569ba3411877070825f5e283df2e2dd5f25",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/RF_Cam_Wide.jpg",
+"size": 768917,
+"sha256": "e2150a2609e7bb8f03d4d56615bb042b2058371b2cf5a681cf302d290137b4c9",
+"parts": 0
+},
+{
+"path": "out/lot/bus_station/stills_final/stills.json",
+"size": 1427,
+"sha256": "f92631aabd953dc3d117202198d6886d37f872d410d11e3077b8f58d42351260",
+"parts": 0
+}
+]
