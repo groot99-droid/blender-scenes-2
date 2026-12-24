@@ -1,0 +1,43 @@
+00:00.810  blend            | Read blend: "/workspace/job/out/itn/higgsfield/SE_PEND/refined.blend"
+00:02.362  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.231  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+03:24.189  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Fix_EastWall.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Fix_EastWall in 202s
+03:29.992  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+06:41.180  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Fix_Entrance.jpg'
+RENDERED RF_Cam_Fix_Entrance in 197s
+06:46.218  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+09:43.040  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Fix_WestWall.jpg'
+RENDERED RF_Cam_Fix_WestWall in 182s
+09:47.147  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+12:07.482  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 144s
+12:13.262  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+16:33.508  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 266s
+16:37.615  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+19:56.543  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_03_ots.jpg'
+RENDERED RF_Cam_Story_03_ots in 203s
+20:02.334  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+22:47.932  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 171s
+22:54.094  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+25:47.820  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 180s
+25:53.275  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+28:57.486  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_06_reveal.jpg'
+RENDERED RF_Cam_Story_06_reveal in 190s
+SKIPPED RF_Cam_Story_07_low: fix: close-ups of a hem, a plain box and a dark clock face
+SKIPPED RF_Cam_Story_08_insert: fix: close-ups of a hem, a plain box and a dark clock face
+SKIPPED RF_Cam_Story_09_insert: fix: close-ups of a hem, a plain box and a dark clock face
+29:02.461  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+32:19.863  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/RF_Cam_Story_10_low.jpg'
+RENDERED RF_Cam_Story_10_low in 202s
+32:24.807  render           | Saved: '/tmp/cat_probe_mxo8let9/probe.jpg'
+35:09.743  render           | Saved: '/workspace/job/out/itn/higgsfield/SE_PEND/stills_final/ShotCam.jpg'
+RENDERED ShotCam in 170s
+CAT DONE /workspace/job/out/itn/higgsfield/SE_PEND/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
