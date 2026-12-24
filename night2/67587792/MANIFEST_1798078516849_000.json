@@ -1,0 +1,98 @@
+[
+{
+"path": "out/esc/heartstream/shared-chamber/logs/sheet.log",
+"size": 185,
+"sha256": "1c8d0aa1bcdc36dd4eeb000ee846923319e61759485a6ec97dbfff6b9e40444c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/logs/stills_final.log",
+"size": 2975,
+"sha256": "83be5a0fe5d4baedf41442f5f952b407d6b5fac8f547300a14db82c029c27048",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/shared-chamber.final.ok",
+"size": 70,
+"sha256": "fcbf512a0209d6c13a4e559788daa339e349a882dab4a36ccfe847936c4bd04e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/sheet.jpg",
+"size": 1293369,
+"sha256": "e7104879250218d9f39fbdc5549041e73ee141f702283dfa770ab1ee65438d5c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Detail.jpg",
+"size": 309239,
+"sha256": "397c21d2663742cc93df6b860b7ac4ed1f4f641ccdce4407e1ff36f13a00b4c2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Entrance.jpg",
+"size": 386095,
+"sha256": "bf6e1156723e42876e7fed4bf7abc741a2141d5299526928b934fd45bedcc389",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Group.jpg",
+"size": 316502,
+"sha256": "35135af3d69e1f6c9dfd4551b81451b3ce6d7cf3c8cf78a96c4a6bcb34825530",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 451237,
+"sha256": "124699dce97d4aa383fe1db365ad27d14b3dd6e568e6063cbf88aa0ce645da8f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 437443,
+"sha256": "701383d2d6fad034afd9c59bfbf3ca406b27be47170292cc05f80a7d8ae8310c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 404183,
+"sha256": "e582642aaf25a565ab20dda8d72191008400974a6d07e4585685e4de7a335f8e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_04_ots.jpg",
+"size": 406899,
+"sha256": "e079b4781dd1d7f32c0953b22d8e01e03d9145ddeb4dbd834224bc549092dadd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 392097,
+"sha256": "67028a4c9412ebab4a2c955b828dbd2555a60923dad90f912c7a1470faf0c149",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Story_06_reveal.jpg",
+"size": 393728,
+"sha256": "8df0479ea36a67004709b5faa07c9dd183b927838eb11e57f5023eff80189e87",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/RF_Cam_Wide.jpg",
+"size": 449753,
+"sha256": "f9a0e12c3a5d98dc0773543217decbc800492e327a65242857696a6b85b9fda0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/s3_vessel_two.jpg",
+"size": 408841,
+"sha256": "141e206432bed2ef7ce3cb9d10dd9db27cf8e5a9533ab10d3a01a55227fd46b0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/shared-chamber/stills_final/stills.json",
+"size": 1567,
+"sha256": "b09828a532077fbbc40bf287e1c90330800cb5c50db37e874555a3a9257a5a92",
+"parts": 0
+}
+]
