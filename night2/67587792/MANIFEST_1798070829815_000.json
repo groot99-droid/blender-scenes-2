@@ -1,0 +1,86 @@
+[
+{
+"path": "out/esc/stuffed-ones/ridge-path/logs/sheet.log",
+"size": 181,
+"sha256": "f2165005985757089bb1caa3dea06cce2b4adb8ba462e4a48f729bcddf3c68e8",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/logs/stills_final.log",
+"size": 2454,
+"sha256": "3aaf1a3778a4ea60aa5286dc4bf7d3af44a2738c7125a04d6507c0a958a99764",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/ridge-path.final.ok",
+"size": 69,
+"sha256": "7d1849ac98b59feccbed32cd982200e9e02f394d86dafb64570006bfa3419a82",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/sheet.jpg",
+"size": 1426475,
+"sha256": "c85045cd0f5c774f35ee6912b3543e3f216f41869cf830c142ab5be945deeb7a",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Detail.jpg",
+"size": 827158,
+"sha256": "d1236684dfa42d050a28bd9def184f62f4ca9e4afc5bd7f1a3341c302e552854",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Entrance.jpg",
+"size": 564858,
+"sha256": "02ddd1a87e13acd677b7e1b2633faa0a56253e5d969118896bb9ac48bd93424c",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Fix_PathBack.jpg",
+"size": 700239,
+"sha256": "4bfdd28c6ec2a6ab275a52f103e224899b2bd9f5165384ab93383cd7fa124aea",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Story_01_insert.jpg",
+"size": 460824,
+"sha256": "647e35db387c834288f3a209a44029100f9ca1d2e5a94f4d332818a8158668c3",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 977501,
+"sha256": "de2ef007990fbbe1680fcb58c5c094a23fa4f58f833ee9d93eb0c59fcf1852a8",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 344012,
+"sha256": "8aecc109bcb3cc34a1f9df36cacd12441dfd7add9d23b4468ecc4d8aed417791",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 772380,
+"sha256": "af6c314921795837849f5ef66b2fd3da50d39e456c334948013a31ccfe430d0d",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/RF_Cam_Wide.jpg",
+"size": 660908,
+"sha256": "b5d839c46badd550ed7524cb65c9ee9a0ef219407b7910517b305e16a107b748",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/a4_silent_forest.jpg",
+"size": 576688,
+"sha256": "ee26e6c20ef877c8859cd5605b347e9e85d046f8416e4d69c378a34dc2be39a1",
+"parts": 0
+},
+{
+"path": "out/esc/stuffed-ones/ridge-path/stills_final/stills.json",
+"size": 1275,
+"sha256": "7fe662d2a91ba66b95ce30b6bf93f36f5f8d7af4f3cd2c537fc89de0588d1d2c",
+"parts": 0
+}
+]
