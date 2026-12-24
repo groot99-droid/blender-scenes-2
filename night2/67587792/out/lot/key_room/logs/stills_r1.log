@@ -1,0 +1,61 @@
+00:00.724  blend            | Read blend: "/workspace/job/out/lot/key_room/refined.blend"
+00:02.210  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.333  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+00:50.262  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 48s
+00:54.539  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+01:32.140  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/2_wide.jpg'
+RENDERED 2_wide in 42s
+01:36.300  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+02:07.271  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 35s
+02:11.431  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+02:41.258  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Close_Luggage.jpg'
+RENDERED RF_Cam_Close_Luggage in 34s
+02:44.626  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+03:09.131  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 28s
+03:12.395  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+03:46.103  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 37s
+03:49.879  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+04:20.811  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Fix_Cage.jpg'
+RENDERED RF_Cam_Fix_Cage in 35s
+04:25.142  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+05:00.937  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Fix_Clerk.jpg'
+RENDERED RF_Cam_Fix_Clerk in 40s
+05:04.786  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+05:49.287  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Fix_KeyLog.jpg'
+RENDERED RF_Cam_Fix_KeyLog in 48s
+05:53.738  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+06:22.356  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 33s
+06:25.695  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+06:48.937  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 27s
+06:51.798  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+07:29.650  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 41s
+07:33.938  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+08:10.649  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 41s
+08:14.657  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+08:52.661  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 42s
+SKIPPED RF_Cam_Story_05_low: fix: was the blank side of the slab cupboard; the Cage view shows that corner
+SKIPPED RF_Cam_Story_06_insert: fix: burnt-out table top; the KeyLog view shows the log on the dressed table
+08:56.748  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+09:33.278  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Story_07_leading.jpg'
+RENDERED RF_Cam_Story_07_leading in 41s
+09:37.450  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+10:14.134  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 41s
+PLAN plan: floor 0.00, cut at 2.30, near clip 27.70
+10:18.105  render           | Saved: '/tmp/cat_probe_9fy6x1wi/probe.jpg'
+10:42.925  render           | Saved: '/workspace/job/out/lot/key_room/stills_r1/plan.jpg'
+RENDERED plan in 29s
+CAT DONE /workspace/job/out/lot/key_room/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
