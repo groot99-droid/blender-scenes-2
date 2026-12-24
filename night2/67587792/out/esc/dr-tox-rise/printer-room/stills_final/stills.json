@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1567,
+   "dark_share": 0.1281,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1525,
+   "dark_share": 0.0543,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Plant": {
+   "mean_luma": 0.1961,
+   "dark_share": 0.1121,
+   "exposure_added": 1.63,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Records": {
+   "mean_luma": 0.1509,
+   "dark_share": 0.078,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.157,
+   "dark_share": 0.0748,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.1663,
+   "dark_share": 0.0648,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.1764,
+   "dark_share": 0.0309,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.1477,
+   "dark_share": 0.1614,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_high": {
+   "mean_luma": 0.1819,
+   "dark_share": 0.0406,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.1224,
+   "dark_share": 0.0963,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_insert": {
+   "mean_luma": 0.2589,
+   "dark_share": 0.0266,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_dutch": {
+   "mean_luma": 0.1875,
+   "dark_share": 0.044,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_09_leading": {
+   "mean_luma": 0.1518,
+   "dark_share": 0.1503,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1833,
+   "dark_share": 0.0457,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_printer_room": {
+   "mean_luma": 0.1793,
+   "dark_share": 0.0561,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_printer_room_after": {
+   "mean_luma": 0.1845,
+   "dark_share": 0.0545,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,128 @@
+[
+{
+"path": "out/esc/dr-tox-rise/printer-room/logs/sheet.log",
+"size": 183,
+"sha256": "903c304da3bafe28e1b761d990fbb91f19d910cff813ab7201cd8c004960d81b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/logs/stills_final.log",
+"size": 4285,
+"sha256": "55bbe2040d33de2848c8225e88ba808e474098facfd0405fcf3dcc91052d5f58",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/printer-room.final.ok",
+"size": 70,
+"sha256": "d517748793a1db7f61119c16d0f57d55d7d534cb8abe796fc83a3e6fd1dd7092",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/sheet.jpg",
+"size": 1240987,
+"sha256": "e299e2c23ff99b56475ad9720f6904de42537fe0dde2532a1cdd6972073dc169",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Detail.jpg",
+"size": 316566,
+"sha256": "251df1f68d9ebc703fc1054adf776f5ee2eb9bd8b2298b46699f3f016af5b7ee",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Entrance.jpg",
+"size": 305001,
+"sha256": "7d5c125099515009ec1717fb15a8b2c6b60d3b56b42e5cd1d43ce73e75a76e00",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Fix_Plant.jpg",
+"size": 373128,
+"sha256": "f2bd549fd24cdb31cc2d0abc24eacdd2702ee928b166962a8ef912f16eaebf07",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Fix_Records.jpg",
+"size": 344440,
+"sha256": "dc9c67e68d8096b29b0e393bba946ef0d1a2dd2211ccfbc1134dad6ca6ced836",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 271123,
+"sha256": "21c8ca1fe212a27d66305595baa3cc875a7ace708401dd29ce40231a0cd17cd8",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 305244,
+"sha256": "87e5ed0f8e246a686aa7deef1cf1fbdfe3e1b45df07a4f185856fbd0fdfae55f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 258371,
+"sha256": "35d679d99af2db92a9f3e9bd928970ed323b4fa42d0f3c1a3b654d02922f23b7",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 205249,
+"sha256": "6897ca42551d3c2c1710678a18a8bcacacfd20af002072b41ac0099f01a340a8",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 290648,
+"sha256": "5f6e7e89e0575615cf726fdc94226003cf4ca12bd787b8b0ff0165d67355194c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_06_insert.jpg",
+"size": 183428,
+"sha256": "fa68c141fb75df5cae98e04a8070c36817128c7ca0ce811a00fcc5f7ddd09d6b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 259717,
+"sha256": "289da4044ebfaf28eb07fb38d1cdd00c20be1b3da4d685297a8b1aaaf8717152",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_08_dutch.jpg",
+"size": 217357,
+"sha256": "2266bc7813a8e9b69418967be34e5906581118e818e88ca94cf51d10bb4f7ebf",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_09_leading.jpg",
+"size": 292037,
+"sha256": "85c4fecc57121568b1b49da8a184c9e1301c434fd0b6abb8463c01bc0446775d",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Wide.jpg",
+"size": 290223,
+"sha256": "dc753a73c285762ab38aef3d4a2c3ca1382d38027f6c5bf590d82ffd1c450d75",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/s3_printer_room.jpg",
+"size": 260259,
+"sha256": "eec910f19cdc2e9932d695a8d1793fd3bf04e67972581583a569a9d58da2a57b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/s3_printer_room_after.jpg",
+"size": 338724,
+"sha256": "0f98471fd11568579a9204a526fe556611e40c3387360bbed4692e3dd0b952ab",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/printer-room/stills_final/stills.json",
+"size": 2297,
+"sha256": "260e07e7e01b755060ca6ff37c410c02316d9d12b55d10e1cc2d712e04cacc26",
+"parts": 0
+}
+]

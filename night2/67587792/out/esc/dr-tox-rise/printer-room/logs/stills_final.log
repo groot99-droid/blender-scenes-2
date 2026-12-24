@@ -1,0 +1,57 @@
+00:00.647  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/printer-room/refined.blend"
+00:01.489  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.818  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+02:37.941  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 157s
+02:41.411  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+05:21.479  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 163s
+05:25.427  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+05:28.129  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+EXPOSURE RF_Cam_Fix_Plant: mean 0.092, +1.63 EV gives 0.199
+07:52.944  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Fix_Plant.jpg'
+RENDERED RF_Cam_Fix_Plant in 151s
+07:57.392  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+10:29.742  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Fix_Records.jpg'
+RENDERED RF_Cam_Fix_Records in 157s
+10:33.455  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+12:52.892  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 143s
+12:56.311  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+15:08.716  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 136s
+15:11.729  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+17:19.952  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 131s
+17:23.198  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+19:38.134  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 138s
+19:40.989  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+22:04.306  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 146s
+22:08.073  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+24:14.393  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 130s
+24:16.861  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+26:44.006  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 150s
+26:47.708  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+29:15.962  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_08_dutch.jpg'
+RENDERED RF_Cam_Story_08_dutch in 152s
+29:19.916  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+31:53.125  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Story_09_leading.jpg'
+RENDERED RF_Cam_Story_09_leading in 157s
+31:56.279  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+34:25.440  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 152s
+34:29.172  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+36:58.219  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/s3_printer_room.jpg'
+RENDERED s3_printer_room in 153s
+37:02.185  render           | Saved: '/tmp/cat_probe_anx0ga9f/probe.jpg'
+39:33.743  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/printer-room/stills_final/s3_printer_room_after.jpg'
+RENDERED s3_printer_room_after in 156s
+CAT DONE /workspace/job/out/esc/dr-tox-rise/printer-room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
