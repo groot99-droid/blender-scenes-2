@@ -1,0 +1,56 @@
+00:00.934  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/hollin-terrace/refined.blend"
+00:06.793  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:22.965  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+01:10.475  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 64s
+01:21.154  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+02:16.700  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 66s
+02:24.392  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+03:12.269  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Fix_Porch.jpg'
+RENDERED RF_Cam_Fix_Porch in 56s
+03:19.985  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+04:11.078  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 59s
+04:19.565  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+04:54.686  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 44s
+05:02.868  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+05:28.719  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 34s
+SKIPPED RF_Cam_Story_03_insert: fix: the journal stands on the note
+05:35.541  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+06:08.545  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 40s
+06:15.352  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+07:06.111  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 58s
+SKIPPED RF_Cam_Story_06_low: fix: only a pole and sky
+07:13.949  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+08:01.076  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Story_07_silhouette.jpg'
+RENDERED RF_Cam_Story_07_silhouette in 55s
+SKIPPED RF_Cam_Story_08_reveal: fix: underside of the gorge terrain, stretched ground
+SKIPPED RF_Cam_Story_09_insert: fix: near-black siren close-up
+08:08.088  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+09:07.167  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 66s
+09:14.406  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+10:10.952  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/b1-terrace.jpg'
+RENDERED b1-terrace in 64s
+10:18.948  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+10:55.640  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/b1-terrace-night.jpg'
+RENDERED b1-terrace-night in 45s
+11:03.346  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+11:51.854  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/b4-terraces.jpg'
+RENDERED b4-terraces in 56s
+11:59.719  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+12:38.792  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/end-errata.jpg'
+RENDERED end-errata in 47s
+12:46.727  render           | Saved: '/tmp/cat_probe_et38xhdr/probe.jpg'
+13:25.757  render           | Saved: '/workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final/end-fire.jpg'
+RENDERED end-fire in 47s
+CAT DONE /workspace/job/out/esc/lira-calyx/hollin-terrace/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
