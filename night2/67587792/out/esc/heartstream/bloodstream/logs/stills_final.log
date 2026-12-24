@@ -1,0 +1,46 @@
+00:00.635  blend            | Read blend: "/workspace/job/out/esc/heartstream/bloodstream/refined.blend"
+00:01.256  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.308  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+02:01.389  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 120s
+02:03.886  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+03:56.263  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 115s
+03:58.238  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+06:17.968  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Fix_Landing.jpg'
+RENDERED RF_Cam_Fix_Landing in 142s
+06:20.213  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+08:07.345  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 109s
+08:09.529  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+09:43.266  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 96s
+09:44.722  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+10:55.664  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 72s
+10:57.334  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+12:38.380  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 103s
+12:40.411  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+14:34.241  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 116s
+14:36.156  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+16:09.570  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 95s
+16:11.812  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+17:43.544  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 94s
+17:46.485  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+19:58.500  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 135s
+20:00.763  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+22:07.780  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/s3_bank_years_on.jpg'
+RENDERED s3_bank_years_on in 129s
+22:10.056  render           | Saved: '/tmp/cat_probe_hqi_29vo/probe.jpg'
+24:11.255  render           | Saved: '/workspace/job/out/esc/heartstream/bloodstream/stills_final/s3_river.jpg'
+RENDERED s3_river in 124s
+CAT DONE /workspace/job/out/esc/heartstream/bloodstream/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

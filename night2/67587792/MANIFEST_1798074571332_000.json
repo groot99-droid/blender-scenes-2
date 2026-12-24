@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/heartstream/bloodstream/bloodstream.final.ok",
+"size": 70,
+"sha256": "b4df7ce5702ed055ea47ac0b3cfe5abf1f037b99d94116bb927870c882d6fc32",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/logs/sheet.log",
+"size": 182,
+"sha256": "4f52a3264a4e61c6a22f1a87f0e54a8f466d1529b4dded40d6b4b7d0940330e2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/logs/stills_final.log",
+"size": 3365,
+"sha256": "2074802b4a7d1e535755bbdcfbdb230a53f3048f94df67b5b69d58e0c9413d0c",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/sheet.jpg",
+"size": 1117190,
+"sha256": "7fd2a340d9a7ad7130a6fe7fedc57bb6c1b608948c32f18899a7c0f3af4950f0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Detail.jpg",
+"size": 308989,
+"sha256": "dd281fcc7e4ae3c886b2ee94e6309877f7c360cd821b2cefe69828dbc8126610",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Entrance.jpg",
+"size": 332902,
+"sha256": "b1e8bd7cdb1878f7940e9ac61f7e79eb96223fb3adf5568ebb99262f52d220f9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Fix_Landing.jpg",
+"size": 210011,
+"sha256": "1e77ff50e7a9a507cef10c4ea8306e2a2274ddb9a9011e634f83680493bb6744",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Group.jpg",
+"size": 296210,
+"sha256": "e670119b701755149438795ec5a09e3ac05dd3aa95f0ac5035c75392b931c3c3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 329127,
+"sha256": "dcd7f510da42d03e878df26016549885157add6fb5f0d072bc9b4749d617a1a2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 269593,
+"sha256": "8cdd590dcd1f9157a1f9e332a9fcbb150ffac9c19b267a66a3cbf1006b86d96d",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 233697,
+"sha256": "161cd706edf4ef3a1bc87f1ca2df0e30b65203515e4119267ee96c147fc1b2d3",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 221835,
+"sha256": "20e67c039942757ef5fa74c63965519f0e87391ecb3fdd01e3264bfbd180735f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 249425,
+"sha256": "b6ad00f6ee96b420ab688d1620c654579b392f9b32bbe6135c6eff45c3c04ba8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 223306,
+"sha256": "f38ccc1db548774d8677f204ea6df64dd275b4d6309f0d342b2e4eabd6c5cd9b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/RF_Cam_Wide.jpg",
+"size": 265730,
+"sha256": "98e29796095a41a1bc6ca032e29928e33b18cdeb97ebff9ea326c062968c8ec0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/s3_bank_years_on.jpg",
+"size": 351363,
+"sha256": "bf2ef0f1ada54cfb7845790c2983182098122bd1f036bbc9abaa5cbffe3788cd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/s3_river.jpg",
+"size": 337681,
+"sha256": "171163c745aee10f6373735ff16c5b87280c681739390835313a5daf06c307cb",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/bloodstream/stills_final/stills.json",
+"size": 1843,
+"sha256": "2c048f9c9e1334521b5d3c8db807a6a8cde864d76b6239259fed6f99f13dc669",
+"parts": 0
+}
+]
