@@ -1,0 +1,110 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.3891,
+   "dark_share": 0.0065,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": 0.3928,
+   "dark_share": 0.007,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.3457,
+   "dark_share": 0.0111,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3664,
+   "dark_share": 0.011,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3736,
+   "dark_share": 0.0062,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_EastWall": {
+   "mean_luma": 0.3522,
+   "dark_share": 0.0175,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Lounge": {
+   "mean_luma": 0.3092,
+   "dark_share": 0.0271,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.4084,
+   "dark_share": 0.0051,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_reveal": {
+   "mean_luma": 0.4999,
+   "dark_share": 0.007,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_establishing": {
+   "mean_luma": 0.3414,
+   "dark_share": 0.0089,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.3526,
+   "dark_share": 0.0028,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3922,
+   "dark_share": 0.0069,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": 0.3538,
+   "dark_share": 0.2145,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_reveal": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: flat lilac door slab fills the frame"
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare carpet, the chalk does not read"
+  }
+ },
+ "warnings": []
+}

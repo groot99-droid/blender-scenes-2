@@ -1,0 +1,49 @@
+00:00.813  blend            | Read blend: "/workspace/job/out/lot/rdwe_repeating_room/refined.blend"
+00:01.184  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.152  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+01:01.669  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 61s
+01:04.407  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+02:02.828  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/2_wide.jpg'
+RENDERED 2_wide in 61s
+02:05.589  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+03:03.913  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/3_detail.jpg'
+RENDERED 3_detail in 61s
+03:06.621  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+03:53.568  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 50s
+03:56.142  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+05:04.287  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 71s
+05:06.940  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+05:56.194  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Fix_EastWall.jpg'
+RENDERED RF_Cam_Fix_EastWall in 52s
+05:58.833  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+06:59.966  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Fix_Lounge.jpg'
+RENDERED RF_Cam_Fix_Lounge in 64s
+07:02.514  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+08:06.881  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 67s
+SKIPPED RF_Cam_Story_02_reveal: fix: flat lilac door slab fills the frame
+08:09.455  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+10:00.023  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Story_03_reveal.jpg'
+RENDERED RF_Cam_Story_03_reveal in 113s
+10:03.735  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+11:17.377  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Story_04_establishing.jpg'
+RENDERED RF_Cam_Story_04_establishing in 77s
+11:21.071  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+12:37.487  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 80s
+SKIPPED RF_Cam_Story_06_insert: fix: bare carpet, the chalk does not read
+12:41.175  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+13:55.289  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 78s
+PLAN plan: floor -0.05, cut at 2.25, near clip 37.75
+13:58.491  render           | Saved: '/tmp/cat_probe_lnyml9w2/probe.jpg'
+15:07.661  render           | Saved: '/workspace/job/out/lot/rdwe_repeating_room/stills_final/plan.jpg'
+RENDERED plan in 72s
+CAT DONE /workspace/job/out/lot/rdwe_repeating_room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
