@@ -1,0 +1,213 @@
+{
+ "scene": "forest",
+ "kept": [
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "kind": "establishing",
+   "asked": "establishing",
+   "beat": "place",
+   "what": "Where we are: forest, its geography and ways out.",
+   "lens_mm": 24.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -4.493,
+    57.322,
+    3.042
+   ],
+   "look_at": [
+    -0.166,
+    44.007,
+    0.942
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out.",
+   "subject": "the set",
+   "frame_share": 0.02,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 15,
+    "near": 99.0,
+    "share": 0.02,
+    "blank_top": 0.18,
+    "openness": 2.86,
+    "pitch": -8.5,
+    "up_m": 3.0,
+    "lens": 24.0,
+    "foreground": 0.0,
+    "lit": 0.64
+   },
+   "score": 10.68,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_02_leading",
+   "kind": "leading",
+   "asked": "leading",
+   "beat": "path",
+   "what": "The path winding north to a bright gap.",
+   "lens_mm": 24.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    9.958,
+    -9.391,
+    7.531
+   ],
+   "look_at": [
+    -20.042,
+    -9.391,
+    7.381
+   ],
+   "roll_deg": 0.0,
+   "why": "Leading lines: the corridor draws the eye to its end.",
+   "subject": "the set",
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 11,
+    "near": 1.12,
+    "share": 0.0,
+    "blank_top": 0.11,
+    "openness": 3.57,
+    "pitch": -0.3,
+    "up_m": 7.51,
+    "lens": 24.0,
+    "foreground": 0.02,
+    "lit": 0.5
+   },
+   "score": 16.28,
+   "status": "placed"
+  },
+  {
+   "beat": "sign",
+   "what": "The signpost by the arrival.",
+   "kind": "insert",
+   "status": "not placed: insert: focus not in the file; reveal: focus not in the file; high: focus not in the file"
+  },
+  {
+   "camera": "RF_Cam_Story_03_high",
+   "kind": "high",
+   "asked": "high",
+   "beat": "prints",
+   "what": "Footprints on the path, all going one way.",
+   "lens_mm": 35,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    6.929,
+    -3.13,
+    5.045
+   ],
+   "look_at": [
+    0.0,
+    -6.0,
+    0.045
+   ],
+   "roll_deg": 0.0,
+   "why": "High angle: looking down on it; vulnerability, overview.",
+   "subject": "prints",
+   "frame_share": 0.026,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 10,
+    "near": 99.0,
+    "share": 0.026,
+    "blank_top": 0.32,
+    "openness": 2.39,
+    "pitch": -33.7,
+    "up_m": 5.05,
+    "lens": 35,
+    "foreground": 0.0,
+    "lit": 0.96
+   },
+   "score": 8.37,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_04_low",
+   "kind": "low",
+   "asked": "low",
+   "beat": "tree",
+   "what": "A pastel tree, too perfect.",
+   "lens_mm": 18,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    6.497,
+    23.314,
+    0.55
+   ],
+   "look_at": [
+    8.709,
+    21.102,
+    4.067
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale.",
+   "subject": "Tree_A_007_trunk",
+   "frame_share": 0.289,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 12,
+    "near": 0.51,
+    "share": 0.289,
+    "blank_top": 0.21,
+    "openness": 2.57,
+    "pitch": 48.3,
+    "up_m": 0.51,
+    "lens": 18,
+    "foreground": 0.0,
+    "lit": 0.24
+   },
+   "score": 8.44,
+   "status": "placed"
+  },
+  {
+   "camera": "RF_Cam_Story_05_insert",
+   "kind": "insert",
+   "asked": "insert",
+   "beat": "note",
+   "what": "A note by the signpost.",
+   "lens_mm": 58.7,
+   "fstop": 11.0,
+   "focus_m": 0.55,
+   "location": [
+    2.104,
+    -8.086,
+    0.472
+   ],
+   "look_at": [
+    2.162,
+    -8.427,
+    0.045
+   ],
+   "roll_deg": 0.0,
+   "why": "Insert: a macro look at the clue, shallow focus on it.",
+   "subject": "note",
+   "frame_share": 0.359,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 4,
+    "near": 0.43,
+    "share": 0.359,
+    "blank_top": 0.68,
+    "openness": 0.45,
+    "pitch": -51.0,
+    "up_m": 0.43,
+    "lens": 58.67,
+    "foreground": 0.0,
+    "lit": 1.0
+   },
+   "score": 13.48,
+   "status": "placed"
+  }
+ ],
+ "total_rf_cameras": 9
+}

@@ -1,0 +1,57 @@
+00:00.822  blend            | Read blend: "/workspace/job/out/lot/forest/built.blend"
+[rf    0s] built scene: 4721 objects, 13968617 triangles, 0 cameras
+[rf    1s] changed: 746 Export twins of the ground, the path and the trees hidden: they stood exactly in their Art copies
+[rf    2s] note: scene read: 1006 Art meshes, 8 materials, 266 colliders from forest.json (code-first scene) (1 ground, 261 standing, 0 wall, 4 edge boxes), 1 layout points, 0 lights that render, 0 cameras
+RF_TIMING cameras 0.3
+[rf    2s] changed: 3 game helpers that rendered (zone and collider boxes, stand-ins) hidden: a film set shows none
+RF_TIMING ground cover 225.6
+[rf  228s] changed: ground cover within 45 m of the arrival point: 24599 short grass clumps (a sward) round the arrival and the group, 10866 grass tufts, 3189 of them at the feet of hedges, trunks and posts, 190 pebbles on the paths
+[rf  232s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 4.1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf  232s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf  433s] changed: the paths relaid in 3031 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 200.6
+[rf  433s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf  433s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.0
+[rf  433s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf  433s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment finish 0.0
+[rf  433s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.1
+RF_TIMING hedge leaves 0.0
+RF_TIMING signs 0.0
+[rf  433s] changed: film light: the sun (RF_Forest_Light_Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf  433s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf  433s] changed: surface life spliced into 7 of the scene's 8 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.0
+[rf  433s] changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 1005 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf  441s] interface: found 0 devices: 
+[rf  441s] note: story devices found: 
+[rf  446s] changed: story prop prints (footprints) on RF_Forest_PavingFlags_0: Footprints on the sand, all heading north. (invented) [0.0 mm into anything, 1 tries]
+[rf  473s] changed: story prop note (note) on RF_Forest_PavingFlags_0: A note on the path: stay on the path, it is lovely. (invented) [0.0 mm into anything, 7 tries]
+[rf 1005s] story: camera try place/establishing: 240 candidates, placed, 525.9s
+[rf 1170s] story: camera try path/leading: 58 candidates, placed, 78.8s
+[rf 1170s] note: story beat sign (insert) has no shot: insert: focus not in the file; reveal: focus not in the file; high: focus not in the file
+[rf 1320s] story: camera try prints/high: 64 candidates, placed, 149.5s
+[rf 1664s] story: camera try tree/low: 192 candidates, placed, 344.7s
+[rf 1798s] story: camera try note/insert: 105 candidates, placed, 133.6s
+[rf 1798s] story: cameras: 5 story shots placed (budget 10, 4 kept)
+[rf 1798s] changed: story round: 2 lore props, 0 devices, 5 story cameras (9 RF_Cam_* in all) from 5 beats of overworld/story/forest.json
+[rf 1798s] note: no Poly Haven asset was added by this script
+[rf 1798s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 1845s] checks: 9 cameras looked through, 0 re-aimed, 0 left out
+[rf 1845s] checks: 0 images relinked, 0 missing, 10 objects given a fallback material, 0 black materials
+Info: Packed 20 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1845s] saved refined.blend: 13968617 -> 7479379 triangles, 295 objects added
+[rf 1845s] REFINE OK forest in 1845s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
