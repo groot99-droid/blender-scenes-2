@@ -1,0 +1,38 @@
+00:00.842  blend            | Read blend: "/workspace/job/out/lot/floor_1_lower/refined.blend"
+00:01.801  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:16.136  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+02:08.303  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 127s
+02:21.396  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+04:12.977  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/2_wide.jpg'
+RENDERED 2_wide in 125s
+04:26.068  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+06:12.997  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/3_detail.jpg'
+RENDERED 3_detail in 120s
+SKIPPED RF_Cam_Close_Wainscot: a close view of plain panelling, no subject
+06:26.158  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+08:14.349  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 121s
+SKIPPED RF_Cam_Group: a closed door square on; 1_arrival and 2_wide show the corridor
+08:24.837  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+10:02.122  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 108s
+10:14.318  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+11:48.147  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 106s
+12:01.378  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+13:50.550  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 122s
+14:02.754  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+15:51.757  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 121s
+SKIPPED RF_Cam_Story_05_insert: fix: burnt-out close-up of the lift call button, washed to cream and pink
+16:02.886  render           | Saved: '/tmp/cat_probe_elukl869/probe.jpg'
+17:39.766  render           | Saved: '/workspace/job/out/lot/floor_1_lower/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 108s
+SKIPPED plan: fix: a map view: a thin strip in empty blue, with the grey stand-in room beside it
+CAT DONE /workspace/job/out/lot/floor_1_lower/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
