@@ -1,0 +1,40 @@
+00:00.618  blend            | Read blend: "/workspace/job/out/esc/lira-calyx/peak-core/refined.blend"
+00:01.799  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.739  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+02:07.874  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 126s
+02:11.610  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+04:28.576  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 141s
+04:31.441  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+07:04.782  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Fix_Array.jpg'
+RENDERED RF_Cam_Fix_Array in 156s
+07:08.320  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+08:27.071  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Fix_Station.jpg'
+RENDERED RF_Cam_Fix_Station in 82s
+08:29.814  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+10:36.399  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 129s
+10:39.996  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+12:46.995  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 131s
+12:50.389  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+15:32.778  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 166s
+15:35.746  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+17:57.116  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 144s
+18:00.460  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+19:43.619  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 106s
+19:46.762  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+22:06.448  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 143s
+22:09.681  render           | Saved: '/tmp/cat_probe_5bmj_52e/probe.jpg'
+24:32.324  render           | Saved: '/workspace/job/out/esc/lira-calyx/peak-core/stills_final/b4-core.jpg'
+RENDERED b4-core in 146s
+CAT DONE /workspace/job/out/esc/lira-calyx/peak-core/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
