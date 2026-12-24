@@ -1,0 +1,54 @@
+00:00.589  blend            | Read blend: "/workspace/job/out/esc/dr-tox-fall/spire-gala/refined.blend"
+00:03.660  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.151  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+03:05.979  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 182s
+03:11.977  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+05:55.535  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 170s
+06:00.750  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+08:44.206  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Fix_Tables.jpg'
+RENDERED RF_Cam_Fix_Tables in 169s
+08:49.845  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+12:07.372  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 203s
+12:13.266  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+14:11.203  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 124s
+14:16.825  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+16:58.792  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_03_establishing.jpg'
+RENDERED RF_Cam_Story_03_establishing in 168s
+17:03.682  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+19:42.470  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 164s
+SKIPPED RF_Cam_Story_05_insert: fix: close-up of the back of the column; mostly bare wall
+SKIPPED RF_Cam_Story_06_dutch: fix: close-up of the back of the column; mostly bare wall
+19:47.864  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+22:24.162  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 162s
+22:29.429  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+25:06.722  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_08_low.jpg'
+RENDERED RF_Cam_Story_08_low in 162s
+25:12.333  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+28:08.822  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 182s
+28:13.898  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+31:35.588  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_annex.jpg'
+RENDERED s3_gala_annex in 207s
+31:40.349  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+33:06.752  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_balcony.jpg'
+RENDERED s3_gala_balcony in 91s
+33:11.460  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+34:37.453  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_bond.jpg'
+RENDERED s3_gala_bond in 91s
+34:42.565  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+36:57.170  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_floor.jpg'
+RENDERED s3_gala_floor in 140s
+37:02.275  render           | Saved: '/tmp/cat_probe_nhw5pgzx/probe.jpg'
+39:18.819  render           | Saved: '/workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_leash.jpg'
+RENDERED s3_gala_leash in 142s
+CAT DONE /workspace/job/out/esc/dr-tox-fall/spire-gala/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

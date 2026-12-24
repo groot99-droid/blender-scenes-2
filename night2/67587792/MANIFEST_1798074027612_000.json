@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/dr-tox-fall/spire-gala/logs/sheet.log",
+"size": 181,
+"sha256": "2696c99406ad592d70ec81a0650e4428dd1e4fb5f5e0bb93532d1f5061294b09",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/logs/stills_final.log",
+"size": 3993,
+"sha256": "93bb0d37b11b6ce507f051a50c3135897813cb56e6210e348e0b8517d72b83d6",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/sheet.jpg",
+"size": 1510012,
+"sha256": "3f1f95191bc8be1f8d4b70577ca9a699742a597000acf230518c34a77e26da44",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/spire-gala.final.ok",
+"size": 70,
+"sha256": "67e82c9504a234eb7c0a8c30306ab4f02b0413ab7cf33966695f72dee7e54877",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Detail.jpg",
+"size": 297503,
+"sha256": "35901853d3d0e0520843c0099ad6dd294ac50b0809258475a69ee808db686f66",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Entrance.jpg",
+"size": 422954,
+"sha256": "009a96dc22db191da5e36b1a1e8b1884afe366473963405c32b5ea767e83b5c4",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Fix_Tables.jpg",
+"size": 352029,
+"sha256": "30a74f025379c4b9d7e406022c31dce4f58dbc3a630e6a6695d435433b1e8120",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 339276,
+"sha256": "a6c6c847ecff969da556858177e88424aae8f4ea2974981f5fb323d86b329d4c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 194664,
+"sha256": "6310e8814e8dd9f74abdc8f9015e2a8025bd51f2539d431aa222bf2353123cb8",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_03_establishing.jpg",
+"size": 415883,
+"sha256": "aebcdb334a5163f219ccc2348e28429306c53c862cc873583a669c27d8e86220",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 160785,
+"sha256": "010916a9275f69384f5ab56eae9f1c040f72d7aa913f7e88727ef46a0c63e565",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_07_high.jpg",
+"size": 308043,
+"sha256": "225764e2b32f79e5796d451dfaa3d007a1cdb820c22f1b27b4ba73fdebdf3f71",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 384936,
+"sha256": "c0898e194c3a36e93f36eeab3e10636dce2dedd026125fb13951f40990c4bc46",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/RF_Cam_Wide.jpg",
+"size": 407860,
+"sha256": "fa5c3e4a08d224e8c354faa5ec1dc6ea203793ad904cb1b81ebfc07fadcd8c43",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_annex.jpg",
+"size": 251096,
+"sha256": "642b3e1b21bae39abb64d4ad01d61389c1aac94cfd4fa9953eade5b5488748d9",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_balcony.jpg",
+"size": 353675,
+"sha256": "d34b784a7366f94ce07b2d7b3b30d84980d057a208b53011c9a3b9fad6738c76",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_bond.jpg",
+"size": 375174,
+"sha256": "f31608214b4070bbeccdb30b47adb82167f9ca8a9767de3acad11249a3919914",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_floor.jpg",
+"size": 370629,
+"sha256": "2f9b02789d3513f527cdca5f46bea99b3e93136000ed064d6cbd6abe09b1eda5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/s3_gala_leash.jpg",
+"size": 425103,
+"sha256": "33831b21042e42d93b3573dd85939f5f973e6c6448a8b13ccc0065a8f995577c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/spire-gala/stills_final/stills.json",
+"size": 2509,
+"sha256": "b28b79cfa54006f42c2a8b6a7c2e8b7ca60588840fe6e49404420720e4e58ba0",
+"parts": 0
+}
+]
