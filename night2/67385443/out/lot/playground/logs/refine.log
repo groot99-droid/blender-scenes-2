@@ -1,0 +1,157 @@
+00:00.764  blend            | Read blend: "/workspace/job/out/lot/playground/built.blend"
+[rf    0s] built scene: 400 objects, 82648 triangles, 0 cameras
+[rf    0s] changed: 1 sign atlas(es) re-lettered in real typefaces, same layout and boards (signs): 1 texture slots swapped
+[rf    0s] note: scene read: 232 Art meshes, 29 materials, 108 colliders from COL_ objects (5 ground, 58 standing, 12 wall, 4 edge boxes), 20 layout points, 1 lights that render, 0 cameras
+RF_TIMING cameras 0.1
+RF_TIMING ground cover 9.3
+[rf   10s] changed: ground cover within 45 m of the arrival point: 19635 short grass clumps (a sward) round the arrival and the group, 8274 grass tufts, 3839 of them at the feet of hedges, trunks and posts, 68 pebbles on the paths
+[rf   10s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.1
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf   10s] ph_texture concrete_floor_02: ao, arm, diff, disp, nor_gl, rough
+[rf   24s] changed: the paths relaid in 1169 concrete flags 600 x 600 x 40 mm (broken bond, 6 mm joints, rocked and settled, chipped arrises, 5 % cracked) with a Poly Haven concrete face
+RF_TIMING paving 14.5
+[rf   24s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf   24s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.0
+[rf   24s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf   24s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf   24s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf   24s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf   24s] changed: equipment boxes rebuilt: 10 moulded plastic parts (rounded, grooved treads), 1 timber decks as separate planks with gaps and screw heads
+RF_TIMING equipment boxes 0.2
+[rf   71s] changed: 236674 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 46.1
+[rf   71s] changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_
+RF_TIMING turf ring 0.2
+RF_TIMING crowns 0.0
+[rf   71s] changed: 8 signs in the game's 5 x 7 pixel font rebuilt as painted boards with raised lettering in a real typeface: MORE TO COME, PLAYGROUND, SPORTS
+RF_TIMING signs 0.6
+[rf   71s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf   71s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf   71s] changed: surface life spliced into 28 of the scene's 29 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf   71s] changed: arrises rounded on 78 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 154 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf   71s] note: story round failed and was left out: AttributeError: 'NoneType' object has no attribute 'type'
+Traceback (most recent call last):
+  File "/workspace/job/refine/lot/lotkit.py", line 77, in guarded
+    return fn(*a, **kw)
+  File "/workspace/job/refine/lot/lot_story.py", line 2088, in run
+    with Hidden(spec), storycam.Rays() as R:
+         ~~~~~~^^^^^^
+  File "/workspace/job/refine/lot/lot_story.py", line 1460, in __enter__
+    if o.type != "MESH" or o.hide_viewport:
+       ^^^^^^
+AttributeError: 'NoneType' object has no attribute 'type'
+[rf   72s] note: no Poly Haven asset was added by this script
+[rf   72s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf  253s] checks: 3 cameras looked through, 0 re-aimed, 0 left out
+[rf  253s] checks: 0 images relinked, 0 missing, 14 objects given a fallback material, 0 black materials
+[rf  253s] WARNING checks: camera check stopped at its time limit: 3 of 4 cameras checked, the rest left as they are
+[rf  253s] ph_texture leafy_grass: ao, arm, diff, disp, nor_gl, rough
+[rf  253s] patch 0 texture leafy_grass, 3 m, on Ground_Playground, RF_Playground_decor_Turf_Beyond
+[rf  253s] patch 1 move RF_Playground_Moulded_00, Slide_Post, Slide_Post_2, Slide_Post_3 and 14 more by [36, -1, 0]
+[rf  253s] patch 2 move Play_swing_seat1, Play_swing_seat2, Swing_Bar, Swing_Leg and 3 more by [60, 7, 0]
+[rf  253s] patch 3 move Seesaw_Fulcrum, Play_seesaw_plank by [18, -8, 0]
+[rf  253s] patch 4 move Play_spring_riders_rider1, Play_spring_riders_rider2, Play_spring_riders_rider3, Rider1_Base and 2 more by [16, 6, 0]
+[rf  253s] patch 5 move Sandbox_Board_E, Sandbox_Board_N, Sandbox_Board_S, Sandbox_Board_W by [34, 0, 0]
+[rf  253s] patch 6 move Play_sandbox_digger_arm, Play_sandbox_digger_seat, RF_Playground_Moulded_07 by [34, 0, 0.18]
+[rf  253s] patch 7 move decor_Sandbox_Sand, decor_toys_Plastic_Yellow by [34, 0, 0.35]
+[rf  253s] patch 8 hide 4 objects with what hangs on them (4): decor_Slide_Pad, decor_Swing_Pad, decor_Seesaw_Pad, decor_Riders_Pad
+[rf  253s] patch 9 hide 4 objects with what hangs on them (4): Play_climbing_frame_wheel, RF_Playground_Litter_1_012, RF_Playground_Litter_1_038, RF_Playground_Litter_0_103
+[rf  254s] patch 10 scale RF_Playground_Planks_00 by [1.32, 1.32, 1]
+[rf  254s] patch 11 move RF_Playground_Planks_00 by [-11.52, 6.4, 0]
+[rf  254s] patch 12 duplicate 2 copies of Frame_Rail_N: RF_Fix_DeckBeam_1, RF_Fix_DeckBeam_2
+[rf  254s] patch 13 move Step_frame_steps_02, Step_frame_steps_03, Step_frame_steps_04, Step_frame_steps_05 and 2 more by [0.48, 0, 0]
+[rf  254s] ph_texture fine_grained_wood: ao, arm, diff, nor_gl, rough
+[rf  254s] patch 14 texture fine_grained_wood, 1 m, on Step_frame_steps_02, Step_frame_steps_03, Step_frame_steps_04, Step_frame_steps_05 and 12 more
+[rf  254s] patch 15 duplicate 1 copies of Sandbox_Board_N: RF_Fix_Stringer_1
+[rf  254s] patch 16 rotate RF_Fix_Stringer_1 euler [0, 39.8, 0]
+[rf  254s] patch 17 scale RF_Fix_Stringer_1 by [0.387, 0.3, 1.2]
+[rf  254s] patch 18 duplicate 3 copies of RF_Fix_Stringer_1: RF_Fix_StringerMore_1, RF_Fix_StringerMore_2, RF_Fix_StringerMore_3
+[rf  254s] patch 19 duplicate 2 copies of Frame_Post_3: RF_Fix_GatePost_1, RF_Fix_GatePost_2
+[rf  254s] patch 20 duplicate 2 copies of Frame_Post_3: RF_Fix_Newel_1, RF_Fix_Newel_2
+[rf  254s] patch 21 scale RF_Fix_Newel_1 by [1, 1, 0.42]
+[rf  254s] patch 22 scale RF_Fix_Newel_2 by [1, 1, 0.42]
+[rf  254s] patch 23 duplicate 1 copies of Frame_Rail_N: RF_Fix_Handrail_1
+[rf  254s] patch 24 rotate RF_Fix_Handrail_1 euler [0, 39.8, 0]
+[rf  254s] patch 25 scale RF_Fix_Handrail_1 by [0.5435, 1, 1]
+[rf  254s] patch 26 duplicate 1 copies of RF_Fix_Handrail_1: RF_Fix_HandrailMore_1
+[rf  254s] patch 27 duplicate 1 copies of Step_slide_chute_00: RF_Fix_Chute_1
+[rf  254s] patch 28 rotate RF_Fix_Chute_1 euler [0, 19.28, 0]
+[rf  254s] patch 29 scale RF_Fix_Chute_1 by [7.51, 1, 0.5]
+[rf  254s] patch 30 duplicate 1 copies of RF_Fix_Chute_1: RF_Fix_ChuteMore_1
+[rf  255s] patch 31 duplicate 1 copies of decor_slide_sides: RF_Fix_ChuteSides_1
+[rf  255s] patch 32 duplicate 2 copies of Frame_Rail_E: RF_Fix_SwingHead_1, RF_Fix_SwingHead_2
+[rf  255s] patch 33 hide 7 objects with what hangs on them (7): Step_slide_chute_00, Step_slide_chute_01, Step_slide_chute_02, Step_slide_chute_03 and 3 more
+[rf  255s] patch 34 hide 6 objects with what hangs on them (6): decor_Facade_1_Door, decor_Facade_1_Window, decor_Facade_1_Window_2, decor_Facade_2_Door and 2 more
+[rf  255s] patch 35 scale Sandbox_Board_N by [1, 1, 1.7]
+[rf  255s] patch 36 scale Sandbox_Board_S by [1, 1, 1.7]
+[rf  255s] patch 37 scale Sandbox_Board_E by [1, 1, 1.7]
+[rf  255s] patch 38 scale Sandbox_Board_W by [1, 1, 1.7]
+[rf  255s] ph_texture sand_01: ao, arm, diff, disp, nor_gl, rough
+[rf  255s] patch 39 texture sand_01, 1.5 m, on decor_Sandbox_Sand
+[rf  255s] patch 40 move RF_Playground_Sign_00_Board, RF_Playground_Sign_00_Letters, RF_Playground_Sign_01_Board, RF_Playground_Sign_01_Letters by [0, -0.06, 0]
+[rf  255s] ph_texture yellow_plaster: ao, arm, diff, disp, nor_gl, rough
+[rf  255s] patch 41 facade RF_Fix_Facade_Facade_1, wall yellow_plaster
+[rf  255s] ph_texture white_plaster_rough_01: ao, arm, diff, disp, nor_gl, rough
+[rf  255s] patch 42 facade RF_Fix_Facade_Facade_2, wall white_plaster_rough_01
+[rf  255s] patch 43 duplicate 5 copies of RF_Playground_decor_Tree_000: RF_Fix_TreeA3_1, RF_Fix_TreeA3_2, RF_Fix_TreeA3_3, RF_Fix_TreeA3_4 and 1 more
+[rf  255s] patch 44 duplicate 5 copies of RF_Playground_decor_Tree_057: RF_Fix_TreeB0_1, RF_Fix_TreeB0_2, RF_Fix_TreeB0_3, RF_Fix_TreeB0_4 and 1 more
+[rf  256s] patch 45 duplicate 5 copies of RF_Playground_decor_Tree_049: RF_Fix_TreeC1_1, RF_Fix_TreeC1_2, RF_Fix_TreeC1_3, RF_Fix_TreeC1_4 and 1 more
+[rf  256s] patch 46 duplicate 5 copies of RF_Playground_decor_Tree_018: RF_Fix_TreeD2_1, RF_Fix_TreeD2_2, RF_Fix_TreeD2_3, RF_Fix_TreeD2_4 and 1 more
+02:45:43 | INFO: Data are loaded, start creating Blender stuff
+02:45:43 | INFO: Blender create Mesh node picnic-table
+02:45:44 | INFO: glTF import finished in 0.53s
+[rf  256s] prop RF_Fix_Picnic_1: 1 objects from picnic-table.glb
+[rf  257s] patch 47 add_model 3 copies of prop missing-campsites/picnic-table, 2.20 x 1.87 x 0.83 m: RF_Fix_Picnic_1, RF_Fix_Picnic_2, RF_Fix_Picnic_3
+02:45:45 | INFO: Data are loaded, start creating Blender stuff
+02:45:45 | INFO: Blender create Mesh node cooler
+02:45:45 | INFO: glTF import finished in 0.63s
+[rf  257s] prop RF_Fix_Cooler_1: 1 objects from cooler.glb
+[rf  258s] patch 48 add_model 2 copies of prop missing-campsites/cooler, 0.65 x 0.58 x 0.37 m: RF_Fix_Cooler_1, RF_Fix_Cooler_2
+02:45:46 | INFO: Data are loaded, start creating Blender stuff
+02:45:46 | INFO: Blender create Mesh node Vert.001
+02:45:46 | INFO: glTF import finished in 0.12s
+[rf  258s] prop RF_Fix_Basket_1: 1 objects from wicker_basket_01_1k.gltf
+[rf  258s] patch 49 add_model 1 copies of prop wicker_basket_01, 0.47 x 0.39 x 0.13 m: RF_Fix_Basket_1
+02:45:46 | INFO: Data are loaded, start creating Blender stuff
+02:45:46 | INFO: Blender create Mesh node bicycle
+02:45:46 | INFO: glTF import finished in 0.60s
+[rf  259s] prop RF_Fix_Bike_1: 1 objects from bicycle.glb
+[rf  259s] patch 50 add_model 1 copies of prop missing-campsites/bicycle, 1.35 x 0.88 x 1.03 m: RF_Fix_Bike_1
+02:45:47 | INFO: Data are loaded, start creating Blender stuff
+02:45:47 | INFO: Blender create Mesh node child-bicycle
+02:45:47 | INFO: glTF import finished in 0.51s
+[rf  259s] prop RF_Fix_ChildBike_1: 1 objects from child-bicycle.glb
+[rf  259s] patch 51 add_model 1 copies of prop dr-tox-rise/child-bicycle, 1.25 x 0.83 x 0.86 m: RF_Fix_ChildBike_1
+02:45:47 | INFO: Data are loaded, start creating Blender stuff
+02:45:47 | INFO: Blender create Mesh node bench.002
+02:45:47 | INFO: glTF import finished in 0.01s
+[rf  260s] prop RF_Fix_ParkBench_1: 1 objects from painted_wooden_bench_1k.gltf
+[rf  260s] patch 52 add_model 2 copies of prop painted_wooden_bench, 1.60 x 0.68 x 1.22 m: RF_Fix_ParkBench_1, RF_Fix_ParkBench_2
+[rf  260s] prop RF_Fix_Shrub_1: 12 objects from shrub_02_1k.blend
+[rf  261s] patch 53 add_model 8 copies of prop shrub_02, 2.32 x 0.90 x 0.90 m: RF_Fix_Shrub_1, RF_Fix_Shrub_2, RF_Fix_Shrub_3, RF_Fix_Shrub_4 and 4 more
+[rf  313s] patch 54 camera_pose RF_Cam_Wide: position 1 of 3 accepted
+[rf  360s] patch 55 camera_pose RF_Cam_Entrance: position 1 of 3 accepted
+[rf  411s] patch 56 camera_pose RF_Cam_Group: position 1 of 3 accepted
+[rf  456s] patch 57 camera_pose RF_Cam_Detail: position 1 of 3 accepted
+[rf  510s] patch 58 camera_add RF_Cam_Fix_North: position 1 of 3 accepted
+[rf  566s] patch 59 camera_add RF_Cam_Fix_Slide: position 1 of 3 accepted
+[rf  617s] patch 60 camera_add RF_Cam_Fix_Frame: position 1 of 3 accepted
+[rf  670s] patch 61 camera_add RF_Cam_Fix_Roundabout: position 1 of 3 accepted
+[rf  670s] patch playground.json: 62 of 62 ops done, 0 failed
+Info: Packed 47 file(s)
+[rf  670s] WARNING the file links 1 libraries (not packed): /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/.cache/polyhaven_models/shrub_02/shrub_02_1k.blend
+Info: Saved copy as "refined.tmp.blend"
+[rf  670s] saved refined.blend: 82648 -> 393898 triangles, 403 objects added
+[rf  670s] REFINE OK playground in 670s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
