@@ -1,0 +1,86 @@
+[
+{
+"path": "out/lot/bookstore/bookstore.final.ok",
+"size": 69,
+"sha256": "82c292b362cf8e4a27348810a31858288297ad54387ed536b7eac36e58c8e3cc",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/logs/sheet.log",
+"size": 167,
+"sha256": "2a9a71f34a86d481f9f8cd036aecb44a3e22b52e6df45b70e7e7d872bb1a51f9",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/logs/stills_final.log",
+"size": 2343,
+"sha256": "6c6dafa0b22d698645b9abf9026efeb0e1b4059404548cd76af2f412ec98d852",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/sheet.jpg",
+"size": 1088276,
+"sha256": "a7a0049433927b0a4b39aee8469e48f3c010b047945b80f42117d3c20b884f5d",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Detail.jpg",
+"size": 570096,
+"sha256": "b42d08f4ab82f49619da51198bf266a77c44fd1c495c3cab56dbad797e150114",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Entrance.jpg",
+"size": 443202,
+"sha256": "fd53a56a9ce99cfdbabe73d907dc84555d5a61f6d44084468e2936417c8f1b7b",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Group.jpg",
+"size": 339835,
+"sha256": "91f4ecea2b97cc80ae8d2ef1d896d6169bbdeddfb5f579f390b06033afe86ffc",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 456029,
+"sha256": "5be4f0c049fc66dee08b351a76250ae09daa44f68860756cf5ef0fc53a558aca",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 435125,
+"sha256": "50bbce040ad1c15e36a186dfe2c6712ee4a2061b8c7b40eb684ee55e495326ab",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Story_03_leading.jpg",
+"size": 447425,
+"sha256": "4da22680d2c00b56a4dfe94a04f9bcbb2ead57b75981271be10f0315e5f3c8fe",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 316574,
+"sha256": "1086e44619e127b5589c98df7d506353601384861cade614b06dc9268d738084",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Story_05_silhouette.jpg",
+"size": 355100,
+"sha256": "4bf548add304732dd96ec8b4ac2a94ff7e97d4a4e9ae9d41d08bd334a2a6e79a",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/RF_Cam_Wide.jpg",
+"size": 450651,
+"sha256": "6f2f800ebf2c1ff4f67db81396cd2fcf5a012cf0c4fbae432205429b010cd1b7",
+"parts": 0
+},
+{
+"path": "out/lot/bookstore/stills_final/stills.json",
+"size": 1307,
+"sha256": "c9b1321328659e5d349b2a7e1bdc998f2da520d5ca7dc314a20d243ebbbd38d5",
+"parts": 0
+}
+]
