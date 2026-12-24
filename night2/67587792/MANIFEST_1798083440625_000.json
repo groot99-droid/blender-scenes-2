@@ -1,0 +1,170 @@
+[
+{
+"path": "out/lot/sub_pool_08/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/build.json",
+"size": 1157,
+"sha256": "9ef227351d1878cf41450d91fe434639e78cda272326b39c1f3906e05a7f8549",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/build.log",
+"size": 426,
+"sha256": "c2af28b2c243058c2cca35fe3e4f71667e0f002645ca6a34fd8071fb682bee3f",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/built_layout.json",
+"size": 36412,
+"sha256": "39f7c764a27bc31ab8834b0eb5e710a1f0530b35844ef980c8eac41a289e6cdb",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/logs/build.log",
+"size": 517,
+"sha256": "d95f11489ea024371f70f6c6ae1af881531f9eafe46e999548974a3b18e6f691",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/logs/refine.log",
+"size": 11358,
+"sha256": "15ca6faa2fefbd4fe1d902b83b95df76df66611000480123ee51c3a264866668",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/logs/sheet_r1.log",
+"size": 173,
+"sha256": "161b8bd936d9d8b31bf29c6b8eb7f2229fff126843e6cf1de426a39a7dd76d1a",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/logs/stills_r1.log",
+"size": 2760,
+"sha256": "6d6d79a8087fc5d0c5867850161517a949555b1572878d5550e83d33508e7e4d",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/refine.json",
+"size": 18960,
+"sha256": "50fb6a97d4e77f2ec6907b6f8c8141699cec5d58287d91efc51a19a8f7784fa2",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/refined.blend",
+"size": 77281131,
+"sha256": "6dd70369666dff04215b4acaa197bd6add41d31e093fae17e840c3fa1e0bdfd3",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/rf_cams.json",
+"size": 1273,
+"sha256": "89f5f41b2fd4772242606b8556568bb3255c95a2d6cb750e20ecf063ebbb64e9",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/sheet_r1.jpg",
+"size": 1009604,
+"sha256": "6429b666d09ab82d05d5d086adc6e01c90131ed34c1af0a603553ddc8a2fc026",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/shotlist.json",
+"size": 5059,
+"sha256": "99d37f28453bd80f753666c2b596416769ca276ae623d52c17256b06f10273cc",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Detail.jpg",
+"size": 283200,
+"sha256": "b2879ec2829fc4cbc57946e919627d53d62f3e65968f39b40d068d362106407d",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Entrance.jpg",
+"size": 326422,
+"sha256": "fbf2dce0eccea3f8c260e8a07e7aa9f400b13436843602df4529b4aa94a75810",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Fix_WestSeats.jpg",
+"size": 298063,
+"sha256": "491250e8db6640559a264a5c0df3312fc363dc61830d6d4b76dbed749483a4a4",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Group.jpg",
+"size": 377131,
+"sha256": "89fb99b2e43f918e6070dfeb17cae5c641d9eb4ae981c87f7e4e98050ab3a6f9",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 371744,
+"sha256": "c008724c0a7ec2ae21cf27ccaa3d0e931f3e902b08f58330958f55be11e5a3b7",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 348719,
+"sha256": "afbe264874360d4339b1662e16b504b297012246586f4a167221ed9d4ede7b87",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 158307,
+"sha256": "89d9dbe39cae271a3a418acbe8a204d6e8e8bcd8254059469d9b60ffbf970b16",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 165367,
+"sha256": "dbcace46813187a4d34bd9c68d16263e769cb937e90ea70c9505ec112fc67f42",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_05_leading.jpg",
+"size": 345738,
+"sha256": "3d7e867a49d645d90bbdd988cd2cc840940751417ab2c4d72c26ff949184a976",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Story_06_reveal.jpg",
+"size": 367220,
+"sha256": "4fad99c3c345404d17367ed4b72ad077c1d59ad66020ec19ce5af4a01455afe6",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/RF_Cam_Wide.jpg",
+"size": 325703,
+"sha256": "d9aeb7660ba8a1b4e41ff6a6f6ac71eb5c3c301064e904b06a040eca930f779c",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/stills_r1/stills.json",
+"size": 1570,
+"sha256": "bd7b87f7f5fa5572ff301526688064672ae1f86276d3868cda32af2be2ef8511",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/story.json",
+"size": 2542,
+"sha256": "da27a5f6a17ec53fcc7dd2a05c2f1a72c53d949577996c89b5256aa0383c67c2",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/sub_pool_08.ok",
+"size": 142,
+"sha256": "de6c81d3521f725a438ac43946f29b2d713b8befebc991ea7d2b682ff41efcec",
+"parts": 0
+},
+{
+"path": "out/lot/sub_pool_08/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
