@@ -1,0 +1,98 @@
+[
+{
+"path": "out/esc/man-eater/cafeteria/cafeteria.final.ok",
+"size": 70,
+"sha256": "029bab5db25d120820864bbede6a89976c246f63fb86189902fd173393d5367e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/logs/sheet.log",
+"size": 178,
+"sha256": "76f835c9ac911518bc28dea924bcb3c88c6b71da7fbd6bf754c764e7320fa76d",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/logs/stills_final.log",
+"size": 2871,
+"sha256": "fdc91980506ef444447b77bfff8e0288304adb50ec132817ab234702b47ce77f",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/sheet.jpg",
+"size": 1047648,
+"sha256": "9f342fd065da02bffcb8991adec8f442c0f01a2fa246aaaf6995103b4113e3a8",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Detail.jpg",
+"size": 290556,
+"sha256": "97f41d6c33b231e2c44726e91377802c034e295432e2ac4b8de6a9f4633246b0",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Entrance.jpg",
+"size": 374312,
+"sha256": "e4a2285b02f89abf7f2b9300016d49614fa042bd8709b1990465cc6e89b539cb",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Fix_FromKitchen.jpg",
+"size": 383461,
+"sha256": "0062a9f01f471536024036a947e50b17b8d99e17b1c90e465cb6d8a38a540774",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Group.jpg",
+"size": 365559,
+"sha256": "37d678b73036db5b9aecd9e7bd8a96975457e254b99be5c12d2e53a3b6eabbb3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 370864,
+"sha256": "aa8cf5537d95744f87d2f0f10c02ce3d4b055e9e8e951fbdaa10e18b59a79ed1",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 331221,
+"sha256": "ca9c9e2d1e485b11c20253cdd65a03ba9ab2ba7b64f76d2d7e60841d60f221bc",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 166678,
+"sha256": "ae465b5e3a23239142706bc4b3a837355eb91b75e2b7ff3d32502b6c2df6a2bb",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Story_04_dutch.jpg",
+"size": 360908,
+"sha256": "358c6c0ec39c6bda1b99de4dcb5a50c4c8d9c9116c4947b5d81f7b1b6598e77a",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/RF_Cam_Wide.jpg",
+"size": 343397,
+"sha256": "1307066de2a6b5e7496f97e687d6be3c9f267fc5468b26e77a1d6cfff713a24c",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/d1_cafeteria.jpg",
+"size": 335902,
+"sha256": "a0d1a5415c21ec9fcc42c4de92afbf4aea91ce2c2b0ffab04b215bc2954c3a41",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/d6_next_week.jpg",
+"size": 347642,
+"sha256": "611f0b76c395096cecd3ae01c0147f6502d201331a96e85ed65b3bfd4bedb3b4",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/cafeteria/stills_final/stills.json",
+"size": 1567,
+"sha256": "e5071d51408eca871cd6a3f2d6619c52060b4e4fd675db2cd93aff861435427a",
+"parts": 0
+}
+]
