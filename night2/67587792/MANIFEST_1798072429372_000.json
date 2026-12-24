@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/bakery/bakery.final.ok",
+"size": 70,
+"sha256": "e0806323072ea697ac5623379bf3a7cd5f71d79fafc3a8e2028adfdb91d0802f",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/logs/stills_final.log",
+"size": 2810,
+"sha256": "1a217593f0ac63a9df343e3c53e741b0196f00e2e55776af88deffb4bd9b254d",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/sheet.jpg",
+"size": 1139017,
+"sha256": "b34d9ed1b522f46a15d96e09e09f435e0239014c5edda59e0a018b5d4261d806",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Detail.jpg",
+"size": 374882,
+"sha256": "8237594828021ffe31e122163649cae11751bd78c6a7cb220ae64ec1476478fd",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Entrance.jpg",
+"size": 390282,
+"sha256": "371466f2e9f8561a4b18aaaa4b3c7874639f1bd3271405dfc3fa539099f9ac46",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Fix_Shopfront.jpg",
+"size": 357091,
+"sha256": "62ffc4fc120785c7cd84d9f39e2abdc948f99de099344ea72a565ec4851fa97b",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Group.jpg",
+"size": 403093,
+"sha256": "14c30c8808d411bc0269335ab9ae93fafc48da000fde482b9f8b4d63ee1e06ea",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 398430,
+"sha256": "f13c66350e257816e6ecc0357e1f9c04813d2aaa516d99f4d40419ce6d981417",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 174022,
+"sha256": "d4ead5be36e05e0916b59fa566ed32463e33b049b1b85c9685a31928313c6ec3",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 194241,
+"sha256": "7b2ede9bd52db35cf04d05ddc597b8f7ff8be03c65c63590125a45486cb856d2",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_05_silhouette.jpg",
+"size": 351489,
+"sha256": "236366b67464852c0446f8ac224bdd3d38fd87dea35760cf2c899c6e9b61f04a",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 386685,
+"sha256": "aeb642f8ce8c1a374c54afef4f6772643487b35cd0d905bcae95c083526cc910",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Story_07_reveal.jpg",
+"size": 384092,
+"sha256": "a92541816cda6d6a1753378a083ce63157d1e703ae5f6c684667938a90d59da7",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/RF_Cam_Wide.jpg",
+"size": 411796,
+"sha256": "65bbe942ea0103197a4a052e5c8c138a66879ea6c31e2ee1f15444ee13137fef",
+"parts": 0
+},
+{
+"path": "out/wdi/bakery/stills_final/stills.json",
+"size": 1758,
+"sha256": "2fc0eb5fd026844b611329391a54e8576b5a039d5a56c4295038753081b1e19b",
+"parts": 0
+}
+]
