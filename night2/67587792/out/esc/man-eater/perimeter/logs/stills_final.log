@@ -1,0 +1,43 @@
+00:00.647  blend            | Read blend: "/workspace/job/out/esc/man-eater/perimeter/refined.blend"
+00:01.989  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.587  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+01:27.732  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 86s
+01:32.629  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+02:28.352  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 61s
+02:32.975  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+03:42.508  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Fix_Truck.jpg'
+RENDERED RF_Cam_Fix_Truck in 74s
+03:46.787  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+04:47.035  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 64s
+04:51.689  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+05:49.687  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 63s
+05:54.660  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+06:50.426  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 61s
+06:54.133  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+07:49.802  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 59s
+07:54.675  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+09:04.553  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 75s
+09:08.736  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+10:06.950  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 62s
+10:12.265  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+11:47.575  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/e_tree_line.jpg'
+RENDERED e_tree_line in 101s
+11:51.712  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+12:39.455  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/n7_perimeter.jpg'
+RENDERED n7_perimeter in 52s
+12:43.397  render           | Saved: '/tmp/cat_probe_dvpiryv0/probe.jpg'
+13:33.594  render           | Saved: '/workspace/job/out/esc/man-eater/perimeter/stills_final/n7_set_down.jpg'
+RENDERED n7_set_down in 54s
+CAT DONE /workspace/job/out/esc/man-eater/perimeter/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

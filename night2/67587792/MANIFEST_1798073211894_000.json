@@ -1,0 +1,104 @@
+[
+{
+"path": "out/esc/man-eater/perimeter/logs/sheet.log",
+"size": 178,
+"sha256": "dc0ecae220c8dfdbd0b4cb3c772464130299cc8cc78b88174488453673c6c9d3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/logs/stills_final.log",
+"size": 3051,
+"sha256": "571aa8ed4b4a284095793a2f64047466a78efbb1a82d1a84563df1226a9b0d60",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/perimeter.final.ok",
+"size": 70,
+"sha256": "1477dc7423499f9f18c886b527218d20a6b6f5416ad1e563dcbfc3c8713f6795",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/sheet.jpg",
+"size": 1297177,
+"sha256": "6a61dc87089e73a2ad22c82bb7417a975fd7950bd1d49f8dfe701df58f6407c7",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Detail.jpg",
+"size": 384429,
+"sha256": "e53bdf75c5a9265e2db96d0f4e1808d9516d6434dff03302d917c4950737ae55",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Entrance.jpg",
+"size": 322987,
+"sha256": "cfc5ae6a7030e6eeef1ec09c15799a6df8a7fa7ff2fc18ccddf34b5781d8c639",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Fix_Truck.jpg",
+"size": 388419,
+"sha256": "df6a35cf157c25646278910b695a810f029af1df6bd43cd3de96253b92067841",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Group.jpg",
+"size": 399655,
+"sha256": "e5f9d2557d0969c12bcef08cef6e61314ee1f4bc5e0b9983f8eb243de8d51921",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 291973,
+"sha256": "8ed8010fbc02264013ab45130ff9ae3e50c42254451bc5667cb3ff57d7a1a4ed",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 409705,
+"sha256": "a068f6bf5c73808736ab2701a8a0780f3e79cd8d704dd7afb32e0b72d51eb7e3",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 459776,
+"sha256": "7d9cdb9d0ed0aae2b0cb2701cf81f4d92eff69a5dd8f6d548e86a8d8841e7c76",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Story_04_high.jpg",
+"size": 354292,
+"sha256": "03b7bd03331883e372b106755b0ab325c3bb5b5a109438fa9cc019d15ced8740",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/RF_Cam_Wide.jpg",
+"size": 358130,
+"sha256": "cf3c8a9340b9a791152fab9b9419fbcbd72df8609328f4518553d415280f6747",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/e_tree_line.jpg",
+"size": 504116,
+"sha256": "48c184321708dfe542e9ca7f2e9a95492c0d2400d7ba26a776efabdc525b368e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/n7_perimeter.jpg",
+"size": 314211,
+"sha256": "c44aef87af13bdea1728bfa9cbda2b4625c506e70d4a19bc6dcf4e8d45fc997e",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/n7_set_down.jpg",
+"size": 379638,
+"sha256": "4cb41d2738aae1ba7011ab2a765796409f6baf7aecaf8a14ad77c28590dd2ce6",
+"parts": 0
+},
+{
+"path": "out/esc/man-eater/perimeter/stills_final/stills.json",
+"size": 1689,
+"sha256": "f891fe034e03995ec0587f3a300dc7c2cb65d5d9cc1e01ed0b139234e88118f1",
+"parts": 0
+}
+]
