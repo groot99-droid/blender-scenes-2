@@ -1,0 +1,61 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.4167,
+   "dark_share": 0.0024,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.5112,
+   "dark_share": 0.0012,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Frame": {
+   "mean_luma": 0.4122,
+   "dark_share": 0.005,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_North": {
+   "mean_luma": 0.4723,
+   "dark_share": 0.0031,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Roundabout": {
+   "mean_luma": 0.4686,
+   "dark_share": 0.0002,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Slide": {
+   "mean_luma": 0.4756,
+   "dark_share": 0.0062,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.4247,
+   "dark_share": 0.0029,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4524,
+   "dark_share": 0.0014,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

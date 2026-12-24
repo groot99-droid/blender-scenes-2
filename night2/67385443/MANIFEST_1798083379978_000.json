@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/playground/logs/sheet.log",
+"size": 168,
+"sha256": "81948ed9ee4a57b0ea26a05437cbc1246f781eecbb6380d778477a7981cb7cc2",
+"parts": 0
+},
+{
+"path": "out/lot/playground/logs/stills_final.log",
+"size": 2056,
+"sha256": "6c8a2c3b4e2047235404f7b800390f95f6c0cccbe14d8c97419b4abdcc33f265",
+"parts": 0
+},
+{
+"path": "out/lot/playground/playground.final.ok",
+"size": 69,
+"sha256": "43fe0c26ca53de697002635a425b7b48887533f588aaf9d6182f88c79ca1df97",
+"parts": 0
+},
+{
+"path": "out/lot/playground/sheet.jpg",
+"size": 1464356,
+"sha256": "b44055221e1e38cd0500d029814e078a09a79d6c772700c2e84a517f9010f37c",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Detail.jpg",
+"size": 645877,
+"sha256": "d9de42bfa0513e9b7546e30522e10e6c6ef1368a762fdc1ca7b2b97f25f17a77",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Entrance.jpg",
+"size": 653490,
+"sha256": "cde326229cd342d89276e86844d73c78c188ac42ff0dab64ece7316cedab9f5a",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Fix_Frame.jpg",
+"size": 675441,
+"sha256": "cca14c94f86f0c4bdf009ee1c3a8eae43dab1f90554ae3c6ec49b8d9c796d649",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Fix_North.jpg",
+"size": 721706,
+"sha256": "42ce3e564afc8837e822da8c958ccb5e3c0d4b795ac4e47dc942337e15b7eb2d",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Fix_Roundabout.jpg",
+"size": 757624,
+"sha256": "6aa54d0b1dfcb81120ddbce753b6ca19b56a32f67ba44399daf128daf9d1402b",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Fix_Slide.jpg",
+"size": 792047,
+"sha256": "249863bce6e323715c69029a4603f98fd2dd08ad26724a28b8592d1535232657",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Group.jpg",
+"size": 923914,
+"sha256": "d6942fcb11fddc195d0f2e9ffff3a0966d58897745abf3eb0b6dda55be5a6946",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/RF_Cam_Wide.jpg",
+"size": 734734,
+"sha256": "17f17f47a4bf6c9ff683e5c99bc34cd67753a95b5807124506316dbacfe8ca86",
+"parts": 0
+},
+{
+"path": "out/lot/playground/stills_final/stills.json",
+"size": 1132,
+"sha256": "1984cbbecfec4b5704ebdb2c7501063aaa400b695f9ce3bcf41a587ee6dc84f2",
+"parts": 0
+}
+]
