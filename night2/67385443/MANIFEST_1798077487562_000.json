@@ -1,0 +1,158 @@
+[
+{
+"path": "out/esc/dr-tox-rise/sky-room/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/logs/refine.log",
+"size": 11255,
+"sha256": "21b10e49b37a44b1b74c0bc0cc2e1602e9acd830eeadfde85a30405c308efe62",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/logs/sheet_r1.log",
+"size": 182,
+"sha256": "2242997364264bffb353e665f6e79b292fb07d4c08a293b0b12c116a99c43a08",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/logs/stills_r1.log",
+"size": 4037,
+"sha256": "39f1e79ffcec1f7cd6e232ebad03fd329bba9d2e6b198a062a577094efc4e03f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/refine.json",
+"size": 23917,
+"sha256": "90a25804fbfd9accc3fe7502ddc21ef71f62a022ec8e4a9f1591f6c793f798a4",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/refined.blend",
+"size": 119477701,
+"sha256": "a93f2b9200e4669be9c7d0e43105289e94c6b7f6e1bfc187093985c8915e4a94",
+"parts": 2
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/sheet_r1.jpg",
+"size": 1268690,
+"sha256": "b24288fa38ef2317eaa921525ec7d696ec5e0aada0ba6311db54b699831f1bcd",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/sky-room.ok",
+"size": 142,
+"sha256": "bc8d727a07b5a9945f0f4e578f4bd35b7eb39420f59fe232f92683d3ba2cb550",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Detail.jpg",
+"size": 265553,
+"sha256": "46be4347fd55108d0d28ed50a5724eba09a8dc9c87f0ccf819a561352b421adf",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Entrance.jpg",
+"size": 296720,
+"sha256": "be92ca59d9af82c697f0ee2b1609f974317b1c3904756d8cdf73f79181cc97f7",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Fix_DoorWall.jpg",
+"size": 290573,
+"sha256": "7a52139c21fd893ee03f41a9d0286c5ffc4614b5cc56c2c99fea52d58c021211",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Fix_TableCorner.jpg",
+"size": 286767,
+"sha256": "3938a4f1531cbd0678066ac1c29f550637209894020915d9e488f9af30e16f82",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 287273,
+"sha256": "e2df0ea193cd373428fdaaeae27c4ac91d69b3d92900264241c39c7b8d3ba871",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 292173,
+"sha256": "6891191ccfee534dd2b70fa501c55c5d66bcf845f6a62c6002cf1dadaf362b3f",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_03_high.jpg",
+"size": 313716,
+"sha256": "572cfad4d2c75c2efaa949af5033d563f858812a875caa33dea48864e02a33ca",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_04_reveal.jpg",
+"size": 268347,
+"sha256": "6ebd2dfc632c512e906817fb78fed9bd10b1c7bd7f4f89c5f218a4b00e2f3f58",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_05_insert.jpg",
+"size": 234044,
+"sha256": "a8c8feb78d28a42e569843fd2a527f1184490b6b40f9388ebfebc48693590273",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_06_leading.jpg",
+"size": 300670,
+"sha256": "e22fca76f5a6264afeac4432a552df5c5c67c711a7641800dadcf66fd29d5d91",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_07_silhouette.jpg",
+"size": 243804,
+"sha256": "1aab219eddf631951947704bed0ae2a75b77bbf081448243d28786f8039b4f59",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_08_low.jpg",
+"size": 276012,
+"sha256": "11bf6a0fd40f89c34a6ddfe111fb75a5110a2b11d572b108a94695950b669b10",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Story_09_insert.jpg",
+"size": 112004,
+"sha256": "8407c1e961cfa3f1fc95d7307f06032c98b90fce96cb991e864b009d0359ad16",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/RF_Cam_Wide.jpg",
+"size": 305351,
+"sha256": "7b898277ca9d4f15258ec58170c6559b91e8bc29b4924be81cfe6f472a137e4c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/s3_skyroom_evening.jpg",
+"size": 307192,
+"sha256": "a13680b2384f1cadb35baa9e63edfa9ba347bee6929e668eca079bec28c0fce4",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/s3_skyroom_small.jpg",
+"size": 305219,
+"sha256": "44a98cf0b053375082b0bb0824f1699da41a20c17c24f4329ce93840f57cf8d1",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/stills_r1/stills.json",
+"size": 2302,
+"sha256": "1f351fb4e552fa4f5ec7aa9c9adde74f0983128ca653222a390eef0dfc443eb6",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-rise/sky-room/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

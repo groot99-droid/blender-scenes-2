@@ -1,0 +1,160 @@
+00:02.182  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/sky-room/built.blend"
+[rf    0s] built scene: 30 objects, 228 triangles, 2 cameras
+[rf    0s] esc dr-tox-rise/sky-room: interior, 10 pieces, 9 props, 2 scenes, tier 3
+01:31:59 | INFO: Data are loaded, start creating Blender stuff
+01:31:59 | INFO: Blender create Mesh node play-mat
+01:32:00 | INFO: glTF import finished in 0.63s
+[rf    4s] prop RF_sky_room_Prop_mat: 1 objects from play-mat.glb
+01:32:00 | INFO: Data are loaded, start creating Blender stuff
+01:32:00 | INFO: Blender create Mesh node child-bunk
+01:32:01 | INFO: glTF import finished in 0.68s
+[rf    5s] prop RF_sky_room_Prop_bunk-0: 1 objects from child-bunk.glb
+01:32:01 | INFO: Data are loaded, start creating Blender stuff
+01:32:01 | INFO: Blender create Mesh node toy-crate
+01:32:01 | INFO: glTF import finished in 0.72s
+[rf    6s] prop RF_sky_room_Prop_crate: 1 objects from toy-crate.glb
+01:32:02 | INFO: Data are loaded, start creating Blender stuff
+01:32:02 | INFO: Blender create Mesh node wall-speaker
+01:32:03 | INFO: glTF import finished in 1.55s
+[rf    8s] prop RF_sky_room_Prop_speaker: 1 objects from wall-speaker.glb
+[rf    8s] props: 9 swapped, 0 without a usable model
+[rf    8s] story: PROBLEM lore prop drawing left out: wall not flat under a corner
+[rf    9s] story: PROBLEM lore prop string left out: the surface under it is too steep
+[rf    9s] interface: found 0 devices: 
+[rf    9s] story: PROBLEM beat drawing: none of lore:drawing is in the set
+[rf    9s] storycam: plan: 16 shots (3 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Wide)
+[rf    9s] storycam: set 18.6 x 14.6 x 4.6 m, interior, floor -0.00; 1 doors, 2 entries, 1 lights, 0 lamps, 0 mirrors
+[rf   13s] storycam: placed 9 of 16 shots (12279 rays)
+[rf   13s] checks: 14 cameras looked through, 0 re-aimed, 0 left out
+[rf   13s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+[rf   13s] WARNING checks: 1 story or project views are nearly blank and still rendered, look at them: RF_Cam_Story_09_insert
+[rf   13s] patch 0 duplicate 2 copies of RF_sky_room_Solid_field-band-north: RF_Fix_FieldSide_1, RF_Fix_FieldSide_2
+[rf   13s] patch 1 scale RF_Fix_FieldSide_1 by [0.777, 1, 1]
+[rf   13s] patch 2 scale RF_Fix_FieldSide_2 by [0.777, 1, 1]
+[rf   14s] patch 3 duplicate 1 copies of RF_sky_room_Solid_door: RF_Fix_BattenA_1
+[rf   14s] patch 4 scale RF_Fix_BattenA_1 by [1.25, 2.0, 0.0364]
+[rf   14s] patch 5 duplicate 5 copies of RF_Fix_BattenA_1: RF_Fix_Batten_1, RF_Fix_Batten_2, RF_Fix_Batten_3, RF_Fix_Batten_4 and 1 more
+[rf   14s] patch 6 material_new RF_Fix_BattenGlow on RF_Fix_BattenA_1, RF_Fix_Batten_1, RF_Fix_Batten_2, RF_Fix_Batten_3 and 2 more
+[rf   14s] patch 7 hide 1 objects with what hangs on them (1): RF_sky_room_Solid_door
+01:32:09 | INFO: Data are loaded, start creating Blender stuff
+01:32:09 | INFO: Blender create Mesh node service-door
+01:32:10 | INFO: glTF import finished in 1.14s
+[rf   15s] prop RF_Fix_Door_1: 1 objects from service-door.glb
+[rf   15s] patch 8 add_model 1 copies of prop dr-tox-fall/service-door, 1.28 x 0.25 x 2.20 m: RF_Fix_Door_1
+[rf   15s] patch 9 move RF_sky_room_PropFit_speaker by [0.095, 0, 0]
+[rf   15s] patch 10 duplicate 1 copies of RF_sky_room_PropFit_speaker: RF_Fix_DoorSpeaker_1
+[rf   15s] patch 11 duplicate 6 copies of RF_sky_room_PropFit_bunk-0: RF_Fix_Bunk_1, RF_Fix_Bunk_2, RF_Fix_Bunk_3, RF_Fix_Bunk_4 and 2 more
+01:32:10 | INFO: Data are loaded, start creating Blender stuff
+01:32:10 | INFO: Blender create Mesh node kneeling-cushion
+01:32:11 | INFO: glTF import finished in 0.64s
+[rf   15s] prop RF_Fix_Cushion_1: 1 objects from kneeling-cushion.glb
+[rf   16s] patch 12 add_model 4 copies of prop dr-tox-altrulan/kneeling-cushion, 0.56 x 0.55 x 0.16 m: RF_Fix_Cushion_1, RF_Fix_Cushion_2, RF_Fix_Cushion_3, RF_Fix_Cushion_4
+01:32:11 | INFO: Data are loaded, start creating Blender stuff
+01:32:11 | INFO: Blender create Mesh node counting-game-board
+01:32:13 | INFO: glTF import finished in 1.50s
+[rf   17s] prop RF_Fix_MatGame_1: 1 objects from counting-game-board.glb
+[rf   17s] patch 13 add_model 1 copies of prop stuffed-ones/counting-game-board, 0.55 x 0.55 x 0.05 m: RF_Fix_MatGame_1
+01:32:13 | INFO: Data are loaded, start creating Blender stuff
+01:32:13 | INFO: Blender create Mesh node rubberduck
+01:32:13 | INFO: glTF import finished in 0.06s
+[rf   17s] prop RF_Fix_Duck_1: 1 objects from rubber_duck_toy.glb
+[rf   18s] patch 14 add_model 2 copies of library ph/rubber_duck_toy, 0.21 x 0.22 x 0.17 m: RF_Fix_Duck_1, RF_Fix_Duck_2
+01:32:13 | INFO: Data are loaded, start creating Blender stuff
+01:32:13 | INFO: Blender create Mesh node round-table
+01:32:15 | INFO: glTF import finished in 1.50s
+[rf   19s] prop RF_Fix_TableA_1: 1 objects from round-table.glb
+[rf   19s] patch 15 add_model 1 copies of prop man-eater/round-table, 0.92 x 0.92 x 0.52 m: RF_Fix_TableA_1
+01:32:15 | INFO: Data are loaded, start creating Blender stuff
+01:32:15 | INFO: Blender create Mesh node Mesh
+01:32:15 | INFO: glTF import finished in 0.07s
+[rf   19s] prop RF_Fix_ChairsA_1: 1 objects from SchoolChair_01.glb
+[rf   20s] patch 16 add_model 4 copies of library ph/SchoolChair_01, 0.60 x 0.59 x 0.68 m: RF_Fix_ChairsA_1, RF_Fix_ChairsA_2, RF_Fix_ChairsA_3, RF_Fix_ChairsA_4
+[rf   20s] patch 17 add_model 1 copies of prop man-eater/round-table, 0.92 x 0.92 x 0.52 m: RF_Fix_TableB_1
+[rf   20s] patch 18 add_model 4 copies of library ph/SchoolChair_01, 0.60 x 0.59 x 0.68 m: RF_Fix_ChairsB_1, RF_Fix_ChairsB_2, RF_Fix_ChairsB_3, RF_Fix_ChairsB_4
+01:32:16 | INFO: Data are loaded, start creating Blender stuff
+01:32:16 | INFO: Blender create Mesh node sketchbook
+01:32:17 | INFO: glTF import finished in 1.33s
+[rf   21s] prop RF_Fix_Sketchbook_1: 1 objects from sketchbook.glb
+[rf   22s] patch 19 add_model 3 copies of prop stuffed-ones/sketchbook, 0.26 x 0.29 x 0.05 m: RF_Fix_Sketchbook_1, RF_Fix_Sketchbook_2, RF_Fix_Sketchbook_3
+01:32:17 | INFO: Data are loaded, start creating Blender stuff
+01:32:17 | INFO: Blender create Mesh node game-box
+01:32:20 | INFO: glTF import finished in 2.14s
+[rf   24s] prop RF_Fix_GameBox_1: 1 objects from game-box.glb
+[rf   24s] patch 20 add_model 2 copies of prop stuffed-ones/game-box, 0.33 x 0.30 x 0.22 m: RF_Fix_GameBox_1, RF_Fix_GameBox_2
+01:32:20 | INFO: Data are loaded, start creating Blender stuff
+01:32:20 | INFO: Blender create Mesh node toy-shelf
+01:32:23 | INFO: glTF import finished in 2.52s
+[rf   27s] prop RF_Fix_ToyShelf_1: 1 objects from toy-shelf.glb
+[rf   27s] patch 21 add_model 2 copies of prop stuffed-ones/toy-shelf, 0.94 x 0.35 x 1.25 m: RF_Fix_ToyShelf_1, RF_Fix_ToyShelf_2
+01:32:23 | INFO: Data are loaded, start creating Blender stuff
+01:32:23 | INFO: Blender create Mesh node Cube.004
+01:32:23 | INFO: Blender create Mesh node Cube.049
+01:32:23 | INFO: Blender create Mesh node Cube.050
+01:32:23 | INFO: Blender create Mesh node Cube.051
+01:32:23 | INFO: Blender create Mesh node Cube.052
+01:32:23 | INFO: Blender create Mesh node Cube.053
+01:32:23 | INFO: Blender create Mesh node Cube.054
+01:32:23 | INFO: Blender create Mesh node Cube.055
+01:32:23 | INFO: Blender create Mesh node Cube.056
+01:32:23 | INFO: Blender create Mesh node Cube.057
+01:32:23 | INFO: Blender create Mesh node Cube.058
+01:32:24 | INFO: Blender create Mesh node Cube.059
+01:32:24 | INFO: Blender create Mesh node Cube.060
+01:32:24 | INFO: Blender create Mesh node Cube.061
+01:32:24 | INFO: Blender create Mesh node Cube.062
+01:32:24 | INFO: Blender create Mesh node Cube.063
+01:32:24 | INFO: Blender create Mesh node Cube.064
+01:32:24 | INFO: Blender create Mesh node Cube.065
+01:32:24 | INFO: Blender create Mesh node Cube.066
+01:32:24 | INFO: Blender create Mesh node Cube.067
+01:32:24 | INFO: glTF import finished in 0.78s
+[rf   28s] prop RF_Fix_Books_1: 20 objects from book_encyclopedia_set_01_1k.gltf
+[rf   28s] patch 22 add_model 3 copies of prop book_encyclopedia_set_01, 0.32 x 0.09 x 0.14 m: RF_Fix_Books_1, RF_Fix_Books_2, RF_Fix_Books_3
+[rf   28s] patch 23 duplicate 1 copies of RF_sky_room_PropFit_crate: RF_Fix_Crate_1
+01:32:24 | INFO: Data are loaded, start creating Blender stuff
+01:32:24 | INFO: Blender create Mesh node chalkboard
+01:32:25 | INFO: glTF import finished in 0.60s
+[rf   29s] prop RF_Fix_Chalkboard_1: 1 objects from chalkboard.glb
+[rf   29s] patch 24 add_model 1 copies of prop missing-campsites/chalkboard, 1.10 x 1.09 x 1.15 m: RF_Fix_Chalkboard_1
+01:32:25 | INFO: Data are loaded, start creating Blender stuff
+01:32:25 | INFO: Blender create Mesh node painted-steel-radiator
+01:32:25 | INFO: glTF import finished in 0.67s
+[rf   30s] prop RF_Fix_Radiator_1: 1 objects from painted-steel-radiator.glb
+[rf   30s] patch 25 add_model 2 copies of prop man-eater/painted-steel-radiator, 1.20 x 0.31 x 0.80 m: RF_Fix_Radiator_1, RF_Fix_Radiator_2
+01:32:26 | INFO: Data are loaded, start creating Blender stuff
+01:32:26 | INFO: Blender create Mesh node cork-board
+01:32:27 | INFO: glTF import finished in 1.22s
+[rf   31s] prop RF_Fix_CorkBoard_1: 1 objects from cork-board.glb
+[rf   31s] patch 26 add_model 1 copies of prop behind-the-peephole/cork-board, 0.96 x 0.10 x 0.72 m: RF_Fix_CorkBoard_1
+[rf   31s] patch 27 duplicate 1 copies of RF_sky_room_Lore_chart: RF_Fix_BoardChart_1
+01:32:27 | INFO: Data are loaded, start creating Blender stuff
+01:32:27 | INFO: Blender create Mesh node wall-clock
+01:32:29 | INFO: glTF import finished in 2.15s
+[rf   34s] prop RF_Fix_Clock_1: 1 objects from wall-clock.glb
+[rf   34s] patch 28 add_model 1 copies of prop man-eater/wall-clock, 0.42 x 0.06 x 0.42 m: RF_Fix_Clock_1
+01:32:29 | INFO: Data are loaded, start creating Blender stuff
+01:32:29 | INFO: Blender create Mesh node laundry-cart
+01:32:31 | INFO: glTF import finished in 1.37s
+[rf   35s] prop RF_Fix_LaundryCart_1: 1 objects from laundry-cart.glb
+[rf   35s] patch 29 add_model 1 copies of prop behind-the-peephole/laundry-cart, 0.84 x 1.10 x 0.88 m: RF_Fix_LaundryCart_1
+01:32:31 | INFO: Data are loaded, start creating Blender stuff
+01:32:31 | INFO: Blender create Mesh node laced-boots
+01:32:32 | INFO: glTF import finished in 1.37s
+[rf   37s] prop RF_Fix_Boots_1: 1 objects from laced-boots.glb
+[rf   38s] patch 30 add_model 7 copies of prop man-eater/laced-boots, 0.23 x 0.27 x 0.23 m: RF_Fix_Boots_1, RF_Fix_Boots_2, RF_Fix_Boots_3, RF_Fix_Boots_4 and 3 more
+[rf   38s] patch 31 exposure -1.80 -> -1.05
+[rf   38s] patch 32 light_add RF_Fix_Light_West AREA 130
+[rf   38s] patch 33 light_add RF_Fix_Light_East AREA 130
+[rf   38s] patch 34 camera_pose RF_Cam_Story_02_entrance: position 1 of 3 accepted
+[rf   38s] patch 35 camera_pose RF_Cam_Story_06_leading: position 1 of 3 accepted
+[rf   38s] patch 36 camera_pose RF_Cam_Story_08_low: position 1 of 3 accepted
+[rf   39s] patch 37 camera_add RF_Cam_Fix_DoorWall: position 1 of 3 accepted
+[rf   39s] patch 38 camera_add RF_Cam_Fix_TableCorner: position 1 of 3 accepted
+[rf   39s] patch sky-room.json: 39 of 39 ops done, 0 failed
+Info: Packed 6 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   41s] saved refined.blend: 228 -> 1217082 triangles, 71 objects added
+[rf   41s] REFINE OK dr-tox-rise/sky-room in 41s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
