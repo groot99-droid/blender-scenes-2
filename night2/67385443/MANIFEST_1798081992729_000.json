@@ -1,0 +1,104 @@
+[
+{
+"path": "out/lot/market/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/market/logs/refine.log",
+"size": 19563,
+"sha256": "789637f2ef8edf83327984f253928782583334a963406f47da54df7d57b24c0d",
+"parts": 0
+},
+{
+"path": "out/lot/market/logs/sheet_r1.log",
+"size": 167,
+"sha256": "7e96b2befaf6585dd1567d0d8b3e41570eb666b16b500ee8719f1feaf8143c71",
+"parts": 0
+},
+{
+"path": "out/lot/market/logs/stills_r1.log",
+"size": 1793,
+"sha256": "322a0d5f6995072380c8710599faf28061c815f90817fc7dc05a21aa8e79c6ff",
+"parts": 0
+},
+{
+"path": "out/lot/market/market.ok",
+"size": 141,
+"sha256": "c611e63f8c4393fcc6870c765cccfe8df946c9a80967f0536d1aed30475a9bf8",
+"parts": 0
+},
+{
+"path": "out/lot/market/refine.json",
+"size": 31753,
+"sha256": "625df330561d31244a1cf84babdcc2e4924b24253046e1336edf2e001f9137b1",
+"parts": 0
+},
+{
+"path": "out/lot/market/refined.blend",
+"size": 276471287,
+"sha256": "e3a432c8783f2b7306ff30c87387b4627777120ae08c896d488bc576c063ba53",
+"parts": 3
+},
+{
+"path": "out/lot/market/sheet_r1.jpg",
+"size": 1005375,
+"sha256": "48a050cc5a3685664cb3194e6d4b4738e2c72db81dc2b41bd0eb203bb169404d",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Detail.jpg",
+"size": 344667,
+"sha256": "1015d7400b583d12ced2728ea7e36d36c643e584426b4271257af33e67655f8e",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Entrance.jpg",
+"size": 605188,
+"sha256": "e2fbe1892e7a6225dd9d4337d786d7649f211730a43c8a1d6b380190b3d5128b",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Fix_Keycards.jpg",
+"size": 594585,
+"sha256": "31958899571d336beb2e53cebcbd51542490c26b66deffd59f27b488dbef0e69",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Fix_StreetWest.jpg",
+"size": 640378,
+"sha256": "4c8bf926a78cbd4a029c6d496396757f981596d0301272e56c72ba5b814522cd",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Fix_Weapons.jpg",
+"size": 420487,
+"sha256": "7d85a363d746ef98078e1d7c6ca79a5d1fa067e29b398870c9793913edec1a27",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Group.jpg",
+"size": 469098,
+"sha256": "a46961a65648a406fed0f46d3a5e00b4dd930cb10bf04157896dddad01d146fe",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/RF_Cam_Wide.jpg",
+"size": 635056,
+"sha256": "5be1cc823cb1d22be060f6d59c248f4c27d79f3e891d8079bbfd3672b9c4358b",
+"parts": 0
+},
+{
+"path": "out/lot/market/stills_r1/stills.json",
+"size": 1000,
+"sha256": "0be2450aeb5d6d26d9cd2e01c6aad89150251a61f89a39198f9773b696befe88",
+"parts": 0
+},
+{
+"path": "out/lot/market/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]

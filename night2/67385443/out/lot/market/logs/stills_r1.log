@@ -1,0 +1,28 @@
+00:00.575  blend            | Read blend: "/workspace/job/out/lot/market/refined.blend"
+00:01.750  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:12.649  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+01:28.591  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 87s
+01:37.833  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+02:23.819  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 55s
+02:33.301  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+03:35.407  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Fix_Keycards.jpg'
+RENDERED RF_Cam_Fix_Keycards in 72s
+03:44.628  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+04:35.277  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Fix_StreetWest.jpg'
+RENDERED RF_Cam_Fix_StreetWest in 60s
+04:44.467  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+05:47.266  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Fix_Weapons.jpg'
+RENDERED RF_Cam_Fix_Weapons in 72s
+05:56.455  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+06:58.864  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 72s
+07:08.084  render           | Saved: '/tmp/cat_probe_ooe9k6wy/probe.jpg'
+07:56.800  render           | Saved: '/workspace/job/out/lot/market/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 58s
+CAT DONE /workspace/job/out/lot/market/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
