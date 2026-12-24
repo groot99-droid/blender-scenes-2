@@ -1,0 +1,59 @@
+00:01.039  blend            | Read blend: "/workspace/job/out/lot/gbi_L1_2/refined.blend"
+00:02.596  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:23.204  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+06:31.114  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 389s
+06:44.221  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+12:15.428  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/2_wide.jpg'
+RENDERED 2_wide in 344s
+12:30.884  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+17:52.687  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/3_detail.jpg'
+RENDERED 3_detail in 337s
+18:09.545  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+23:31.829  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/4_night.jpg'
+RENDERED 4_night in 339s
+23:51.287  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+29:35.746  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 364s
+29:55.059  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+35:23.902  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 348s
+35:39.675  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+42:23.307  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_01_reveal.jpg'
+RENDERED RF_Cam_Story_01_reveal in 419s
+42:31.537  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+51:42.002  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 559s
+51:59.592  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+58:41.257  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 419s
+58:53.867  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:04:20.999  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 340s
+01:04:32.365  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:09:42.813  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 322s
+01:09:54.474  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:12:23.029  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 160s
+01:12:37.984  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:17:08.180  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_07_high.jpg'
+RENDERED RF_Cam_Story_07_high in 285s
+01:17:21.129  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:20:53.886  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 226s
+01:21:04.619  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:25:08.728  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Story_09_high.jpg'
+RENDERED RF_Cam_Story_09_high in 255s
+01:25:19.873  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:29:40.021  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 271s
+PLAN plan: floor 0.02, cut at 2.32, near clip 27.68
+01:29:51.929  render           | Saved: '/tmp/cat_probe_8ea7i9nf/probe.jpg'
+01:34:17.705  render           | Saved: '/workspace/job/out/lot/gbi_L1_2/stills_final/plan.jpg'
+RENDERED plan in 278s
+CAT DONE /workspace/job/out/lot/gbi_L1_2/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
