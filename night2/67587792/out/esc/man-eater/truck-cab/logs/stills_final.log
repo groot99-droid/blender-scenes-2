@@ -1,0 +1,35 @@
+00:00.712  blend            | Read blend: "/workspace/job/out/esc/man-eater/truck-cab/refined.blend"
+00:02.409  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.350  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+02:10.822  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 128s
+02:18.685  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+03:42.777  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 92s
+03:50.735  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+05:16.323  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 94s
+SKIPPED RF_Cam_Story_02_entrance: fix: pressed against the truck side, mostly empty snow; Entrance covers the arrival
+05:23.859  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+07:14.266  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 118s
+07:21.175  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+08:35.487  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 81s
+08:42.028  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+09:36.228  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 61s
+09:42.890  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+11:16.654  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 100s
+11:23.520  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+12:37.917  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 81s
+12:44.548  render           | Saved: '/tmp/cat_probe__weyv3nx/probe.jpg'
+13:51.363  render           | Saved: '/workspace/job/out/esc/man-eater/truck-cab/stills_final/n3_glovebox.jpg'
+RENDERED n3_glovebox in 73s
+CAT DONE /workspace/job/out/esc/man-eater/truck-cab/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
