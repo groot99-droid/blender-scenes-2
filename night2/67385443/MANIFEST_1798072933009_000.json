@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/heartstream/marrow-caverns/logs/sheet.log",
+"size": 185,
+"sha256": "134db40fbe0b656e39cfa63fac17f62bd0c95a1854a151214bdd0cb820df4225",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/logs/stills_final.log",
+"size": 3999,
+"sha256": "7916c060ed477bb0929d55323e5f927fcd947a1a49047cae996bf0687c69e014",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/marrow-caverns.final.ok",
+"size": 70,
+"sha256": "59dcff763c3e4f48bc839f5614f0746f5d913de27b9bca0772acdf95293600db",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/sheet.jpg",
+"size": 1466095,
+"sha256": "0f9221b2f37f58a9a305bceef87e40f8c89bdadedaf81745e5fbb50673e4c081",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Detail.jpg",
+"size": 348839,
+"sha256": "1a0f6081790efcc4b753cd52c2402a78c7b2460af63e807b36eb3b0dbd3272f6",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Entrance.jpg",
+"size": 331835,
+"sha256": "324db49da74ebf7f321cc099b3674e2e6a25e0a4387ab3454003617530b43236",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Fix_Aisle.jpg",
+"size": 367864,
+"sha256": "4079a42e3634cd8023b9a5e3ab25e208fb98076cb1bd2ddc3ab577c60731bbf0",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Group.jpg",
+"size": 365605,
+"sha256": "672bec8dc206e2054127bc074ff3bcd92d718441d3536f12f526706aea02a224",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 398034,
+"sha256": "5059fe3f13d1974c075af8c10ca6e133b0faa0a461d54a807c60e8b9f3d6b41b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 386237,
+"sha256": "6d5c42efc1eb609a86f1fa770c342d6ed5852c58c8f1751a56de2e1c0126b751",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_03_high.jpg",
+"size": 276226,
+"sha256": "ff52a9a180049d80d74285ecc5b0d18b58c92a03fe767ae1849d1f1e32aa310e",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 302361,
+"sha256": "2dbb6f984a9f4977c13baa4f8f802f35d6f9243ef1e7a287ec6b6a7ee265bbab",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 227638,
+"sha256": "0375acc97f0c9f96d9a39fd93ac8f20e7bbeb5148a40f9f8240833a1b97582ab",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_07_insert.jpg",
+"size": 237983,
+"sha256": "c3af17dc3fbf58eb636d50d31406e22248e47abb1582dfe3429f34c9431cd5b8",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 326608,
+"sha256": "58421c2265f0aa30fdd3bb6cf2f68fec30d82e97003c1a99bffd1cb814128efb",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/RF_Cam_Wide.jpg",
+"size": 348725,
+"sha256": "eff20bbde6d38256fece9ae84651781be9ce312bd3d3ae95f0d201ffce1a0d05",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/s3_lamps.jpg",
+"size": 349038,
+"sha256": "bf3172e2062f12e59b13aa560b90b1b7446b680ec6b5dfb53ea31e7e32b0d3dd",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/s3_marrow.jpg",
+"size": 371824,
+"sha256": "6dd414f861bfa8d91ab5de78196a863a3655633214b2afa3792451a64b0e13f2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/s3_marrow_after.jpg",
+"size": 365081,
+"sha256": "fdb68ea7e8af0052af11ea93aac39bf40967f30592e54ba294967df29848e85a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/marrow-caverns/stills_final/stills.json",
+"size": 2290,
+"sha256": "c9bb46c22763cb07cfcf0ddb35b39f7b45829fce8b1fb978b660ef4db2a812ed",
+"parts": 0
+}
+]
