@@ -1,0 +1,110 @@
+[
+{
+"path": "out/esc/heartstream/beast-hold/beast-hold.final.ok",
+"size": 70,
+"sha256": "94b454b2b197c7a37ec464ab64682bfbd57362f2c468deb48ff37a987a370a06",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/logs/sheet.log",
+"size": 181,
+"sha256": "a12fd503e238dfe3ee32eef64c1758b538740123d08ac0b4989f11c2eb6f78d6",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/logs/stills_final.log",
+"size": 3447,
+"sha256": "c0ad13a4473d13300a247761423139407b391963b91be0ef459b2011ac2936c5",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/sheet.jpg",
+"size": 1565575,
+"sha256": "21af5d32125c3caade5baf088f170026efde10a147dd142fc673685378ce6555",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Detail.jpg",
+"size": 381106,
+"sha256": "e6aa50e6b364004d71061eac0070f4484a7291997ad96084e20e4cfa430bcb73",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Entrance.jpg",
+"size": 469296,
+"sha256": "6dc873c5156f7500ada9fa21f4efae83df48d98811c0e43d7605de820a424519",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 464900,
+"sha256": "e72a7be7cc99a504b39a41d70e9f503acb1a747648230b4f3deba98daea86446",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 435884,
+"sha256": "8bf767c618e26ed435642dc044cff08a7f45f4cdeb3fd6048f817953240f3b7a",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 260939,
+"sha256": "739f2f9feac9af761bfb5c5122a717c674e5c0428b36eb1f2a467f4b6f2a402b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 330239,
+"sha256": "32e393b4401a121935a6b0b61afb43b78c0124cdaff6625518df8ef851476871",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_05_leading.jpg",
+"size": 320267,
+"sha256": "5d9a7425698cd28facf2dc0fa0b39127a4d6d91565d1e3df8407a23a43a10d2f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_06_dutch.jpg",
+"size": 418240,
+"sha256": "8d55c78fd2a16ceede661eb8fd8e668e86b00c47cdb2f70e9ba12c9dce5d0c6f",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_07_leading.jpg",
+"size": 391114,
+"sha256": "502532ba0f065d69a06686d2ae88574b83d6a87f339f08c5b4cae4f88c530dce",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 436426,
+"sha256": "897295116c255c341d47768349ce3fd82d50dc4be2533051d0e180719ddea25b",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/RF_Cam_Wide.jpg",
+"size": 493657,
+"sha256": "0408090b8ecd828ac3b6bbba3359f9dc10097f232d73b698159c6123219ef5a2",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/s3_hold.jpg",
+"size": 464035,
+"sha256": "1ab86925ce7245aff26348fa38f66b389599b6a998cb7f53e46fb765312831e9",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/s3_hold_turn.jpg",
+"size": 392810,
+"sha256": "cd914f3842e2dbacf5f8612724fc2ce759e5faee4cd14b9ef1d5aa099c914bef",
+"parts": 0
+},
+{
+"path": "out/esc/heartstream/beast-hold/stills_final/stills.json",
+"size": 1862,
+"sha256": "b3e7414b9234acb438444a7cc5069f864ed24c5ab480d376708f6bbfb722817a",
+"parts": 0
+}
+]
