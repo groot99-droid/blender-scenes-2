@@ -1,0 +1,33 @@
+00:00.779  blend            | Read blend: "/workspace/job/out/lot/maze_05/refined.blend"
+00:01.959  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:35.759  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+03:07.946  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 186s
+SKIPPED 2_wide: cutaway camera above the roof, and the roof is on
+03:34.293  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+05:53.199  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/3_detail.jpg'
+RENDERED 3_detail in 165s
+06:33.987  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+09:36.731  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 224s
+10:12.020  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+12:51.536  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/RF_Cam_Story_01_reveal.jpg'
+RENDERED RF_Cam_Story_01_reveal in 195s
+13:26.673  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+15:42.222  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 171s
+16:09.872  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+19:07.462  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 205s
+19:29.874  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+21:50.857  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 163s
+PLAN plan: floor -0.15, cut at 2.15, near clip 27.85
+22:16.952  render           | Saved: '/tmp/cat_probe_splshd96/probe.jpg'
+24:50.677  render           | Saved: '/workspace/job/out/lot/maze_05/stills_final/plan.jpg'
+RENDERED plan in 180s
+CAT DONE /workspace/job/out/lot/maze_05/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

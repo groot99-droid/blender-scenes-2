@@ -1,0 +1,80 @@
+[
+{
+"path": "out/lot/maze_05/logs/sheet.log",
+"size": 165,
+"sha256": "34b6c341879f653dddb479204bc722953f4e3c4bf6e1530da5d4d258ed1615f1",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/logs/stills_final.log",
+"size": 2133,
+"sha256": "4bd708486c03457019a2bed1848e28824e8d4f7e5bb351b858851839aca80fd6",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/maze_05.final.ok",
+"size": 69,
+"sha256": "5d730bdd052c29cb2a1bdf482e2bd8e67321f7279299363c338cdc4a582a6aa0",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/sheet.jpg",
+"size": 767483,
+"sha256": "2593a220f410ff41f682399b656598977813ae60388eba682c8ee4337b16aff7",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/1_arrival.jpg",
+"size": 299905,
+"sha256": "18973b004459673dc2c8bc1dccbe068ca3af6b8558cd1f21ce8fe1cec6344815",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/3_detail.jpg",
+"size": 259159,
+"sha256": "f712e1be45ed7b60a0be6939945e173cd376ee3b4ea26338d1ca187c7a05145c",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/RF_Cam_Entrance.jpg",
+"size": 319338,
+"sha256": "4fe8420d8723d490c64d3a4b50a2710dc0c8b3e82a0591306309575b83227c8a",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/RF_Cam_Story_01_reveal.jpg",
+"size": 276404,
+"sha256": "8e159aa91c36edabae3696f323f53c2f8187463686a4104ee020de46662fa230",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 330480,
+"sha256": "c56901e6ec1d45f60c50dc319f91f7fdc3e6a47f7da602c45d8096b73561e51f",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 218837,
+"sha256": "7d97cc6e255aff0cf0e3a72db050dcf5f0f67c3a4ea4ee47cdfa4287707c9ec3",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/RF_Cam_Wide.jpg",
+"size": 380675,
+"sha256": "4dffc650af56d009a2d9e02dac922a28f7de9f5fd8d333be4b9868c1901796b7",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/plan.jpg",
+"size": 487625,
+"sha256": "bbbf411eae9c2fe95b1f897f3dac47f599c43af65763c8ad9ad32b0073cd91af",
+"parts": 0
+},
+{
+"path": "out/lot/maze_05/stills_final/stills.json",
+"size": 1289,
+"sha256": "f4b215b5d4a5b2bd9c647f761af500017b127f0128b0325ccc7402df6b3ca9c8",
+"parts": 0
+}
+]
