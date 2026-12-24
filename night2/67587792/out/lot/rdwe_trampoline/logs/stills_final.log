@@ -1,0 +1,52 @@
+00:00.799  blend            | Read blend: "/workspace/job/out/lot/rdwe_trampoline/refined.blend"
+00:01.583  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.868  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+01:05.903  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 64s
+01:09.250  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+02:02.456  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/2_wide.jpg'
+RENDERED 2_wide in 57s
+02:05.916  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+03:04.245  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/3_detail.jpg'
+RENDERED 3_detail in 62s
+03:08.059  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+04:04.766  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 61s
+04:07.962  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+05:09.704  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 65s
+05:13.420  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+06:32.395  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Fix_LeftBehind.jpg'
+RENDERED RF_Cam_Fix_LeftBehind in 83s
+06:36.950  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+07:26.006  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Fix_Lockers.jpg'
+RENDERED RF_Cam_Fix_Lockers in 54s
+07:29.489  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+08:40.998  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 75s
+08:45.352  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+10:15.879  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 95s
+SKIPPED RF_Cam_Story_02_insert: fix: the scuff is gone; the plan is a roofless diagram on black
+10:19.998  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+11:37.178  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 81s
+11:41.112  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+13:09.034  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 92s
+13:13.717  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+13:43.100  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 34s
+SKIPPED RF_Cam_Story_06_high: fix: the scuff is gone; the plan is a roofless diagram on black
+13:46.932  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+15:13.301  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 90s
+15:16.858  render           | Saved: '/tmp/cat_probe_k1q34pr8/probe.jpg'
+16:11.358  render           | Saved: '/workspace/job/out/lot/rdwe_trampoline/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 58s
+SKIPPED plan: fix: the scuff is gone; the plan is a roofless diagram on black
+CAT DONE /workspace/job/out/lot/rdwe_trampoline/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
