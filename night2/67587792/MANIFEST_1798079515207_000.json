@@ -1,0 +1,74 @@
+[
+{
+"path": "out/wdi/under_swallow/logs/sheet.log",
+"size": 171,
+"sha256": "15a05701cb96dfbb77fc9813b52bb135fde9ee93f755cdbe7d5b1a30088a2e41",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/logs/stills_final.log",
+"size": 1900,
+"sha256": "ead35938b98fad9663b1cbc1dcbe19e0ffa3685a9a720fed2bb9d3dd2ddfe689",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/sheet.jpg",
+"size": 911378,
+"sha256": "658ae7e896aefece5d072b328bba53fe0360555241943eb29867d761e0a4d624",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Detail.jpg",
+"size": 573006,
+"sha256": "6ebcabd79d2ccd206b00607247e553f12a54d4f9c3c9a9df9fac70086faa5f26",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Entrance.jpg",
+"size": 499762,
+"sha256": "2631ccc4272c88b12ad57b1b31c6983396b6d5abf5494c5b7ad92a8613828fec",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 621358,
+"sha256": "85f44e9e12456303bd38108092aa1311f26bcaed41d1b101d3fda344cca3f81f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Group.jpg",
+"size": 507843,
+"sha256": "4f6a370901e5f4831ee6b251257664e060913c3d059534a6313ef677c5cd7aa3",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 468647,
+"sha256": "97ef3a73226a3f33b635a45a44f75a0925469b63c1de1fc7b6a708bc988088fd",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 571596,
+"sha256": "8ac3f5927fab0fe825ff42d183fa9e28cfd057073f94bf4b578650ed807db831",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/RF_Cam_Wide.jpg",
+"size": 505580,
+"sha256": "689fccdcea9f8835f00ca5ae2fe0e58b5fe8c3f6545e1bbf2b2177d574997030",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/stills_final/stills.json",
+"size": 1006,
+"sha256": "eefff35f5120deac5b30f8bef8c9017fe917350bfe4ad1c346e4fd4f2fa8c932",
+"parts": 0
+},
+{
+"path": "out/wdi/under_swallow/under_swallow.final.ok",
+"size": 69,
+"sha256": "ca7b1902586a7535653fea8b8a8524082f26120819d6aae13c4003654990bf00",
+"parts": 0
+}
+]

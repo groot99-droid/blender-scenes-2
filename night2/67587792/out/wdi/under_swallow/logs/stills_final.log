@@ -1,0 +1,28 @@
+00:00.605  blend            | Read blend: "/workspace/job/out/wdi/under_swallow/refined.blend"
+00:03.187  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:26.027  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+02:30.102  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 147s
+02:33.477  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+04:35.413  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 125s
+04:38.396  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+06:44.054  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Fix_Stores.jpg'
+RENDERED RF_Cam_Fix_Stores in 129s
+06:47.919  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+09:01.503  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 137s
+09:04.840  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+11:15.982  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 134s
+11:18.768  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+13:35.864  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Story_02_high.jpg'
+RENDERED RF_Cam_Story_02_high in 140s
+13:38.656  render           | Saved: '/tmp/cat_probe_ugiq1lfa/probe.jpg'
+14:53.162  render           | Saved: '/workspace/job/out/wdi/under_swallow/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 77s
+CAT DONE /workspace/job/out/wdi/under_swallow/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
