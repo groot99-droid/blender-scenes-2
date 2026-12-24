@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_gallery/logs/stills_final.log",
+"size": 2355,
+"sha256": "a0596c6665c024800fd7e891fe5b9810f26a33428b8ecf52dbcc6ac7cfe046f7",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/sheet.jpg",
+"size": 1154372,
+"sha256": "9c8e2b1707c4c2f183d79ccda5feb7dcf02b1d8dc6b518c1ab291d46820e878b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Detail.jpg",
+"size": 545846,
+"sha256": "3b1c6199dcfc2ee409cde7b7dd951381df4c685ce8ba89617ded73914ab36bf9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Entrance.jpg",
+"size": 497935,
+"sha256": "ab9b1d30842919ab13ada8833884d3bb6adf615a4429427d3cf7c3568abc1532",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 526508,
+"sha256": "e59892a60e7b47428a4696c26bc6e03c2ffa460119ecb75972537cc634fc1ff1",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Group.jpg",
+"size": 652564,
+"sha256": "52a4cb38d61e65c86e032591c15f473d789c3b443228b39a8a010f64fa9a9529",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 603017,
+"sha256": "9fbe0e469912a97c7db01e0c6a3bf97206b36bd9f7bab85c69a76502bd276717",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 660954,
+"sha256": "11455ce9f78ab7f0f8eb6a96cafce51ce8c25ee0258589ac64e9640142ccead0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_03_leading.jpg",
+"size": 457083,
+"sha256": "9e18b97a3047b442af622abb65ea88395dace0493ba26863aa94ba461a656687",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Story_04_ots.jpg",
+"size": 285567,
+"sha256": "348ccdeebbb1a3939d3237c45f5610504ebf9e624c0ebe185caadc30c84292fa",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/RF_Cam_Wide.jpg",
+"size": 514209,
+"sha256": "c38d296e62a9d9e0a99f3e0986089509e5208c96dd4e52b56500c5aa94cdd9cd",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/stills_final/stills.json",
+"size": 1293,
+"sha256": "ce5902edb386a71343aa938c5293c33ee131d14f953387ca1fb6eb19994d6b20",
+"parts": 0
+},
+{
+"path": "out/wdi/under_gallery/under_gallery.final.ok",
+"size": 69,
+"sha256": "e91b297a7c78b82755fe6b5ed012f80a50986a9381ee9cb4b789870d5424f68f",
+"parts": 0
+}
+]
