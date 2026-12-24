@@ -1,0 +1,74 @@
+[
+{
+"path": "out/lot/store_b1/logs/sheet.log",
+"size": 166,
+"sha256": "ad6f6c7db1bc19277a77f01f61bc9b0d40d6607a4083addfe3a73ff8908ada5a",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/stills_final.log",
+"size": 265397,
+"sha256": "5af1836c3dfe8f1a8a23a7d3d6e41955878df164f5b1e99a3f7ccc970572d9aa",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/sheet.jpg",
+"size": 1087823,
+"sha256": "c7af108cc2b118e04ea4f2a3f0762a575b1f42157cbf7f27c3f560b8f6cd7b52",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Beat_pool.jpg",
+"size": 591298,
+"sha256": "fb8590d94f6bd6701307b610215125e7c6d716bcdac7bbbbe3b4ea945d39cb75",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Beat_stairs.jpg",
+"size": 456885,
+"sha256": "0d13bc00e74b8373c589a720e36e8a4f504f52ab5216c087c96c450f67f4c6e3",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Set_01.jpg",
+"size": 599304,
+"sha256": "2c4c61718064619ea6f2107d5d25a09ec8feff730521331d30545f1fe6008c56",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Set_02.jpg",
+"size": 538071,
+"sha256": "2b854993bd1d3195d20d3e985a9abcd7cb751b07707344141e41de65e4d55bf1",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Set_04.jpg",
+"size": 603941,
+"sha256": "e33e9a13b30b5e10623193bdb8b9245fc465b0877b851b27717e01869f33962d",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Set_05.jpg",
+"size": 504356,
+"sha256": "232ff32841b0af1ea70e0fb524488c1d391756bfe8a3d700eaba5c02a26d21e4",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/RF_Cam_Set_07.jpg",
+"size": 574512,
+"sha256": "dcd27fbb5c36884cb099d9e8ab646cd139c852a4da0e93dcaf764f3801a93fa7",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_final/stills.json",
+"size": 1561,
+"sha256": "06b50c3df469841897c4895ff8ec8ad84bf01fecffc5fa3a3301ceded0fa6486",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/store_b1.final.ok",
+"size": 69,
+"sha256": "5a7adc613cb841fe03e91459c227f806429271a93f0ddff0306755e0a89782bb",
+"parts": 0
+}
+]

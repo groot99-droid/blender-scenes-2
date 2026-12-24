@@ -1,0 +1,75 @@
+{
+ "cameras": {
+  "RF_Cam_Beat_pool": {
+   "mean_luma": 0.5053,
+   "dark_share": 0.0027,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Beat_stairs": {
+   "mean_luma": 0.505,
+   "dark_share": 0.0017,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_01": {
+   "mean_luma": 0.5162,
+   "dark_share": 0.0016,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_02": {
+   "mean_luma": 0.4007,
+   "dark_share": 0.0195,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_04": {
+   "mean_luma": 0.5058,
+   "dark_share": 0.0026,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_05": {
+   "mean_luma": 0.4501,
+   "dark_share": 0.007,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_07": {
+   "mean_luma": 0.4522,
+   "dark_share": 0.0139,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_00": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare maze corridors; the dressed halls are shown instead"
+  },
+  "RF_Cam_Set_03": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare maze corridors; the dressed halls are shown instead"
+  },
+  "RF_Cam_Set_06": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare maze corridors; the dressed halls are shown instead"
+  }
+ },
+ "warnings": []
+}
