@@ -1,0 +1,110 @@
+{
+ "cameras": {
+  "HM_StillCam": {
+   "mean_luma": 0.1161,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1881,
+   "dark_share": 0.0,
+   "exposure_added": 1.26,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1025,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1913,
+   "dark_share": 0.0,
+   "exposure_added": 1.38,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.1861,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.1623,
+   "dark_share": 0.0,
+   "exposure_added": 0.96,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.191,
+   "dark_share": 0.0,
+   "exposure_added": 1.42,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_high": {
+   "mean_luma": 0.1912,
+   "dark_share": 0.0,
+   "exposure_added": 1.4,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1674,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_collapse_crib": {
+   "mean_luma": 0.2814,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_engine_shaft": {
+   "mean_luma": 0.1281,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_entry_north": {
+   "mean_luma": 0.1902,
+   "dark_share": 0.0,
+   "exposure_added": 1.28,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_ore_chamber": {
+   "mean_luma": 0.1109,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_overview": {
+   "mean_luma": 0.1903,
+   "dark_share": 0.0,
+   "exposure_added": 1.29,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_stope": {
+   "mean_luma": 0.2108,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
