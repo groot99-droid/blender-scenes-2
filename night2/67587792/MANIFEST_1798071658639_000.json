@@ -1,0 +1,182 @@
+[
+{
+"path": "out/lot/store_b1/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/build.json",
+"size": 488,
+"sha256": "a14b9b12b36c1c385f6aa681a453f9ad003f5bc463806d35ea140a77decd87d0",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/build.log",
+"size": 9478,
+"sha256": "c779cfad148a20c31add0fd6a50f0ca0f7528034840496650740827f4e1675a4",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/built_layout.json",
+"size": 88148,
+"sha256": "15f4ec0c661eab447a0890ca3edec0c849aae21c260ce3937bbaa6a340d2360b",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/cast.blend",
+"size": 29498927,
+"sha256": "fe3f32c8ea5b25a9045ad71b95a7120670ab59a7423c5d1293523dbdd2971155",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/cast.json",
+"size": 1884,
+"sha256": "71321d08b532defa10422ce6cf7afe7e76394b28e18d2f3cd03758c80d907613",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/build.log",
+"size": 537,
+"sha256": "663ee2a71809b3ab5440d8afd0be34c0f5e38d42130f7533f164ab4ee02af3f3",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/cast.log",
+"size": 137412,
+"sha256": "0c74ebc85a06c2185ad5b2ef41b04551c5cdafd3f21b2f8085dfe8b61ecb21e1",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/refine.log",
+"size": 49415,
+"sha256": "471b67a72efa746cd1f05a325612dec17795d1f4b9d7b5bf0c913076446051f8",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/sheet_r1.log",
+"size": 170,
+"sha256": "97c4bbde7200f3a8fcddf355118810f69a62eaaaeb3a4596372c3b35b18b57e6",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/logs/stills_r1.log",
+"size": 374677,
+"sha256": "83eae24918410dace2cbd5b0bb6333f5e5c949a1a2bef417ccb1c3c3077c1f2b",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/refine.json",
+"size": 11711,
+"sha256": "fd0fbe2b2a7c7ab7c66d5cadbc6ac1442b9f6952a06dca4fc6eeaab9e08ce1ae",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/refined.blend",
+"size": 28668264,
+"sha256": "d3ee2bdca22240a428161e408ea5882477e1b0a56938b8f0efb131124345fdaf",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/sheet_r1.jpg",
+"size": 1261373,
+"sha256": "2b8848bff02052f4acbc4f0f2f9f640c829d7697ec15f64320dd6285ad3e94a3",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/shotlist.json",
+"size": 3419,
+"sha256": "dedaea19269df58fa99034f76cc73601522f36c8e8e7a29061475b7771c27f2c",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/split.log",
+"size": 53877,
+"sha256": "fe60e7a563fe78a8bc291e82c349db2665a337503e1c370995726c53f6fa8a06",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Beat_pool.jpg",
+"size": 475890,
+"sha256": "64153807c569c8446ca90def924f8203b96f3622c2cdd3cb748b533fc41fc987",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Beat_stairs.jpg",
+"size": 494948,
+"sha256": "764b5e8fe936ad689be1beaa2ced407ef6149f1bd8b65297cbaca091b366d680",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_00.jpg",
+"size": 478891,
+"sha256": "54fa293b0ffff19b87e755ff17dbeed751e0acde784125f675890973a7c5b61a",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_01.jpg",
+"size": 462581,
+"sha256": "2d317841afa9750375b9f4acdf2655d64cb098e6b1e453e9a49cd8f7e8b3ec6c",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_02.jpg",
+"size": 476048,
+"sha256": "a2d787b45369839c29323844d7f06a6c5108d3d074f1308f00135678f9d96922",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_03.jpg",
+"size": 487740,
+"sha256": "0c4b7e911193e3f38255053912d634b54d1378ec13823bf1b885f7d044d6973b",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_04.jpg",
+"size": 489013,
+"sha256": "9ce2a774fbe2c6304e85eede53171a7582581099fc96eb25b928b3f1cd7ac999",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_05.jpg",
+"size": 424982,
+"sha256": "e7e9c04621b6b99e5256c3e4a0c6eaf7c009210a8a93669ea2bbcb0178e937db",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_06.jpg",
+"size": 461960,
+"sha256": "8ddaaac202ab9f1aaca233456933d63051385e43dd62c2014969888970643780",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/RF_Cam_Set_07.jpg",
+"size": 478362,
+"sha256": "110fc905f6477862a17a4760bd2b8f648d6ad553def07b24d764086266f0ced0",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/stills_r1/stills.json",
+"size": 1393,
+"sha256": "a2d41bf2f93135982ce8dbae7f1e0a95b937e5ea1583ebced457fdf3cd70ecba",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/store_b1.cast.ok",
+"size": 89,
+"sha256": "b985fa9f9880d565ae19282a99d92ce555a0d4077bc46a57ca3dc63bbac0a4c2",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/store_b1.ok",
+"size": 142,
+"sha256": "7683613780196e6792f23b932553fb490331cd2cc7c53566a9dea6e6579844fb",
+"parts": 0
+},
+{
+"path": "out/lot/store_b1/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+}
+]
