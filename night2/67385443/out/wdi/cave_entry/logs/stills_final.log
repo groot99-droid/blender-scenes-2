@@ -1,0 +1,56 @@
+00:00.863  blend            | Read blend: "/workspace/job/out/wdi/cave_entry/refined.blend"
+00:02.002  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.257  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+09:54.928  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 593s
+10:01.676  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+19:56.400  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 601s
+20:04.059  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+28:43.983  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 528s
+28:49.499  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+34:55.144  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 371s
+34:58.054  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+40:03.414  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_03_silhouette.jpg'
+RENDERED RF_Cam_Story_03_silhouette in 308s
+40:05.959  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+44:28.793  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_04_ots.jpg'
+RENDERED RF_Cam_Story_04_ots in 265s
+44:30.152  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+49:42.107  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_05_leading.jpg'
+RENDERED RF_Cam_Story_05_leading in 313s
+49:45.089  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+57:21.847  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 460s
+57:27.285  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:03:21.010  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 359s
+01:03:26.111  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:10:06.218  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Story_08_silhouette.jpg'
+RENDERED RF_Cam_Story_08_silhouette in 405s
+SKIPPED RF_Cam_Story_09_dutch: fix: above the roof of the set; the pool has its own view
+01:10:12.932  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:17:27.970  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 442s
+01:17:31.357  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:21:14.521  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/WDI_Cam_ce_arrival.jpg'
+RENDERED WDI_Cam_ce_arrival in 227s
+01:21:17.068  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:25:41.808  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/WDI_Cam_ce_looking_out.jpg'
+RENDERED WDI_Cam_ce_looking_out in 267s
+01:25:44.610  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:29:21.953  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/WDI_Cam_ce_overview.jpg'
+RENDERED WDI_Cam_ce_overview in 220s
+01:29:23.353  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:32:21.325  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/WDI_Cam_ce_pool_niche.jpg'
+RENDERED WDI_Cam_ce_pool_niche in 179s
+01:32:22.641  render           | Saved: '/tmp/cat_probe_w94qw3qw/probe.jpg'
+01:36:04.763  render           | Saved: '/workspace/job/out/wdi/cave_entry/stills_final/WDI_Cam_ce_sea_door.jpg'
+RENDERED WDI_Cam_ce_sea_door in 223s
+CAT DONE /workspace/job/out/wdi/cave_entry/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
