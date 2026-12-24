@@ -1,0 +1,65 @@
+00:00.683  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/refined.blend"
+00:01.823  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:11.773  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+01:00.731  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 59s
+01:09.022  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+02:05.583  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 65s
+02:11.905  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+03:12.511  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Fix_RibCage.jpg'
+RENDERED RF_Cam_Fix_RibCage in 67s
+03:19.444  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+04:06.430  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Fix_SkyWatch.jpg'
+RENDERED RF_Cam_Fix_SkyWatch in 54s
+04:12.740  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+05:14.608  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Fix_WyrmSkull.jpg'
+RENDERED RF_Cam_Fix_WyrmSkull in 68s
+05:20.312  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+06:08.410  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 54s
+06:15.465  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+07:04.575  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 56s
+07:10.975  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+08:07.300  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 63s
+08:13.959  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+09:53.412  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 106s
+SKIPPED RF_Cam_Story_04_silhouette: fix: the smoke shows as a flat rectangular card
+09:59.821  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+11:03.348  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 70s
+11:09.497  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+12:05.409  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 62s
+12:12.029  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+13:02.119  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 57s
+13:10.204  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+13:16.947  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+EXPOSURE RF_Cam_Wide: mean 0.086, +1.76 EV gives 0.195
+14:01.206  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 59s
+SKIPPED s_chasm_seal1: fix: only bare rock wall and empty ground: the chasm is not modelled
+SKIPPED s_chasm_seal2: fix: only bare rock wall and empty ground: the chasm is not modelled
+14:07.347  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+15:13.597  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/s_moot_camp.jpg'
+RENDERED s_moot_camp in 72s
+15:20.597  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+16:06.630  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/s_moot_dawn.jpg'
+RENDERED s_moot_dawn in 53s
+16:12.793  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+17:14.934  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/s_rim.jpg'
+RENDERED s_rim in 68s
+17:21.882  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+17:26.422  render           | Saved: '/tmp/cat_probe_k32oaxs4/probe.jpg'
+EXPOSURE s_rim_ambush: mean 0.073, +2.09 EV gives 0.204
+18:27.550  render           | Saved: '/workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final/s_rim_ambush.jpg'
+RENDERED s_rim_ambush in 73s
+CAT DONE /workspace/job/out/esc/wrymwretch/rim-of-wrymreach/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

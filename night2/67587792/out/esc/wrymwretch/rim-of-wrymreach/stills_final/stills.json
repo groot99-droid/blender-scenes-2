@@ -1,0 +1,145 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.1671,
+   "dark_share": 0.0856,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1199,
+   "dark_share": 0.2413,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_RibCage": {
+   "mean_luma": 0.1879,
+   "dark_share": 0.271,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_SkyWatch": {
+   "mean_luma": 0.1515,
+   "dark_share": 0.1989,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_WyrmSkull": {
+   "mean_luma": 0.1912,
+   "dark_share": 0.3223,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1186,
+   "dark_share": 0.4507,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.1002,
+   "dark_share": 0.3328,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.1355,
+   "dark_share": 0.2688,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_high": {
+   "mean_luma": 0.3133,
+   "dark_share": 0.0543,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.1673,
+   "dark_share": 0.0367,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.108,
+   "dark_share": 0.3109,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_dutch": {
+   "mean_luma": 0.2581,
+   "dark_share": 0.0263,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1861,
+   "dark_share": 0.1143,
+   "exposure_added": 1.76,
+   "skipped": false,
+   "why": ""
+  },
+  "s_moot_camp": {
+   "mean_luma": 0.1377,
+   "dark_share": 0.1027,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_moot_dawn": {
+   "mean_luma": 0.1604,
+   "dark_share": 0.0589,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_rim": {
+   "mean_luma": 0.1612,
+   "dark_share": 0.3171,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s_rim_ambush": {
+   "mean_luma": 0.2,
+   "dark_share": 0.0136,
+   "exposure_added": 2.09,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_silhouette": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: the smoke shows as a flat rectangular card"
+  },
+  "s_chasm_seal1": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: only bare rock wall and empty ground: the chasm is not modelled"
+  },
+  "s_chasm_seal2": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: only bare rock wall and empty ground: the chasm is not modelled"
+  }
+ },
+ "warnings": []
+}
