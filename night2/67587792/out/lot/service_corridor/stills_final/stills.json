@@ -1,0 +1,96 @@
+{
+ "cameras": {
+  "1_arrival": {
+   "mean_luma": 0.2597,
+   "dark_share": 0.0346,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "3_detail": {
+   "mean_luma": 0.1862,
+   "dark_share": 0.0881,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2284,
+   "dark_share": 0.1366,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.263,
+   "dark_share": 0.0321,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.2026,
+   "dark_share": 0.2438,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_insert": {
+   "mean_luma": 0.1188,
+   "dark_share": 0.1366,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_ots": {
+   "mean_luma": 0.1751,
+   "dark_share": 0.0558,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": 0.2577,
+   "dark_share": 0.3592,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.1885,
+   "dark_share": 0.0034,
+   "exposure_added": 1.48,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.3748,
+   "dark_share": 0.019,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "plan": {
+   "mean_luma": 0.374,
+   "dark_share": 0.0105,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "service_corridor_night_arrival": {
+   "mean_luma": 0.2597,
+   "dark_share": 0.0346,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "2_wide": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "cutaway view from outside, and the ceiling is on"
+  }
+ },
+ "warnings": []
+}
