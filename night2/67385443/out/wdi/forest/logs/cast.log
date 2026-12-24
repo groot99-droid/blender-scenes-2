@@ -1,0 +1,32 @@
+00:00.489  blend            | Read blend: "/workspace/job/out/wdi/forest/refined.blend"
+/workspace/job/refine/cast.py:155: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m.use_nodes or m.node_tree is None:
+[cast] set: 1414 objects, 1299 render-visible, 117 hidden from rays
+02:14:49 | INFO: Data are loaded, start creating Blender stuff
+02:14:50 | INFO: Blender create Mesh node Mesh_0
+02:14:50 | INFO: glTF import finished in 0.38s
+[rf    1s] prop RF_Cast_01_gamekeeper: 3 objects from gamekeeper.glb
+[cast] obstacles: 5915 meshes and instances
+/workspace/job/refine/cast.py:1539: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mt is None or not mt.use_nodes:
+/workspace/job/refine/cast.py:1134: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if mat is None or not mat.use_nodes or mat.get("rf_cast_look"):
+[cast] member 1 gamekeeper: placed 
+Info: No new files have been packed
+Info: Saved copy as "cast.blend"
+[cast] saved /workspace/job/out/wdi/forest/cast.blend
+00:11.728  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[cast] render on ['NVIDIA GeForce RTX 3090']
+04:28.173  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Cast_01.jpg'
+[cast] RENDERED RF_Cam_Cast_01 in 256s
+08:15.457  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Story_02_low.jpg'
+[cast] RENDERED RF_Cam_Story_02_low in 227s
+10:52.907  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Group.jpg'
+[cast] RENDERED RF_Cam_Group in 157s
+15:39.423  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Story_03_reveal.jpg'
+[cast] RENDERED RF_Cam_Story_03_reveal in 287s
+19:08.883  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Story_01_establishing.jpg'
+[cast] RENDERED RF_Cam_Story_01_establishing in 209s
+28:00.420  render           | Saved: '/workspace/job/out/wdi/forest/stills_cast/RF_Cam_Story_05_high.jpg'
+[cast] RENDERED RF_Cam_Story_05_high in 532s
+CAST DONE 1 placed, 0 dropped, 6 stills

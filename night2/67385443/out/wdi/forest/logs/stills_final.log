@@ -1,0 +1,7 @@
+00:00.538  blend            | Read blend: "/workspace/job/out/wdi/forest/refined.blend"
+00:01.682  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.166  render           | Saved: '/tmp/cat_probe_l285p03q/probe.jpg'
+03:53.855  render           | Saved: '/workspace/job/out/wdi/forest/stills_final/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 232s
+04:02.324  render           | Saved: '/tmp/cat_probe_l285p03q/probe.jpg'

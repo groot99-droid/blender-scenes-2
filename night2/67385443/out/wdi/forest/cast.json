@@ -1,0 +1,117 @@
+{
+ "project": "wdi",
+ "family": "woods",
+ "scene": "forest",
+ "status": "ok",
+ "blend": "/workspace/job/out/wdi/forest/refined.blend",
+ "table": "/workspace/job/refine/cast/wdi.json",
+ "started": "2026-12-24 02:14:49",
+ "members": [
+  {
+   "n": 1,
+   "id": "gamekeeper",
+   "who": "the Gamekeeper",
+   "model": "wdi_char/gamekeeper",
+   "beat": "lantern",
+   "lore": "woods/story/forest.json: 'In the clearing the Gamekeeper's stall, his woodpile and chopping block, and a storm lantern on a pole to light walkers home'",
+   "doing": "by the storm lantern in the clearing, watching the runs",
+   "stray_bones": {},
+   "hem_verts_to_shins": 0,
+   "rig": {
+    "bones": 24,
+    "roles": 14,
+    "missing": [],
+    "capes": [],
+    "forward_from": "foot mesh",
+    "followers": 0,
+    "skirt": [],
+    "head": "Head",
+    "spine": "Spine02",
+    "clips": [
+     "Armature|Casual_Walk|baselayer"
+    ]
+   },
+   "target": "{'model': 'The_Witching_Lantern'}",
+   "beat_focus": [
+    2.25,
+    -11.25,
+    1.22
+   ],
+   "placed_at": [
+    2.252,
+    -10.225,
+    0.14
+   ],
+   "yaw": -5.7,
+   "tries": 1,
+   "floor_z": 0.083,
+   "feet_gap_mm": 2.0,
+   "touch": null,
+   "status": "placed",
+   "pose": "stand",
+   "flecks_fixed": 0,
+   "texels_padded": 0,
+   "film_look": 1,
+   "key_light": {
+    "name": "RF_Cast_01_Key",
+    "energy": 40,
+    "linked_to_member_only": true,
+    "at": [
+     3.35,
+     -11.44,
+     1.97
+    ]
+   },
+   "camera": {
+    "name": "RF_Cam_Cast_01",
+    "lens": 22.0,
+    "dist": 1.5,
+    "angle": 30,
+    "at": [
+     3.01,
+     -11.44,
+     1.64
+    ]
+   },
+   "root": "RF_Cast_01_gamekeeper"
+  }
+ ],
+ "placed": 1,
+ "dropped": 0,
+ "cameras": {
+  "cast": [
+   "RF_Cam_Cast_01"
+  ],
+  "existing_seeing_cast": [
+   "RF_Cam_Story_02_low",
+   "RF_Cam_Group",
+   "RF_Cam_Story_03_reveal",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_05_high"
+  ],
+  "test": []
+ },
+ "cast_blend": "/workspace/job/out/wdi/forest/cast.blend",
+ "stills": [
+  "RF_Cam_Cast_01",
+  "RF_Cam_Story_02_low",
+  "RF_Cam_Group",
+  "RF_Cam_Story_03_reveal",
+  "RF_Cam_Story_01_establishing",
+  "RF_Cam_Story_05_high"
+ ],
+ "seconds": 1678.8,
+ "log": [
+  "0s set: 1414 objects, 1299 render-visible, 117 hidden from rays",
+  "2s obstacles: 5915 meshes and instances",
+  "8s member 1 gamekeeper: placed ",
+  "10s saved /workspace/job/out/wdi/forest/cast.blend",
+  "10s render on ['NVIDIA GeForce RTX 3090']",
+  "267s RENDERED RF_Cam_Cast_01 in 256s",
+  "494s RENDERED RF_Cam_Story_02_low in 227s",
+  "651s RENDERED RF_Cam_Group in 157s",
+  "938s RENDERED RF_Cam_Story_03_reveal in 287s",
+  "1147s RENDERED RF_Cam_Story_01_establishing in 209s",
+  "1679s RENDERED RF_Cam_Story_05_high in 532s"
+ ]
+}
