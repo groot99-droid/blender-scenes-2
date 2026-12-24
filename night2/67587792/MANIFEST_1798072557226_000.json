@@ -1,0 +1,116 @@
+[
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/logs/sheet.log",
+"size": 189,
+"sha256": "1c8e66729ad90d821745111585e2af180e18e204f97c2724f400085d549186e7",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/logs/stills_final.log",
+"size": 3913,
+"sha256": "c39a26ac2a578a197dceb445ad706aac07ee9355abea38f54c8e3c70a5f8e250",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/salvage-settlement.final.ok",
+"size": 70,
+"sha256": "edc53fa24e638dc3db1ca450406e8dc4e0fc71623c9fd7c3eb9e157610193939",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/sheet.jpg",
+"size": 1561591,
+"sha256": "0ef98864a868d0df650ca12c6d2bcea143ad6a45475b62e6e1e2fdc55a249444",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Detail.jpg",
+"size": 603706,
+"sha256": "52725d25769544e044138a76a7557ed5dbe879d2e0d03429457b965d35cc5c3e",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Entrance.jpg",
+"size": 389981,
+"sha256": "d7878cfcad95c3d6762e043be853505ac282623ab66a2aa9158f46fe157a299a",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Group.jpg",
+"size": 380782,
+"sha256": "7e6ee3f37804ecffb6aa19f8fe0900171b51c5152470b604ed40b5b9e25fd515",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 485037,
+"sha256": "f4ef6d123a85e932fdecb5751b37a40ce13e0a154211c9a2bed92ec152ccf32c",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 383394,
+"sha256": "d33bee6953adca615cbba2ea6eb6f50a3a908ebfbf99ffe08c07fb15f6b21aa3",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 388528,
+"sha256": "fd048633e444f79f3cb5eac6ce22f3b19d3f761c1b1bf067ee29f940c897d2fe",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 330863,
+"sha256": "cf6f933ac3a83ca1f485e084d6f32a9feeb5ce832bca08417c88a30a9149a485",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_05_establishing.jpg",
+"size": 360934,
+"sha256": "12e78349372010a8fd3fe7f8480cac4a39fb58c0b0c287272d1670823962b0cd",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_06_reveal.jpg",
+"size": 347831,
+"sha256": "4c4400b72eb0b6c2d682d05c9f26cdf2492c626170db8f95a0f678d21ee8dba0",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Story_08_high.jpg",
+"size": 560292,
+"sha256": "b91ae8b009eb06f5bded762512363967624a9ebb2ecee9cdcfb58c0413338b2b",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/RF_Cam_Wide.jpg",
+"size": 382825,
+"sha256": "0c974f9ea25c4fdce3383e8574d2a7dcc3331ab05431310d743ac9bd2afc0ad6",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/s3_settlement_haze.jpg",
+"size": 320430,
+"sha256": "8a2b8adaed6b236a58bf1a86f4860e9146429b7afec0694d0f0c5b49495c0bd5",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/s3_settlement_lost.jpg",
+"size": 357147,
+"sha256": "d4767607502f0e7f5cff2137822a972867b68329c541c686804856569f446794",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/s3_settlement_raid.jpg",
+"size": 363643,
+"sha256": "af3414fe109400efd269d05511f23ad17bc21c7602d9b378984ba99a525b6447",
+"parts": 0
+},
+{
+"path": "out/esc/dr-tox-fall/salvage-settlement/stills_final/stills.json",
+"size": 2389,
+"sha256": "7b62e864af5b764245351ff25598955b986cbb4351b3c16597dd78aa76654449",
+"parts": 0
+}
+]
