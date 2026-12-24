@@ -1,0 +1,111 @@
+00:02.079  blend            | Read blend: "/workspace/job/out/lot/street_of_jobs/built.blend"
+[rf    0s] built scene: 414 objects, 23309 triangles, 0 cameras
+[rf    0s] note: scene read: 321 Art meshes, 118 materials, 62 colliders from COL_ objects (13 building, 15 lamp post, 7 wall, 9 ground, 15 other boxes), 26 layout points, 0 lights that render, 0 cameras
+[rf    0s] note: GREY BOX: this scene is a blockout (its build script is a greybox). It was dressed as far as boxes allow; its buildings have no windows or shopfronts to work round, so the 3 m rule needs a dressed build
+[rf    1s] changed: a sky for the camera (hazy gradient, broken cloud); the street is lit by the scene's own background colour and strength as before
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    9s] ph_texture yellow_brick: ao, arm, diff, disp, nor_gl, rough
+[rf   47s] changed: 13 buildings REBUILT on their footprints with setkit.street (1432724 faces): coursed brick, render or precast panels; 99 real sash windows with sills, heads, rooms and curtains; shop piers and stallrisers, door linings and steps, storey bands, cornices, copings, rainwater pipes. 63 game meshes are in RF_replaced
+[rf   48s] changed: both pavements relaid as real slabs with a kerb (10 lengths of 30 m); 0 flat game meshes in RF_replaced
+[rf   48s] note: no Road object: road not rebuilt
+[rf   48s] ph_texture brick_wall_02: ao, arm, diff, disp, nor_gl, rough
+[rf   48s] ph_texture red_brick_03: ao, arm, diff, disp, nor_gl, rough
+[rf   48s] ph_texture dark_brick_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   49s] ph_texture concrete_wall_004: ao, arm, diff, disp, nor_gl, rough
+[rf   50s] ph_texture factory_brick: ao, arm, diff, disp, nor_gl, rough
+[rf   54s] changed: the edge-of-the-world rows rebuilt as 12 real buildings: Poly Haven brick or concrete, 379 windows in reveals with sills, transoms and dark or lit glass, roller shutters and service doors on the ground floor, copings, flat roofs with tanks and plant rooms
+[rf   54s] ph_texture corrugated_iron_02: ao, arm, diff, disp, nor_gl, rough
+[rf   54s] ph_texture concrete_wall_004: ao, arm, diff, disp, nor_gl, rough
+[rf   54s] changed: the viaduct's 11 pieces re-faced in Poly Haven brick and stone (shape kept)
+[rf   57s] changed: 41 pieces of roof plant (vent cowls, tanks on stands, aerials, ducts)
+[rf   57s] changed: 6 sign plates clamped to lamp posts above head height
+[rf   67s] changed: a painted plinth course on 55 plain lengths of the street fronts (558 m), never across a shop window or a door
+[rf   67s] changed: 21 service pipes on clips
+[rf   67s] changed: 15 lamp posts given a base collar, an inspection plate and a band (their heads and lenses are the scene's own Lamp_Emit)
+[rf   68s] changed: 36 shopfronts rebuilt in joinery (frame, mullions, transom lights, glazing beads, a drip, a fascia with cornice and consoles) and 0 door pairs (stiles, rails, glazed upper panels, kick plates, pull handles, letter plate, lock, hinges, closer, threshold, cards behind the glass); the game's Frame_ and Door_ meshes are in RF_replaced
+[rf   68s] ph_texture painted_plaster_wall: ao, arm, diff, disp, nor_gl, rough
+[rf   68s] ph_texture floor_tiles_06: ao, arm, diff, disp, nor_gl, rough
+[rf   68s] ph_texture rubber_tiles: ao, arm, diff, disp, nor_gl, rough
+[rf   69s] ph_texture wood_floor_worn: ao, arm, diff, disp, nor_gl, rough
+[rf   69s] changed: 6 shop interiors built behind the glass: grocer (gondolas and wall shelves of labelled packets, tins and bottles, a fridge bank, veg crates in the window, counter, till, tobacco gantry), newsagent, laundrette, cafe, chemist, lobbies with mailboxes, empty shops to let; tube fittings (some dead), a soft area light each, cards inside the glass
+18:08:45 | INFO: Data are loaded, start creating Blender stuff
+18:08:45 | INFO: Blender create Mesh node 0
+18:08:52 | INFO: glTF import finished in 7.37s
+18:09:18 | INFO: Data are loaded, start creating Blender stuff
+18:09:18 | INFO: Blender create Mesh node camper-van
+18:09:19 | INFO: glTF import finished in 1.30s
+[rf  104s] prop RF_street_of_jobs_camper-van: 1 objects from camper-van.glb
+18:09:20 | INFO: Data are loaded, start creating Blender stuff
+18:09:20 | INFO: Blender create Mesh node 0
+18:09:29 | INFO: glTF import finished in 9.62s
+18:10:00 | INFO: Data are loaded, start creating Blender stuff
+18:10:00 | INFO: Blender create Mesh node 0
+18:10:13 | INFO: glTF import finished in 13.41s
+18:10:53 | INFO: Data are loaded, start creating Blender stuff
+18:10:53 | INFO: Blender create Mesh node grey-car
+18:10:54 | INFO: glTF import finished in 0.70s
+[rf  199s] prop RF_street_of_jobs_grey-car: 1 objects from grey-car.glb
+18:10:55 | INFO: Data are loaded, start creating Blender stuff
+18:10:55 | INFO: Blender create Mesh node 0
+18:11:00 | INFO: glTF import finished in 4.65s
+18:11:11 | INFO: Data are loaded, start creating Blender stuff
+18:11:11 | INFO: Blender create Mesh node 0
+18:11:15 | INFO: glTF import finished in 3.69s
+18:11:30 | INFO: Data are loaded, start creating Blender stuff
+18:11:30 | INFO: Blender create Mesh node 0
+18:11:33 | INFO: glTF import finished in 3.48s
+18:11:43 | INFO: Data are loaded, start creating Blender stuff
+18:11:43 | INFO: Blender create Mesh node 0
+18:11:51 | INFO: glTF import finished in 7.63s
+[rf  269s] changed: 4 Meshy street props placed (skip, pillar box, telephone kiosk, bicycle rack)
+[rf  269s] changed: 9 parked vehicles along the kerbs (9 models: the four Meshy cars and the catalogue van, car and truck; 0 code-built stand-ins where a file was missing)
+[rf  276s] changed: street clutter: 43 bins, 79 sacks, 8 cartons, 14 bollards, 31 bills
+[rf  277s] changed: wall life keyed to the openings: 593 streaks, 81 damp, 76 tags, 89 posters, 29 dishes, 7 alarms (streaks under every sill and coping, rising damp along every foot, tags on side walls, shutters and hoardings, the grocery's ghost sign)
+[rf  277s] changed: 0 cracks, repainted patches and flaked areas on the rendered walls (the grocery's among them)
+[rf  277s] changed: 27 wet lengths along the gutters (dark, glossy, ragged edge toward the crown)
+[rf  277s] changed: 136 weeds: grass tufts and rosettes at the foot of the walls, in the kerb joints and in the road's cracks
+[rf  278s] changed: gutter litter along both kerbs: 35 cans, 41 packets, 15 bottles, 157 butts (cans and packets carry the goods atlas)
+[rf  278s] changed: film light: late afternoon, a low warm sun raking down and across the street (x1.15), the sky's fill halved and cooled, shops and rooms lit
+[rf  278s] changed: film grade: AgX look AgX - Medium High Contrast, exposure -0.15; a thin haze over the street (volume 0.0011 /m, forward scatter) so depth reads
+[rf  278s] note: Meshy wanted (prompt | size): 1970s four-door family saloon car, worn paint, parked, closed doors | 4.4 x 1.7 x 1.4 m; small 1970s hatchback car, faded, parked | 3.7 x 1.55 x 1.35 m; old estate car with roof rack, parked | 4.6 x 1.7 x 1.45 m; panel delivery van, plain sides, dented, parked | 4.9 x 1.9 x 2.0 m; rusty builder's skip half full of rubble and timber | 3.6 x 1.8 x 1.2 m; red cast-iron pillar post box | 0.5 dia x 1.6 m; old glazed telephone kiosk, street, door shut | 0.9 x 0.9 x 2.5 m; steel bicycle rack with two old locked bicycles | 2.0 x 1.8 x 1.1 m
+[rf  282s] changed: 38 wall units above head height (condensers on brackets, louvred vents, alarm boxes) and 36 cable runs on clips
+[rf  282s] changed: a low sun added as the key: the file had no light that renders
+[rf  284s] changed: surface life spliced into 102 of the scene's 118 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+[rf  289s] changed: ground life within 38 m of the arrival point: 1350 grit, 238 leaves, 43 paper, 2 manholes, 4 puddles
+[rf  289s] changed: arrises rounded on 258 of the scene's own meshes (a Bevel modifier RF_bevel, 8 mm, 2 segments; 63 left: scaled, smooth or soft things)
+[rf  289s] note: Poly Haven textures used (credited by ctx.ph_texture): brick_wall_02, concrete_wall_004, corrugated_iron_02, dark_brick_wall, factory_brick, floor_tiles_06, painted_plaster_wall, red_brick_03, rubber_tiles, wood_floor_worn, yellow_brick
+[rf  289s] note: left out: roof plant, fire escapes, street furniture that would need a collider (bins, bollards, parked cars), weeds, wet-road sheen, night set; fronts further than the dressing radius from the arrival point keep only the material wear
+[rf  290s] interface: found 1 devices: screen/board
+[rf  290s] interface: 0 screens rebuilt (0 live feeds)
+[rf  290s] interface: 0 controls rebuilt
+[rf  299s] storycam: plan: 8 shots (4 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_Wide)
+[rf  300s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  307s] storycam: placed 1 of 1 shots (1547 rays)
+[rf  308s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  308s] storycam: placed 0 of 1 shots (37 rays)
+[rf  309s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  322s] storycam: placed 1 of 1 shots (6351 rays)
+[rf  323s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  326s] storycam: placed 0 of 1 shots (2731 rays)
+[rf  338s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  364s] storycam: placed 1 of 1 shots (8278 rays)
+[rf  365s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  371s] storycam: placed 0 of 1 shots (3673 rays)
+[rf  372s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  377s] storycam: placed 0 of 1 shots (3025 rays)
+[rf  380s] storycam: set 24.0 x 24.0 x 20.0 m, exterior, floor -1.00; 28 doors, 9 entries, 7 lights, 21 lamps, 0 mirrors
+[rf  387s] storycam: placed 0 of 1 shots (1497 rays)
+08:36.396  render           | Saved: '/tmp/lotstory_dark_428690.png'
+09:07.604  render           | Saved: '/tmp/lotstory_dark_428690.png'
+09:20.201  render           | Saved: '/tmp/lotstory_dark_428690.png'
+[rf  558s] lotstory: story round 268s: 2 props, 1 devices, 3 cameras
+[rf  575s] checks: 7 cameras looked through, 0 re-aimed, 0 left out
+[rf  575s] checks: 0 images relinked, 0 missing, 6 objects given a fallback material, 0 black materials
+Info: Packed 44 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf  579s] saved refined.blend: 23309 -> 10056835 triangles, 667 objects added
+[rf  579s] REFINE OK street_of_jobs in 579s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,15 @@
+00:02.501  blend            | Read blend: "/workspace/job/out/lot/street_of_jobs/refined.blend"
+[sc 0s] instancers: 6 instances: 1631
+[sc 27s] gathered 829 objects, 454929 islands, 10043121 tris; skipped hang/scatter/hidden: 1 42 183
+[sc 64s] BVH built over 10043121 tris
+[sc 74s] contacts 2000 / 2676
+[sc 81s] contacts done in 17s
+[sc 82s] rigid bodies: 744 from 2676 islands
+[sc 82s] support resolved in 6 rounds; 97 unsupported bodies of 744
+[sc 103s] supported-only BVH built
+[sc 104s] findings: 312 {'floating': 87, 'leaning on air': 10, 'overlapping': 215}
+[sc 104s] wrote /workspace/job/out/lot/street_of_jobs/support.json
+[sc 104s] wrote /workspace/job/out/lot/street_of_jobs/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,62 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2078,
+   "dark_share": 0.0607,
+   "exposure_added": 2.62,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.16,
+   "dark_share": 0.4989,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1844,
+   "dark_share": 0.2404,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2872,
+   "dark_share": 0.1493,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.2581,
+   "dark_share": 0.1956,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.28,
+   "dark_share": 0.0227,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1846,
+   "dark_share": 0.094,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": [
+  "RF_Cam_Detail: exposure check failed: Error: Launch failed in CUDA queue copy_from_device (integrator_shade_surface_raytrace integrator_sorted_paths_array prefix_sum)\nError: Launch failed in CUDA queue copy_from_device (integrator_shade_surface_raytrace integrator_sorted_paths_array prefix_sum)\n",
+  "RF_Cam_Entrance: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Group: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_01_establishing: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_02_low: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Story_03_insert: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Wide: still dark (mean 0.000) with +0.00 EV, limit 3"
+ ]
+}

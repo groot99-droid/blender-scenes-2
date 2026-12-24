@@ -1,0 +1,186 @@
+{
+ "scene": "street_of_jobs",
+ "kept": [
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "shot": 1,
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: street_of_jobs, its geography and ways out.",
+   "lens_mm": 22,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -47.5,
+    169.0,
+    3.5
+   ],
+   "look_at": [
+    -42.0,
+    180.0,
+    -0.1
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out.",
+   "subject": "the set",
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 12,
+    "near": 1.42,
+    "share": 0.0,
+    "blank_top": 0.36,
+    "openness": 2.71,
+    "pitch": -16.3,
+    "up_m": 3.5,
+    "lens": 22,
+    "foreground": 0.09,
+    "lit": 0.83
+   },
+   "score": 12.0,
+   "candidates": 32,
+   "status": "placed"
+  },
+  {
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first look at Hallam Row goes on north: the depot at 41.",
+   "status": "not placed: outside the set x30",
+   "candidates": 30
+  },
+  {
+   "camera": "RF_Cam_Story_02_low",
+   "shot": 3,
+   "kind": "low",
+   "beat": "truck",
+   "what": "The parked truck nobody drives: the route is walked.",
+   "lens_mm": 18,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -50.051,
+    186.537,
+    0.55
+   ],
+   "look_at": [
+    -42.72,
+    183.5,
+    1.925
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale.",
+   "subject": "collider Truck_parked",
+   "frame_share": 0.334,
+   "checks": {
+    "vis": 0.86,
+    "distinct": 12,
+    "near": 0.55,
+    "share": 0.334,
+    "blank_top": 0.25,
+    "openness": 2.57,
+    "pitch": 9.8,
+    "up_m": 0.55,
+    "lens": 18,
+    "foreground": 0.04,
+    "lit": 0.88
+   },
+   "score": 7.9,
+   "candidates": 192,
+   "status": "placed"
+  },
+  {
+   "shot": 4,
+   "kind": "reveal",
+   "beat": "truck",
+   "what": "The parked truck nobody drives: the route is walked.",
+   "status": "not placed: subject blocked x19, outside the set x14, against or inside geometry x11",
+   "candidates": 120
+  },
+  {
+   "shot": 5,
+   "kind": "insert",
+   "beat": "bins",
+   "what": "The bins lined up for the shift.",
+   "status": "own: no spot with the whole clue in plain view"
+  },
+  {
+   "camera": "RF_Cam_Story_03_insert",
+   "shot": 5,
+   "kind": "insert",
+   "beat": "bins",
+   "what": "The bins lined up for the shift.",
+   "lens_mm": 39.9,
+   "fstop": 1.8,
+   "focus_m": 8.253,
+   "location": [
+    -33.014,
+    184.306,
+    2.666
+   ],
+   "look_at": [
+    -37.0,
+    191.21,
+    0.53
+   ],
+   "roll_deg": 0.0,
+   "why": "Insert: a macro look at the clue, shallow focus on it.",
+   "subject": "collider Bins_1",
+   "frame_share": 0.406,
+   "checks": {
+    "vis": 1.0,
+    "distinct": 4,
+    "near": 2.67,
+    "share": 0.406,
+    "blank_top": 0.39,
+    "openness": 2.17,
+    "pitch": -15.0,
+    "up_m": 2.67,
+    "lens": 39.85,
+    "foreground": 0.0,
+    "lit": 0.96
+   },
+   "score": 6.4,
+   "candidates": 240,
+   "status": "placed"
+  },
+  {
+   "shot": 6,
+   "kind": "ots",
+   "beat": "office",
+   "what": "The depot office: clock in, clock out.",
+   "status": "not placed: against or inside geometry x100, subject blocked x39, subject share 1.00 off x37",
+   "candidates": 240
+  },
+  {
+   "shot": 7,
+   "kind": "leading",
+   "beat": "gate",
+   "what": "The viaduct gate: the street goes on north as jobs unlock.",
+   "status": "not placed: subject blocked x34, against or inside geometry x14, outside the set x12",
+   "candidates": 60
+  },
+  {
+   "shot": 8,
+   "kind": "insert",
+   "beat": "rota",
+   "what": "The rota on the office wall: one name, every shift.",
+   "status": "own: no spot with the whole clue in plain view"
+  },
+  {
+   "shot": 8,
+   "kind": "insert",
+   "beat": "rota",
+   "what": "The rota on the office wall: one name, every shift.",
+   "status": "not placed: subject not met by the centre ray x73, against or inside geometry x32",
+   "candidates": 105
+  }
+ ],
+ "total_rf_cameras": 7
+}
