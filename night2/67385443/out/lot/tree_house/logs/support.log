@@ -1,0 +1,16 @@
+00:00.487  blend            | Read blend: "/workspace/job/out/lot/tree_house/refined.blend"
+[sc 1s] instancers: 221 instances: 261541
+[sc 3s] gathered 531 objects, 5954 islands, 129345 tris; skipped hang/scatter/hidden: 0 525 62
+[sc 3s] BVH built over 129345 tris
+[sc 4s] contacts 2000 / 5446
+[sc 6s] contacts 4000 / 5446
+[sc 7s] contacts done in 4s
+[sc 7s] rigid bodies: 2606 from 5446 islands
+[sc 7s] support resolved in 5 rounds; 1412 unsupported bodies of 2606
+[sc 8s] supported-only BVH built
+[sc 8s] findings: 1138 {'floating': 506, 'leaning on air': 269, 'overlapping': 363}
+[sc 8s] wrote /workspace/job/out/lot/tree_house/support.json
+[sc 8s] wrote /workspace/job/out/lot/tree_house/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

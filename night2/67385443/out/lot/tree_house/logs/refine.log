@@ -1,0 +1,68 @@
+00:01.028  blend            | Read blend: "/workspace/job/out/lot/tree_house/built.blend"
+[rf    0s] built scene: 169 objects, 23185 triangles, 0 cameras
+[rf    0s] note: scene read: 85 Art meshes, 23 materials, 53 colliders from COL_ objects (5 ground, 21 standing, 6 wall, 4 edge boxes), 6 layout points, 1 lights that render, 0 cameras
+[rf    0s] note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene
+RF_TIMING cameras 0.0
+RF_TIMING ground cover 6.5
+[rf    7s] changed: ground cover within 45 m of the arrival point: 23751 short grass clumps (a sward) round the arrival and the group, 5336 grass tufts, 2298 of them at the feet of hedges, trunks and posts, 158 fallen leaves under the crowns
+[rf    7s] changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.2
+RF_TIMING paving 0.0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    7s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.1
+[rf    7s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf    7s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+[rf    7s] changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)
+RF_TIMING equipment finish 0.0
+[rf    7s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.0
+[rf   31s] changed: 157161 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes
+RF_TIMING hedge leaves 24.2
+[rf   31s] changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_
+RF_TIMING turf ring 0.2
+[rf   32s] changed: 9 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced
+RF_TIMING crowns 0.4
+RF_TIMING signs 0.0
+[rf   32s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf   32s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf   32s] changed: surface life spliced into 21 of the scene's 23 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf   32s] changed: arrises rounded on 37 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 48 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf   39s] interface: found 0 devices: 
+[rf   39s] note: story devices found: 
+[rf   54s] changed: story prop sign (note) on Step_tree_stairs_01: A child's sign: KEEP OUT. (invented) [0.0 mm into anything, 9 tries]
+[rf 1782s] story: camera try place/establishing: 240 candidates, placed, 1722.0s
+[rf 2073s] story: camera try board/insert: 105 candidates, none, 290.9s
+[rf 2601s] story: camera try board/reveal: 120 candidates, placed, 526.7s
+[rf 2913s] story: camera try stairs/leading: 4 candidates, placed, 33.2s
+[rf 3071s] story: camera try lantern/silhouette: 36 candidates, placed, 150.9s
+[rf 3651s] story: camera try addon/reveal: 120 candidates, none, 580.1s
+[rf 3746s] story: camera try addon/high: 64 candidates, none, 94.5s
+[rf 4441s] story: camera try addon/low: 192 candidates, placed, 695.3s
+[rf 4981s] story: camera try sign/insert: 105 candidates, none, 539.3s
+[rf 5768s] story: camera try sign/reveal: 120 candidates, none, 786.6s
+[rf 5956s] story: camera try sign/high: 64 candidates, none, 186.9s
+[rf 5956s] note: story beat sign (insert) has no shot: insert: straight up or down x35, subject not met by the centre ray x23, in the floor x15; reveal: subject blocked x47, subject share 0.00 off x29, the print would read upside down x20; high: subject share 0.00 off x37, subject blocked x19, not high x8
+[rf 6475s] story: camera try stones/high: 64 candidates, placed, 519.8s
+[rf 7067s] story: camera try stairs/low: 192 candidates, placed, 591.6s
+[rf 7067s] story: cameras: 7 story shots placed (budget 10, 4 kept)
+[rf 7067s] changed: story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of overworld/story/tree_house.json
+[rf 7067s] note: no Poly Haven asset was added by this script
+[rf 7067s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 7248s] checks: 5 cameras looked through, 0 re-aimed, 0 left out
+[rf 7248s] checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials
+[rf 7248s] WARNING checks: camera check stopped at its time limit: 5 of 11 cameras checked, the rest left as they are
+Info: Packed 16 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 7248s] saved refined.blend: 23185 -> 75606 triangles, 420 objects added
+[rf 7248s] REFINE OK tree_house in 7248s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

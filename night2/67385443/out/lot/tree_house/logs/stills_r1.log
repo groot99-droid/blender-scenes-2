@@ -1,0 +1,48 @@
+00:00.542  blend            | Read blend: "/workspace/job/out/lot/tree_house/refined.blend"
+00:00.844  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.018  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+00:49.387  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 49s
+00:53.940  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+01:35.993  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 47s
+01:40.409  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+02:28.858  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 53s
+02:33.232  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+03:17.780  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 49s
+03:21.550  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+03:25.312  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+EXPOSURE RF_Cam_Story_02_reveal: mean 0.000, +3.00 EV gives 0.015
+WARNING RF_Cam_Story_02_reveal: still dark (mean 0.015) with +3.00 EV, limit 3
+04:03.714  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 46s
+04:06.922  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+04:50.690  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_03_leading.jpg'
+RENDERED RF_Cam_Story_03_leading in 47s
+04:55.473  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+05:00.271  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+EXPOSURE RF_Cam_Story_04_silhouette: mean 0.079, +1.94 EV gives 0.164
+06:24.558  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_04_silhouette.jpg'
+RENDERED RF_Cam_Story_04_silhouette in 94s
+06:30.263  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+06:35.775  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+EXPOSURE RF_Cam_Story_05_low: mean 0.002, +3.00 EV gives 0.023
+WARNING RF_Cam_Story_05_low: still dark (mean 0.023) with +3.00 EV, limit 3
+07:43.964  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 79s
+07:50.213  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+08:50.481  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 67s
+08:56.893  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+09:52.489  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 62s
+09:58.236  render           | Saved: '/tmp/cat_probe_drcv691_/probe.jpg'
+11:01.135  render           | Saved: '/workspace/job/out/lot/tree_house/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 69s
+CAT DONE /workspace/job/out/lot/tree_house/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
