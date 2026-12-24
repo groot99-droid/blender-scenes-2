@@ -1,0 +1,110 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3308,
+   "dark_share": 0.0861,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2168,
+   "dark_share": 0.0612,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_ClerksEast": {
+   "mean_luma": 0.1599,
+   "dark_share": 0.1373,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.1966,
+   "dark_share": 0.126,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_entrance": {
+   "mean_luma": 0.2528,
+   "dark_share": 0.0566,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_high": {
+   "mean_luma": 0.413,
+   "dark_share": 0.0126,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.493,
+   "dark_share": 0.0003,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.4333,
+   "dark_share": 0.0534,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.1257,
+   "dark_share": 0.1965,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_silhouette": {
+   "mean_luma": 0.2078,
+   "dark_share": 0.1476,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_leading": {
+   "mean_luma": 0.1641,
+   "dark_share": 0.1338,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_low": {
+   "mean_luma": 0.1911,
+   "dark_share": 0.0965,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2032,
+   "dark_share": 0.0475,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-counting-house": {
+   "mean_luma": 0.2402,
+   "dark_share": 0.0428,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s-the-cup": {
+   "mean_luma": 0.1173,
+   "dark_share": 0.2359,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}

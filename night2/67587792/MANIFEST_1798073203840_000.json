@@ -1,0 +1,122 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/counting-house/counting-house.final.ok",
+"size": 70,
+"sha256": "28d0aa2d2fb97c7837ef24d6b69fedb5139faf05332e9256b9c16d7e66dc1999",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/logs/sheet.log",
+"size": 189,
+"sha256": "3f9d9004512ffd0b14fb99cf005fd67335a4b7b047847551058376fbdbcf13c7",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/logs/stills_final.log",
+"size": 3976,
+"sha256": "100e2ccc4d1512452492c49cf5981f1a4ec831c65c35d0c2dab7a70d704878a3",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/sheet.jpg",
+"size": 1949687,
+"sha256": "56e10166197f2945f1cfbada9e81454425dd1bdac25171b81f3a7bd3d0b82791",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Detail.jpg",
+"size": 551460,
+"sha256": "7a2753934819743db3acb8ad89990a01462f8cf4d093e9598d27ec140b328320",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Entrance.jpg",
+"size": 523021,
+"sha256": "2785b522f5f3a6141d4f4dc8fe3473a104ab699dd5bd37b367c6df0b206565b0",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Fix_ClerksEast.jpg",
+"size": 557213,
+"sha256": "34d4c155a019258b11a0f73f7ee1632b56e60fa0c5feec71b9ec173084c1435c",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Group.jpg",
+"size": 545814,
+"sha256": "fb36cda346242b54ee553550fe585631f400520f7d22c5de121179582508d9b5",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_01_entrance.jpg",
+"size": 565519,
+"sha256": "750b05c1b36b75b84e222b034e31af56a12696bb37886b15ae6ca0a5b4b096f9",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_02_high.jpg",
+"size": 584324,
+"sha256": "7ff8993d01604b9c834f2460c6c4503c273836954bcc742695c698357538296d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 465630,
+"sha256": "05ddf32721ed85fd7f82e0d7c9e70765c12fe088595fb37a65100fc522037e6b",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 237807,
+"sha256": "ee046c2aed55f731e3c28d5ec9c4efb5fef9bde3f7ca9b459571d703cc4d7ee0",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 126113,
+"sha256": "863444da1d6d9b1e1baa446b0125e5295d0877d5de511b519919eff55a336a9a",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_06_silhouette.jpg",
+"size": 471027,
+"sha256": "929a24d310153d3eb2b331254a2ba74e19221e4b94d6509ec68965fb2d1a9b6d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_07_leading.jpg",
+"size": 557859,
+"sha256": "dddeff21d537b0a442982912d066744a6a24757eefc58152c40e73308b532500",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Story_08_low.jpg",
+"size": 546949,
+"sha256": "0edc8e5fb8e2b292e6bf1847fa60b6f38bb1c9ffc664ffffc0f9621107b29f00",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/RF_Cam_Wide.jpg",
+"size": 505940,
+"sha256": "b83030d34222f30073e17e810effcd6810e192aa364e86d4175a8ee6a5048e6b",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/s-counting-house.jpg",
+"size": 522704,
+"sha256": "28ab77496d20a4369d57c58af89ee2b5d8a22c9c5be35017d895be9e36ce276c",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/s-the-cup.jpg",
+"size": 398634,
+"sha256": "147f04cfa229afa56def0bd1bc777a5d9dc07a56e01653da3ebf2ef1ca19f97f",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/counting-house/stills_final/stills.json",
+"size": 2139,
+"sha256": "b83c70692affdf326d63ec277911f37cf046cb414feb8db7d3c8db77296309b4",
+"parts": 0
+}
+]
