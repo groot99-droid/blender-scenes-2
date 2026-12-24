@@ -1,0 +1,26 @@
+[
+{
+"path": "out/lot/store_l1/cast.blend",
+"size": 67965894,
+"sha256": "aa40c2dc402a4546b98c4a87397ec2a201cba709e3dec79bfae5fe68af10a388",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/cast.json",
+"size": 1907,
+"sha256": "8f6ba3eadf26bd5f66e3800eff9d212f3ee54a88f22e64397d58d457f8ba3d74",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/logs/cast.log",
+"size": 148694,
+"sha256": "7d184d3e55f919ce5095d34330cc08ebb61535ea76ba68fb68038692d1623422",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/store_l1.cast.ok",
+"size": 89,
+"sha256": "71d6b38fcecd69fb7fd690fc12efb20e0851b7873367db747d10e0458163fae1",
+"parts": 0
+}
+]
