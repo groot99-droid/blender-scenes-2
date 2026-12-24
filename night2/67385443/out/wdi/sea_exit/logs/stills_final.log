@@ -1,0 +1,38 @@
+00:00.542  blend            | Read blend: "/workspace/job/out/wdi/sea_exit/refined.blend"
+00:01.848  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.545  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+05:03.994  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/HM_StillCam.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED HM_StillCam in 302s
+05:07.398  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+12:15.243  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 431s
+12:19.742  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+21:48.838  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 574s
+21:52.188  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+30:15.252  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 506s
+30:18.963  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+43:28.282  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 793s
+SKIPPED RF_Cam_Story_04_insert: fix: no clear view
+43:31.959  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+52:05.082  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Story_05_silhouette.jpg'
+RENDERED RF_Cam_Story_05_silhouette in 517s
+52:10.472  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+01:04:13.323  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 728s
+01:04:18.908  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+01:19:35.388  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 922s
+01:19:40.757  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+01:31:33.785  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/WDI_Cam_arch.jpg'
+RENDERED WDI_Cam_arch in 718s
+01:31:37.282  render           | Saved: '/tmp/cat_probe_icto_rl0/probe.jpg'
+01:39:05.797  render           | Saved: '/workspace/job/out/wdi/sea_exit/stills_final/WDI_Cam_se_overview.jpg'
+RENDERED WDI_Cam_se_overview in 452s
+CAT DONE /workspace/job/out/wdi/sea_exit/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/sea_exit/logs/sheet.log",
+"size": 167,
+"sha256": "2f918f19fea795043863174e12eb34e4ed7ee9d3fb167a1bf524814d38ecb6f9",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/stills_final.log",
+"size": 2610,
+"sha256": "db09ba50a1cc377b37f73b13e1d40362bff4aa5fed938c45b80700f970a43232",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/sea_exit.final.ok",
+"size": 70,
+"sha256": "55d2e9559266e16448a77f6948c58a755d6a6f7da835d2c9b021531366a13461",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/sheet.jpg",
+"size": 1088748,
+"sha256": "42d4503bf8484b182191f53db5873de1825e904c7a001cc9a77dab2a0430b5c2",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/HM_StillCam.jpg",
+"size": 478250,
+"sha256": "aa01006c835717a1bb8f0c5e00ee144e0479cab816b46652ec7b2919bc41fe2c",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Entrance.jpg",
+"size": 477649,
+"sha256": "61777faef49c4cf73c657a4154f7ed983c420cf0dfaf62ec58bdd1140f1a6e88",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 326632,
+"sha256": "12feb348822cc50a5730c8c6427b364f6c7c2e147fdf08b8003970d852c7824c",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 303804,
+"sha256": "56991b491eb73febf8f847323b1896d1137743cabd77001968bc70205440e7c8",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 346513,
+"sha256": "9e5997a828372b5dab94ffd5c83b370d80ba6c97da7c6e3cdd23e8328a14b991",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Story_05_silhouette.jpg",
+"size": 374933,
+"sha256": "74264ff5cad8a9125bb8fd332313d192eba97b234553dc6621d8d0876446f0b1",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 571699,
+"sha256": "8e8a1c38e34e79508efaddb917c02301d13071213b3e11686b3c61b6f617dace",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/RF_Cam_Wide.jpg",
+"size": 323841,
+"sha256": "9e3a0deb95e73fb295ea8aba9260ae93559ebe559f8964126b3efa24c043595b",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/WDI_Cam_arch.jpg",
+"size": 302312,
+"sha256": "d28c35fe9709432ab23167b951a1080f567c76aa0f64fb3246cbc4621e20a8d5",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/WDI_Cam_se_overview.jpg",
+"size": 487914,
+"sha256": "82d7599194ad789aa4a32384170631034fa8caecfc4877bb05aeee3380b8e93f",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_final/stills.json",
+"size": 1571,
+"sha256": "dda70c8b7df0b1f834c1fb20404e6468049976beeaf6e0386769fc215f5bfa13",
+"parts": 0
+}
+]
