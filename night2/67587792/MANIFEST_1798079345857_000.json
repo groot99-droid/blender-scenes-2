@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_domes/logs/sheet.log",
+"size": 169,
+"sha256": "e7f947bf9abd15cde664ad4c513cf8e658eddfb3e62190e003bba208a860f8ed",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/logs/stills_final.log",
+"size": 2177,
+"sha256": "0eff1cb86fdf08a132e41a7c2a4a4b2d6ea84a511bfabc8ca5887143891b627d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/sheet.jpg",
+"size": 1349558,
+"sha256": "662f7396597a6fc0f8854af71885007d263af591b3ce21514d0b6a0f88e7177b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Detail.jpg",
+"size": 721182,
+"sha256": "58f448b38e4ed0297f238fd53818a438aeb12604097ec312328479dc17ef8d7f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Entrance.jpg",
+"size": 677515,
+"sha256": "9e50607152d5ed20a621f9290b736abd89675239e6c7590e13a383adec75bf52",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Fix_BellDome.jpg",
+"size": 660550,
+"sha256": "ea75f23b57f9acc5832106b89b510c1fd60007d52edb85093ced6fc272ea562b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Group.jpg",
+"size": 701231,
+"sha256": "62d414ccfbf135c68e0c70590ba5864ea6483362f410ccea1f3e77d2dfefc929",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 684190,
+"sha256": "1bc13b265e34c2593e4e2348991b07dd72413ffb4143febfbb350739f428e3b5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 694295,
+"sha256": "fa1728cb00c10caf09bd84d385aae6dc7d814a68d0ab371fae290838b288dfc0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Story_04_ots.jpg",
+"size": 623972,
+"sha256": "cc09d5256699554c8d642322568042dc55afd8cb5b5bdb476dfe59593e9e25f1",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/RF_Cam_Wide.jpg",
+"size": 700585,
+"sha256": "c4b65fe87df5f3732366e248ba3132460fbf43cbe5abdafa251e49e806c2eb0a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/stills_final/stills.json",
+"size": 1332,
+"sha256": "43ae10a35c224930afcf79194b074b4ced0cd873948413982c32419aa2ad2b35",
+"parts": 0
+},
+{
+"path": "out/wdi/under_domes/under_domes.final.ok",
+"size": 69,
+"sha256": "bcbee7e0a68e9b3da84c7a41e27810c6b1e3445eec0bd4918721c60039d34789",
+"parts": 0
+}
+]
