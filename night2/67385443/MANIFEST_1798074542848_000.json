@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/bp_mine/bp_mine.final.ok",
+"size": 70,
+"sha256": "ff2f8d75b3b9b7bb7145aca7a055a2689c86aa348035105d151d3b61194149c6",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/logs/sheet.log",
+"size": 166,
+"sha256": "2ea725c485face6c6d67fe6c11cd72438d7afa1604bb676a9faa6a9d35682125",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/logs/stills_final.log",
+"size": 2783,
+"sha256": "e7304817e0d808e07e9e1ffd59e337dad1aa7ea9d1a2339489a7141b69dc628e",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/sheet.jpg",
+"size": 1625354,
+"sha256": "de1b21f6c8e01b8f97839f794ec2fad385239aa0e256a9da1230802c9d9b958b",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/BP_Cam_Bpmine_Overview.jpg",
+"size": 206936,
+"sha256": "b31294630e66ba53b233334f540ad40ab913d1c926fea1856e7f9247a3593a15",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Adit.jpg",
+"size": 538332,
+"sha256": "3ccf7f2ce5432578a58442a4cdfc94ecc0b2cb05283c7078fcbfb54141f7315b",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_AditMouth.jpg",
+"size": 598090,
+"sha256": "a2c9da8f2273f5a480ea623ad0809b6b6a43bbb142a711e28bbe7ac271f05190",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Chamber.jpg",
+"size": 579900,
+"sha256": "c5b98e1cf2facc66f7d4b256c4b9cfc0cbeb8424f192c6a0002b0c2427747636",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Crib.jpg",
+"size": 774665,
+"sha256": "87e74a6072d6d26c61f6e1033dfcd572c889939cc488d152ab89ad2f375c56f3",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_OreCart.jpg",
+"size": 649110,
+"sha256": "d8182f1299f6dfc9ffe0c544b659581d0bece023f01dacc99cdc740719a983be",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Powder.jpg",
+"size": 698819,
+"sha256": "a8fea79247c90221b783f311fda3fe37723f1db2bba0bffa2f9c590e6868c791",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_TallyBoard.jpg",
+"size": 598156,
+"sha256": "8414035132a3bbc7a9d4552380b1e8321827efcac725fc360ae2e6c47fe84717",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_VentDrift.jpg",
+"size": 631558,
+"sha256": "d66314355b46ca1637066fc704547ad3b1a2f5e31332dbf41d976a6878dea244",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Wide.jpg",
+"size": 649314,
+"sha256": "eb91fcef48573ab9936014beac037e26356bcfe790741429731ff8ff846decc7",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/RF_Cam_Winze.jpg",
+"size": 737094,
+"sha256": "efd4443762f6c6fd70356775d16a10c58b6e039ec68fcecd14106854d20c2fca",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_mine/stills_final/stills.json",
+"size": 1531,
+"sha256": "fc60d8f1a50b7cacc8b9c1a961487e7543a4f12d5bc92daadf0475ab3d1f3f44",
+"parts": 0
+}
+]
