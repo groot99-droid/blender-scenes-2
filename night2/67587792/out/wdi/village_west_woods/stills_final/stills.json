@@ -1,0 +1,124 @@
+{
+ "cameras": {
+  "HM_StillCam": {
+   "mean_luma": 0.2485,
+   "dark_share": 0.0615,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2333,
+   "dark_share": 0.004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.2703,
+   "dark_share": 0.0006,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_ChapelFront": {
+   "mean_luma": 0.2672,
+   "dark_share": 0.0096,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_WitchHut": {
+   "mean_luma": 0.2247,
+   "dark_share": 0.01,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3354,
+   "dark_share": 0.0003,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2599,
+   "dark_share": 0.0008,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_low": {
+   "mean_luma": 0.1689,
+   "dark_share": 0.1016,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_silhouette": {
+   "mean_luma": 0.1555,
+   "dark_share": 0.076,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_reveal": {
+   "mean_luma": 0.2951,
+   "dark_share": 0.0003,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_silhouette": {
+   "mean_luma": 0.2805,
+   "dark_share": 0.0004,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_ots": {
+   "mean_luma": 0.3848,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2596,
+   "dark_share": 0.0025,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_final": {
+   "mean_luma": 0.1857,
+   "dark_share": 0.0043,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "WDI_Cam_pullback": {
+   "mean_luma": 0.1893,
+   "dark_share": 0.0031,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_leading": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "view: one object (HM_Ground) fills 99% of the frame"
+  },
+  "RF_Cam_Story_06_high": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: bare dark slope, the prints do not read"
+  }
+ },
+ "warnings": []
+}
