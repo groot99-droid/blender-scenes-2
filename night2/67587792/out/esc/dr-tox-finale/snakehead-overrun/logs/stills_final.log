@@ -1,0 +1,49 @@
+00:01.400  blend            | Read blend: "/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/refined.blend"
+00:04.253  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:14.294  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+02:56.495  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 172s
+03:02.383  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+05:28.721  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Fix_Camp.jpg'
+RENDERED RF_Cam_Fix_Camp in 152s
+05:32.763  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+07:50.704  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 142s
+07:54.661  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+10:16.668  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 146s
+10:21.373  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+12:34.288  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 138s
+SKIPPED RF_Cam_Story_04_insert: fix: back and close-up of the locker the resin view shows better
+12:39.487  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+15:08.060  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 154s
+SKIPPED RF_Cam_Story_06_dutch: fix: back and close-up of the locker the resin view shows better
+15:12.935  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+17:17.578  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_07_silhouette.jpg'
+RENDERED RF_Cam_Story_07_silhouette in 129s
+SKIPPED RF_Cam_Story_08_low: fix: back and close-up of the locker the resin view shows better
+17:22.111  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+19:42.562  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Story_09_reveal.jpg'
+RENDERED RF_Cam_Story_09_reveal in 145s
+19:48.331  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+22:01.654  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 139s
+22:06.711  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+24:38.127  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/s3_overrun_after.jpg'
+RENDERED s3_overrun_after in 156s
+24:42.827  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+27:11.058  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/s3_overrun_hall.jpg'
+RENDERED s3_overrun_hall in 153s
+27:16.037  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+29:53.907  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/s3_snakehead_bench.jpg'
+RENDERED s3_snakehead_bench in 163s
+30:00.533  render           | Saved: '/tmp/cat_probe_sqyxq94b/probe.jpg'
+32:39.377  render           | Saved: '/workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final/s3_snakehead_resin.jpg'
+RENDERED s3_snakehead_resin in 165s
+CAT DONE /workspace/job/out/esc/dr-tox-finale/snakehead-overrun/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
