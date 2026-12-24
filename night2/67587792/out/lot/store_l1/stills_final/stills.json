@@ -1,0 +1,75 @@
+{
+ "cameras": {
+  "RF_Cam_Fix_DeskBay": {
+   "mean_luma": 0.4206,
+   "dark_share": 0.0202,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_DeskRows": {
+   "mean_luma": 0.4441,
+   "dark_share": 0.0207,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_Payphone": {
+   "mean_luma": 0.4643,
+   "dark_share": 0.0134,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_00": {
+   "mean_luma": 0.4692,
+   "dark_share": 0.008,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_02": {
+   "mean_luma": 0.5057,
+   "dark_share": 0.0055,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_03": {
+   "mean_luma": 0.4297,
+   "dark_share": 0.0053,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Set_04": {
+   "mean_luma": 0.3278,
+   "dark_share": 0.028,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_reveal": {
+   "mean_luma": 0.4615,
+   "dark_share": 0.0038,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": 0.5085,
+   "dark_share": 0.0011,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_low": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: only ceiling and a bare wall"
+  }
+ },
+ "warnings": []
+}

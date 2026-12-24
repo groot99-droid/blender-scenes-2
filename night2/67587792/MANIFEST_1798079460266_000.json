@@ -1,0 +1,86 @@
+[
+{
+"path": "out/lot/store_l1/logs/sheet.log",
+"size": 166,
+"sha256": "6af83a11f6e152c31125fdd17ec1526a1f1327c776fc31b1fa82d7fa2764599a",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/logs/stills_final.log",
+"size": 366098,
+"sha256": "6b5160b3de516c159ce1bc707cec6d3c24d3f3a754acab608f4b9fb44266ea1b",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/sheet.jpg",
+"size": 1008829,
+"sha256": "96963cb0e998313d493ec83a2c091ba9eb9966ca80f091c12003931b6a56ab67",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Fix_DeskBay.jpg",
+"size": 391069,
+"sha256": "bcbd50670fb28e3dd0fe4a70083c56734921602053092159a40682a04ed01d83",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Fix_DeskRows.jpg",
+"size": 396122,
+"sha256": "703c3cef20c2a6f7653e32772eeec7e78807ab37098a369d8118a57947724c6f",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Fix_Payphone.jpg",
+"size": 405764,
+"sha256": "299dcfa3604622933a86c7fb341353af00719dab50ffd82445cdc630b2b2428c",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Set_00.jpg",
+"size": 401596,
+"sha256": "094edbca7086b7b2a7caac494a3f76e09d0e34891bac191e3d4e611a4b3bbcf7",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Set_02.jpg",
+"size": 393866,
+"sha256": "d45ba49e036bbd3fb3513cd55fcd099f090fad2e032e3cc5c19cde3bd5786293",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Set_03.jpg",
+"size": 429373,
+"sha256": "11be1e4a56947aa35f51b2b289d77323c4c9ed8a3909eb923c1d0b23d8febf2b",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Set_04.jpg",
+"size": 437858,
+"sha256": "5ded2c0459a1d2b2eba871d6dec93ba46e5f4aca9afba04c3ace97acb65265f5",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Story_01_reveal.jpg",
+"size": 320724,
+"sha256": "5ab3366fad0533385c6f71e9c2eb764d0f55b113314c685d0106b6501f4bfb1f",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 284521,
+"sha256": "d4a89cab2a43cc8e38304d7a87dce15b8fee5c4e16a46b58ec754b3f272a36f4",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/stills_final/stills.json",
+"size": 1454,
+"sha256": "990e59fe280997ec107d61991b1f8c50e14467ef9dbe7e7508225668d16e0c08",
+"parts": 0
+},
+{
+"path": "out/lot/store_l1/store_l1.final.ok",
+"size": 69,
+"sha256": "e0640961ca0122fa3df72e784c6a83f47d724af158211af2ac17752e89700df5",
+"parts": 0
+}
+]
