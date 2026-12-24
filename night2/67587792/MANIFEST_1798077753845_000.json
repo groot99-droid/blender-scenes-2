@@ -1,0 +1,110 @@
+[
+{
+"path": "out/itn/S8H_Store/S8H_Store.final.ok",
+"size": 70,
+"sha256": "32ad090ff7872fddc25ef7cece718f8fc9bd18bc4f9b3c3b57b2bd56ab6d2a1a",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/logs/sheet.log",
+"size": 168,
+"sha256": "9de2043c64d3361cd234a36ff3e5fff3e082fbc14eb619e4029e84918d3a423c",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/logs/stills_final.log",
+"size": 3222,
+"sha256": "7d429c222033fdcd3eaa4eaf7b94d4f3108fa6898e9db32bfa04d1b43513bb7f",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/sheet.jpg",
+"size": 1640096,
+"sha256": "7982376be575a949784678e4e2f88b0b1d1c1a0272eeea2429845d299208af6c",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Fix_Arrival.jpg",
+"size": 390991,
+"sha256": "d0a93a4ba0a68734b9cb8782d1846e8d4002a50bc721627fd2c73ccb1eae0c3d",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Fix_Coolers.jpg",
+"size": 394540,
+"sha256": "9d419e68c41988a31813f0ccc583d9eeabfe28e5d1712609551587b2f22c3b25",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 254819,
+"sha256": "5fc517132090674247dc69d9d5f665b73fb7d071199bef3dea32e3832fc0b045",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 335393,
+"sha256": "2cbf9b52af25758754e7cc018d10967dda13c263fe9befa5c8bd21b8715c0f53",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_04_dutch.jpg",
+"size": 382728,
+"sha256": "17d5d9002d47a13178d3f78e6f4b21f40dd9cd5d7a0382f472383b15adf21027",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_06_low.jpg",
+"size": 467907,
+"sha256": "63958fe089d21375ed9bd024a75bb79a27f181b63531ca5b75895b7eeaf708d8",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_70_aisle.jpg",
+"size": 482167,
+"sha256": "bfc37685d9ceeb36095155234a3988ce6a2feb597d6d4de593b978d2505a4dff",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_71_cooler.jpg",
+"size": 342555,
+"sha256": "0a3bb5e788e6f71add9975d331899b65320a1bd6dd30ff9f6e260eb0f0afe9b9",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_72_window.jpg",
+"size": 320031,
+"sha256": "8f00a7608eb1fee42a7e5c1e9325c1352bb359a94e430aa312f92f887950b998",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_73_counter.jpg",
+"size": 488535,
+"sha256": "abe3ebee4ff0756ff934fa87929054a7130965c3409fcbf471caef98a6e01dc7",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_74_back.jpg",
+"size": 466734,
+"sha256": "b9ac4d8fdbe73afa7357abb64abef1434e14c90a385943ef418ca000082b066a",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/RF_Cam_Story_75_goods.jpg",
+"size": 510661,
+"sha256": "8c602d3933cc67daae14b1b4bfb99c3012a11753a269fe2b7f30f8532d4c540d",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/ST_Cam.jpg",
+"size": 450565,
+"sha256": "4af863ee376a101d407067c6dc90c3ef0833ea6966e7e9805bab203b8126e530",
+"parts": 0
+},
+{
+"path": "out/itn/S8H_Store/stills_final/stills.json",
+"size": 1872,
+"sha256": "a27ccc935fe4dd63df9a015488e77c2c6c8f2d3aa7eae3125c27e49f71d87606",
+"parts": 0
+}
+]
