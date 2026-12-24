@@ -1,0 +1,54 @@
+00:00.656  blend            | Read blend: "/workspace/job/out/esc/people-of-the-bark/highridge/refined.blend"
+00:01.647  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:05.595  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+00:50.448  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 49s
+00:52.518  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+01:22.900  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 32s
+01:25.808  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+02:19.824  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Fix_RecordHall.jpg'
+RENDERED RF_Cam_Fix_RecordHall in 57s
+02:22.013  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+03:17.470  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 58s
+03:20.162  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+04:01.158  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 44s
+SKIPPED RF_Cam_Story_02_insert: fix: lettering is half buried in the bark; bare bark fills the frame
+SKIPPED RF_Cam_Story_03_reveal: fix: lettering is half buried in the bark; bare bark fills the frame
+04:03.189  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+04:25.690  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 24s
+04:27.471  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+05:10.082  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 44s
+05:12.149  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+06:01.419  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c1_city_dawn.jpg'
+RENDERED c1_city_dawn in 51s
+06:03.591  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+06:53.097  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c1_city_year.jpg'
+RENDERED c1_city_year in 52s
+06:55.149  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+07:32.460  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c2_city.jpg'
+RENDERED c2_city in 39s
+07:34.074  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+08:24.291  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c2_rain.jpg'
+RENDERED c2_rain in 52s
+08:26.189  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+09:13.732  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c3_city.jpg'
+RENDERED c3_city in 49s
+09:15.705  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+09:46.434  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c4_city.jpg'
+RENDERED c4_city in 33s
+09:48.039  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+10:15.141  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c4_faceless.jpg'
+RENDERED c4_faceless in 29s
+10:16.599  render           | Saved: '/tmp/cat_probe_i3t00n87/probe.jpg'
+11:05.885  render           | Saved: '/workspace/job/out/esc/people-of-the-bark/highridge/stills_final/c5_city.jpg'
+RENDERED c5_city in 51s
+CAT DONE /workspace/job/out/esc/people-of-the-bark/highridge/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

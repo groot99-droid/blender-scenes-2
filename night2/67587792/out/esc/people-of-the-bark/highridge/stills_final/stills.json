@@ -1,0 +1,124 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.2815,
+   "dark_share": 0.0143,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.3327,
+   "dark_share": 0.055,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_RecordHall": {
+   "mean_luma": 0.265,
+   "dark_share": 0.072,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3508,
+   "dark_share": 0.0478,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.2837,
+   "dark_share": 0.0361,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_insert": {
+   "mean_luma": 0.3352,
+   "dark_share": 0.0092,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2527,
+   "dark_share": 0.0431,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c1_city_dawn": {
+   "mean_luma": 0.2778,
+   "dark_share": 0.0605,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c1_city_year": {
+   "mean_luma": 0.2439,
+   "dark_share": 0.0289,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c2_city": {
+   "mean_luma": 0.2541,
+   "dark_share": 0.0246,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c2_rain": {
+   "mean_luma": 0.2028,
+   "dark_share": 0.1323,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c3_city": {
+   "mean_luma": 0.2131,
+   "dark_share": 0.0547,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c4_city": {
+   "mean_luma": 0.2513,
+   "dark_share": 0.0203,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c4_faceless": {
+   "mean_luma": 0.2059,
+   "dark_share": 0.0701,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "c5_city": {
+   "mean_luma": 0.2512,
+   "dark_share": 0.0296,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_insert": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: lettering is half buried in the bark; bare bark fills the frame"
+  },
+  "RF_Cam_Story_03_reveal": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: lettering is half buried in the bark; bare bark fills the frame"
+  }
+ },
+ "warnings": []
+}
