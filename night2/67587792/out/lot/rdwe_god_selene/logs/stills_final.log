@@ -1,0 +1,50 @@
+00:01.272  blend            | Read blend: "/workspace/job/out/lot/rdwe_god_selene/refined.blend"
+00:02.163  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.621  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+04:35.006  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Close_Book.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Close_Book in 273s
+04:39.902  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+09:08.602  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 274s
+09:13.590  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+14:12.587  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 304s
+14:17.772  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+19:05.267  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Fix_MirrorEnd.jpg'
+RENDERED RF_Cam_Fix_MirrorEnd in 293s
+19:09.735  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+23:36.480  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 271s
+23:39.234  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+28:06.196  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 270s
+28:10.026  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+32:15.865  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 250s
+32:19.928  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+36:07.666  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 232s
+36:10.850  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+40:20.891  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 253s
+40:25.977  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+44:43.370  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 262s
+44:48.241  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+49:17.903  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 275s
+49:22.399  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+54:21.594  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 304s
+54:27.146  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+59:25.160  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Story_08_reflection.jpg'
+RENDERED RF_Cam_Story_08_reflection in 304s
+SKIPPED RF_Cam_Story_09_silhouette: fix: camera up in the vault, cut-off view of the mirror's top
+59:30.323  render           | Saved: '/tmp/cat_probe_p2du0ugo/probe.jpg'
+01:04:44.410  render           | Saved: '/workspace/job/out/lot/rdwe_god_selene/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 319s
+CAT DONE /workspace/job/out/lot/rdwe_god_selene/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
