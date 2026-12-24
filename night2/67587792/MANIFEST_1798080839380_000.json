@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/outskirts_trestle/logs/sheet.log",
+"size": 175,
+"sha256": "71c75ec4bd3c43b9b7371418790bfcbb2976413fdd36f31563482df05702836f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/logs/stills_final.log",
+"size": 3621,
+"sha256": "8acee4b28c9a2d6932fee7da7d836e8ebe3f48ae6c943fd4e35db9b195183249",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/outskirts_trestle.final.ok",
+"size": 69,
+"sha256": "2e7a29405816aaede19e09e2cea2d939d27d37f32ae9f8dae4ff79252777b114",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/sheet.jpg",
+"size": 942070,
+"sha256": "723bfd40bf2d3124a39a382a814462f0d74b96963079d2c13a00157dffacc193",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Approach.jpg",
+"size": 510858,
+"sha256": "02699bd512b10cc6d4eab06a3b87e97fad5ba4acf90ede847aad341c26676672",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Door.jpg",
+"size": 212177,
+"sha256": "be2c4c90015b4a02d90f095850eb537508ae3dd5d95a9b5338251300ccd087a3",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Gap.jpg",
+"size": 425572,
+"sha256": "130f8cca99600f462ee009a9fea1331a8e54720ee2ad31af2c089dda4f1c2068",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Hero.jpg",
+"size": 433193,
+"sha256": "ac14f01e23ccf9695a53d79e20ecf913f4f30a343e43f58ddfa1a939f8c60ea0",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Ravine.jpg",
+"size": 357744,
+"sha256": "7f058fa97ae0b02c5fe375a36105a7fbfda0d9804a9ced1dc6f9119b9fddd48b",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Reverse.jpg",
+"size": 367654,
+"sha256": "f645095d063f5dd3e94a297843fdfe1597111dba46bc41c209c3049a0485337f",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 401513,
+"sha256": "e18d04d6495f295047a713a5ff52150b385adf4421b379cde4c0a48c2bcee42d",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 204554,
+"sha256": "6088978786e3144303dd0794f22cecf3a7cecf7a04e5f23042257625e508c192",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/RF_Cam_Wide.jpg",
+"size": 514575,
+"sha256": "b382e4dd978af4d6ab812f9d9d488f43ed2f2eb69bc08a015ea525de75f59fae",
+"parts": 0
+},
+{
+"path": "out/wdi/outskirts_trestle/stills_final/stills.json",
+"size": 4232,
+"sha256": "f87078ea1d2d9a5d52529691af1ee45f4cd3d2287e4f19ac9a05a4d250223a8f",
+"parts": 0
+}
+]
