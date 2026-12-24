@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_highlevel/logs/sheet.log",
+"size": 173,
+"sha256": "395dbcc1d5b6e205b442306217e4c14e9f62afd5b8619a1605cde16ea9e938c9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/logs/stills_final.log",
+"size": 2204,
+"sha256": "e9a2ab652fcaa97d2569898ea225ab47244040bf41be4372b6003bd6cdedab2e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/sheet.jpg",
+"size": 1172189,
+"sha256": "794720f3eb38740d5b8264cd40572b1e224cf8faf548395aa2419299c1c2c967",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Detail.jpg",
+"size": 667506,
+"sha256": "ba7a7e72769b13da75473270233d3fb41c72c08db0d2702c1bcb0f610d23eb7e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Entrance.jpg",
+"size": 603130,
+"sha256": "25a947735a8f53f0f224affc9d8554b3156925b5055c8456a7669e460222bbf5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Fix_DryArch.jpg",
+"size": 602069,
+"sha256": "2c93bd4665972891e6ba23d3325c236cc22c3bb1047960f1235f47fd3250083c",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Fix_GrateBack.jpg",
+"size": 485922,
+"sha256": "b52568f34560c7abd68083b89777f1fca9da78803641a96ac8a681a0dcfb7c2b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 544658,
+"sha256": "a2ccd0068947b68a35db8bd201ff742f380751aa2afe45bfd6a567dfe42b9034",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_02_leading.jpg",
+"size": 717922,
+"sha256": "7d305b984f4ad0c331838b7f66af149dff065ca5ebf1b8f83688ee06bc966e6a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Story_03_ots.jpg",
+"size": 631331,
+"sha256": "b3c000ea04e2db6eb4b0e8f99a0c4e3b6d75e893c9a2fe617e535ee32bdf4623",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/RF_Cam_Wide.jpg",
+"size": 683880,
+"sha256": "be572c4819b75cda0d4a6cd1559e01d1e690cef9a389f868646e43bd123ed8c7",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/stills_final/stills.json",
+"size": 1307,
+"sha256": "aa4767ba57c0efb23696610ff8ed5ef7c76155148ebd7f173d84c4135cc21996",
+"parts": 0
+},
+{
+"path": "out/wdi/under_highlevel/under_highlevel.final.ok",
+"size": 69,
+"sha256": "c961830ca670a5dcab32f1567d3c79130a21b373106021650a678b4a01162122",
+"parts": 0
+}
+]
