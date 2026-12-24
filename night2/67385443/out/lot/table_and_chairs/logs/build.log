@@ -1,0 +1,4 @@
+lot.sh: table_and_chairs from /workspace/job/src/lot/Farway-city-street/blender/scenes/table_and_chairs.blend (worktree Farway-city-street), 16 threads
+LOT_BUILD table_and_chairs: 43 objects, 16 Art meshes, 6 COL_, 1 lights, 0 cameras, greybox False, relinked 2, packed 2, missing 0
+LOT_BUILD saved /workspace/job/out/lot/table_and_chairs/built.blend
+lot.sh: wrote /workspace/job/out/lot/table_and_chairs/built.blend (338919 bytes), /workspace/job/out/lot/table_and_chairs/built_layout.json, /workspace/job/out/lot/table_and_chairs/build.json

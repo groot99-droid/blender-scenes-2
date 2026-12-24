@@ -1,0 +1,67 @@
+00:00.826  blend            | Read blend: "/workspace/job/out/lot/table_and_chairs/built.blend"
+[rf    0s] built scene: 43 objects, 4632 triangles, 0 cameras
+[rf    0s] note: scene read: 16 Art meshes, 9 materials, 6 colliders from COL_ objects (1 ground, 5 standing, 0 wall, 0 edge boxes), 1 layout points, 1 lights that render, 0 cameras
+[rf    0s] note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene
+[rf    0s] note: cameras not placed (no clear spot found): RF_Cam_Detail
+RF_TIMING cameras 0.0
+RF_TIMING ground cover 0.9
+[rf    1s] changed: 50 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts
+RF_TIMING litter 0.0
+RF_TIMING paving 0.0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    1s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real ground 0.1
+[rf    1s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+[rf    1s] changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots
+RF_TIMING real tarmac 0.0
+[rf    1s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment finish 0.0
+[rf    1s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+[rf    1s] changed: equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads
+RF_TIMING equipment boxes 0.0
+RF_TIMING hedge leaves 0.0
+RF_TIMING crowns 0.0
+RF_TIMING signs 0.0
+[rf    1s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf    1s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf    1s] changed: surface life spliced into 9 of the scene's 9 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.0
+[rf    1s] changed: arrises rounded on 4 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf    1s] interface: found 0 devices: 
+[rf    1s] note: story devices found: 
+[rf    1s] changed: story prop results (card) on Table: The results card from the Original. [0.0 mm into anything, 1 tries]
+[rf    1s] changed: story prop cup: decor_Table_Cup replaced
+[rf    2s] changed: story prop cup (paper_cup) on Table: A takeaway coffee cup, half drunk. (the game's 16-face cup replaced) [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop doorframe (doorframe) on ctx_Store_doors: The shopfront's door frame: two leaves either side of the middle. [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop pull_l (handle) on ctx_Store_doors: A pull bar on the left leaf. [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop pull_r (handle) on ctx_Store_doors: A pull bar on the right leaf. [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop push_l (label) on ctx_Store_doors: PUSH on the left leaf. [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop push_r (label) on ctx_Store_doors: PUSH on the right leaf. [0.0 mm into anything, 1 tries]
+[rf    2s] changed: story prop hours (label) on ctx_Store_doors: The store's hours on the door glass. (invented) [0.0 mm into anything, 1 tries]
+[rf    2s] story: camera try place/establishing: 240 candidates, placed, 0.3s
+[rf    2s] story: camera try results/insert: 105 candidates, placed, 0.1s
+[rf    2s] story: camera try cup/insert: 240 candidates, placed, 0.4s
+[rf    3s] story: camera try store/reveal: 120 candidates, placed, 0.1s
+[rf    3s] story: camera try table/reveal: 120 candidates, none, 0.1s
+[rf    3s] story: camera try table/high: 64 candidates, placed, 0.1s
+[rf    3s] story: camera try parasol/low: 192 candidates, none, 0.0s
+[rf    3s] story: camera try parasol/reveal: 120 candidates, none, 0.2s
+[rf    3s] story: camera try parasol/high: 64 candidates, placed, 0.1s
+[rf    3s] story: camera try chair/dutch: 96 candidates, placed, 0.1s
+[rf    3s] story: cameras: 7 story shots placed (budget 11, 3 kept)
+[rf    3s] changed: story round: 8 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/table_and_chairs.json
+[rf    3s] note: no Poly Haven asset was added by this script
+[rf    3s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf    4s] checks: 10 cameras looked through, 0 re-aimed, 0 left out
+[rf    4s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 16 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf    4s] saved refined.blend: 4632 -> 21800 triangles, 69 objects added
+[rf    4s] REFINE OK table_and_chairs in 4s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

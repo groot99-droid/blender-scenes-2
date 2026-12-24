@@ -1,0 +1,471 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "table_and_chairs",
+ "tag": "table_and_chairs",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/table_and_chairs/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 01:21:44",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 3.2,
+  "measure_after": 0.0,
+  "checks": 0.2,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.1,
+  "total": 3.6
+ },
+ "tris_before": {
+  "objects": 26,
+  "tris": 4632,
+  "tris_with_instances": 4632
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "50 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots",
+   "equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 9 of the scene's 9 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 4 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+   "story prop results (card) on Table: The results card from the Original. [0.0 mm into anything, 1 tries]",
+   "story prop cup: decor_Table_Cup replaced",
+   "story prop cup (paper_cup) on Table: A takeaway coffee cup, half drunk. (the game's 16-face cup replaced) [0.0 mm into anything, 1 tries]",
+   "story prop doorframe (doorframe) on ctx_Store_doors: The shopfront's door frame: two leaves either side of the middle. [0.0 mm into anything, 1 tries]",
+   "story prop pull_l (handle) on ctx_Store_doors: A pull bar on the left leaf. [0.0 mm into anything, 1 tries]",
+   "story prop pull_r (handle) on ctx_Store_doors: A pull bar on the right leaf. [0.0 mm into anything, 1 tries]",
+   "story prop push_l (label) on ctx_Store_doors: PUSH on the left leaf. [0.0 mm into anything, 1 tries]",
+   "story prop push_r (label) on ctx_Store_doors: PUSH on the right leaf. [0.0 mm into anything, 1 tries]",
+   "story prop hours (label) on ctx_Store_doors: The store's hours on the door glass. (invented) [0.0 mm into anything, 1 tries]",
+   "story round: 8 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/table_and_chairs.json"
+  ],
+  "kept": [
+   "6 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 16 Art meshes, 9 materials, 6 colliders from COL_ objects (1 ground, 5 standing, 0 wall, 0 edge boxes), 1 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail",
+   "story devices found: ",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 0.9,
+   "litter": 0.0,
+   "paving": 0.0,
+   "real ground": 0.1,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.0,
+   "bevels": 0.0
+  },
+  "checks": {
+   "story_props": {
+    "results": {
+     "label": "results",
+     "surface": "Table",
+     "z": 0.79,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "cup": {
+     "label": "cup",
+     "surface": "Table",
+     "z": 0.79,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "doorframe": {
+     "label": "doorframe",
+     "surface": "ctx_Store_doors",
+     "z": 1.7,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "pull_l": {
+     "label": "pull_l",
+     "surface": "ctx_Store_doors",
+     "z": 1.15,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "pull_r": {
+     "label": "pull_r",
+     "surface": "ctx_Store_doors",
+     "z": 1.15,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "push_l": {
+     "label": "push_l",
+     "surface": "ctx_Store_doors",
+     "z": 1.5,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "push_r": {
+     "label": "push_r",
+     "surface": "ctx_Store_doors",
+     "z": 1.5,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "hours": {
+     "label": "hours",
+     "surface": "ctx_Store_doors",
+     "z": 1.65,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 8,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_insert",
+     "RF_Cam_Story_03_insert",
+     "RF_Cam_Story_04_reveal",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_high",
+     "RF_Cam_Story_07_dutch"
+    ],
+    "rf_cameras": 10,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 69,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_insert",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_reveal",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_dutch",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 83,
+  "tris": 21800,
+  "tris_with_instances": 21800
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 10,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.243,
+     "objects": 9,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.521,
+     "plane_share": 0.542,
+     "thing_share": 0.521,
+     "one_plane": false,
+     "median_m": 7.99
+    },
+    "RF_Cam_Group": {
+     "miss": 0.056,
+     "objects": 11,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.632,
+     "plane_share": 0.667,
+     "thing_share": 0.632,
+     "one_plane": false,
+     "median_m": 5.53
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.257,
+     "objects": 12,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.569,
+     "plane_share": 0.611,
+     "thing_share": 0.569,
+     "one_plane": false,
+     "median_m": 7.32
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.132,
+     "objects": 14,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.521,
+     "plane_share": 0.59,
+     "thing_share": 0.521,
+     "one_plane": false,
+     "median_m": 9.26
+    },
+    "RF_Cam_Story_02_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "Table",
+     "top_share": 0.875,
+     "plane_share": 1.0,
+     "thing_share": 0.875,
+     "one_plane": true,
+     "median_m": 1.25,
+     "nearly_blank": "one object (Table) fills 88% of the frame"
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.014,
+     "objects": 6,
+     "top_object": "Table",
+     "top_share": 0.542,
+     "plane_share": 0.646,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 0.42
+    },
+    "RF_Cam_Story_04_reveal": {
+     "miss": 0.208,
+     "objects": 6,
+     "top_object": "ctx_Store_front_W",
+     "top_share": 0.375,
+     "plane_share": 0.465,
+     "thing_share": 0.375,
+     "one_plane": false,
+     "median_m": 5.85
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 9,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.743,
+     "plane_share": 0.778,
+     "thing_share": 0.743,
+     "one_plane": false,
+     "median_m": 6.76
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.021,
+     "objects": 11,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.708,
+     "plane_share": 0.743,
+     "thing_share": 0.708,
+     "one_plane": false,
+     "median_m": 14.29
+    },
+    "RF_Cam_Story_07_dutch": {
+     "miss": 0.0,
+     "objects": 13,
+     "top_object": "ctx_Lot_asphalt",
+     "top_share": 0.715,
+     "plane_share": 0.785,
+     "thing_share": 0.715,
+     "one_plane": false,
+     "median_m": 2.98
+    }
+   }
+  },
+  "materials": {
+   "objects": 83,
+   "materials": 33,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 0.2
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 26608289,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 43 objects, 4632 triangles, 0 cameras",
+  "0s note: scene read: 16 Art meshes, 9 materials, 6 colliders from COL_ objects (1 ground, 5 standing, 0 wall, 0 edge boxes), 1 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "0s note: cameras not placed (no clear spot found): RF_Cam_Detail",
+  "1s changed: 50 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "1s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "1s changed: the tarmac's flat colour replaced by MAT_rf_ow_asphalt_asphalt_02 (Poly Haven) on 1 material slots",
+  "1s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "1s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "1s changed: equipment boxes rebuilt: 1 moulded plastic parts (rounded, grooved treads), 0 timber decks as separate planks with gaps and screw heads",
+  "1s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "1s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "1s changed: surface life spliced into 9 of the scene's 9 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "1s changed: arrises rounded on 4 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 12 left: scaled, smooth or soft things)",
+  "1s interface: found 0 devices: ",
+  "1s note: story devices found: ",
+  "1s changed: story prop results (card) on Table: The results card from the Original. [0.0 mm into anything, 1 tries]",
+  "1s changed: story prop cup: decor_Table_Cup replaced",
+  "2s changed: story prop cup (paper_cup) on Table: A takeaway coffee cup, half drunk. (the game's 16-face cup replaced) [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop doorframe (doorframe) on ctx_Store_doors: The shopfront's door frame: two leaves either side of the middle. [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop pull_l (handle) on ctx_Store_doors: A pull bar on the left leaf. [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop pull_r (handle) on ctx_Store_doors: A pull bar on the right leaf. [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop push_l (label) on ctx_Store_doors: PUSH on the left leaf. [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop push_r (label) on ctx_Store_doors: PUSH on the right leaf. [0.0 mm into anything, 1 tries]",
+  "2s changed: story prop hours (label) on ctx_Store_doors: The store's hours on the door glass. (invented) [0.0 mm into anything, 1 tries]",
+  "2s story: camera try place/establishing: 240 candidates, placed, 0.3s",
+  "2s story: camera try results/insert: 105 candidates, placed, 0.1s",
+  "2s story: camera try cup/insert: 240 candidates, placed, 0.4s",
+  "3s story: camera try store/reveal: 120 candidates, placed, 0.1s",
+  "3s story: camera try table/reveal: 120 candidates, none, 0.1s",
+  "3s story: camera try table/high: 64 candidates, placed, 0.1s",
+  "3s story: camera try parasol/low: 192 candidates, none, 0.0s",
+  "3s story: camera try parasol/reveal: 120 candidates, none, 0.2s",
+  "3s story: camera try parasol/high: 64 candidates, placed, 0.1s",
+  "3s story: camera try chair/dutch: 96 candidates, placed, 0.1s",
+  "3s story: cameras: 7 story shots placed (budget 11, 3 kept)",
+  "3s changed: story round: 8 lore props, 0 devices, 7 story cameras (10 RF_Cam_* in all) from 6 beats of overworld/story/table_and_chairs.json",
+  "3s note: no Poly Haven asset was added by this script",
+  "3s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "4s checks: 10 cameras looked through, 0 re-aimed, 0 left out",
+  "4s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "4s saved refined.blend: 4632 -> 21800 triangles, 69 objects added"
+ ]
+}

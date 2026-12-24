@@ -1,0 +1,2956 @@
+{
+ "scene": "refined.blend",
+ "seconds": 0.6,
+ "params": {
+  "max_islands_per_object": 80,
+  "contact_mm": 12.0,
+  "balance_margin_mm": 10.0,
+  "deep_frac": 0.25,
+  "speck_cm": 1.5
+ },
+ "stats": {
+  "objects": 83,
+  "islands": 102,
+  "tested_nodes": 102,
+  "unsupported_bodies": 81,
+  "tris": 19942,
+  "skipped_hang": [],
+  "skipped_scatter": 0,
+  "cameras": 10
+ },
+ "findings": [
+  {
+   "object": "ctx_Lot_asphalt",
+   "island": 0,
+   "size_m": 75.392,
+   "pos": [
+    5.0,
+    0.0,
+    -0.03
+   ],
+   "bbox_min": [
+    -30.0,
+    -14.0,
+    -0.06
+   ],
+   "bbox_max": [
+    40.0,
+    14.0,
+    -0.001
+   ],
+   "cam_dist": 4.75,
+   "score": 29.2005,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Lot_asphalt"
+   ],
+   "assembly": "ctx_Lot_asphalt",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_E",
+    "Chair_N",
+    "Chair_S",
+    "Chair_W"
+   ]
+  },
+  {
+   "object": "ctx_Store_front_W",
+   "island": 0,
+   "size_m": 24.026,
+   "pos": [
+    -6.5,
+    13.75,
+    2.25
+   ],
+   "bbox_min": [
+    -18.3,
+    13.65,
+    0.0
+   ],
+   "bbox_max": [
+    5.3,
+    13.85,
+    4.5
+   ],
+   "cam_dist": 6.68,
+   "score": 7.4489,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_front_W"
+   ],
+   "assembly": "ctx_Store_front",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_table_and_chairs_Story_doorframe",
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy",
+    "ctx_Store_doors"
+   ]
+  },
+  {
+   "object": "ctx_Store_canopy",
+   "island": 0,
+   "size_m": 17.4,
+   "pos": [
+    7.884,
+    10.784,
+    3.745
+   ],
+   "bbox_min": [
+    0.0,
+    8.0,
+    0.0
+   ],
+   "bbox_max": [
+    16.0,
+    13.65,
+    3.85
+   ],
+   "cam_dist": 8.51,
+   "score": 4.5344,
+   "tris": 24,
+   "islands_in_body": 2,
+   "body_objects": [
+    "ctx_Store_canopy",
+    "ctx_Store_canopy_post"
+   ],
+   "assembly": "ctx_Store_canopy",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy_post_2",
+    "ctx_Store_canopy_post_3",
+    "ctx_Store_canopy_post_4"
+   ]
+  },
+  {
+   "object": "ctx_Store_front_E",
+   "island": 0,
+   "size_m": 24.026,
+   "pos": [
+    22.5,
+    13.75,
+    2.25
+   ],
+   "bbox_min": [
+    10.7,
+    13.65,
+    0.0
+   ],
+   "bbox_max": [
+    34.3,
+    13.85,
+    4.5
+   ],
+   "cam_dist": 23.18,
+   "score": 2.7529,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_front_E"
+   ],
+   "assembly": "ctx_Store_front",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_table_and_chairs_Story_doorframe",
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy",
+    "ctx_Store_doors"
+   ]
+  },
+  {
+   "object": "decor_Parasol_Pink",
+   "island": 0,
+   "size_m": 3.708,
+   "pos": [
+    -0.0,
+    -0.0,
+    2.18
+   ],
+   "bbox_min": [
+    -1.3,
+    -1.3,
+    1.96
+   ],
+   "bbox_max": [
+    1.3,
+    1.3,
+    2.44
+   ],
+   "cam_dist": 1.27,
+   "score": 2.6023,
+   "tris": 16,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Parasol_Pink"
+   ],
+   "assembly": "decor_Parasol_Pink",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Parasol_Pole",
+    "decor_Parasol_White"
+   ]
+  },
+  {
+   "object": "decor_Parasol_White",
+   "island": 0,
+   "size_m": 3.708,
+   "pos": [
+    -0.0,
+    -0.0,
+    2.18
+   ],
+   "bbox_min": [
+    -1.3,
+    -1.3,
+    1.96
+   ],
+   "bbox_max": [
+    1.3,
+    1.3,
+    2.44
+   ],
+   "cam_dist": 1.27,
+   "score": 2.6023,
+   "tris": 16,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Parasol_White"
+   ],
+   "assembly": "decor_Parasol_White",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Parasol_Pink",
+    "decor_Parasol_Pole"
+   ]
+  },
+  {
+   "object": "Table",
+   "island": 0,
+   "size_m": 2.405,
+   "pos": [
+    -0.0,
+    -0.0,
+    0.76
+   ],
+   "bbox_min": [
+    -0.85,
+    -0.85,
+    0.73
+   ],
+   "bbox_max": [
+    0.85,
+    0.85,
+    0.79
+   ],
+   "cam_dist": 0.34,
+   "score": 2.1629,
+   "tris": 316,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Table"
+   ],
+   "assembly": "Table",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_table_and_chairs_Story_cup",
+    "RF_table_and_chairs_Story_results",
+    "decor_Parasol_Pole",
+    "decor_Table_Leg"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_doorframe",
+   "island": 0,
+   "size_m": 6.381,
+   "pos": [
+    8.0,
+    13.636,
+    1.312
+   ],
+   "bbox_min": [
+    5.3,
+    13.619,
+    0.0
+   ],
+   "bbox_max": [
+    10.7,
+    13.649,
+    3.4
+   ],
+   "cam_dist": 8.92,
+   "score": 1.6063,
+   "tris": 120,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_table_and_chairs_Story_doorframe"
+   ],
+   "assembly": "RF_table_and_chairs_Story",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "ctx_Store_doors",
+    "ctx_Store_front_E",
+    "ctx_Store_front_W"
+   ]
+  },
+  {
+   "object": "ctx_Store_doors",
+   "island": 0,
+   "size_m": 6.382,
+   "pos": [
+    8.0,
+    13.7,
+    1.7
+   ],
+   "bbox_min": [
+    5.3,
+    13.65,
+    0.0
+   ],
+   "bbox_max": [
+    10.7,
+    13.75,
+    3.4
+   ],
+   "cam_dist": 8.94,
+   "score": 1.6037,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_doors"
+   ],
+   "assembly": "ctx_Store_doors",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_table_and_chairs_Story_doorframe",
+    "ctx_Lot_asphalt",
+    "ctx_Store_front_E",
+    "ctx_Store_front_W"
+   ]
+  },
+  {
+   "object": "decor_Parasol_Pole",
+   "island": 1,
+   "size_m": 1.727,
+   "pos": [
+    0.0,
+    -0.0,
+    1.661
+   ],
+   "bbox_min": [
+    -0.031,
+    -0.03,
+    0.79
+   ],
+   "bbox_max": [
+    0.031,
+    0.03,
+    2.515
+   ],
+   "cam_dist": 0.79,
+   "score": 1.3681,
+   "tris": 56,
+   "islands_in_body": 2,
+   "body_objects": [
+    "decor_Parasol_Pole"
+   ],
+   "assembly": "decor_Parasol_Pole",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Table",
+    "decor_Parasol_Pink",
+    "decor_Parasol_White"
+   ]
+  },
+  {
+   "object": "ctx_Store_over_doors",
+   "island": 0,
+   "size_m": 5.515,
+   "pos": [
+    8.0,
+    13.75,
+    3.95
+   ],
+   "bbox_min": [
+    5.3,
+    13.65,
+    3.4
+   ],
+   "bbox_max": [
+    10.7,
+    13.85,
+    4.5
+   ],
+   "cam_dist": 9.29,
+   "score": 1.3457,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_over_doors"
+   ],
+   "assembly": "ctx_Store_over",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_table_and_chairs_Story_doorframe",
+    "ctx_Store_canopy",
+    "ctx_Store_doors",
+    "ctx_Store_front_E"
+   ]
+  },
+  {
+   "object": "ctx_Store_canopy_post_2",
+   "island": 0,
+   "size_m": 3.716,
+   "pos": [
+    5.5,
+    8.17,
+    1.85
+   ],
+   "bbox_min": [
+    5.38,
+    8.05,
+    0.0
+   ],
+   "bbox_max": [
+    5.62,
+    8.29,
+    3.7
+   ],
+   "cam_dist": 6.62,
+   "score": 1.1589,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_canopy_post_2"
+   ],
+   "assembly": "ctx_Store_canopy_post",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy"
+   ]
+  },
+  {
+   "object": "Chair_E",
+   "island": 2,
+   "size_m": 1.195,
+   "pos": [
+    1.441,
+    -0.0,
+    0.53
+   ],
+   "bbox_min": [
+    1.12,
+    -0.23,
+    -0.001
+   ],
+   "bbox_max": [
+    1.604,
+    0.23,
+    0.99
+   ],
+   "cam_dist": 1.17,
+   "score": 0.8603,
+   "tris": 1556,
+   "islands_in_body": 3,
+   "body_objects": [
+    "Chair_E"
+   ],
+   "assembly": "Chair_E",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "decor_Chair_E_Post"
+   ]
+  },
+  {
+   "object": "ctx_Store_canopy_post_3",
+   "island": 0,
+   "size_m": 3.716,
+   "pos": [
+    10.5,
+    8.17,
+    1.85
+   ],
+   "bbox_min": [
+    10.38,
+    8.05,
+    0.0
+   ],
+   "bbox_max": [
+    10.62,
+    8.29,
+    3.7
+   ],
+   "cam_dist": 11.35,
+   "score": 0.7769,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_canopy_post_3"
+   ],
+   "assembly": "ctx_Store_canopy_post",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy"
+   ]
+  },
+  {
+   "object": "Table",
+   "island": 1,
+   "size_m": 1.019,
+   "pos": [
+    0.0,
+    0.0,
+    0.018
+   ],
+   "bbox_min": [
+    -0.36,
+    -0.36,
+    0.0
+   ],
+   "bbox_max": [
+    0.36,
+    0.36,
+    0.04
+   ],
+   "cam_dist": 0.95,
+   "score": 0.7742,
+   "tris": 164,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Table"
+   ],
+   "assembly": "Table",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "decor_Table_Leg"
+   ]
+  },
+  {
+   "object": "decor_Table_Leg",
+   "island": 0,
+   "size_m": 0.769,
+   "pos": [
+    -0.0,
+    0.0,
+    0.34
+   ],
+   "bbox_min": [
+    -0.12,
+    -0.12,
+    0.04
+   ],
+   "bbox_max": [
+    0.12,
+    0.12,
+    0.73
+   ],
+   "cam_dist": 0.61,
+   "score": 0.6386,
+   "tris": 60,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Table_Leg"
+   ],
+   "assembly": "decor_Table_Leg",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Table"
+   ]
+  },
+  {
+   "object": "Chair_S",
+   "island": 0,
+   "size_m": 0.872,
+   "pos": [
+    -0.0,
+    -1.452,
+    0.593
+   ],
+   "bbox_min": [
+    -0.23,
+    -1.604,
+    0.43
+   ],
+   "bbox_max": [
+    0.23,
+    -1.12,
+    0.99
+   ],
+   "cam_dist": 1.32,
+   "score": 0.6053,
+   "tris": 600,
+   "islands_in_body": 2,
+   "body_objects": [
+    "Chair_S"
+   ],
+   "assembly": "Chair_S",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Chair_S_Post"
+   ]
+  },
+  {
+   "object": "Chair_N",
+   "island": 1,
+   "size_m": 0.872,
+   "pos": [
+    0.0,
+    1.452,
+    0.593
+   ],
+   "bbox_min": [
+    -0.23,
+    1.12,
+    0.43
+   ],
+   "bbox_max": [
+    0.23,
+    1.604,
+    0.99
+   ],
+   "cam_dist": 1.49,
+   "score": 0.5819,
+   "tris": 600,
+   "islands_in_body": 2,
+   "body_objects": [
+    "Chair_N"
+   ],
+   "assembly": "Chair_N",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Chair_N_Post"
+   ]
+  },
+  {
+   "object": "ctx_Store_canopy_post_4",
+   "island": 0,
+   "size_m": 3.716,
+   "pos": [
+    15.5,
+    8.17,
+    1.85
+   ],
+   "bbox_min": [
+    15.38,
+    8.05,
+    0.0
+   ],
+   "bbox_max": [
+    15.62,
+    8.29,
+    3.7
+   ],
+   "cam_dist": 16.24,
+   "score": 0.5793,
+   "tris": 12,
+   "islands_in_body": 1,
+   "body_objects": [
+    "ctx_Store_canopy_post_4"
+   ],
+   "assembly": "ctx_Store_canopy_post",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "ctx_Store_canopy"
+   ]
+  },
+  {
+   "object": "Chair_W",
+   "island": 0,
+   "size_m": 0.872,
+   "pos": [
+    -1.452,
+    0.0,
+    0.593
+   ],
+   "bbox_min": [
+    -1.604,
+    -0.23,
+    0.43
+   ],
+   "bbox_max": [
+    -1.12,
+    0.23,
+    0.99
+   ],
+   "cam_dist": 1.66,
+   "score": 0.5614,
+   "tris": 600,
+   "islands_in_body": 2,
+   "body_objects": [
+    "Chair_W"
+   ],
+   "assembly": "Chair_W",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Chair_W_Post"
+   ]
+  },
+  {
+   "object": "Chair_S",
+   "island": 2,
+   "size_m": 0.554,
+   "pos": [
+    -0.0,
+    -1.35,
+    0.012
+   ],
+   "bbox_min": [
+    -0.196,
+    -1.546,
+    -0.001
+   ],
+   "bbox_max": [
+    0.196,
+    -1.154,
+    0.025
+   ],
+   "cam_dist": 1.58,
+   "score": 0.3631,
+   "tris": 956,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Chair_S"
+   ],
+   "assembly": "Chair_S",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "decor_Chair_S_Post"
+   ]
+  },
+  {
+   "object": "Chair_N",
+   "island": 2,
+   "size_m": 0.554,
+   "pos": [
+    0.0,
+    1.35,
+    0.012
+   ],
+   "bbox_min": [
+    -0.196,
+    1.154,
+    -0.001
+   ],
+   "bbox_max": [
+    0.196,
+    1.546,
+    0.025
+   ],
+   "cam_dist": 1.73,
+   "score": 0.3519,
+   "tris": 956,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Chair_N"
+   ],
+   "assembly": "Chair_N",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "decor_Chair_N_Post"
+   ]
+  },
+  {
+   "object": "Chair_W",
+   "island": 2,
+   "size_m": 0.554,
+   "pos": [
+    -1.35,
+    0.0,
+    0.012
+   ],
+   "bbox_min": [
+    -1.546,
+    -0.196,
+    -0.001
+   ],
+   "bbox_max": [
+    -1.154,
+    0.196,
+    0.025
+   ],
+   "cam_dist": 1.87,
+   "score": 0.3415,
+   "tris": 956,
+   "islands_in_body": 1,
+   "body_objects": [
+    "Chair_W"
+   ],
+   "assembly": "Chair_W",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt",
+    "decor_Chair_W_Post"
+   ]
+  },
+  {
+   "object": "decor_Chair_E_Post",
+   "island": 0,
+   "size_m": 0.417,
+   "pos": [
+    1.35,
+    -0.0,
+    0.217
+   ],
+   "bbox_min": [
+    1.315,
+    -0.035,
+    0.025
+   ],
+   "bbox_max": [
+    1.385,
+    0.035,
+    0.43
+   ],
+   "cam_dist": 1.28,
+   "score": 0.2923,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Chair_E_Post"
+   ],
+   "assembly": "decor_Chair_E",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_E"
+   ]
+  },
+  {
+   "object": "decor_Chair_S_Post",
+   "island": 0,
+   "size_m": 0.417,
+   "pos": [
+    -0.0,
+    -1.35,
+    0.217
+   ],
+   "bbox_min": [
+    -0.035,
+    -1.385,
+    0.025
+   ],
+   "bbox_max": [
+    0.035,
+    -1.315,
+    0.43
+   ],
+   "cam_dist": 1.47,
+   "score": 0.2801,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Chair_S_Post"
+   ],
+   "assembly": "decor_Chair_S",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_S"
+   ]
+  },
+  {
+   "object": "decor_Chair_N_Post",
+   "island": 0,
+   "size_m": 0.417,
+   "pos": [
+    0.0,
+    1.35,
+    0.217
+   ],
+   "bbox_min": [
+    -0.035,
+    1.315,
+    0.025
+   ],
+   "bbox_max": [
+    0.035,
+    1.385,
+    0.43
+   ],
+   "cam_dist": 1.62,
+   "score": 0.2706,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Chair_N_Post"
+   ],
+   "assembly": "decor_Chair_N",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_N"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_010",
+   "island": 0,
+   "size_m": 0.444,
+   "pos": [
+    -0.06,
+    1.684,
+    0.022
+   ],
+   "bbox_min": [
+    -0.249,
+    1.589,
+    -0.0
+   ],
+   "bbox_max": [
+    0.068,
+    1.893,
+    0.063
+   ],
+   "cam_dist": 2.07,
+   "score": 0.263,
+   "tris": 620,
+   "islands_in_body": 4,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_001",
+    "RF_TableAndChairs_Litter_0_010",
+    "RF_TableAndChairs_Litter_0_033",
+    "RF_TableAndChairs_Litter_0_044"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "decor_Chair_W_Post",
+   "island": 0,
+   "size_m": 0.417,
+   "pos": [
+    -1.35,
+    0.0,
+    0.217
+   ],
+   "bbox_min": [
+    -1.385,
+    -0.035,
+    0.025
+   ],
+   "bbox_max": [
+    -1.315,
+    0.035,
+    0.43
+   ],
+   "cam_dist": 1.77,
+   "score": 0.262,
+   "tris": 44,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Chair_W_Post"
+   ],
+   "assembly": "decor_Chair_W",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_W"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_003",
+   "island": 0,
+   "size_m": 0.415,
+   "pos": [
+    -0.765,
+    -1.396,
+    0.014
+   ],
+   "bbox_min": [
+    -0.907,
+    -1.541,
+    0.003
+   ],
+   "bbox_max": [
+    -0.617,
+    -1.246,
+    0.036
+   ],
+   "cam_dist": 1.9,
+   "score": 0.2543,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_003"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_012",
+   "island": 0,
+   "size_m": 0.379,
+   "pos": [
+    -1.144,
+    -0.896,
+    0.028
+   ],
+   "bbox_min": [
+    -1.203,
+    -1.067,
+    -0.007
+   ],
+   "bbox_max": [
+    -1.07,
+    -0.72,
+    0.07
+   ],
+   "cam_dist": 1.86,
+   "score": 0.2344,
+   "tris": 668,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_008",
+    "RF_TableAndChairs_Litter_0_012",
+    "RF_TableAndChairs_Litter_0_032"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_results",
+   "island": 0,
+   "size_m": 0.247,
+   "pos": [
+    0.252,
+    -0.325,
+    0.791
+   ],
+   "bbox_min": [
+    0.162,
+    -0.409,
+    0.791
+   ],
+   "bbox_max": [
+    0.342,
+    -0.24,
+    0.794
+   ],
+   "cam_dist": 0.27,
+   "score": 0.2266,
+   "tris": 360,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_table_and_chairs_Story_results"
+   ],
+   "assembly": "RF_table_and_chairs_Story",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Table"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_017",
+   "island": 0,
+   "size_m": 0.305,
+   "pos": [
+    0.82,
+    1.399,
+    0.032
+   ],
+   "bbox_min": [
+    0.718,
+    1.307,
+    -0.0
+   ],
+   "bbox_max": [
+    0.964,
+    1.476,
+    0.064
+   ],
+   "cam_dist": 1.82,
+   "score": 0.1898,
+   "tris": 286,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_017"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_030",
+   "island": 0,
+   "size_m": 0.283,
+   "pos": [
+    1.405,
+    0.374,
+    0.029
+   ],
+   "bbox_min": [
+    1.314,
+    0.287,
+    -0.0
+   ],
+   "bbox_max": [
+    1.515,
+    0.478,
+    0.058
+   ],
+   "cam_dist": 1.52,
+   "score": 0.1881,
+   "tris": 282,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_030"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_pull_l",
+   "island": 0,
+   "size_m": 0.705,
+   "pos": [
+    7.78,
+    13.556,
+    1.15
+   ],
+   "bbox_min": [
+    7.764,
+    13.538,
+    0.8
+   ],
+   "bbox_max": [
+    7.796,
+    13.619,
+    1.5
+   ],
+   "cam_dist": 8.69,
+   "score": 0.181,
+   "tris": 348,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_table_and_chairs_Story_pull_l"
+   ],
+   "assembly": "RF_table_and_chairs_Story_pull",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "no contact"
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_015",
+   "island": 0,
+   "size_m": 0.299,
+   "pos": [
+    -1.457,
+    0.467,
+    0.033
+   ],
+   "bbox_min": [
+    -1.615,
+    0.423,
+    -0.0
+   ],
+   "bbox_max": [
+    -1.34,
+    0.519,
+    0.067
+   ],
+   "cam_dist": 2.05,
+   "score": 0.1774,
+   "tris": 286,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_015"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_pull_r",
+   "island": 0,
+   "size_m": 0.705,
+   "pos": [
+    8.22,
+    13.556,
+    1.15
+   ],
+   "bbox_min": [
+    8.204,
+    13.538,
+    0.8
+   ],
+   "bbox_max": [
+    8.236,
+    13.619,
+    1.5
+   ],
+   "cam_dist": 9.11,
+   "score": 0.1747,
+   "tris": 348,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_table_and_chairs_Story_pull_r"
+   ],
+   "assembly": "RF_table_and_chairs_Story_pull",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "no contact"
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_040",
+   "island": 0,
+   "size_m": 0.284,
+   "pos": [
+    -1.587,
+    0.305,
+    0.032
+   ],
+   "bbox_min": [
+    -1.747,
+    0.262,
+    -0.0
+   ],
+   "bbox_max": [
+    -1.483,
+    0.343,
+    0.064
+   ],
+   "cam_dist": 2.13,
+   "score": 0.166,
+   "tris": 276,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_040"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_013",
+   "island": 0,
+   "size_m": 0.373,
+   "pos": [
+    0.045,
+    -8.331,
+    0.013
+   ],
+   "bbox_min": [
+    -0.083,
+    -8.46,
+    0.002
+   ],
+   "bbox_max": [
+    0.179,
+    -8.197,
+    0.032
+   ],
+   "cam_dist": 4.2,
+   "score": 0.1551,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_013"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_cup",
+   "island": 0,
+   "size_m": 0.161,
+   "pos": [
+    0.188,
+    0.134,
+    0.614
+   ],
+   "bbox_min": [
+    0.238,
+    0.158,
+    0.791
+   ],
+   "bbox_max": [
+    0.322,
+    0.242,
+    0.898
+   ],
+   "cam_dist": 0.3,
+   "score": 0.146,
+   "tris": 1600,
+   "islands_in_body": 3,
+   "body_objects": [
+    "RF_table_and_chairs_Story_cup"
+   ],
+   "assembly": "RF_table_and_chairs_Story",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Table"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_029",
+   "island": 0,
+   "size_m": 0.237,
+   "pos": [
+    -0.493,
+    1.505,
+    0.005
+   ],
+   "bbox_min": [
+    -0.573,
+    1.416,
+    0.002
+   ],
+   "bbox_max": [
+    -0.408,
+    1.586,
+    0.017
+   ],
+   "cam_dist": 1.99,
+   "score": 0.1426,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_029"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_031",
+   "island": 0,
+   "size_m": 0.216,
+   "pos": [
+    0.956,
+    -1.16,
+    0.006
+   ],
+   "bbox_min": [
+    0.869,
+    -1.227,
+    0.002
+   ],
+   "bbox_max": [
+    1.04,
+    -1.096,
+    0.014
+   ],
+   "cam_dist": 1.56,
+   "score": 0.1421,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_031"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_041",
+   "island": 0,
+   "size_m": 0.249,
+   "pos": [
+    -1.816,
+    0.149,
+    0.006
+   ],
+   "bbox_min": [
+    -1.9,
+    0.059,
+    0.002
+   ],
+   "bbox_max": [
+    -1.728,
+    0.238,
+    0.015
+   ],
+   "cam_dist": 2.3,
+   "score": 0.141,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_041"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_025",
+   "island": 0,
+   "size_m": 0.207,
+   "pos": [
+    0.39,
+    -1.201,
+    0.006
+   ],
+   "bbox_min": [
+    0.305,
+    -1.263,
+    0.002
+   ],
+   "bbox_max": [
+    0.471,
+    -1.14,
+    0.015
+   ],
+   "cam_dist": 1.44,
+   "score": 0.14,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_025"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "decor_Table_Napkin_Holder",
+   "island": 0,
+   "size_m": 0.165,
+   "pos": [
+    -0.27,
+    -0.16,
+    0.83
+   ],
+   "bbox_min": [
+    -0.33,
+    -0.2,
+    0.79
+   ],
+   "bbox_max": [
+    -0.21,
+    -0.12,
+    0.87
+   ],
+   "cam_dist": 0.56,
+   "score": 0.1389,
+   "tris": 108,
+   "islands_in_body": 1,
+   "body_objects": [
+    "decor_Table_Napkin_Holder"
+   ],
+   "assembly": "decor_Table_Napkin",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "RF_TableAndChairs_Moulded_00",
+    "Table"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_038",
+   "island": 0,
+   "size_m": 0.226,
+   "pos": [
+    0.169,
+    -1.927,
+    0.005
+   ],
+   "bbox_min": [
+    0.09,
+    -2.003,
+    0.001
+   ],
+   "bbox_max": [
+    0.254,
+    -1.848,
+    0.016
+   ],
+   "cam_dist": 2.05,
+   "score": 0.1339,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_038"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_028",
+   "island": 0,
+   "size_m": 0.267,
+   "pos": [
+    4.845,
+    -4.401,
+    0.011
+   ],
+   "bbox_min": [
+    4.759,
+    -4.507,
+    0.002
+   ],
+   "bbox_max": [
+    4.928,
+    -4.302,
+    0.028
+   ],
+   "cam_dist": 3.14,
+   "score": 0.1306,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_028"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_020",
+   "island": 0,
+   "size_m": 0.2,
+   "pos": [
+    -0.408,
+    -1.39,
+    0.006
+   ],
+   "bbox_min": [
+    -0.487,
+    -1.45,
+    0.002
+   ],
+   "bbox_max": [
+    -0.326,
+    -1.332,
+    0.015
+   ],
+   "cam_dist": 1.73,
+   "score": 0.1269,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_020"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_048",
+   "island": 0,
+   "size_m": 0.199,
+   "pos": [
+    0.653,
+    -1.53,
+    0.031
+   ],
+   "bbox_min": [
+    0.585,
+    -1.595,
+    -0.003
+   ],
+   "bbox_max": [
+    0.719,
+    -1.466,
+    0.068
+   ],
+   "cam_dist": 1.73,
+   "score": 0.1263,
+   "tris": 278,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_048"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_049",
+   "island": 0,
+   "size_m": 0.189,
+   "pos": [
+    0.392,
+    1.179,
+    0.03
+   ],
+   "bbox_min": [
+    0.324,
+    1.123,
+    -0.003
+   ],
+   "bbox_max": [
+    0.459,
+    1.237,
+    0.065
+   ],
+   "cam_dist": 1.55,
+   "score": 0.1245,
+   "tris": 272,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_049"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Moulded_00",
+   "island": 0,
+   "size_m": 0.141,
+   "pos": [
+    -0.27,
+    -0.16,
+    0.854
+   ],
+   "bbox_min": [
+    -0.32,
+    -0.185,
+    0.81
+   ],
+   "bbox_max": [
+    -0.22,
+    -0.135,
+    0.896
+   ],
+   "cam_dist": 0.56,
+   "score": 0.1192,
+   "tris": 620,
+   "islands_in_body": 2,
+   "body_objects": [
+    "RF_TableAndChairs_Moulded_00"
+   ],
+   "assembly": "RF_TableAndChairs_Moulded",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "decor_Table_Napkin_Holder"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_006",
+   "island": 0,
+   "size_m": 0.19,
+   "pos": [
+    -1.328,
+    -0.292,
+    0.037
+   ],
+   "bbox_min": [
+    -1.386,
+    -0.333,
+    -0.008
+   ],
+   "bbox_max": [
+    -1.252,
+    -0.231,
+    0.081
+   ],
+   "cam_dist": 1.84,
+   "score": 0.1177,
+   "tris": 288,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_006"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_037",
+   "island": 0,
+   "size_m": 0.168,
+   "pos": [
+    1.221,
+    -0.263,
+    0.032
+   ],
+   "bbox_min": [
+    1.154,
+    -0.304,
+    -0.007
+   ],
+   "bbox_max": [
+    1.27,
+    -0.209,
+    0.07
+   ],
+   "cam_dist": 1.3,
+   "score": 0.1174,
+   "tris": 286,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_037"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "Chair_E",
+    "ctx_Lot_asphalt",
+    "decor_Chair_E_Post"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_hours",
+   "island": 0,
+   "size_m": 0.512,
+   "pos": [
+    9.85,
+    13.619,
+    1.65
+   ],
+   "bbox_min": [
+    9.69,
+    13.619,
+    1.45
+   ],
+   "bbox_max": [
+    10.01,
+    13.619,
+    1.85
+   ],
+   "cam_dist": 10.69,
+   "score": 0.1122,
+   "tris": 392,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_table_and_chairs_Story_hours"
+   ],
+   "assembly": "RF_table_and_chairs_Story",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "no contact"
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_022",
+   "island": 0,
+   "size_m": 0.186,
+   "pos": [
+    -0.918,
+    -1.505,
+    0.032
+   ],
+   "bbox_min": [
+    -0.969,
+    -1.574,
+    -0.001
+   ],
+   "bbox_max": [
+    -0.866,
+    -1.435,
+    0.066
+   ],
+   "cam_dist": 2.06,
+   "score": 0.1102,
+   "tris": 266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_022"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_046",
+   "island": 0,
+   "size_m": 0.168,
+   "pos": [
+    1.32,
+    0.895,
+    0.03
+   ],
+   "bbox_min": [
+    1.28,
+    0.829,
+    -0.003
+   ],
+   "bbox_max": [
+    1.359,
+    0.961,
+    0.066
+   ],
+   "cam_dist": 1.69,
+   "score": 0.1077,
+   "tris": 274,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_046"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_042",
+   "island": 0,
+   "size_m": 0.25,
+   "pos": [
+    -4.662,
+    11.377,
+    0.006
+   ],
+   "bbox_min": [
+    -4.748,
+    11.29,
+    0.002
+   ],
+   "bbox_max": [
+    -4.579,
+    11.473,
+    0.018
+   ],
+   "cam_dist": 4.43,
+   "score": 0.101,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_042"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_023",
+   "island": 0,
+   "size_m": 0.244,
+   "pos": [
+    1.285,
+    -8.88,
+    0.006
+   ],
+   "bbox_min": [
+    1.199,
+    -8.964,
+    0.002
+   ],
+   "bbox_max": [
+    1.372,
+    -8.792,
+    0.014
+   ],
+   "cam_dist": 4.29,
+   "score": 0.1004,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_023"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_045",
+   "island": 0,
+   "size_m": 0.178,
+   "pos": [
+    1.734,
+    6.148,
+    0.005
+   ],
+   "bbox_min": [
+    1.66,
+    6.096,
+    0.001
+   ],
+   "bbox_max": [
+    1.805,
+    6.2,
+    0.016
+   ],
+   "cam_dist": 4.26,
+   "score": 0.0737,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_045"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_018",
+   "island": 0,
+   "size_m": 0.243,
+   "pos": [
+    -8.182,
+    8.975,
+    0.006
+   ],
+   "bbox_min": [
+    -8.264,
+    8.884,
+    0.001
+   ],
+   "bbox_max": [
+    -8.099,
+    9.062,
+    0.014
+   ],
+   "cam_dist": 8.06,
+   "score": 0.066,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_018"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_005",
+   "island": 0,
+   "size_m": 0.345,
+   "pos": [
+    -16.323,
+    -8.229,
+    0.012
+   ],
+   "bbox_min": [
+    -16.451,
+    -8.349,
+    0.002
+   ],
+   "bbox_max": [
+    -16.201,
+    -8.111,
+    0.03
+   ],
+   "cam_dist": 12.75,
+   "score": 0.0658,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_005"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_024",
+   "island": 0,
+   "size_m": 0.243,
+   "pos": [
+    -11.252,
+    3.411,
+    0.006
+   ],
+   "bbox_min": [
+    -11.331,
+    3.318,
+    0.002
+   ],
+   "bbox_max": [
+    -11.171,
+    3.5,
+    0.014
+   ],
+   "cam_dist": 8.67,
+   "score": 0.0625,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_024"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_push_l",
+   "island": 0,
+   "size_m": 0.21,
+   "pos": [
+    7.38,
+    13.619,
+    1.5
+   ],
+   "bbox_min": [
+    7.28,
+    13.619,
+    1.468
+   ],
+   "bbox_max": [
+    7.48,
+    13.619,
+    1.532
+   ],
+   "cam_dist": 8.32,
+   "score": 0.0557,
+   "tris": 392,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_table_and_chairs_Story_push_l"
+   ],
+   "assembly": "RF_table_and_chairs_Story_push",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "no contact"
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_043",
+   "island": 0,
+   "size_m": 0.171,
+   "pos": [
+    -11.16,
+    -1.328,
+    0.032
+   ],
+   "bbox_min": [
+    -11.227,
+    -1.371,
+    -0.001
+   ],
+   "bbox_max": [
+    -11.093,
+    -1.286,
+    0.065
+   ],
+   "cam_dist": 6.43,
+   "score": 0.0545,
+   "tris": 260,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_043"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_table_and_chairs_Story_push_r",
+   "island": 0,
+   "size_m": 0.21,
+   "pos": [
+    8.62,
+    13.619,
+    1.5
+   ],
+   "bbox_min": [
+    8.52,
+    13.619,
+    1.468
+   ],
+   "bbox_max": [
+    8.72,
+    13.619,
+    1.532
+   ],
+   "cam_dist": 9.5,
+   "score": 0.0505,
+   "tris": 392,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_table_and_chairs_Story_push_r"
+   ],
+   "assembly": "RF_table_and_chairs_Story_push",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "no contact"
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_002",
+   "island": 0,
+   "size_m": 0.284,
+   "pos": [
+    17.751,
+    -2.101,
+    0.011
+   ],
+   "bbox_min": [
+    17.656,
+    -2.212,
+    0.002
+   ],
+   "bbox_max": [
+    17.841,
+    -1.998,
+    0.027
+   ],
+   "cam_dist": 15.9,
+   "score": 0.0451,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_002"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_009",
+   "island": 0,
+   "size_m": 0.188,
+   "pos": [
+    -11.531,
+    8.225,
+    0.031
+   ],
+   "bbox_min": [
+    -11.598,
+    8.167,
+    -0.001
+   ],
+   "bbox_max": [
+    -11.466,
+    8.284,
+    0.064
+   ],
+   "cam_dist": 11.45,
+   "score": 0.0391,
+   "tris": 270,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_009"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_016",
+   "island": 0,
+   "size_m": 0.227,
+   "pos": [
+    -19.751,
+    -5.897,
+    0.005
+   ],
+   "bbox_min": [
+    -19.826,
+    -5.983,
+    0.001
+   ],
+   "bbox_max": [
+    -19.672,
+    -5.818,
+    0.016
+   ],
+   "cam_dist": 15.12,
+   "score": 0.0375,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_016"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_021",
+   "island": 0,
+   "size_m": 0.196,
+   "pos": [
+    -17.548,
+    -5.098,
+    0.033
+   ],
+   "bbox_min": [
+    -17.616,
+    -5.16,
+    -0.001
+   ],
+   "bbox_max": [
+    -17.479,
+    -5.037,
+    0.067
+   ],
+   "cam_dist": 12.82,
+   "score": 0.0372,
+   "tris": 266,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_021"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_007",
+   "island": 0,
+   "size_m": 0.177,
+   "pos": [
+    -12.831,
+    7.922,
+    0.029
+   ],
+   "bbox_min": [
+    -12.887,
+    7.862,
+    -0.001
+   ],
+   "bbox_max": [
+    -12.774,
+    7.983,
+    0.06
+   ],
+   "cam_dist": 12.78,
+   "score": 0.0336,
+   "tris": 264,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_007"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_019",
+   "island": 0,
+   "size_m": 0.231,
+   "pos": [
+    21.728,
+    -5.778,
+    0.01
+   ],
+   "bbox_min": [
+    21.661,
+    -5.869,
+    0.002
+   ],
+   "bbox_max": [
+    21.797,
+    -5.684,
+    0.027
+   ],
+   "cam_dist": 19.61,
+   "score": 0.0307,
+   "tris": 144,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_019"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Moulded_00",
+   "island": 0,
+   "size_m": 0.141,
+   "pos": [
+    -0.27,
+    -0.16,
+    0.853
+   ],
+   "bbox_min": [
+    -0.32,
+    -0.185,
+    0.81
+   ],
+   "bbox_max": [
+    -0.22,
+    -0.135,
+    0.896
+   ],
+   "cam_dist": 0.56,
+   "score": 0.0297,
+   "tris": 620,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Moulded_00"
+   ],
+   "assembly": "RF_TableAndChairs_Moulded",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "note": "touches only unsupported",
+   "overlap_frac": 0.8,
+   "inside": "decor_Table_Napkin_Holder",
+   "inside_is_shell": false
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_037",
+   "island": 0,
+   "size_m": 0.168,
+   "pos": [
+    1.221,
+    -0.263,
+    0.032
+   ],
+   "bbox_min": [
+    1.154,
+    -0.304,
+    -0.007
+   ],
+   "bbox_max": [
+    1.27,
+    -0.209,
+    0.07
+   ],
+   "cam_dist": 1.3,
+   "score": 0.0294,
+   "tris": 286,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_037"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "overlapping",
+   "gap_mm": null,
+   "note": "touches only unsupported",
+   "overlap_frac": 0.47,
+   "inside": "decor_Chair_E_Post",
+   "inside_is_shell": false
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_026",
+   "island": 0,
+   "size_m": 0.043,
+   "pos": [
+    -0.3,
+    -1.439,
+    0.004
+   ],
+   "bbox_min": [
+    -0.318,
+    -1.449,
+    -0.0
+   ],
+   "bbox_max": [
+    -0.281,
+    -1.43,
+    0.008
+   ],
+   "cam_dist": 1.73,
+   "score": 0.0271,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_026"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_000",
+   "island": 0,
+   "size_m": 0.196,
+   "pos": [
+    18.989,
+    -13.996,
+    0.005
+   ],
+   "bbox_min": [
+    18.908,
+    -14.053,
+    0.002
+   ],
+   "bbox_max": [
+    19.067,
+    -13.939,
+    0.017
+   ],
+   "cam_dist": 19.11,
+   "score": 0.0266,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_000"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_004",
+   "island": 0,
+   "size_m": 0.04,
+   "pos": [
+    -0.199,
+    2.184,
+    0.003
+   ],
+   "bbox_min": [
+    -0.211,
+    2.168,
+    -0.0
+   ],
+   "bbox_max": [
+    -0.187,
+    2.199,
+    0.007
+   ],
+   "cam_dist": 1.87,
+   "score": 0.0244,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_004"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_035",
+   "island": 0,
+   "size_m": 0.198,
+   "pos": [
+    23.922,
+    -3.254,
+    0.006
+   ],
+   "bbox_min": [
+    23.864,
+    -3.335,
+    0.002
+   ],
+   "bbox_max": [
+    23.98,
+    -3.175,
+    0.018
+   ],
+   "cam_dist": 21.85,
+   "score": 0.0239,
+   "tris": 100,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_035"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_027",
+   "island": 0,
+   "size_m": 0.167,
+   "pos": [
+    17.397,
+    13.125,
+    0.032
+   ],
+   "bbox_min": [
+    17.331,
+    13.086,
+    -0.001
+   ],
+   "bbox_max": [
+    17.463,
+    13.165,
+    0.065
+   ],
+   "cam_dist": 18.08,
+   "score": 0.0238,
+   "tris": 260,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_027"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_036",
+   "island": 0,
+   "size_m": 0.035,
+   "pos": [
+    -1.261,
+    0.548,
+    0.003
+   ],
+   "bbox_min": [
+    -1.266,
+    0.531,
+    -0.0
+   ],
+   "bbox_max": [
+    -1.256,
+    0.563,
+    0.007
+   ],
+   "cam_dist": 1.9,
+   "score": 0.0211,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_036"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_047",
+   "island": 0,
+   "size_m": 0.038,
+   "pos": [
+    -2.191,
+    0.088,
+    0.003
+   ],
+   "bbox_min": [
+    -2.198,
+    0.07,
+    -0.0
+   ],
+   "bbox_max": [
+    -2.185,
+    0.105,
+    0.007
+   ],
+   "cam_dist": 2.64,
+   "score": 0.0201,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_047"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_014",
+   "island": 0,
+   "size_m": 0.037,
+   "pos": [
+    7.694,
+    -7.858,
+    0.003
+   ],
+   "bbox_min": [
+    7.686,
+    -7.875,
+    -0.0
+   ],
+   "bbox_max": [
+    7.701,
+    -7.842,
+    0.007
+   ],
+   "cam_dist": 6.4,
+   "score": 0.0119,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_014"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_011",
+   "island": 0,
+   "size_m": 0.038,
+   "pos": [
+    -11.436,
+    10.682,
+    0.004
+   ],
+   "bbox_min": [
+    -11.455,
+    10.676,
+    -0.0
+   ],
+   "bbox_max": [
+    -11.419,
+    10.686,
+    0.008
+   ],
+   "cam_dist": 11.04,
+   "score": 0.0082,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_011"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_034",
+   "island": 0,
+   "size_m": 0.043,
+   "pos": [
+    16.256,
+    -3.75,
+    0.004
+   ],
+   "bbox_min": [
+    16.239,
+    -3.763,
+    -0.0
+   ],
+   "bbox_max": [
+    16.272,
+    -3.736,
+    0.008
+   ],
+   "cam_dist": 14.2,
+   "score": 0.0076,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_034"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  },
+  {
+   "object": "RF_TableAndChairs_Litter_0_039",
+   "island": 0,
+   "size_m": 0.035,
+   "pos": [
+    15.308,
+    -1.243,
+    0.003
+   ],
+   "bbox_min": [
+    15.302,
+    -1.26,
+    -0.0
+   ],
+   "bbox_max": [
+    15.313,
+    -1.227,
+    0.007
+   ],
+   "cam_dist": 13.73,
+   "score": 0.0063,
+   "tris": 56,
+   "islands_in_body": 1,
+   "body_objects": [
+    "RF_TableAndChairs_Litter_0_039"
+   ],
+   "assembly": "RF_TableAndChairs_Litter_0",
+   "kind": "floating",
+   "gap_mm": null,
+   "near": null,
+   "note": "touches only unsupported",
+   "touches": [
+    "ctx_Lot_asphalt"
+   ]
+  }
+ ]
+}

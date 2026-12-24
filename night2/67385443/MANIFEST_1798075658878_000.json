@@ -1,0 +1,152 @@
+[
+{
+"path": "out/lot/table_and_chairs/build.json",
+"size": 756,
+"sha256": "c1c63d9fdc3d7d5371ff1e4da126d1264462e19214c211c6c05226e42d6ea058",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/build.log",
+"size": 435,
+"sha256": "46ccc5838449a7c071e3fe7c374dfe6970ddd494b3079edebe0bb70d20b2a228",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/built_layout.json",
+"size": 10848,
+"sha256": "a96c315c016c0bc56c9e33cdf2f629895f2062030cb7ee7b20cea264e7005f17",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/build.log",
+"size": 543,
+"sha256": "dc67edbbf8beb8a7aa01e96ef84880774acbe70475edc9941dc11260a92079d6",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/refine.log",
+"size": 5284,
+"sha256": "4f4a55850162842d13332ef6094f39e5fef6e83edde61470d3257757020c6a78",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/sheet_r1.log",
+"size": 178,
+"sha256": "e8c9534399604af72e4bacbc39948c75c6516e59ac3fb34f8908ef42adfc44b3",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/stills_r1.log",
+"size": 2603,
+"sha256": "6d61be77ced484644d6a441df03e447d744f73392b32ccd7ab32607361f4d390",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/support.log",
+"size": 714,
+"sha256": "dfc3a8a85c47e43da818230a28eea76e9ff76e05c9d0444195c86a1dab38e796",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/refine.json",
+"size": 15665,
+"sha256": "0d38d3e60941f6a83c584329521ae80906f1924fc5cd1c4510d22116228ef38d",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/refined.blend",
+"size": 26608289,
+"sha256": "e8b5e453b3dec0bdc07d18791c07eb831924bd4e2b60bc946134fafea65c3f42",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/sheet_r1.jpg",
+"size": 1172010,
+"sha256": "c413974d692edb54477245b7f38872ae66c6dd0545ca8da69e1d8d9e92c7bef9",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/shotlist.json",
+"size": 5437,
+"sha256": "f0ad01943d65707147ffdb8f591e1f5544355e759626325af7ea7515aa77a331",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Entrance.jpg",
+"size": 461603,
+"sha256": "e384099e06b51601ce8d85d41726301c4f360e7531bfc6cf162ba62426e8fb64",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Group.jpg",
+"size": 588138,
+"sha256": "86986c448cfc044cc014a219c80e90cfce8993f56e56a13d6b2d1069ab2bf49d",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 505691,
+"sha256": "51c64af12bb5cadf4872e2447620c0491358349c313073249bf809997ef1fc34",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_02_insert.jpg",
+"size": 258880,
+"sha256": "bce6c2a520a3d07e2140650684f4f048b5970c25ca2a39ec1944207542a64012",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 193125,
+"sha256": "291208da68a4f9a2dd8f58e12b3e16c4f908c15fe00aa39f5a206ca394f19eea",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_04_reveal.jpg",
+"size": 230587,
+"sha256": "4f64c689e14b7a2dcb4af87f90a9f5922ff818128b3a9d724ce15e02731ebeab",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 753887,
+"sha256": "078906b1a6ead056301305f4e54be0995f5a7163b42af9650235623a46fa7db1",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 597978,
+"sha256": "302550e964afeee3f3c83230797ed0584adcb035067afbfc16347cbbfefb9cc8",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Story_07_dutch.jpg",
+"size": 577052,
+"sha256": "d0fbbff3a8897611fafa4583162dc95429249e755116387b37878b9a699473b6",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/RF_Cam_Wide.jpg",
+"size": 490032,
+"sha256": "e1a54cde9493db670438ef2ab41aff4efc1ec6e09c816a3354fcf7982e598787",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_r1/stills.json",
+"size": 1443,
+"sha256": "57c74eaed8d33ae335237e296d2e704b4720b1598d1095627462b2d145ec310a",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/support.json",
+"size": 48673,
+"sha256": "9162a46384fe7f1ee64d34eb70ffbb1569d11d9e84a0931fb3f1a319f0b0e48d",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/table_and_chairs.ok",
+"size": 156,
+"sha256": "c1ed8e906991b87705d19f9980321cedc9d20e56ff8c440c38a2ebb76c2549c9",
+"parts": 0
+}
+]
