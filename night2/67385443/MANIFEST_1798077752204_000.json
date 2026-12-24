@@ -1,0 +1,92 @@
+[
+{
+"path": "out/lot/table_and_chairs/logs/sheet.log",
+"size": 175,
+"sha256": "5b92f37bb8f1b47af30e36d3bbb996ad09261392a196db7b043a72c4899c07ee",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/logs/stills_final.log",
+"size": 2635,
+"sha256": "8f5d05539489aa591e5deca4cb70f777b7f6b767a5b53a5f8ec84c1a56eaccc2",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/sheet.jpg",
+"size": 1172574,
+"sha256": "8f70a5ab289cce8a2aeadefbb32092f4da6c07734b97b7bafa44c35330192460",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Entrance.jpg",
+"size": 461717,
+"sha256": "dbf5fcee315c2bc3a30e2dfd8e0d9a4c14b14352e509e3b9ccbc2776372689fc",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Group.jpg",
+"size": 588298,
+"sha256": "26cf948fbe279e2706714cae2a6d63f7bbd5385425bafb9fc4d00d67ee3aadbf",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 505267,
+"sha256": "d1076c56109dd403ae5510b441d4c492282af32086e2d2c0ba18f8f62789d70a",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 259162,
+"sha256": "b31c8bc0b1674ab10c81fdc44723dd80f3c736d01002578602e8ab95ce2a8c43",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 192911,
+"sha256": "ca7e7099162521d1884a75a2ec6aa0eb3a6ab50a3fec8fa812b3aa2dbb16550d",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 230956,
+"sha256": "3efe2f9e25d77b07725990f23e15f5f75b9b26a58210d74c2c5c7d3f3265b143",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 754076,
+"sha256": "ec22bc84eba35b8ec20b0bbefce827b0d08d096e0c0e8218ff98cd20334af8e1",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 597602,
+"sha256": "1a5674b9e975bd5e20d981ac5a904cce55415be4fee34d40cfe5c1dbbe31620a",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Story_07_dutch.jpg",
+"size": 577054,
+"sha256": "f2435a77676f9737f4a03e04b2ab6c91572722060403f6e5cdc302e99899f7ce",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/RF_Cam_Wide.jpg",
+"size": 489442,
+"sha256": "bb24df877ca0851c633729da1d72ef50dee9bb8dcaeca339ee040e6ba5e147a6",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/stills_final/stills.json",
+"size": 1443,
+"sha256": "bb896a8aa0379a27d7c58180417d048bfbdf2b6724f097e9404a68b06e31ac6e",
+"parts": 0
+},
+{
+"path": "out/lot/table_and_chairs/table_and_chairs.final.ok",
+"size": 70,
+"sha256": "a58d1d232c43f7e212e37bad9ec464f3e95767845c4f1689b12bb8824dbe088a",
+"parts": 0
+}
+]
