@@ -1,0 +1,158 @@
+[
+{
+"path": "out/lot/tree_house/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/build.json",
+"size": 2082,
+"sha256": "ca6ae53f9586ea1cdecad33135351a15be83442aea90e725883681516b0524f2",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/build.log",
+"size": 424,
+"sha256": "fd54ad835a5b14dcd0e24cd8917a498cd74a758a1b46315fe7361983a6a53f34",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/built_layout.json",
+"size": 42671,
+"sha256": "b7a91eea49f240ae44359a14273035a0a90ab2a3d7a16256489a5356aff4b291",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/logs/build.log",
+"size": 512,
+"sha256": "cab70cf3ac7430e90ecd428ad6f1b4cc24170a944fdc5252782948a77fc05cff",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/logs/refine.log",
+"size": 17884,
+"sha256": "d8b19ac50a0895e57444bb0adb3c21c4a9eb8c32d9a88c88fc0488f048df3af9",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/logs/sheet_r1.log",
+"size": 172,
+"sha256": "1644bdf4dc57d88e539bed92d7e7023a900c076f19d93af9b9768cc2b2ec63a7",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/logs/stills_r1.log",
+"size": 2822,
+"sha256": "04a1d9cfa319e78790e5d8c5ac8f13b0b2d10ba0cad4fc15443b1183a91821f8",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/refine.json",
+"size": 30206,
+"sha256": "06680e39dee695282686a2e9e168546a1b638cc0c1bbefff7d0810ffd87f8896",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/refined.blend",
+"size": 168230136,
+"sha256": "84c64a2679c587bb5abdcf4db8daf073dc0b9e5d916c9bc34e7eaf1cf6ef5d8b",
+"parts": 2
+},
+{
+"path": "out/lot/tree_house/sheet_r1.jpg",
+"size": 1611325,
+"sha256": "82de6541d9ec7257570d1a046edd405c8fd883afe7cf9456e15c2384feb06293",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/shotlist.json",
+"size": 5828,
+"sha256": "fa45b4bf7f2d9cfd438228e48be0197789f0ea9c078a78282c9b4d2343702547",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Detail.jpg",
+"size": 409887,
+"sha256": "5d9f0a700fe6a846f3706f588d050a1a451b476dff994bf03a148ef4173edba1",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Entrance.jpg",
+"size": 724672,
+"sha256": "60fff254e90b1cb26cfc5fc6ec64e98f07a51d8f7081e689ff92c08ddd24554f",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Fix_BedCorner.jpg",
+"size": 356243,
+"sha256": "5137b3f98b7b3f4d3b1d8dccc2a8d964ee19cbaaaf5b261cbbe3aa0b40d20286",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Group.jpg",
+"size": 645242,
+"sha256": "a7b1fa3ae1f20a7317c2a72cfa6a94d95df6940e4d7042947b02644958d18c7c",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 744577,
+"sha256": "608a2cb6eb3204787568d0ede57ecc75ec7e3fbb24e8223313a855369ac5bd27",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_02_reveal.jpg",
+"size": 261496,
+"sha256": "1b00c1fa28e6ffb6ff998ef58213bc5632b2446f0e5adf9d1d9be335495d8661",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_04_silhouette.jpg",
+"size": 355695,
+"sha256": "7d9ab40f963db9369ecac74e1861eb91a40c5455b9970655be39d00af8104408",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 345478,
+"sha256": "ed191c778566a75ae140cbf3604d452535e7cbb6febdb6517f193c59344dd72a",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 939235,
+"sha256": "73d229f2f0f1fbd92639a1786ba902f392698f6c20246ecf5be81b46964ba19b",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Story_07_low.jpg",
+"size": 472697,
+"sha256": "fb3b76c249fcf7e46ecbfdc0a4a035b21f96bbdceb7aef47667716935ea538d9",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/RF_Cam_Wide.jpg",
+"size": 795192,
+"sha256": "e8c348ee32dd96a5fa259593176767f6067057a5be6d932ee6dbadf2b553eae7",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/stills_r1/stills.json",
+"size": 1782,
+"sha256": "e55a4a9a406f1f319b78d1d607b484cf35f2542e6679a3eb1c5719ac7d44abeb",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+},
+{
+"path": "out/lot/tree_house/tree_house.ok",
+"size": 142,
+"sha256": "ea20ff2d593f14845beac5bf7419dbb2428b11622164cebfe25ea5bda725baea",
+"parts": 0
+}
+]

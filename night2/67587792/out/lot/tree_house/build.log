@@ -1,0 +1,7 @@
+00:00.496  blend            | Read blend: "/workspace/job/src/lot/Farway-overworld-sets/blender/scenes/tree_house.blend"
+LOT_BUILD tree_house: 169 objects, 85 Art meshes, 53 COL_, 1 lights, 0 cameras, greybox False, relinked 12, packed 12, missing 0
+Info: Saved copy as "built.blend"
+LOT_BUILD saved /workspace/job/out/lot/tree_house/built.blend
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

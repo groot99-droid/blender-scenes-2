@@ -1,0 +1,833 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "tree_house",
+ "tag": "tree_house",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/tree_house/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 04:12:36",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 6178.7,
+  "measure_after": 0.7,
+  "checks": 180.3,
+  "patch": 340.5,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 6700.6
+ },
+ "tris_before": {
+  "objects": 85,
+  "tris": 23185,
+  "tris_with_instances": 23185
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 45 m of the arrival point: 23751 short grass clumps (a sward) round the arrival and the group, 5336 grass tufts, 2298 of them at the feet of hedges, trunks and posts, 158 fallen leaves under the crowns",
+   "260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+   "the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+   "1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+   "157161 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+   "beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+   "9 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 21 of the scene's 23 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 37 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 48 left: scaled, smooth or soft things)",
+   "story prop sign (note) on Step_tree_stairs_01: A child's sign: KEEP OUT. (invented) [0.0 mm into anything, 9 tries]",
+   "story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of overworld/story/tree_house.json"
+  ],
+  "kept": [
+   "53 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide",
+   "RF_Cam_Group",
+   "RF_Cam_Detail"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 85 Art meshes, 23 materials, 53 colliders from COL_ objects (5 ground, 21 standing, 6 wall, 4 edge boxes), 6 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "story devices found: ",
+   "story beat sign (insert) has no shot: insert: straight up or down x35, subject not met by the centre ray x23, in the floor x15; reveal: subject blocked x47, subject share 0.00 off x29, the print would read upside down x20; high: subject share 0.00 off x37, subject blocked x19, not high x8",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 4.3,
+   "litter": 0.1,
+   "paving": 0.0,
+   "real ground": 0.0,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 17.4,
+   "turf ring": 0.1,
+   "crowns": 0.2,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  },
+  "checks": {
+   "story_props": {
+    "sign": {
+     "label": "sign",
+     "surface": "Step_tree_stairs_01",
+     "z": 0.5,
+     "depth_mm": 0.0,
+     "tries": 9,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 1,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_reveal",
+     "RF_Cam_Story_03_leading",
+     "RF_Cam_Story_04_silhouette",
+     "RF_Cam_Story_05_low",
+     "RF_Cam_Story_06_high",
+     "RF_Cam_Story_07_low"
+    ],
+    "rf_cameras": 11,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 420,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_leading",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 376,
+  "tris": 75606,
+  "tris_with_instances": 18475694
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 5,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Detail": {
+     "miss": 0.076,
+     "objects": 17,
+     "top_object": "Tree_2_Trunk",
+     "top_share": 0.188,
+     "plane_share": 0.632,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 3.02
+    },
+    "RF_Cam_Entrance": {
+     "miss": 0.16,
+     "objects": 41,
+     "top_object": "RF_TreeHouse_Grass_Sward_1_piece",
+     "top_share": 0.104,
+     "plane_share": 0.5,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 12.02
+    },
+    "RF_Cam_Group": {
+     "miss": 0.097,
+     "objects": 22,
+     "top_object": "BigTree_Trunk",
+     "top_share": 0.167,
+     "plane_share": 0.583,
+     "thing_share": 0.167,
+     "one_plane": false,
+     "median_m": 6.5
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.16,
+     "objects": 37,
+     "top_object": "RF_TreeHouse_Grass_Sward_0",
+     "top_share": 0.118,
+     "plane_share": 0.597,
+     "thing_share": 0.035,
+     "one_plane": false,
+     "median_m": 19.4
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.146,
+     "objects": 33,
+     "top_object": "Ground_Glade",
+     "top_share": 0.076,
+     "plane_share": 0.424,
+     "thing_share": 0.056,
+     "one_plane": false,
+     "median_m": 16.17
+    }
+   }
+  },
+  "materials": {
+   "objects": 405,
+   "materials": 50,
+   "fallback_given": {
+    "count": 29,
+    "list": [
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_00",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_01",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_02",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_03",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_04",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_05",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_06",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_07",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Flakes_Fallen_08",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Sward_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Sward_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Sward_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Tufts_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Tufts_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Tufts_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_Grass_Tufts_3",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_00_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_01_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_02_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_03_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_04_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_05_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_06_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_07_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Crown_08_Flakes_Leaves",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Grass_Tufts_Ring",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Hedge_Flakes_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Hedge_Flakes_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_TreeHouse_decor_Hedge_Flakes_2",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [
+   "camera check stopped at its time limit: 5 of 11 cameras checked, the rest left as they are"
+  ],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 180.2
+  }
+ },
+ "patch": {
+  "file": "/workspace/job/refine/patches/lot/tree_house.json",
+  "ops": 53,
+  "done": 53,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Detail",
+   "RF_Cam_Entrance",
+   "RF_Cam_Fix_BedCorner",
+   "RF_Cam_Group",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_04_silhouette",
+   "RF_Cam_Story_05_low",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Story_07_low",
+   "RF_Cam_Wide"
+  ],
+  "seconds": 340.5
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 168230136,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "type": "model",
+   "title": "Book Encyclopedia Set 01",
+   "authors": "John Malcolm",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/book_encyclopedia_set_01",
+   "in_catalogue": true,
+   "files": [
+    "book_encyclopedia_set_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "painted_wooden_nightstand",
+   "type": "model",
+   "title": "Painted Wooden Nightstand",
+   "authors": "Kirill Sannikov",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/painted_wooden_nightstand",
+   "in_catalogue": true,
+   "files": [
+    "painted_wooden_nightstand_1k.gltf"
+   ]
+  },
+  {
+   "id": "treasure_chest",
+   "type": "model",
+   "title": "Treasure Chest",
+   "authors": "Rico Cilliers",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/treasure_chest",
+   "in_catalogue": true,
+   "files": [
+    "treasure_chest_1k.gltf"
+   ]
+  },
+  {
+   "id": "wicker_basket_01",
+   "type": "model",
+   "title": "Wicker Basket 01",
+   "authors": "Kuutti Siitonen",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wicker_basket_01",
+   "in_catalogue": true,
+   "files": [
+    "wicker_basket_01_1k.gltf"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [
+  {
+   "id": "behind-the-peephole/desk",
+   "section": "esc_comfy",
+   "file": "desk.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "book_encyclopedia_set_01",
+   "section": "polyhaven",
+   "file": "book_encyclopedia_set_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "dr-tox-rise/toy-crate",
+   "section": "esc_comfy",
+   "file": "toy-crate.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "endless-temple/bookshelf",
+   "section": "esc_comfy",
+   "file": "bookshelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/camp-lantern",
+   "section": "esc_comfy",
+   "file": "camp-lantern.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "missing-campsites/picnic-table",
+   "section": "esc_comfy",
+   "file": "picnic-table.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "painted_wooden_nightstand",
+   "section": "polyhaven",
+   "file": "painted_wooden_nightstand_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "people-of-the-bark/twigs-kite",
+   "section": "esc_comfy",
+   "file": "twigs-kite.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "ph/potted_plant_02",
+   "section": "library",
+   "file": "potted_plant_02.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 2
+  },
+  {
+   "id": "ph/rubber_duck_toy",
+   "section": "library",
+   "file": "rubber_duck_toy.glb",
+   "source": "Khronos glTF Blender I/O v3.3.32",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "ph/throw_pillows_01",
+   "section": "library",
+   "file": "throw_pillows_01.glb",
+   "source": "Khronos glTF Blender I/O v1.6.16",
+   "licence": "CC0 1.0, Poly Haven (polyhaven.com); bundle freely, credit pop-up per REFINE.md",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/counting-game-board",
+   "section": "esc_comfy",
+   "file": "counting-game-board.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/game-box",
+   "section": "esc_comfy",
+   "file": "game-box.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/guest-lamp",
+   "section": "esc_comfy",
+   "file": "guest-lamp.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/ladder-back-chair",
+   "section": "esc_comfy",
+   "file": "ladder-back-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/quilted-bed",
+   "section": "esc_comfy",
+   "file": "quilted-bed.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rag-rug",
+   "section": "esc_comfy",
+   "file": "rag-rug.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 2
+  },
+  {
+   "id": "stuffed-ones/rocking-chair",
+   "section": "esc_comfy",
+   "file": "rocking-chair.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/rucksack",
+   "section": "esc_comfy",
+   "file": "rucksack.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/sampler",
+   "section": "esc_comfy",
+   "file": "sampler.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/sketchbook",
+   "section": "esc_comfy",
+   "file": "sketchbook.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "stuffed-ones/toy-shelf",
+   "section": "esc_comfy",
+   "file": "toy-shelf.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  },
+  {
+   "id": "treasure_chest",
+   "section": "polyhaven",
+   "file": "treasure_chest_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wicker_basket_01",
+   "section": "polyhaven",
+   "file": "wicker_basket_01_1k.gltf",
+   "source": "Poly Haven",
+   "licence": "CC0 1.0",
+   "count": 1
+  },
+  {
+   "id": "wrymwretch/sky-watch-telescope",
+   "section": "esc_comfy",
+   "file": "sky-watch-telescope.glb",
+   "source": "ComfyUI Trellis 2 (Flux image)",
+   "licence": "owner's own",
+   "count": 1
+  }
+ ],
+ "warnings": [
+  "checks: camera check stopped at its time limit: 5 of 11 cameras checked, the rest left as they are"
+ ],
+ "log": [
+  "0s built scene: 169 objects, 23185 triangles, 0 cameras",
+  "0s note: scene read: 85 Art meshes, 23 materials, 53 colliders from COL_ objects (5 ground, 21 standing, 6 wall, 4 edge boxes), 6 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "4s changed: ground cover within 45 m of the arrival point: 23751 short grass clumps (a sward) round the arrival and the group, 5336 grass tufts, 2298 of them at the feet of hedges, trunks and posts, 158 fallen leaves under the crowns",
+  "4s changed: 260 pieces of litter (cans, paper cups, bottles, wrappers, cigarette ends, sheets of paper), drifted against hedges, fences and posts",
+  "5s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "5s changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+  "5s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "5s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "5s changed: 1 painted-steel materials of the equipment given a chipped, climbed-on paint surface (Poly Haven normal)",
+  "5s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "22s changed: 157161 privet sprigs (a twig and 14 leaves each, 200 per m2) over 5 hedges, 5 mm out of the art: the hedges are leaves, not green boxes",
+  "22s changed: beyond the edge walls: a ring of turf 30 m wide rising into low hills, and 64 pastel trees in two rows (4 variants: tapered trunk, boughs, leaf sprigs; collection instances); never reachable, named decor_",
+  "22s changed: 9 blob crowns regrown as real crowns in their own colours: boughs from the trunk and leaf sprigs (twig and 14 folded leaves, instanced) filling each blob's envelope; the blobs are in RF_replaced",
+  "22s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "22s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "22s changed: surface life spliced into 21 of the scene's 23 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "22s changed: arrises rounded on 37 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 48 left: scaled, smooth or soft things)",
+  "27s interface: found 0 devices: ",
+  "27s note: story devices found: ",
+  "35s changed: story prop sign (note) on Step_tree_stairs_01: A child's sign: KEEP OUT. (invented) [0.0 mm into anything, 9 tries]",
+  "1012s story: camera try place/establishing: 240 candidates, placed, 972.7s",
+  "1259s story: camera try board/insert: 105 candidates, none, 247.1s",
+  "1733s story: camera try board/reveal: 120 candidates, placed, 473.2s",
+  "2073s story: camera try stairs/leading: 4 candidates, placed, 37.6s",
+  "2247s story: camera try lantern/silhouette: 36 candidates, placed, 167.1s",
+  "2924s story: camera try addon/reveal: 120 candidates, none, 676.6s",
+  "3031s story: camera try addon/high: 64 candidates, none, 107.3s",
+  "3816s story: camera try addon/low: 192 candidates, placed, 784.2s",
+  "4247s story: camera try sign/insert: 105 candidates, none, 430.3s",
+  "4834s story: camera try sign/reveal: 120 candidates, none, 586.9s",
+  "5017s story: camera try sign/high: 64 candidates, none, 182.2s",
+  "5017s note: story beat sign (insert) has no shot: insert: straight up or down x35, subject not met by the centre ray x23, in the floor x15; reveal: subject blocked x47, subject share 0.00 off x29, the print would read upside down x20; high: subject share 0.00 off x37, subject blocked x19, not high x8",
+  "5547s story: camera try stones/high: 64 candidates, placed, 529.8s",
+  "6179s story: camera try stairs/low: 192 candidates, placed, 631.9s",
+  "6179s story: cameras: 7 story shots placed (budget 10, 4 kept)",
+  "6179s changed: story round: 1 lore props, 0 devices, 7 story cameras (11 RF_Cam_* in all) from 6 beats of overworld/story/tree_house.json",
+  "6179s note: no Poly Haven asset was added by this script",
+  "6179s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "6360s checks: 5 cameras looked through, 0 re-aimed, 0 left out",
+  "6360s checks: 0 images relinked, 0 missing, 29 objects given a fallback material, 0 black materials",
+  "6360s WARNING checks: camera check stopped at its time limit: 5 of 11 cameras checked, the rest left as they are",
+  "6360s patch 0 duplicate 1 copies of decor_House_Window_3: RF_Fix_InPane3_1",
+  "6360s patch 1 duplicate 1 copies of decor_House_Window_3_Frame: RF_Fix_InFrame3_1",
+  "6360s patch 2 duplicate 1 copies of decor_House_Window_4: RF_Fix_InPane4_1",
+  "6360s patch 3 duplicate 1 copies of decor_House_Window_4_Frame: RF_Fix_InFrame4_1",
+  "6360s patch 4 duplicate 1 copies of decor_House_Window_1: RF_Fix_InPane1_1",
+  "6360s patch 5 duplicate 1 copies of decor_House_Window_1_Frame: RF_Fix_InFrame1_1",
+  "6360s patch 6 duplicate 1 copies of decor_House_Window_2: RF_Fix_InPane2_1",
+  "6360s patch 7 duplicate 1 copies of decor_House_Window_2_Frame: RF_Fix_InFrame2_1",
+  "6360s patch 8 duplicate 1 copies of decor_House_Window_5: RF_Fix_InPane5_1",
+  "6360s patch 9 duplicate 1 copies of decor_House_Window_5_Frame: RF_Fix_InFrame5_1",
+  "6360s prop RF_Fix_Bed_1: 1 objects from quilted-bed.glb",
+  "6369s patch 10 add_model 1 copies of prop stuffed-ones/quilted-bed, 1.32 x 1.95 x 1.14 m: RF_Fix_Bed_1",
+  "6369s prop RF_Fix_Nightstand_1: 2 objects from painted_wooden_nightstand_1k.gltf",
+  "6375s patch 11 add_model 1 copies of prop painted_wooden_nightstand, 0.45 x 0.45 x 0.55 m: RF_Fix_Nightstand_1",
+  "6375s prop RF_Fix_BedLamp_1: 1 objects from guest-lamp.glb",
+  "6379s patch 12 add_model 1 copies of prop stuffed-ones/guest-lamp, 0.34 x 0.29 x 0.42 m: RF_Fix_BedLamp_1",
+  "6379s prop RF_Fix_ToyShelf_1: 1 objects from toy-shelf.glb",
+  "6383s patch 13 add_model 1 copies of prop stuffed-ones/toy-shelf, 1.02 x 0.38 x 1.35 m: RF_Fix_ToyShelf_1",
+  "6384s prop RF_Fix_ShelfGame_1: 1 objects from game-box.glb",
+  "6387s patch 14 add_model 1 copies of prop stuffed-ones/game-box, 0.28 x 0.20 x 0.23 m: RF_Fix_ShelfGame_1",
+  "6387s prop RF_Fix_ShelfBooks_1: 20 objects from book_encyclopedia_set_01_1k.gltf",
+  "6389s patch 15 add_model 1 copies of prop book_encyclopedia_set_01, 0.46 x 0.14 x 0.20 m: RF_Fix_ShelfBooks_1",
+  "6389s prop RF_Fix_ShelfDuck_1: 1 objects from rubber_duck_toy.glb",
+  "6391s patch 16 add_model 1 copies of library ph/rubber_duck_toy, 0.18 x 0.20 x 0.16 m: RF_Fix_ShelfDuck_1",
+  "6391s prop RF_Fix_Kite_1: 1 objects from twigs-kite.glb",
+  "6391s patch 17 add_model 1 copies of prop people-of-the-bark/twigs-kite, 0.60 x 0.16 x 0.85 m: RF_Fix_Kite_1",
+  "6391s prop RF_Fix_ToyCrate_1: 1 objects from toy-crate.glb",
+  "6393s patch 18 add_model 1 copies of prop dr-tox-rise/toy-crate, 0.74 x 0.62 x 0.36 m: RF_Fix_ToyCrate_1",
+  "6393s prop RF_Fix_Rug_1: 1 objects from rag-rug.glb",
+  "6395s patch 19 add_model 2 copies of prop stuffed-ones/rag-rug, 1.84 x 1.78 x 0.16 m: RF_Fix_Rug_1, RF_Fix_Rug_2",
+  "6397s patch 20 drop 2 of 2 objects stand: RF_Fix_Rug_1, RF_Fix_Rug_2",
+  "6397s prop RF_Fix_Rucksack_1: 1 objects from rucksack.glb",
+  "6398s patch 21 add_model 1 copies of prop stuffed-ones/rucksack, 0.47 x 0.51 x 0.45 m: RF_Fix_Rucksack_1",
+  "6399s prop RF_Fix_Chest_1: 5 objects from treasure_chest_1k.gltf",
+  "6409s patch 22 add_model 1 copies of prop treasure_chest, 0.52 x 0.95 x 0.61 m: RF_Fix_Chest_1",
+  "6409s prop RF_Fix_Desk_1: 1 objects from desk.glb",
+  "6413s patch 23 add_model 1 copies of prop behind-the-peephole/desk, 1.16 x 0.78 x 0.74 m: RF_Fix_Desk_1",
+  "6413s prop RF_Fix_Chair_1: 1 objects from ladder-back-chair.glb",
+  "6417s patch 24 add_model 1 copies of prop stuffed-ones/ladder-back-chair, 0.55 x 0.51 x 0.90 m: RF_Fix_Chair_1",
+  "6418s prop RF_Fix_DeskLantern_1: 1 objects from camp-lantern.glb",
+  "6419s patch 25 add_model 1 copies of prop missing-campsites/camp-lantern, 0.21 x 0.21 x 0.30 m: RF_Fix_DeskLantern_1",
+  "6419s prop RF_Fix_Sketchbook_1: 1 objects from sketchbook.glb",
+  "6421s patch 26 add_model 1 copies of prop stuffed-ones/sketchbook, 0.27 x 0.33 x 0.06 m: RF_Fix_Sketchbook_1",
+  "6421s prop RF_Fix_Books_1: 1 objects from bookshelf.glb",
+  "6424s patch 27 add_model 1 copies of prop endless-temple/bookshelf, 1.31 x 0.52 x 1.80 m: RF_Fix_Books_1",
+  "6424s prop RF_Fix_Cushions_1: 2 objects from throw_pillows_01.glb",
+  "6425s patch 28 add_model 1 copies of library ph/throw_pillows_01, 1.10 x 0.68 x 0.48 m: RF_Fix_Cushions_1",
+  "6426s prop RF_Fix_GameBoard_1: 1 objects from counting-game-board.glb",
+  "6427s patch 29 add_model 1 copies of prop stuffed-ones/counting-game-board, 0.60 x 0.60 x 0.05 m: RF_Fix_GameBoard_1",
+  "6429s patch 30 add_model 1 copies of prop stuffed-ones/game-box, 0.46 x 0.42 x 0.31 m: RF_Fix_GameBox_1",
+  "6430s prop RF_Fix_Sampler_1: 1 objects from sampler.glb",
+  "6430s patch 31 add_model 1 copies of prop stuffed-ones/sampler, 0.06 x 0.61 x 0.55 m: RF_Fix_Sampler_1",
+  "6430s patch 32 light_add RF_Fix_Light_WinNW AREA 38",
+  "6430s patch 33 light_add RF_Fix_Light_WinNE AREA 38",
+  "6430s patch 34 light_add RF_Fix_Light_WinSW AREA 38",
+  "6430s patch 35 light_add RF_Fix_Light_WinSE AREA 38",
+  "6430s patch 36 light_add RF_Fix_Light_WinW AREA 30",
+  "6430s patch 37 light_add RF_Fix_Light_Lantern POINT 12",
+  "6430s patch 38 light_add RF_Fix_Light_BedLamp POINT 7",
+  "6430s patch 39 light_add RF_Fix_Light_East POINT 16",
+  "6430s patch 40 light_add RF_Fix_Light_Desk POINT 7",
+  "6430s prop RF_Fix_Telescope_1: 1 objects from sky-watch-telescope.glb",
+  "6435s patch 41 add_model 1 copies of prop wrymwretch/sky-watch-telescope, 1.48 x 1.43 x 1.50 m: RF_Fix_Telescope_1",
+  "6435s prop RF_Fix_Rocker_1: 1 objects from rocking-chair.glb",
+  "6448s patch 42 add_model 1 copies of prop stuffed-ones/rocking-chair, 0.91 x 0.76 x 1.00 m: RF_Fix_Rocker_1",
+  "6448s prop RF_Fix_PorchPlant_1: 3 objects from potted_plant_02.glb",
+  "6477s patch 43 add_model 2 copies of library ph/potted_plant_02, 0.84 x 0.80 x 0.80 m: RF_Fix_PorchPlant_1, RF_Fix_PorchPlant_2",
+  "6477s prop RF_Fix_Picnic_1: 1 objects from picnic-table.glb",
+  "6477s patch 44 add_model 1 copies of prop missing-campsites/picnic-table, 2.32 x 2.09 x 0.83 m: RF_Fix_Picnic_1",
+  "6478s prop RF_Fix_Basket_1: 1 objects from wicker_basket_01_1k.gltf",
+  "6479s patch 45 add_model 1 copies of prop wicker_basket_01, 0.50 x 0.48 x 0.12 m: RF_Fix_Basket_1",
+  "6508s patch 46 camera_pose RF_Cam_Group: position 1 of 3 accepted",
+  "6540s patch 47 camera_pose RF_Cam_Detail: position 1 of 3 accepted",
+  "6584s patch 48 camera_pose RF_Cam_Story_02_reveal: position 1 of 3 accepted",
+  "6620s patch 49 camera_pose RF_Cam_Story_04_silhouette: position 1 of 3 accepted",
+  "6620s patch 50 camera_skip RF_Cam_Story_03_leading: stairs seen from behind: loose blocks without stringers",
+  "6660s patch 51 camera_pose RF_Cam_Story_05_low: position 1 of 3 accepted",
+  "6700s patch 52 camera_add RF_Cam_Fix_BedCorner: position 1 of 3 accepted",
+  "6700s patch tree_house.json: 53 of 53 ops done, 0 failed",
+  "6701s saved refined.blend: 23185 -> 75606 triangles, 420 objects added"
+ ]
+}
