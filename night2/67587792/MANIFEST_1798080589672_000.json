@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/village_east_hills/logs/sheet.log",
+"size": 177,
+"sha256": "ff03e818792340f408ace55b0f793efee8e1c5a03506e0f0fd6d70b586ad3070",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/logs/stills_final.log",
+"size": 2635,
+"sha256": "02511f266ed765744e53fd29e1b92b63e0644602026e2e8ef64f014368014f08",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/sheet.jpg",
+"size": 1377480,
+"sha256": "c77b4534406b4a254e5741f2c7f0dfabe14bd33f7eaea54ee5cc6f651fb4c022",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/HM_StillCam.jpg",
+"size": 430765,
+"sha256": "68cd34bd6308b90ad0a29e92f557c699d86403b91bcdc51e4245caf5371dc17b",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Detail.jpg",
+"size": 682883,
+"sha256": "e6633aea47c039620a440ae6d9ae7472292a6cfedebf483d0250a575070ac54a",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Entrance.jpg",
+"size": 556587,
+"sha256": "f92ec6f5999ac2a0ed693c4f1becced55783c55cf607abfa0794d58e778632e0",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Group.jpg",
+"size": 466852,
+"sha256": "ac00022d726cc18acc4b8b718b9966779ab057dad9ac4278520f655edbb186fa",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 604569,
+"sha256": "7e500d7cdbfed7793fcbe61ed109e8b2ae8ab417d9697602eb7309de02476749",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 287114,
+"sha256": "6fbc523872e653bde744989d85e7bd8f6a9e8f20e4d2209f6701acbbc0c98a0d",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Story_03_silhouette.jpg",
+"size": 475130,
+"sha256": "b646a38ddac4796adddbb282da692f056f11645e4bee69e1efdd5218f79a7f1c",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 546472,
+"sha256": "ef03e8f37c20c9ab7d475459f8c80a9b979573b2d71cc0b0075cd45b102e6ba3",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Story_05_ots.jpg",
+"size": 487376,
+"sha256": "ad10aa0d5d5f7c220bc730bc34866140636d2671561319640dc07d1f2f51c5ec",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/RF_Cam_Wide.jpg",
+"size": 448996,
+"sha256": "3ffc676827fd8763537fb6aa4ac2355b0e71caa994b11f37e95b2088d04b171f",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/stills_final/stills.json",
+"size": 1431,
+"sha256": "968ad58c9d4d7499e2db9e27693d868d5c4822af167b25fbd82d93311f8090a9",
+"parts": 0
+},
+{
+"path": "out/wdi/village_east_hills/village_east_hills.final.ok",
+"size": 70,
+"sha256": "a5c15f59091d96eec03348d53e38be890561c376b20001b3d9dcf712d24f4822",
+"parts": 0
+}
+]
