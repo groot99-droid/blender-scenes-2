@@ -1,0 +1,205 @@
+{
+ "scene": "under_north",
+ "kept": [
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: the place round road.",
+   "lens_mm": 18.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    1.353,
+    67.266,
+    -9.968
+   ],
+   "look_at": [
+    0.0,
+    64.0,
+    -11.5
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out. (aimed at the beat's own subject)",
+   "subject": "the place",
+   "subject_box": [
+    [
+     -1.5,
+     62.5,
+     -12.5
+    ],
+    [
+     1.5,
+     65.5,
+     -10.5
+    ]
+   ],
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.0,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 1.26
+   },
+   "score": 4.0,
+   "candidates": 99,
+   "status": "placed (aimed)",
+   "lit_share": 0.4
+  },
+  {
+   "camera": "RF_Cam_Story_02_leading",
+   "kind": "leading",
+   "beat": "road",
+   "what": "The North Road running on.",
+   "lens_mm": 20.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -1.435,
+    57.304,
+    -11.728
+   ],
+   "look_at": [
+    0.0,
+    64.0,
+    -11.5
+   ],
+   "roll_deg": 0.0,
+   "why": "Leading lines: the corridor draws the eye to its end. (aimed at the beat's own subject)",
+   "subject": "road",
+   "subject_box": [
+    [
+     -2.0,
+     62.0,
+     -13.5
+    ],
+    [
+     2.0,
+     66.0,
+     -9.5
+    ]
+   ],
+   "frame_share": 0.392,
+   "checks": {
+    "vis": 0.86,
+    "share": 0.392,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 1.55
+   },
+   "score": 3.57,
+   "candidates": 24,
+   "status": "placed (aimed)",
+   "lit_share": 0.8
+  },
+  {
+   "camera": "RF_Cam_Story_03_low",
+   "kind": "low",
+   "beat": "organ",
+   "what": "The Organ.",
+   "lens_mm": 18.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    -10.5,
+    54.375,
+    -13.075
+   ],
+   "look_at": [
+    -15.5,
+    57.5,
+    -12.0
+   ],
+   "roll_deg": 0.0,
+   "why": "Low angle: the subject looms; menace and scale. (aimed at the beat's own subject)",
+   "subject": "organ",
+   "subject_box": [
+    [
+     -18.0,
+     55.0,
+     -14.5
+    ],
+    [
+     -13.0,
+     60.0,
+     -9.5
+    ]
+   ],
+   "frame_share": 0.634,
+   "checks": {
+    "vis": 0.86,
+    "share": 0.634,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 0.5
+   },
+   "score": 3.41,
+   "candidates": 71,
+   "status": "placed (aimed)",
+   "lit_share": 0.4
+  },
+  {
+   "camera": "RF_Cam_Story_04_ots",
+   "kind": "ots",
+   "beat": "arch",
+   "what": "The Dry Arch: a crawl in cave earth.",
+   "lens_mm": 32.0,
+   "fstop": 2.8,
+   "focus_m": 3.725,
+   "location": [
+    7.5,
+    102.6,
+    -7.675
+   ],
+   "look_at": [
+    11.0,
+    102.0,
+    -8.8
+   ],
+   "roll_deg": 0.0,
+   "why": "Over the shoulder toward the way on: anticipation of what comes through. (aimed at the beat's own subject)",
+   "subject": "arch",
+   "subject_box": [
+    [
+     10.2,
+     101.2,
+     -9.6
+    ],
+    [
+     11.8,
+     102.8,
+     -8.0
+    ]
+   ],
+   "frame_share": 0.447,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.447,
+    "foreground": 0.07,
+    "sky": 0.0,
+    "near": 1.55
+   },
+   "score": 2.79,
+   "candidates": 44,
+   "status": "placed (aimed)",
+   "lit_share": 0.73
+  },
+  {
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first thing a visitor sees of under_north.",
+   "status": "storycam: not placed: against or inside geometry x4, outside the set x2, a dark frame x2",
+   "candidates": 12
+  }
+ ],
+ "kickers": [],
+ "total_rf_cameras": 8
+}

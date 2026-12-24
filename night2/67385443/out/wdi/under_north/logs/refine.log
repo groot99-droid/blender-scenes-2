@@ -1,0 +1,41 @@
+00:00.957  blend            | Read blend: "/workspace/job/out/wdi/under_north/built.blend"
+[rf    0s] built scene: 65 objects, 537712 triangles, 0 cameras
+[rf    0s] shell steps: 64% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    4s] step ok: smooth shell
+[rf    6s] section north (flowstone): 32 shell chunks, 35 solid objects, 4 spawns, 3 portals, 3 traverse zones, 0 mouths
+[rf    6s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    6s] ph_texture rock_face_03: ao, arm, diff, disp, nor_gl, rough
+[rf    6s] ph_texture rocks_ground_02: ao, arm, diff, disp, nor_gl, rough
+[rf   11s] step ok: cave materials
+[rf   11s] formation object um_north_form_rock_flowstone: 283 pieces
+[rf   12s] um_north_form_rock_flowstone: 816 vertices of flat pools turned to still water
+[rf   13s] formation object um_north_form_speleothem_flowstone: 899 pieces
+[rf   21s] um_north_form_speleothem_flowstone: 517 vertices of flat pools turned to still water
+[rf   23s] step ok: formations
+[rf   23s] step ok: rubble
+[rf   23s] step ok: straws
+[rf   23s] step ok: drift timber
+[rf   23s] note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)
+[rf   23s] step ok: leftovers
+[rf   23s] step ok: lamps
+[rf   23s] step ok: project lights
+[rf   28s] step ok: cameras
+[rf   32s] step ok: displacement
+[rf   32s] interface: found 0 devices: 
+[rf   39s] storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_leading, RF_Cam_StoryW_02_low, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_establishing, RF_Cam_Wide)
+[rf   39s] storycam: set 42.6 x 127.1 x 17.5 m, exterior, floor -16.45; 0 doors, 4 entries, 0 lights, 5 lamps, 0 mirrors
+[rf   40s] storycam: placed 0 of 1 shots (664 rays)
+[rf   40s] note: story: not placed: stub (lost)
+[rf   40s] step ok: story
+[rf   40s] step ok: haze
+[rf   41s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf   41s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 10 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   42s] saved refined.blend: 537712 -> 1236131 triangles, 60 objects added
+[rf   42s] REFINE OK under_north in 42s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
