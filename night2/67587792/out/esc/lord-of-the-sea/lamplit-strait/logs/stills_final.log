@@ -1,0 +1,37 @@
+00:01.013  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/refined.blend"
+00:02.613  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.282  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+00:46.937  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 44s
+00:48.703  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+01:31.718  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 45s
+01:34.096  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+02:15.662  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Fix_StairTop.jpg'
+RENDERED RF_Cam_Fix_StairTop in 44s
+02:17.854  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+03:09.496  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 54s
+03:12.357  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+04:04.622  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 55s
+04:07.306  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+05:13.845  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 69s
+05:15.904  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+06:11.774  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 58s
+06:14.603  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+06:58.764  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 47s
+07:01.660  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+07:40.606  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 42s
+07:42.984  render           | Saved: '/tmp/cat_probe_h2p9xdra/probe.jpg'
+08:28.370  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final/s-lamplit-strait.jpg'
+RENDERED s-lamplit-strait in 48s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/lamplit-strait/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

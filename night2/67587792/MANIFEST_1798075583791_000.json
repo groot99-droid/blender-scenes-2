@@ -1,0 +1,92 @@
+[
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/lamplit-strait.final.ok",
+"size": 70,
+"sha256": "bf8f9ee5377aef1502b6b60712654d52c2aa8581e970361534662bd8f5a5f849",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/logs/sheet.log",
+"size": 189,
+"sha256": "d93eee2ea6fef3828950f23ab8590639a28d381810019c03cb618180fac99a9d",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/logs/stills_final.log",
+"size": 2754,
+"sha256": "cb6f820bf600b1af2b7f5ae50f1237839dd64a10707f809ae6710f301d71a2ce",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/sheet.jpg",
+"size": 1209021,
+"sha256": "5a19c1d9a96366d9ea21d62f36a77aaede226fc2b48f62c65b291f00d9c57748",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Detail.jpg",
+"size": 677144,
+"sha256": "25ff506bcf9c70731432c95f206d8765d01ee2fb5ccf8c340e87578bb3a64e0b",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Entrance.jpg",
+"size": 652288,
+"sha256": "ae2f240462952a5ec6e802f29a6610ddc59e2d2806a4afceee09bd4a41e31133",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Fix_StairTop.jpg",
+"size": 424500,
+"sha256": "850fa7cd773a970def85e1336c8985867b67a0804586dffd4d9b1f9ad3ac11cc",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Group.jpg",
+"size": 594306,
+"sha256": "7865a3a843fed8737e990b2b16664a08e6f2c64c65e14fc8f30225d0fbf2d07b",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_01_low.jpg",
+"size": 366045,
+"sha256": "cc65dd9bef891a72066aca6ce0481986b683a834627addca58bf6788f43087c0",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 349401,
+"sha256": "2cde076124e996e7e9a92fd7172d4e6bc6ad386311907fbcb41eabc465e17e76",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 267876,
+"sha256": "c70ab5fc610f07497844e05ea30c10361d3d26712ad140492dff81bbf9595ef3",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 493704,
+"sha256": "99f087bdd1feaff564c5eee48c8669722d144886bfe9b42f2ee1d87e83da1475",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/RF_Cam_Wide.jpg",
+"size": 330370,
+"sha256": "8e8a30073f06048f9dd04e4b1bd32cf511b089bd6e84b5d78188b92d0a7affee",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/s-lamplit-strait.jpg",
+"size": 462979,
+"sha256": "70a8f3e2d5bcf4fb7a40c89113c57b7140b6a9702f598b544900df9c12bd68b4",
+"parts": 0
+},
+{
+"path": "out/esc/lord-of-the-sea/lamplit-strait/stills_final/stills.json",
+"size": 1424,
+"sha256": "ba0741bed1760da58838b1c29d8ed40483235a46cb7d0c7225f59e8732f0238e",
+"parts": 0
+}
+]
