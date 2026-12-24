@@ -1,0 +1,80 @@
+[
+{
+"path": "out/wdi/under_ice/logs/sheet.log",
+"size": 167,
+"sha256": "76b28568ff4fc7fc22530a027b9fd84da6c660760cab32c5783bdd424d21effb",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/logs/stills_final.log",
+"size": 2263,
+"sha256": "47d10b5ddc715c2d513d7c30c35289f2bbd6269a4978853dcaf90fdcc32d0965",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/sheet.jpg",
+"size": 1197047,
+"sha256": "69c3f815e0825d1731641bb23c7fc8fce5e020ac63a76db5adc0adaf9f58a166",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Detail.jpg",
+"size": 591827,
+"sha256": "9e08e3e7ef7bf48628dccc3f66b3030220432088aad98be3f915c6c324dc8051",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Entrance.jpg",
+"size": 670290,
+"sha256": "9fac1debfc6a7b6c8b96e905104b715336852c07418c642b4688b66d9a125695",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Fix_Ledge.jpg",
+"size": 581878,
+"sha256": "fca975b03e616ef738f8c0bae61c172f278a42203326686a32a0c45452ba9c3d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Fix_Rift.jpg",
+"size": 594656,
+"sha256": "e5c74f3128e9adea042e00c44969823b5d6fa60a213f4b99c882cc5ccd26e2fd",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Fix_Stores.jpg",
+"size": 560161,
+"sha256": "e8020518efb738c5fb500af43ffac87fe9df3359e259bcffd568b0da3ab84207",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Group.jpg",
+"size": 676928,
+"sha256": "973b306ccafcbb6cde99da8dd88aab0f556006007f6f1173daf5be62f6a15e3d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Story_02_ots.jpg",
+"size": 499925,
+"sha256": "b89ef4fe0cd5bcfa88b41ee94ea1e0a5451b7bb169e95cfd3c59dfb208c6f3d5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/RF_Cam_Wide.jpg",
+"size": 552169,
+"sha256": "d70b4748cddc0e07b9f0322b89703b4752284cf64d1041b5e8c3844c9ef714c6",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/stills_final/stills.json",
+"size": 1552,
+"sha256": "9369c40a4b5381835adea7fbae1644c3524ab7b143fbfcaaae2e2fb1363378f7",
+"parts": 0
+},
+{
+"path": "out/wdi/under_ice/under_ice.final.ok",
+"size": 69,
+"sha256": "14e084554128c3e0ea509a0823e05f1cdb6c97f1bd5f85c306f069c42b292733",
+"parts": 0
+}
+]
