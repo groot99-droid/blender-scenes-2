@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/pal_saltflats/logs/sheet.log",
+"size": 171,
+"sha256": "6926d65d56ca037fd889b5d9d474330f98db382f9bf2295259c9c70970834a54",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/logs/stills_final.log",
+"size": 2549,
+"sha256": "4a336d3b40c3093282b526a7cc88098dd3bc067f7e76ea5ff13f38c709417544",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/pal_saltflats.final.ok",
+"size": 69,
+"sha256": "c6497ea0ca78098869551158ee176ff56a66161f7837ce0454d2dd994af245ca",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/sheet.jpg",
+"size": 744253,
+"sha256": "e5970a0ac37b56a86cb5d77bbc74d2e06d71d90c0975e02b26292d4f2107a1aa",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Fix_Hut.jpg",
+"size": 271671,
+"sha256": "921c34d56c120e206dc7f4ab388266b0b5d6886e410262581a2b70d17995a22a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_01_last_of_the_light.jpg",
+"size": 234029,
+"sha256": "deb9c26ab04ffa4e5f54da1f2cb2097c6196638569f5e79d9ed4e05420cb454c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_02_her_husband_s_rake.jpg",
+"size": 519980,
+"sha256": "e719ce60bcea31a0664237c0015ca0f1a6aa0bd94f2d38180495c41f127d760c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_03_brine.jpg",
+"size": 227760,
+"sha256": "46900f6ec8aef2a93447fd8decd4925bd192beae47c3b9fe817cf76c6652eb4d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_04_the_tide_pools.jpg",
+"size": 255890,
+"sha256": "919a2c491d151b82a38123423982466424c7b9ceada9dd267e2bf5db5865f75b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_05_kelp_trails.jpg",
+"size": 214688,
+"sha256": "642c4e1c266aadc9333d102393d3d0145f3d9afe4124816a7132ce082bd5b232",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_06_two_sets_or_one.jpg",
+"size": 311981,
+"sha256": "7bfd2e0c7a46e8af67339ab5a9d00e1f9f9ea5c9ed319a3811468ba36915ba97",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_07_the_shuttered_lantern.jpg",
+"size": 325403,
+"sha256": "823f99c9904e4269c341474cb8ffef9620302aee0c23c7950c07181ad68ea9b7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/RF_Cam_Story_08_edge_of_the_beam.jpg",
+"size": 198414,
+"sha256": "04107bdbfc17411b5ea60d685b0d3fbc20f49a297617a56eea07b3b6ee63a8b1",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_saltflats/stills_final/stills.json",
+"size": 1391,
+"sha256": "88ca062d893a6bbeccc3694d6198d9153fe2995380cef77055d32f5e0f168c56",
+"parts": 0
+}
+]

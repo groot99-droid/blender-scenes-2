@@ -1,0 +1,68 @@
+{
+ "cameras": {
+  "RF_Cam_Fix_Hut": {
+   "mean_luma": 0.3022,
+   "dark_share": 0.0421,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_last_of_the_light": {
+   "mean_luma": 0.2986,
+   "dark_share": 0.0013,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_her_husband_s_rake": {
+   "mean_luma": 0.2608,
+   "dark_share": 0.0405,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_brine": {
+   "mean_luma": 0.2753,
+   "dark_share": 0.0052,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_the_tide_pools": {
+   "mean_luma": 0.2432,
+   "dark_share": 0.0243,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_kelp_trails": {
+   "mean_luma": 0.4541,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_two_sets_or_one": {
+   "mean_luma": 0.1508,
+   "dark_share": 0.0458,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_the_shuttered_lantern": {
+   "mean_luma": 0.2411,
+   "dark_share": 0.0059,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_edge_of_the_beam": {
+   "mean_luma": 0.3207,
+   "dark_share": 0.0019,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  }
+ },
+ "warnings": []
+}
