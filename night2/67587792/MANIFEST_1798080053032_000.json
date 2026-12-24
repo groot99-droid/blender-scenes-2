@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/bp_woods/bp_woods.final.ok",
+"size": 70,
+"sha256": "43085d7afc5ff4114d84b6a6c799acc9d4e912e434f1e912ee10f89e92bc49f0",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/logs/sheet.log",
+"size": 167,
+"sha256": "441348492a86bb0a3249472f9d3b0ab16b4ba8a2a64298d071e5b4ccfcf735e2",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/logs/stills_final.log",
+"size": 2789,
+"sha256": "47f3f68452ce8d7e5e59d2cb3b03b27459577c9995a392225ed8ef807c4bb1ed",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/sheet.jpg",
+"size": 2037502,
+"sha256": "6812fc93306c53e9c336a3c6d172529c10968c1732b1a591420accbd6acb23d0",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/BP_Cam_Bpwoods_Overview.jpg",
+"size": 986288,
+"sha256": "28183fd9820fa2114055eeba44ad6c82d2875760231cb392faf3b7bd48528825",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_ChuteHead.jpg",
+"size": 943888,
+"sha256": "2000d12de36e117c3ab7631c2b95185c71f04f777576a79482bb8a962e4073cd",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_FellingSlope.jpg",
+"size": 760560,
+"sha256": "a59a4fb2b51744b92a60b4848dbf0f4bbf77e373fbb94b7983328246c195994b",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_Ford.jpg",
+"size": 651365,
+"sha256": "aa5b86d81c0602dbd74c5a837d2568b064c059bddc2efca87cfa4982b6f466f6",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_HollowPine.jpg",
+"size": 720508,
+"sha256": "eed101332418303f64e38559427d7f88a74f2f83e3938d0fea1672f7760393bf",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_KilnFire.jpg",
+"size": 478005,
+"sha256": "c2e68296639d2012cd9d81dd497ae9761986516a1daa0786b85e91ec10f2de50",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_Kilns.jpg",
+"size": 565655,
+"sha256": "31f1335f1dfc55775f3f753cc59cd4c7ada142c6fdd029ea54d32f68fc2669f5",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_OldAdit.jpg",
+"size": 695171,
+"sha256": "3d7033f17a6da12b39f6a292b18ba58928e8add75bc6cd706e4d27f4a3896abb",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_SkidRoad.jpg",
+"size": 794635,
+"sha256": "419e267b0c326d0f0bc226e014f70d4a3fb05df53d7dc8bcf99d13f1ce8b0002",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_VentMouth.jpg",
+"size": 748619,
+"sha256": "7e127bfdbdb3beecedb29a7c94f5dba94ce6ce7388ad16f6302386b469b52386",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/RF_Cam_Wide.jpg",
+"size": 803483,
+"sha256": "f1553642f1f05772756af60657bfa189c64559179a8b93b69710c054e7c226c5",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_woods/stills_final/stills.json",
+"size": 1762,
+"sha256": "aa718c692ffc87822432806826febae01102c05e7ec228a4265a2b41162a4d3b",
+"parts": 0
+}
+]

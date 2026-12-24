@@ -1,0 +1,89 @@
+{
+ "cameras": {
+  "BP_Cam_Bpwoods_Overview": {
+   "mean_luma": 0.1361,
+   "dark_share": 0.1824,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_ChuteHead": {
+   "mean_luma": 0.1879,
+   "dark_share": 0.3036,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_FellingSlope": {
+   "mean_luma": 0.1881,
+   "dark_share": 0.312,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Ford": {
+   "mean_luma": 0.1902,
+   "dark_share": 0.2147,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_HollowPine": {
+   "mean_luma": 0.134,
+   "dark_share": 0.378,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_KilnFire": {
+   "mean_luma": 0.3085,
+   "dark_share": 0.0365,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Kilns": {
+   "mean_luma": 0.2345,
+   "dark_share": 0.1597,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_OldAdit": {
+   "mean_luma": 0.1805,
+   "dark_share": 0.1463,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_SkidRoad": {
+   "mean_luma": 0.1901,
+   "dark_share": 0.2361,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_VentMouth": {
+   "mean_luma": 0.1799,
+   "dark_share": 0.1572,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1889,
+   "dark_share": 0.3102,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_AxeInStump": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: close-up of the axe hovering over the stump; FellingSlope shows the same stump"
+  }
+ },
+ "warnings": []
+}
