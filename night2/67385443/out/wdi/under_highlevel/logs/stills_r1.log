@@ -1,0 +1,20 @@
+00:01.518  blend            | Read blend: "/workspace/job/out/wdi/under_highlevel/refined.blend"
+00:04.951  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:21.462  render           | Saved: '/tmp/cat_probe_jpih9k6c/probe.jpg'
+00:22.661  render           | Saved: '/tmp/cat_probe_jpih9k6c/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+WARNING RF_Cam_Group: still dark (mean 0.000) with +0.00 EV, limit 3
+00:48.320  render           | Saved: '/workspace/job/out/wdi/under_highlevel/stills_r1/RF_Cam_Group.jpg'
+WARNING RF_Cam_Group: black frame, try 3 of 3
+SKIPPED RF_Cam_Group: black frame after 3 tries
+00:50.370  render           | Saved: '/tmp/cat_probe_jpih9k6c/probe.jpg'
+00:51.934  render           | Saved: '/tmp/cat_probe_jpih9k6c/probe.jpg'
+EXPOSURE RF_Cam_Story_01_establishing: mean 0.000, +3.00 EV gives 0.000
+WARNING RF_Cam_Story_01_establishing: still dark (mean 0.000) with +3.00 EV, limit 3
+01:36.322  render           | Saved: '/workspace/job/out/wdi/under_highlevel/stills_r1/RF_Cam_Story_01_establishing.jpg'
+WARNING RF_Cam_Story_01_establishing: black frame, try 3 of 3
+SKIPPED RF_Cam_Story_01_establishing: black frame after 3 tries
+CAT DONE /workspace/job/out/wdi/under_highlevel/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

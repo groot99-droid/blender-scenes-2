@@ -1,0 +1,63 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.224,
+   "dark_share": 0.1376,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.1373,
+   "dark_share": 0.143,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_leading": {
+   "mean_luma": 0.1905,
+   "dark_share": 0.0977,
+   "exposure_added": 2.09,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_ots": {
+   "mean_luma": 0.1693,
+   "dark_share": 0.0681,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.2439,
+   "dark_share": 0.2072,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "black frame after 3 tries"
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "black frame after 3 tries"
+  }
+ },
+ "warnings": [
+  "RF_Cam_Group: still dark (mean 0.000) with +0.00 EV, limit 3",
+  "RF_Cam_Group: black frame, try 1 of 3",
+  "RF_Cam_Story_01_establishing: still dark (mean 0.000) with +3.00 EV, limit 3",
+  "RF_Cam_Story_01_establishing: black frame, try 1 of 3",
+  "RF_Cam_Group: black frame, try 2 of 3",
+  "RF_Cam_Story_01_establishing: black frame, try 2 of 3",
+  "RF_Cam_Group: black frame, try 3 of 3",
+  "RF_Cam_Story_01_establishing: black frame, try 3 of 3"
+ ]
+}

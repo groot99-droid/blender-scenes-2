@@ -1,0 +1,224 @@
+{
+ "scene": "under_highlevel",
+ "kept": [
+  "RF_Cam_Detail",
+  "RF_Cam_Entrance",
+  "RF_Cam_Group",
+  "RF_Cam_Wide"
+ ],
+ "story": [
+  {
+   "camera": "RF_Cam_Story_01_establishing",
+   "kind": "establishing",
+   "beat": "place",
+   "what": "Where we are: the place round grate.",
+   "lens_mm": 18.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    42.923,
+    98.385,
+    -6.865
+   ],
+   "look_at": [
+    46.0,
+    98.0,
+    -3.5
+   ],
+   "roll_deg": 0.0,
+   "why": "Establishing: wide and a little high, the geography of the place and its ways out. (aimed at the beat's own subject)",
+   "subject": "the place",
+   "subject_box": [
+    [
+     44.5,
+     96.5,
+     -4.5
+    ],
+    [
+     47.5,
+     99.5,
+     -2.5
+    ]
+   ],
+   "frame_share": 0.0,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.0,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 1.55
+   },
+   "score": 4.0,
+   "candidates": 89,
+   "status": "placed (aimed)",
+   "lit_share": 0.0
+  },
+  {
+   "camera": "RF_Cam_Story_02_leading",
+   "kind": "leading",
+   "beat": "tube",
+   "what": "The High Level running east.",
+   "lens_mm": 24.0,
+   "fstop": null,
+   "focus_m": null,
+   "location": [
+    82.8,
+    84.0,
+    -4.273
+   ],
+   "look_at": [
+    88.0,
+    84.0,
+    -6.3
+   ],
+   "roll_deg": 0.0,
+   "why": "Leading lines: the corridor draws the eye to its end. (aimed at the beat's own subject)",
+   "subject": "tube",
+   "subject_box": [
+    [
+     84.0,
+     82.0,
+     -6.5
+    ],
+    [
+     88.0,
+     86.0,
+     -2.5
+    ]
+   ],
+   "frame_share": 1.0,
+   "checks": {
+    "vis": 0.86,
+    "share": 1.0,
+    "foreground": 0.0,
+    "sky": 0.0,
+    "near": 0.52
+   },
+   "score": 3.57,
+   "candidates": 42,
+   "status": "placed (aimed)",
+   "lit_share": 0.07
+  },
+  {
+   "camera": "RF_Cam_Story_03_ots",
+   "kind": "ots",
+   "beat": "slot",
+   "what": "The Moonmilk Slot.",
+   "lens_mm": 32.0,
+   "fstop": 2.8,
+   "focus_m": 6.236,
+   "location": [
+    173.647,
+    51.412,
+    6.426
+   ],
+   "look_at": [
+    178.5,
+    47.5,
+    6.6
+   ],
+   "roll_deg": 0.0,
+   "why": "Over the shoulder toward the way on: anticipation of what comes through. (aimed at the beat's own subject)",
+   "subject": "slot",
+   "subject_box": [
+    [
+     177.7,
+     46.7,
+     5.8
+    ],
+    [
+     179.3,
+     48.3,
+     7.4
+    ]
+   ],
+   "frame_share": 0.159,
+   "checks": {
+    "vis": 1.0,
+    "share": 0.159,
+    "foreground": 0.07,
+    "sky": 0.0,
+    "near": 1.55
+   },
+   "score": 3.9,
+   "candidates": 24,
+   "status": "placed (aimed)",
+   "lit_share": 0.87
+  },
+  {
+   "kind": "low",
+   "beat": "grate",
+   "what": "The Line Above: moonlight and the sleepers through the grate.",
+   "status": "aim: not placed: straight up or down x40, subject blocked at its centre x18",
+   "candidates": 58,
+   "subject_box": [
+    [
+     45.2,
+     97.2,
+     -4.3
+    ],
+    [
+     46.8,
+     98.8,
+     -2.7
+    ]
+   ]
+  },
+  {
+   "kind": "silhouette",
+   "beat": "grate",
+   "what": "The Line Above: moonlight and the sleepers through the grate.",
+   "status": "aim: not placed: no floor under it x76, subject blocked at its centre x43, against or inside geometry x2",
+   "candidates": 122,
+   "subject_box": [
+    [
+     45.2,
+     97.2,
+     -4.3
+    ],
+    [
+     46.8,
+     98.8,
+     -2.7
+    ]
+   ]
+  },
+  {
+   "shot": 2,
+   "kind": "entrance",
+   "beat": "arrival",
+   "what": "Coming in: the first thing a visitor sees of under_highlevel.",
+   "status": "storycam: not placed: subject blocked x16, outside the set x12, against or inside geometry x8",
+   "candidates": 36
+  },
+  {
+   "shot": 3,
+   "kind": "low",
+   "beat": "grate",
+   "what": "The Line Above: moonlight and the sleepers through the grate.",
+   "status": "storycam: not placed: outside the set x146, subject blocked x27, against or inside geometry x11",
+   "candidates": 192
+  },
+  {
+   "shot": 4,
+   "kind": "silhouette",
+   "beat": "grate",
+   "what": "The Line Above: moonlight and the sleepers through the grate.",
+   "status": "storycam: not placed: outside the set x6",
+   "candidates": 6
+  }
+ ],
+ "kickers": [
+  {
+   "camera": "RF_Cam_Story_02_leading",
+   "at": [
+    82.861,
+    81.585,
+    -1.602
+   ],
+   "watts": 242.1,
+   "key": true
+  }
+ ],
+ "total_rf_cameras": 7
+}

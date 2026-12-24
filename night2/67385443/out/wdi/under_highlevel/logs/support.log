@@ -1,0 +1,14 @@
+00:01.026  blend            | Read blend: "/workspace/job/out/wdi/under_highlevel/refined.blend"
+[sc 0s] instancers: 9 instances: 1294
+[sc 3s] gathered 102 objects, 1294 islands, 880785 tris; skipped hang/scatter/hidden: 1 0 2
+[sc 4s] BVH built over 880785 tris
+[sc 8s] contacts done in 4s
+[sc 9s] rigid bodies: 403 from 1034 islands
+[sc 9s] support resolved in 1 rounds; 403 unsupported bodies of 403
+[sc 9s] supported-only BVH built
+[sc 9s] findings: 143 {'floating': 143, 'leaning on air': 0, 'overlapping': 0}
+[sc 9s] wrote /workspace/job/out/wdi/under_highlevel/support.json
+[sc 9s] wrote /workspace/job/out/wdi/under_highlevel/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
