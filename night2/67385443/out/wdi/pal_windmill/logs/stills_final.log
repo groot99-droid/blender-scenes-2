@@ -1,0 +1,34 @@
+00:00.790  blend            | Read blend: "/workspace/job/out/wdi/pal_windmill/refined.blend"
+00:02.192  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.328  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+02:31.549  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_01_the_sails_turning.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Story_01_the_sails_turning in 149s
+02:38.664  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+04:57.157  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_02_the_island_s_clock.jpg'
+RENDERED RF_Cam_Story_02_the_island_s_clock in 146s
+05:03.965  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+06:49.593  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_03_the_vane.jpg'
+RENDERED RF_Cam_Story_03_the_vane in 112s
+06:53.975  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+09:28.970  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_04_the_blessing_carts.jpg'
+RENDERED RF_Cam_Story_04_the_blessing_carts in 159s
+09:36.377  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+13:49.867  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_05_asleep_against_the_sacks.jpg'
+RENDERED RF_Cam_Story_05_asleep_against_the_sacks in 261s
+13:57.213  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+19:24.416  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_06_the_stones.jpg'
+RENDERED RF_Cam_Story_06_the_stones in 335s
+19:39.674  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+22:11.185  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_07_the_brake.jpg'
+RENDERED RF_Cam_Story_07_the_brake in 167s
+22:22.276  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+30:54.139  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_08_the_edge.jpg'
+RENDERED RF_Cam_Story_08_the_edge in 523s
+31:08.065  render           | Saved: '/tmp/cat_probe_4k843vx6/probe.jpg'
+34:58.131  render           | Saved: '/workspace/job/out/wdi/pal_windmill/stills_final/RF_Cam_Story_09_sails_stopped.jpg'
+RENDERED RF_Cam_Story_09_sails_stopped in 244s
+CAT DONE /workspace/job/out/wdi/pal_windmill/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/pal_windmill/logs/sheet.log",
+"size": 170,
+"sha256": "62b5ee005a3fbb123b11d7271786e915802eaacc2cc46df1e825b4e3b45ec4b2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/logs/stills_final.log",
+"size": 2566,
+"sha256": "4c828a4eae74d593d7b5520e83b38c2c26c53299fc3720dc67c65cc85fad01b0",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/pal_windmill.final.ok",
+"size": 69,
+"sha256": "40d0ec7d1be5f9e0ef898741a3b4b7332ef8037db81cb29b1ea74b903c3e7f8d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/sheet.jpg",
+"size": 699885,
+"sha256": "bdb33ac8202c1f5833c50cbe215718e3eee3ddf12614c5ce1f7f474e09d2f489",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_01_the_sails_turning.jpg",
+"size": 253735,
+"sha256": "877c9501853dc3877e3fa41b31a8115b7c79bfc07137da1cd94c51f143ce43a3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_02_the_island_s_clock.jpg",
+"size": 237639,
+"sha256": "62a12d3aa28b687c9e15766827c35c0f8ffec83d9ae55b73841016dfc0275cf2",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_03_the_vane.jpg",
+"size": 111715,
+"sha256": "54e57910442a482f6a6744d86abed3d25e5218e0d980c744e50324d50439e364",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_04_the_blessing_carts.jpg",
+"size": 426726,
+"sha256": "c33fd1a9a2e134ab816e7a7f5ad69b0e7f54620133a9445fb96b271cb32465b9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_05_asleep_against_the_sacks.jpg",
+"size": 274827,
+"sha256": "7803b1e042232335a5e190af01eb09d9c2cd49a8013656e8b321333370922684",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_06_the_stones.jpg",
+"size": 265625,
+"sha256": "b9ae73a94d1e7f72f932ad3bfe7f7b14de223290140ade9ba3c83ff71e133123",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_07_the_brake.jpg",
+"size": 384937,
+"sha256": "434b7e8bfd53b88e095d9df0eef8fc704bd228d70e63c8d48e114c1850a9c695",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_08_the_edge.jpg",
+"size": 173915,
+"sha256": "f5b3726c6f8b1e2ecea5e5952b3ef9f461397d6ff925102820859929d9c2be8e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/RF_Cam_Story_09_sails_stopped.jpg",
+"size": 245663,
+"sha256": "9b049e46c08b5aa92eb55f48887a60cafe5c7d3bd66f7727e7440537bbbb9c4b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_windmill/stills_final/stills.json",
+"size": 1400,
+"sha256": "c1118bd420ea42398dd18d39a0ab090563e7aad7cd54d838fbe90204672e95cb",
+"parts": 0
+}
+]
