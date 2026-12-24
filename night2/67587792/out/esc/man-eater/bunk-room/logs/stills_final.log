@@ -1,0 +1,69 @@
+00:00.672  blend            | Read blend: "/workspace/job/out/esc/man-eater/bunk-room/refined.blend"
+00:01.577  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+SKIPPED RF_Cam_Detail: fix: same plate as RF_Cam_Story_03_insert
+00:06.395  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+02:14.415  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 133s
+02:17.929  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+04:42.087  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 148s
+04:45.632  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+07:07.384  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 145s
+07:11.090  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+09:36.003  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 149s
+09:40.044  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+12:36.407  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 180s
+12:39.959  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+14:35.979  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 120s
+14:39.141  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+17:32.987  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_06_low.jpg'
+RENDERED RF_Cam_Story_06_low in 177s
+17:36.624  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+19:36.106  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_07_insert.jpg'
+RENDERED RF_Cam_Story_07_insert in 123s
+19:39.944  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+21:43.905  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_08_insert.jpg'
+RENDERED RF_Cam_Story_08_insert in 128s
+21:47.817  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+24:07.532  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Story_09_high.jpg'
+RENDERED RF_Cam_Story_09_high in 144s
+24:11.244  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+26:50.818  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 163s
+26:53.915  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+29:19.766  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/c1_bunk.jpg'
+RENDERED c1_bunk in 149s
+29:23.250  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+32:05.468  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/d2_sam_bunk.jpg'
+RENDERED d2_sam_bunk in 166s
+32:08.784  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+34:38.384  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/d5_jax_plan.jpg'
+RENDERED d5_jax_plan in 153s
+34:41.295  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+37:28.408  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/d6_sam_offer.jpg'
+RENDERED d6_sam_offer in 170s
+SKIPPED d7_bunk_evening: fix: same frame and light as d5_jax_plan / n1_bunk_call
+37:32.447  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+40:04.706  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/e_prints_bunk.jpg'
+RENDERED e_prints_bunk in 156s
+40:08.964  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+42:38.349  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/n1_bunk_call.jpg'
+RENDERED n1_bunk_call in 154s
+42:41.888  render           | Saved: '/tmp/cat_probe_w2qu8ml1/probe.jpg'
+45:18.350  render           | Saved: '/workspace/job/out/esc/man-eater/bunk-room/stills_final/n2_door.jpg'
+RENDERED n2_door in 160s
+SKIPPED n3_door: fix: same door close-up as n2_door
+SKIPPED n4_door: fix: same door close-up as n2_door
+SKIPPED n5_door: fix: same door close-up as n2_door
+SKIPPED n6_door: fix: same door close-up as n2_door
+SKIPPED n7_bunk_stay: fix: same frame and light as d5_jax_plan / n1_bunk_call
+SKIPPED n7_door: fix: same door close-up as n2_door
+CAT DONE /workspace/job/out/esc/man-eater/bunk-room/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
