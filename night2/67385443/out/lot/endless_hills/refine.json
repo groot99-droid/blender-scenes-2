@@ -1,0 +1,447 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "lot",
+ "project_name": "Look Over There",
+ "family": "overworld",
+ "scene": "endless_hills",
+ "tag": "endless_hills",
+ "tier": 3,
+ "built": "/workspace/job/out/lot/endless_hills/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-24 01:23:19",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 1097.1,
+  "measure_after": 0.2,
+  "checks": 46.3,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 1144.0
+ },
+ "tris_before": {
+  "objects": 31,
+  "tris": 75048,
+  "tris_with_instances": 75048
+ },
+ "script": "/workspace/job/refine/lot/overworld/refine_overworld.py",
+ "refine": {
+  "changed": [
+   "ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts",
+   "the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+   "film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+   "a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+   "surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+   "arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)",
+   "story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]",
+   "story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]",
+   "story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]",
+   "story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]",
+   "story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]",
+   "story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json"
+  ],
+  "kept": [
+   "2502 colliders, every layout empty (Link_, Arrive_, Marker_, Spot_, DoorLeaf_), the Play_ parts, the Art, Layout and Export collections: unmoved; the blob crowns are hidden from render only (RF_replaced), never deleted"
+  ],
+  "cameras": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Wide"
+  ],
+  "lights": [
+   {
+    "name": "Sun",
+    "kind": "SUN",
+    "role": "key (film: low, warm, against the view)",
+    "watts": 4.5
+   }
+  ],
+  "notes": [
+   "scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras",
+   "the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+   "cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+   "story devices found: ",
+   "story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17",
+   "no Poly Haven asset was added by this script",
+   "left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops"
+  ],
+  "timings": {
+   "cameras": 0.0,
+   "ground cover": 3.4,
+   "litter": 0.0,
+   "paving": 0.0,
+   "real ground": 0.1,
+   "real tarmac": 0.0,
+   "equipment finish": 0.0,
+   "equipment boxes": 0.0,
+   "hedge leaves": 0.0,
+   "crowns": 0.0,
+   "signs": 0.0,
+   "film light": 0.0,
+   "camera sky": 0.0,
+   "surface life": 0.1,
+   "bevels": 0.0
+  },
+  "checks": {
+   "story_props": {
+    "ball": {
+     "label": "ball",
+     "surface": "decor_Hills_Surface",
+     "z": 0.4319,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "beach": {
+     "label": "beach",
+     "surface": "RF_EndlessHills_Grass_Tufts_3",
+     "z": 1.1766,
+     "depth_mm": 0.0,
+     "tries": 8,
+     "against": "-"
+    },
+    "cone": {
+     "label": "cone",
+     "surface": "decor_Hills_Surface",
+     "z": 1.8041,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "die": {
+     "label": "die",
+     "surface": "decor_Hills_Surface",
+     "z": 1.9884,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    },
+    "duck": {
+     "label": "duck",
+     "surface": "decor_Hills_Surface",
+     "z": 2.3256,
+     "depth_mm": 0.0,
+     "tries": 1,
+     "against": "-"
+    }
+   },
+   "story": {
+    "beats": 6,
+    "props": 5,
+    "cameras": [
+     "RF_Cam_Story_01_establishing",
+     "RF_Cam_Story_02_reveal",
+     "RF_Cam_Story_03_high",
+     "RF_Cam_Story_04_insert",
+     "RF_Cam_Story_05_high",
+     "RF_Cam_Story_06_high"
+    ],
+    "rf_cameras": 8,
+    "hazards": []
+   }
+  }
+ },
+ "added_objects": 27,
+ "cameras": {
+  "kept": [],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_reveal",
+   "RF_Cam_Story_03_high",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_high",
+   "RF_Cam_Story_06_high",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 43,
+  "tris": 79026,
+  "tris_with_instances": 5186466
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 8,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.431,
+     "objects": 11,
+     "top_object": "RF_EndlessHills_Grass_Sward_0",
+     "top_share": 0.097,
+     "plane_share": 0.556,
+     "thing_share": 0.09,
+     "one_plane": false,
+     "median_m": 7.27
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.444,
+     "objects": 13,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.181,
+     "plane_share": 0.549,
+     "thing_share": 0.181,
+     "one_plane": true,
+     "median_m": 19.37
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.333,
+     "objects": 1,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.667,
+     "plane_share": 0.667,
+     "thing_share": 0.667,
+     "one_plane": true,
+     "median_m": 8.4
+    },
+    "RF_Cam_Story_02_reveal": {
+     "miss": 0.188,
+     "objects": 5,
+     "top_object": "Facade_1",
+     "top_share": 0.396,
+     "plane_share": 0.465,
+     "thing_share": 0.306,
+     "one_plane": false,
+     "median_m": 5.53
+    },
+    "RF_Cam_Story_03_high": {
+     "miss": 0.16,
+     "objects": 3,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.792,
+     "plane_share": 0.799,
+     "thing_share": 0.792,
+     "one_plane": false,
+     "median_m": 5.59
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 6,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.486,
+     "plane_share": 0.521,
+     "thing_share": 0.486,
+     "one_plane": false,
+     "median_m": 0.74
+    },
+    "RF_Cam_Story_05_high": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "decor_Hills_Surface",
+     "top_share": 0.785,
+     "plane_share": 1.0,
+     "thing_share": 0.785,
+     "one_plane": true,
+     "median_m": 12.46
+    },
+    "RF_Cam_Story_06_high": {
+     "miss": 0.007,
+     "objects": 12,
+     "top_object": "RF_EndlessHills_Grass_Sward_0",
+     "top_share": 0.271,
+     "plane_share": 0.938,
+     "thing_share": 0.042,
+     "one_plane": false,
+     "median_m": 6.31
+    }
+   }
+  },
+  "materials": {
+   "objects": 50,
+   "materials": 29,
+   "fallback_given": {
+    "count": 7,
+    "list": [
+     {
+      "object": "RF_EndlessHills_Grass_Sward_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Sward_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Sward_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_0",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_1",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_2",
+      "kind": "default"
+     },
+     {
+      "object": "RF_EndlessHills_Grass_Tufts_3",
+      "kind": "default"
+     }
+    ]
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.0,
+   "cameras": 46.3
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 31539324,
+ "polyhaven": [
+  {
+   "id": "aerial_grass_rock",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/aerial_grass_rock",
+   "in_catalogue": false,
+   "files": [
+    "aerial_grass_rock_ao_2k.jpg",
+    "aerial_grass_rock_arm_2k.jpg",
+    "aerial_grass_rock_diff_2k.jpg",
+    "aerial_grass_rock_disp_2k.jpg",
+    "aerial_grass_rock_nor_gl_2k.jpg",
+    "aerial_grass_rock_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "asphalt_02",
+   "type": "texture (to confirm on polyhaven.com)",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/asphalt_02",
+   "in_catalogue": true,
+   "files": [
+    "asphalt_02_ao_2k.jpg",
+    "asphalt_02_arm_2k.jpg",
+    "asphalt_02_diff_2k.jpg",
+    "asphalt_02_disp_2k.jpg",
+    "asphalt_02_nor_gl_2k.jpg",
+    "asphalt_02_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "type": "texture",
+   "title": "Green Metal Rust",
+   "authors": "Rob Tuytel",
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/green_metal_rust",
+   "in_catalogue": true,
+   "files": [
+    "green_metal_rust_ao_2k.jpg",
+    "green_metal_rust_arm_2k.jpg",
+    "green_metal_rust_diff_2k.jpg",
+    "green_metal_rust_disp_2k.jpg",
+    "green_metal_rust_nor_gl_2k.jpg",
+    "green_metal_rust_rough_2k.jpg"
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "type": "texture",
+   "title": null,
+   "authors": null,
+   "licence": "CC0 1.0",
+   "link": "https://polyhaven.com/a/wood_planks_grey",
+   "in_catalogue": false,
+   "files": [
+    "wood_planks_grey_ao_2k.jpg",
+    "wood_planks_grey_arm_2k.jpg",
+    "wood_planks_grey_diff_2k.jpg",
+    "wood_planks_grey_disp_2k.jpg",
+    "wood_planks_grey_nor_gl_2k.jpg",
+    "wood_planks_grey_rough_2k.jpg"
+   ]
+  }
+ ],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 2569 objects, 75048 triangles, 0 cameras",
+  "0s note: scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras",
+  "0s note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene",
+  "1s note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group",
+  "4s changed: ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts",
+  "4s ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough",
+  "4s changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots",
+  "4s ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough",
+  "4s ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough",
+  "4s changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%",
+  "4s changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before",
+  "4s changed: surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)",
+  "4s changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)",
+  "5s interface: found 0 devices: ",
+  "5s note: story devices found: ",
+  "5s changed: story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]",
+  "7s changed: story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]",
+  "7s changed: story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]",
+  "8s changed: story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]",
+  "8s changed: story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]",
+  "156s story: camera try place/establishing: 240 candidates, placed, 147.1s",
+  "156s story: camera try frame/silhouette: 0 candidates, none, 0.0s",
+  "207s story: camera try frame/low: 192 candidates, none, 51.7s",
+  "210s story: camera try frame/reveal: 120 candidates, none, 2.6s",
+  "210s note: story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17",
+  "219s story: camera try facade/low: 192 candidates, none, 8.6s",
+  "342s story: camera try facade/reveal: 120 candidates, placed, 123.7s",
+  "424s story: camera try die/low: 192 candidates, none, 81.3s",
+  "426s story: camera try die/reveal: 120 candidates, none, 2.5s",
+  "504s story: camera try die/high: 64 candidates, placed, 77.3s",
+  "796s story: camera try duck/insert: 240 candidates, placed, 291.4s",
+  "893s story: camera try hopscotch/high: 64 candidates, placed, 97.0s",
+  "1011s story: camera try sign/reveal: 120 candidates, none, 117.9s",
+  "1094s story: camera try sign/high: 64 candidates, placed, 83.8s",
+  "1097s story: camera try frame/reveal: 120 candidates, none, 2.2s",
+  "1097s story: cameras: 6 story shots placed (budget 12, 2 kept)",
+  "1097s changed: story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json",
+  "1097s note: no Poly Haven asset was added by this script",
+  "1097s note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops",
+  "1144s checks: 8 cameras looked through, 0 re-aimed, 0 left out",
+  "1144s checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials",
+  "1144s saved refined.blend: 75048 -> 79026 triangles, 27 objects added"
+ ]
+}

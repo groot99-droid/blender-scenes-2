@@ -1,0 +1,67 @@
+00:01.044  blend            | Read blend: "/workspace/job/out/lot/endless_hills/built.blend"
+[rf    0s] built scene: 2569 objects, 75048 triangles, 0 cameras
+[rf    0s] note: scene read: 31 Art meshes, 16 materials, 2502 colliders from COL_ objects (0 ground, 2502 standing, 0 wall, 0 edge boxes), 19 layout points, 1 lights that render, 0 cameras
+[rf    0s] note: the inventory names only the greybox script for this scene, but the saved file is dressed (tools/blender/dress_overworld.py): refined as a dressed scene
+[rf    1s] note: cameras not placed (no clear spot found): RF_Cam_Detail, RF_Cam_Group
+RF_TIMING cameras 0.0
+RF_TIMING ground cover 3.4
+[rf    4s] changed: ground cover within 60 m of the arrival point: 15121 short grass clumps (a sward) round the arrival and the group, 7700 grass tufts, 0 of them at the feet of hedges, trunks and posts
+RF_TIMING litter 0.0
+RF_TIMING paving 0.0
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    4s] ph_texture aerial_grass_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    4s] changed: the lawn's flat colour replaced by a real ground (MAT_rf_ow_ground_aerial_grass_rock: grass, earth and stones, Poly Haven) on 1 material slots
+RF_TIMING real ground 0.1
+[rf    4s] ph_texture asphalt_02: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING real tarmac 0.0
+[rf    4s] ph_texture green_metal_rust: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment finish 0.0
+[rf    4s] ph_texture wood_planks_grey: ao, arm, diff, disp, nor_gl, rough
+RF_TIMING equipment boxes 0.0
+RF_TIMING hedge leaves 0.0
+RF_TIMING crowns 0.0
+RF_TIMING signs 0.0
+[rf    4s] changed: film light: the sun (Sun) lowered to 28 degrees, warm, three-quarters against the main view for rim light and long shadows, 4.5 strength; the sky's fill cut to 55%
+RF_TIMING film light 0.0
+[rf    4s] changed: a sky for the camera (hazy gradient, broken cloud); the scene is lit by its own world as before
+RF_TIMING camera sky 0.0
+[rf    4s] changed: surface life spliced into 16 of the scene's 16 materials (nodes RF_wear_*: corner grime, patches, roughness break-up, fine bump)
+RF_TIMING surface life 0.1
+[rf    4s] changed: arrises rounded on 1 of the scene's own meshes (a Bevel modifier RF_bevel, 6 mm, 2 segments; 30 left: scaled, smooth or soft things)
+RF_TIMING bevels 0.0
+[rf    5s] interface: found 0 devices: 
+[rf    5s] note: story devices found: 
+[rf    5s] changed: story prop ball (ball) on decor_Hills_Surface: A football-sized ball, where it stopped. [0.0 mm into anything, 1 tries]
+[rf    7s] changed: story prop beach (beachball) on RF_EndlessHills_Grass_Tufts_3: A beach ball. [0.0 mm into anything, 8 tries]
+[rf    7s] changed: story prop cone (cone) on decor_Hills_Surface: A traffic cone. [0.0 mm into anything, 1 tries]
+[rf    8s] changed: story prop die (die) on decor_Hills_Surface: A giant die, five up. [0.0 mm into anything, 1 tries]
+[rf    8s] changed: story prop duck (duck) on decor_Hills_Surface: A rubber duck. [0.0 mm into anything, 1 tries]
+[rf  156s] story: camera try place/establishing: 240 candidates, placed, 147.1s
+[rf  156s] story: camera try frame/silhouette: 0 candidates, none, 0.0s
+[rf  207s] story: camera try frame/low: 192 candidates, none, 51.7s
+[rf  210s] story: camera try frame/reveal: 120 candidates, none, 2.6s
+[rf  210s] note: story beat frame (silhouette) has no shot: silhouette: no candidates; low: subject blocked x82, against or inside geometry x82, outside the set x28; reveal: below eye height x103, outside the set x17
+[rf  219s] story: camera try facade/low: 192 candidates, none, 8.6s
+[rf  342s] story: camera try facade/reveal: 120 candidates, placed, 123.7s
+[rf  424s] story: camera try die/low: 192 candidates, none, 81.3s
+[rf  426s] story: camera try die/reveal: 120 candidates, none, 2.5s
+[rf  504s] story: camera try die/high: 64 candidates, placed, 77.3s
+[rf  796s] story: camera try duck/insert: 240 candidates, placed, 291.4s
+[rf  893s] story: camera try hopscotch/high: 64 candidates, placed, 97.0s
+[rf 1011s] story: camera try sign/reveal: 120 candidates, none, 117.9s
+[rf 1094s] story: camera try sign/high: 64 candidates, placed, 83.8s
+[rf 1097s] story: camera try frame/reveal: 120 candidates, none, 2.2s
+[rf 1097s] story: cameras: 6 story shots placed (budget 12, 2 kept)
+[rf 1097s] changed: story round: 5 lore props, 0 devices, 6 story cameras (8 RF_Cam_* in all) from 6 beats of overworld/story/endless_hills.json
+[rf 1097s] note: no Poly Haven asset was added by this script
+[rf 1097s] note: left out: flowers (the scenes have their own), wind, the night set, weeds in the paving, the R3 backdrops
+[rf 1144s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf 1144s] checks: 0 images relinked, 0 missing, 7 objects given a fallback material, 0 black materials
+Info: Packed 16 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf 1144s] saved refined.blend: 75048 -> 79026 triangles, 27 objects added
+[rf 1144s] REFINE OK endless_hills in 1144s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

@@ -1,0 +1,31 @@
+00:00.950  blend            | Read blend: "/workspace/job/out/lot/endless_hills/refined.blend"
+00:01.918  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.191  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+00:27.135  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Entrance.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Entrance in 25s
+00:29.487  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+00:44.802  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 18s
+00:47.293  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+01:10.253  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 25s
+01:12.252  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+01:28.856  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 19s
+01:30.876  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+01:51.187  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 22s
+01:52.660  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+02:06.425  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 15s
+02:07.947  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+02:32.206  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 26s
+02:34.683  render           | Saved: '/tmp/cat_probe_8jbn0sy7/probe.jpg'
+02:52.351  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_r1/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 20s
+CAT DONE /workspace/job/out/lot/endless_hills/stills_r1
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

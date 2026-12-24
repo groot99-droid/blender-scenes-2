@@ -1,0 +1,18 @@
+00:00.882  blend            | Read blend: "/workspace/job/out/lot/endless_hills/refined.blend"
+[sc 0s] instancers: 7 instances: 22821
+[sc 1s] gathered 85 objects, 19412 islands, 87756 tris; skipped hang/scatter/hidden: 0 0 2502
+[sc 1s] BVH built over 87756 tris
+[sc 2s] contacts 2000 / 9812
+[sc 4s] contacts 4000 / 9812
+[sc 5s] contacts 6000 / 9812
+[sc 6s] contacts 8000 / 9812
+[sc 8s] contacts done in 7s
+[sc 9s] rigid bodies: 8745 from 9812 islands
+[sc 9s] support resolved in 1 rounds; 8745 unsupported bodies of 8745
+[sc 9s] supported-only BVH built
+[sc 10s] findings: 2376 {'floating': 2374, 'leaning on air': 0, 'overlapping': 2}
+[sc 10s] wrote /workspace/job/out/lot/endless_hills/support.json
+[sc 10s] wrote /workspace/job/out/lot/endless_hills/support.json
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

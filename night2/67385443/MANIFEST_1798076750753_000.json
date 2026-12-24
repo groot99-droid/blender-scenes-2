@@ -1,0 +1,140 @@
+[
+{
+"path": "out/lot/endless_hills/build.json",
+"size": 1286,
+"sha256": "5af2c7026521d6219afd49ee9c684b5cfa693d39965eb1af175b75ab7b14c2b4",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/build.log",
+"size": 434,
+"sha256": "0a834ae34f87765497d7a843f91e0cf9fe232210867c4a38dd1e900da3ac9c5e",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/built_layout.json",
+"size": 682704,
+"sha256": "c1375a5f7669f55006a6f13d257d394c87ed25c2ee6da842d77f584c3bdb3acf",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/endless_hills.ok",
+"size": 159,
+"sha256": "8bd62ea4fecb9e3877dfb67e34c79dadaad10e3f3c480caa3d2e96af30f2dbc5",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/build.log",
+"size": 534,
+"sha256": "6b04b3560d3963043fadeb7a985f9cd280b216ca20dbf96adc42b3f4fadbe4f2",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/refine.log",
+"size": 5194,
+"sha256": "113e5cf3f5eccfbbe83f4c665b1aa52360bfe82673c0f76d5e70a7b9c20c09d6",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/sheet_r1.log",
+"size": 174,
+"sha256": "87c1c49e25cf2c4f02e3528f9b9fea7de30baa5823fe87f7a396ecf955cc40cc",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/stills_r1.log",
+"size": 2135,
+"sha256": "6a26e73a65bc033e6c5c277f1812fc394a428d7ac3a5911d25eb113071423757",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/support.log",
+"size": 844,
+"sha256": "4e53155e9198100b0ecec89cbfd84fee1f98e75dde83a67ff080bac67687a36d",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/refine.json",
+"size": 14936,
+"sha256": "6cdbfe7a6ea6aadcaf1053becebb120c48cb0e54053b16d41733057c51eb3c8f",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/refined.blend",
+"size": 31539324,
+"sha256": "7d0f07ffcba17d12739f90775ee5a5deb6d673c65bfb120a1497b48c4c4645ab",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/sheet_r1.jpg",
+"size": 1191068,
+"sha256": "cffdd6529e5d5b2a268c809ddfbbc9acc6700baabbfce843fc71a2264dd1e197",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/shotlist.json",
+"size": 5054,
+"sha256": "42e9a651f2c83b027d7b4d0bf4d8fed40ba8153ef1e3fd64f086abf6a3c7662d",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Entrance.jpg",
+"size": 569117,
+"sha256": "194dc99a02caf28f5976f765272c8cf85d4eadde2b9fef31814a2c2f8504b9c3",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 502232,
+"sha256": "751dfdd2077962999a10b3900c0c4cbda7891634269352cfa81323d501e57069",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_02_reveal.jpg",
+"size": 240671,
+"sha256": "e41ea9757a175c1960db221482b242b2ba511019fc2502d30192f881daf71c71",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_03_high.jpg",
+"size": 783051,
+"sha256": "56013805ce0550df8e2127eed3e4321d7b15e0c921e48922cab6772e8db025f1",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 236909,
+"sha256": "43ac495f364bb64232f74b9711dce6199e376a0d40dda8b749d6b9db889d6470",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_05_high.jpg",
+"size": 862437,
+"sha256": "2908ec076f15c6d741b83c5882e51d18208dab2507fb369111ddd4a7cbeaedd0",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Story_06_high.jpg",
+"size": 1062946,
+"sha256": "21d4346224cdbfc72112ea9b273de63e90ffecd72f1639bb5547d540d3f2c46c",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/RF_Cam_Wide.jpg",
+"size": 523877,
+"sha256": "3329e5b85405a82ee1c46204d39764b29ce929781a31df503565c0b4735e1712",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_r1/stills.json",
+"size": 1147,
+"sha256": "8c564543a6a384a2165e8df16193f09ea3bc400e17ff19c58b7fa5372fb2dacd",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/support.json",
+"size": 1358817,
+"sha256": "e74807c0a897f7b0633bf2a5daf7406430c3e76cf561447afa08840b003374af",
+"parts": 0
+}
+]
