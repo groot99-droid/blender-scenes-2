@@ -1,0 +1,117 @@
+{
+ "cameras": {
+  "RF_Cam_Detail": {
+   "mean_luma": 0.3123,
+   "dark_share": 0.0135,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Entrance": {
+   "mean_luma": 0.4547,
+   "dark_share": 0.0036,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_MainStreet": {
+   "mean_luma": 0.3808,
+   "dark_share": 0.0289,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Fix_RiverTown": {
+   "mean_luma": 0.4955,
+   "dark_share": 0.0002,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Group": {
+   "mean_luma": 0.3791,
+   "dark_share": 0.0035,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_01_establishing": {
+   "mean_luma": 0.4452,
+   "dark_share": 0.0109,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_02_entrance": {
+   "mean_luma": 0.4455,
+   "dark_share": 0.0071,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_03_insert": {
+   "mean_luma": 0.331,
+   "dark_share": 0.0108,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_04_low": {
+   "mean_luma": 0.3909,
+   "dark_share": 0.0196,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_05_insert": {
+   "mean_luma": 0.3474,
+   "dark_share": 0.0,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_06_insert": {
+   "mean_luma": 0.3484,
+   "dark_share": 0.015,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_07_low": {
+   "mean_luma": 0.1622,
+   "dark_share": 0.2036,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.4299,
+   "dark_share": 0.0258,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_river_night": {
+   "mean_luma": 0.282,
+   "dark_share": 0.0414,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "s3_river_town": {
+   "mean_luma": 0.4468,
+   "dark_share": 0.0061,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Story_08_dutch": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "view: one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame"
+  }
+ },
+ "warnings": []
+}

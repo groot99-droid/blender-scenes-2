@@ -1,0 +1,53 @@
+00:00.602  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/idaho-river-town/refined.blend"
+00:03.047  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:21.136  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+02:36.294  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 153s
+02:49.886  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+04:40.979  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 125s
+04:54.991  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+06:34.567  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Fix_MainStreet.jpg'
+RENDERED RF_Cam_Fix_MainStreet in 113s
+06:49.125  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+08:26.093  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Fix_RiverTown.jpg'
+RENDERED RF_Cam_Fix_RiverTown in 111s
+08:39.460  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+10:40.661  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 135s
+10:54.775  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+12:02.016  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 81s
+12:14.556  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+13:03.851  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 62s
+13:15.796  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+14:27.818  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 84s
+14:44.611  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+15:44.243  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 76s
+16:00.747  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+18:04.551  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 140s
+18:19.352  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+20:06.406  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 122s
+20:20.745  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+21:32.063  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Story_07_low.jpg'
+RENDERED RF_Cam_Story_07_low in 86s
+SKIPPED RF_Cam_Story_08_dutch: view: one flat surface (RF_idaho_river_town_Ground) fills 98% of the frame
+21:50.439  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+23:29.009  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 116s
+23:42.954  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+25:11.128  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/s3_river_night.jpg'
+RENDERED s3_river_night in 102s
+25:25.329  render           | Saved: '/tmp/cat_probe_42n7dp9p/probe.jpg'
+27:07.303  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final/s3_river_town.jpg'
+RENDERED s3_river_town in 116s
+CAT DONE /workspace/job/out/esc/dr-tox-rise/idaho-river-town/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
