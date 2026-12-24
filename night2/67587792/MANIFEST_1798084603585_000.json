@@ -1,0 +1,170 @@
+[
+{
+"path": "out/wdi/under_well/.redo",
+"size": 2,
+"sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/build.json",
+"size": 168,
+"sha256": "805f2dab182667996c94843bbc9c0bd1a280a864ee1fc1c31f9b7ccea4aca93d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/build.log",
+"size": 21275,
+"sha256": "0e4fce5b1b426dfa47662589969a921d4a1ed5538d09b000453bbd22ab67b263",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/contract_built.json",
+"size": 5442,
+"sha256": "1ec936fc88a97cd48059491619f4a80804f163997bd2b385a3a99a82750e3fc5",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/logs/build.log",
+"size": 202,
+"sha256": "3421e8d8e22b40bde03820afd9f87ae6200210e3aef388ed5c91fdee5a222780",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/logs/refine.log",
+"size": 9029,
+"sha256": "a05ef73f35467fdb9f5766112de6181c51a5bc1aff9d15a2384043f7da5c3c44",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/logs/sheet_r1.log",
+"size": 172,
+"sha256": "02960860d78fe5efd238d13933b76056f8d4874782063ef4a2986d5525982ae4",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/logs/stills_r1.log",
+"size": 2727,
+"sha256": "313ba9df16b4445922664af0df9415a21fd9523836e582a80fda6d9e6612e6c6",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/refine.json",
+"size": 22923,
+"sha256": "b8af5314e729af5bad56ddc5e6b7593266fbac8cd548e94d5603ca56f4cb8f39",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/refined.blend",
+"size": 144218756,
+"sha256": "fc2db30dd8e4c3223069c840c84d44f55eecd92bf119c5b6a8d984faf6ab2ace",
+"parts": 2
+},
+{
+"path": "out/wdi/under_well/sheet_r1.jpg",
+"size": 1185578,
+"sha256": "1a2ad1739ed383882c8b2d453276add2439c952a53088590cabf12bfd3084e2c",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/shotlist.json",
+"size": 5896,
+"sha256": "f2136164a7b40274ac549e2eba5549f056c61c1ed3689279e1eae6ce6880ee8b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Detail.jpg",
+"size": 582385,
+"sha256": "8fd06171eab621c8d8eea29d6199eafe4ab598ee788923ff500ba1880521156a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Entrance.jpg",
+"size": 382000,
+"sha256": "a17e06130ba322bf0966e8c41f702a0de7fd8f1929eb16803ac99605ac25ffbc",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Fix_PathMouth.jpg",
+"size": 360380,
+"sha256": "bbb518dfc738815e146d64b41a73c31518aa9333d8d41ccf957b551fd03bf046",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Group.jpg",
+"size": 411140,
+"sha256": "2f9b2488513d1545ac2a3ddd979cdbb862fd9f1cabea64b50942eca613023edc",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 433203,
+"sha256": "7c1133f51a5a9a5bd30d32a5ca4ed964129e4ac0246c6cb080ff3c7c5ea11523",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 400953,
+"sha256": "a7769fea46ae17e625f613eea7746f761e275faca089fb275289bc12ce67da4e",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 390550,
+"sha256": "d849fbc75765f5bce123485eee4ee32f67945df1b743d4e9db92878ae053a108",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_04_low.jpg",
+"size": 555628,
+"sha256": "a5daa488fe0df2ac8732aee524bdddd33cfe50a359a770524b291cc254814266",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_05_low.jpg",
+"size": 406976,
+"sha256": "4dd07c279f53e986427fca19d5830bd06ff625fc8179835ca2ab850e35bf77c2",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Story_06_ots.jpg",
+"size": 355429,
+"sha256": "7fc04a57d8aaf0da958d47421fc0d5b20d1269f2d6eaf096a8f37838d8f8aa21",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/RF_Cam_Wide.jpg",
+"size": 399932,
+"sha256": "f9406c7d131d31f2fc2ddc13e6543c3c6eea02c38c25a43b21e62fcdb4502218",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_r1/stills.json",
+"size": 1577,
+"sha256": "124f4d16e51e6fe793b3ff139832cf51ef48b2c8120143c28c6d30e32312cd2d",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/story.json",
+"size": 1826,
+"sha256": "6bab66cc4898de0e507f2964058fd2b821b4c3b4d320672943d30cf2670e8821",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/support.json",
+"size": 79,
+"sha256": "32371040ec10322797ab20ab550ab01f11f6db9b29847c260f20c82d065c46af",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/under_well.ok",
+"size": 142,
+"sha256": "1f7100d491beb46e0cc6253f2c6c2bbdbc14db48030630a240b584aa46abe50b",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/under_well_manifest.json",
+"size": 11294,
+"sha256": "e6e942ab2910eb87b14d6c32a2b85c11b4fe56141e20901e77579de042be457c",
+"parts": 0
+}
+]
