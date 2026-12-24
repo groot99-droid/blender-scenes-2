@@ -1,0 +1,47 @@
+00:00.664  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/river-wall/refined.blend"
+00:01.828  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:10.108  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+00:16.802  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+EXPOSURE RF_Cam_Detail: mean 0.061, +2.45 EV gives 0.208
+01:45.378  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 104s
+01:50.372  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+03:59.481  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 134s
+04:05.378  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+05:37.915  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 98s
+05:44.061  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+07:34.227  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_01_entrance.jpg'
+RENDERED RF_Cam_Story_01_entrance in 116s
+07:39.361  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+09:01.070  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 87s
+09:06.815  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+10:48.147  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_03_establishing.jpg'
+RENDERED RF_Cam_Story_03_establishing in 107s
+10:54.461  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+12:52.009  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 124s
+12:57.422  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+15:03.678  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_05_low.jpg'
+RENDERED RF_Cam_Story_05_low in 132s
+15:09.565  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+16:48.757  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_06_silhouette.jpg'
+RENDERED RF_Cam_Story_06_silhouette in 105s
+16:54.645  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+17:00.422  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+EXPOSURE RF_Cam_Story_07_dutch: mean 0.090, +1.68 EV gives 0.199
+19:07.742  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 139s
+19:13.784  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+20:52.711  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 105s
+20:58.926  render           | Saved: '/tmp/cat_probe_homunpqp/probe.jpg'
+23:17.648  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/river-wall/stills_final/end_open_door.jpg'
+RENDERED end_open_door in 145s
+CAT DONE /workspace/job/out/esc/behind-the-peephole/river-wall/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
