@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/under_killas/logs/sheet.log",
+"size": 170,
+"sha256": "2bf777729e696832500a90f8280dd1444a81baac63a0639e2f0d3a92127cea08",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/logs/stills_final.log",
+"size": 2324,
+"sha256": "747bfdedcd3551f989059a81666852579570cc2b7fff436e1356f0f16b86fbc0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/sheet.jpg",
+"size": 1573409,
+"sha256": "d5c4f0879b921cd7972476cf81c65ea5d9aa7b93ef84b260a096437e49d152b4",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Detail.jpg",
+"size": 664507,
+"sha256": "6643f642153e915d9ce16dec3ad89982d2308149573f7520cfc5e98c35dd6d10",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Entrance.jpg",
+"size": 681340,
+"sha256": "00edb7bcd8fd917146e4315ec66df99ea7893a93b58d8b2fbe631d5f4d958e22",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Fix_Down.jpg",
+"size": 719828,
+"sha256": "a98045f65ab4d29fca385dabc1fa49fab94d4b770b083631caa4210afe3808e9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Fix_Rift.jpg",
+"size": 735262,
+"sha256": "490a58216077e4ac841275c46546f01c9981884c0deeb6fd774c6e0ce1df46ac",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Group.jpg",
+"size": 737876,
+"sha256": "360cbf08308bd90c2dc28c6846959ef03893699e369806c0ee7a4b3cb9b5bffb",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 717370,
+"sha256": "6933eaf14c16142780731a439431c2e38607df3f9be24d939d07deca43215792",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Story_02_low.jpg",
+"size": 667350,
+"sha256": "15bd9fab5f63b6a93e75ea91faaa0cfbc49a46ee8e73c09c4fc5448caaef901f",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Story_03_high.jpg",
+"size": 541817,
+"sha256": "2e243a038710627c9ff6e523a0a2575bf13fd60ba312d1cd89c1ef2835b6ea61",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/RF_Cam_Wide.jpg",
+"size": 699582,
+"sha256": "a5859719f5181cae1a240af1b41622931975ddb3bd76c73706ffedd25ff382df",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/stills_final/stills.json",
+"size": 1273,
+"sha256": "0c3c0e3ed622292a5b03d3f75b2c37d77727974bcb4164e40ace27fee0987eed",
+"parts": 0
+},
+{
+"path": "out/wdi/under_killas/under_killas.final.ok",
+"size": 69,
+"sha256": "0925dbae9786c4ae2240fa1276599bb5c01f6d6a067440e25985e04e2e8d259a",
+"parts": 0
+}
+]
