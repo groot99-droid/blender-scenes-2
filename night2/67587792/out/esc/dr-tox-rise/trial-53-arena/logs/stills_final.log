@@ -1,0 +1,50 @@
+00:00.718  blend            | Read blend: "/workspace/job/out/esc/dr-tox-rise/trial-53-arena/refined.blend"
+00:01.794  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:09.291  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+01:43.879  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 102s
+01:47.934  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+03:17.365  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 93s
+03:18.550  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+04:21.599  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Fix_Plant.jpg'
+RENDERED RF_Cam_Fix_Plant in 64s
+04:24.207  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+05:36.863  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 75s
+05:38.734  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+07:11.067  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 94s
+07:14.619  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+08:45.273  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 94s
+08:47.879  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+10:22.673  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_04_high.jpg'
+RENDERED RF_Cam_Story_04_high in 97s
+SKIPPED RF_Cam_Story_05_insert: fix: empty floor with two small blades
+10:25.368  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+11:57.843  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 95s
+11:59.918  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+13:43.874  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_07_ots.jpg'
+RENDERED RF_Cam_Story_07_ots in 106s
+13:46.907  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+15:46.593  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_08_high.jpg'
+RENDERED RF_Cam_Story_08_high in 123s
+15:50.414  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+17:35.226  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Story_09_low.jpg'
+RENDERED RF_Cam_Story_09_low in 109s
+17:38.844  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+19:26.498  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 111s
+19:30.482  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+21:21.028  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/s3_arena.jpg'
+RENDERED s3_arena in 115s
+21:23.846  render           | Saved: '/tmp/cat_probe_k5vb8cw4/probe.jpg'
+22:55.566  render           | Saved: '/workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final/s3_arena_after.jpg'
+RENDERED s3_arena_after in 95s
+CAT DONE /workspace/job/out/esc/dr-tox-rise/trial-53-arena/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
