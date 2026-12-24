@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/under_well/logs/sheet.log",
+"size": 169,
+"sha256": "489145b0d21458cac00c5e5387571241350273d9085ec7bf5256c18e72dd2fc0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/logs/stills_final.log",
+"size": 2763,
+"sha256": "36d3096ab9f8e48b5049107e9017a037b0053b64a036ed5719ac6730ef9eb4a0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/sheet.jpg",
+"size": 1201533,
+"sha256": "01c6d09719830fe6bf2145a4708577f39e044c9e619eae2c9776cc963b931812",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Detail.jpg",
+"size": 594419,
+"sha256": "bb773b6562503996c1a8f989721335e7d41ca640b305e4d05d69937406679f67",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Entrance.jpg",
+"size": 393073,
+"sha256": "f6ba65a96186f2982e519b093777beb35c8a287c0ba9dbdfb33676dc7c3bd8ab",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Fix_PathMouth.jpg",
+"size": 364734,
+"sha256": "3ba85229590b4c13cc8038c5569df1d3d6261072eee05609adfc1cb50ef47af9",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Group.jpg",
+"size": 420039,
+"sha256": "1636ca7d9568648629eb62a5ebe9aab61537dc0e72bb4fbb0f13fdc2e696506a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 442339,
+"sha256": "7e73fc6f6cbd73077aec27ad41561cb51c6e0b83f3df42b3404ed6f600f23762",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_02_entrance.jpg",
+"size": 409768,
+"sha256": "a41eac3a2b4f824fba5b1d76ade456d7586531d95f847471a9224615ca7e1cb2",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_03_insert.jpg",
+"size": 400742,
+"sha256": "7bb0c4a0ea8a7ee19e7270ec1283d099f70dc5e3f472c6a8f443ca4d72b5bc15",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_04_low.jpg",
+"size": 568810,
+"sha256": "d7187f4911ef4e92c1544b27dadd78b73a4d6c4596a7d56938872ec44cf11e1a",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_05_low.jpg",
+"size": 415310,
+"sha256": "f903b81c51f697ddf55a7ab82a7b2d6992e7fb8badece79d484d7ff443bc9fb4",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Story_06_ots.jpg",
+"size": 361331,
+"sha256": "2273596631b2bc49a910a4fc5d464af1c03f817a4fdfaf1015a4611f629452d6",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/RF_Cam_Wide.jpg",
+"size": 409746,
+"sha256": "d42aac11d3a88d393e699d26d91eda03d8a3ff41690488eada8962c72934031c",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/stills_final/stills.json",
+"size": 1580,
+"sha256": "88f37be8b402c968800ae05a8a9eff645262270a945879d9bdf0aaafb4ccd0c0",
+"parts": 0
+},
+{
+"path": "out/wdi/under_well/under_well.final.ok",
+"size": 70,
+"sha256": "82e0a5af0e5bf8c3dbd6d8c36073bb389e9c9bef48cd5f7946c7c9d372ffd329",
+"parts": 0
+}
+]
