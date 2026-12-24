@@ -1,0 +1,86 @@
+[
+{
+"path": "out/wdi/pal_kitchen/logs/stills_final.log",
+"size": 2965,
+"sha256": "27650581e586c243d2c45657963bec12e5dcc4b62366a02b7ee4ee2421f7aa79",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/pal_kitchen.final.ok",
+"size": 70,
+"sha256": "57a0666fa2d3723f6ee628e61e1a8823fc65991441b96e00e13388569ba90c5c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/sheet.jpg",
+"size": 1437235,
+"sha256": "dce955df0d197b58330a6bb61c63c56cbe118a707c782b8f6f4e8604733906bf",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_01_DownTheCorridor.jpg",
+"size": 670373,
+"sha256": "c5257e2b437aba8a4a6482a0e9030dcf838aa3e8ecba49fb4fa91560f13c4f71",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_02_TheRelic.jpg",
+"size": 352592,
+"sha256": "cc574312d974511c3d85ff223a8e973267ef4be3f418a1b548ec34fb6d3f3a28",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_03_TheCriticSChair.jpg",
+"size": 583420,
+"sha256": "93a1c8e1eb8a8f35960855cb597706eb16f038c98de31f0738a7793829d3f7c9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_04_LockedFromOutside.jpg",
+"size": 601063,
+"sha256": "23be93c35f0f5bd5c8e1d63071717ed64c269cc683ccb497562f64e2a0186b94",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_05_LeLevainLeChampignon.jpg",
+"size": 492471,
+"sha256": "df928280af73efdf6b717802603b01bd8743bd65ee5d82cfaf7a9ac5b7f80871",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_06_TheDoorAboveTheVault.jpg",
+"size": 602485,
+"sha256": "edc8d0bd507ac25eea11cac078886502b216f3b060f0c3b8be45687391134997",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_07_WhereALoafBecomesAPersonS.jpg",
+"size": 516105,
+"sha256": "44321ec05d388239ca50d074948a2fe04aec03c4a76c1acf5868d5a35ef34452",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_08_ThePass.jpg",
+"size": 564158,
+"sha256": "5920725628aacfff1ec9cfc66767c417a1c9ed337c08920f74ca540f5cad58f9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_09_ThePit.jpg",
+"size": 389002,
+"sha256": "ba473182d7c9fd70ec8b764c26b234b2b6341acb70e92595a368be769945a932",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/RF_Cam_10_ALampLate.jpg",
+"size": 566292,
+"sha256": "5248299f1b4f176eb41d4a363b0aeb041c18ff79a9cfaa13904e8a65bf4f1707",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_kitchen/stills_final/stills.json",
+"size": 1500,
+"sha256": "62f40714a43cf412cd13f770dafbf3860799b9e4d5e720dc8c9636538d4ced45",
+"parts": 0
+}
+]
