@@ -1,0 +1,85 @@
+wdi.sh: sea_exit (woods) from /workspace/job/src/wdi/Who-Did-It-reland rev 0dd8afb6e7c6d5d26147f6f7e9888abdce22efc0, 16 threads, CUDA
++ /opt/blender/blender -b --factory-startup -t 16 --python-exit-code 1 -P tools/blender/meshy_wild_build.py -- --scene sea_exit --save /workspace/job/out/wdi/sea_exit/build/sea_exit_base.blend
+GRID HM_Ground: 6681 points, 6485 quads
+SHELL HM_Rock: 1 wall loops, 12361 points, 11465 faces
+WATER HM_Mere: z -0.06, 4741 quads
+LAKE drifts 23141 quads, pressure ridge 583 shards
+23:15:15 | INFO: Data are loaded, start creating Blender stuff
+23:15:15 | INFO: Blender create Mesh node 0
+23:15:15 | INFO: glTF import finished in 0.31s
+23:15:17 | INFO: Data are loaded, start creating Blender stuff
+23:15:17 | INFO: Blender create Mesh node 0
+23:15:17 | INFO: glTF import finished in 0.22s
+FAR SHORE 90 pines from x 70 m
+WATER HM_Water_pools: z -0.01, 387 quads
+23:15:18 | INFO: Data are loaded, start creating Blender stuff
+23:15:18 | INFO: Blender create Mesh node 0
+23:15:18 | INFO: glTF import finished in 0.26s
+23:15:18 | INFO: Data are loaded, start creating Blender stuff
+23:15:18 | INFO: Blender create Mesh node 0
+23:15:19 | INFO: glTF import finished in 0.21s
+23:15:19 | INFO: Data are loaded, start creating Blender stuff
+23:15:19 | INFO: Blender create Mesh node 0
+23:15:19 | INFO: glTF import finished in 0.27s
+23:15:20 | INFO: Data are loaded, start creating Blender stuff
+23:15:20 | INFO: Blender create Mesh node modelShape.005
+23:15:20 | INFO: Blender create Mesh node modelShape.002
+23:15:20 | INFO: Blender create Mesh node modelShape
+23:15:20 | INFO: Blender create Mesh node medium.001
+23:15:20 | INFO: Blender create Mesh node modelShape.003
+23:15:20 | INFO: Blender create Mesh node mesh1-geometry.003
+23:15:20 | INFO: glTF import finished in 0.35s
+PH rock_moss_set_01: 6 pieces, longest 3.37, 3.26, 2.11, 2.13, 3.00, 2.76
+23:15:20 | INFO: Data are loaded, start creating Blender stuff
+23:15:20 | INFO: Blender create Mesh node rock_face_section_1_proxy
+23:15:21 | INFO: glTF import finished in 0.11s
+PH rock_face_01: 1 pieces, longest 4.95
+23:15:21 | INFO: Data are loaded, start creating Blender stuff
+23:15:21 | INFO: Blender create Mesh node realCap_Model_3
+23:15:21 | INFO: glTF import finished in 0.09s
+PH rock_07: 1 pieces, longest 0.32
+23:15:21 | INFO: Data are loaded, start creating Blender stuff
+23:15:21 | INFO: Blender create Mesh node low.001
+23:15:21 | INFO: Blender create Mesh node moss rock 10.001
+23:15:21 | INFO: Blender create Mesh node moss rock 13
+23:15:21 | INFO: Blender create Mesh node moss rock 14.001
+23:15:21 | INFO: Blender create Mesh node moss rock 11.001
+23:15:21 | INFO: Blender create Mesh node moss rock 12
+23:15:21 | INFO: Blender create Mesh node low.004
+23:15:21 | INFO: glTF import finished in 0.31s
+PH rock_moss_set_02: 7 pieces, longest 1.69, 1.21, 1.63, 2.20, 1.95, 1.58, 2.09
+23:15:22 | INFO: Data are loaded, start creating Blender stuff
+23:15:22 | INFO: Blender create Mesh node branches_b_dynamesh.001
+23:15:22 | INFO: Blender create Mesh node branches_b_dynamesh.002
+23:15:22 | INFO: Blender create Mesh node branches_b_dynamesh.003
+23:15:22 | INFO: glTF import finished in 0.13s
+PH dry_branches_medium_01: 3 pieces, longest 1.30, 1.04, 0.78
+CUTAWAY at z 2.80: outline 361 points (1 loops), 1 holes, land 21739 quads, 12 boulders, 21 pines, fill 254 W
+SWEPT 4 scatter pieces within 2.8 m of an eye-level camera
+SHARPEN trees by the eye-level views: 0 near full, 0 near 0.6, 0 removed; 0 raised to 0.6 by the high views
+BUILT sea_exit objects 258 faces 433672 triangles 495030 trees 0 lights 5 {'moss': 1, 'moss_glow': 1, 'shaft': 1, 'moon_pool': 1, 'bounce': 1}
+  LIGHT moss       L_moss_se.lt_moss            (  -8.25,   -3.75,   1.61) POINT    24.0 W gain   1.00 shadow True
+  LIGHT moss_glow  L_moss_glow_se.lt_moss_glow  (  -8.25,   -3.75,   0.26) AREA     30.0 W gain   1.00 shadow True
+  LIGHT shaft      L_shaft_se.lt_sea            (   9.75,   -0.75,   3.00) AREA     60.0 W gain   0.00 shadow False
+  LIGHT moon_pool  L_moon_pool_se.lt_moon       (  15.60,   -0.75,   2.60) AREA     40.0 W gain   1.00 shadow True
+  LIGHT bounce     L_bounce_se.lt_ice_bounce    (  11.60,   -0.75,   0.12) AREA     80.0 W gain   0.12 shadow True
+Info: Saved as "sea_exit_base.blend"
+SAVED /workspace/job/out/wdi/sea_exit/build/sea_exit_base.blend
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/sea_exit/build/sea_exit_base.blend -t 16 --python-exit-code 1 --python /workspace/job/refine/wdi/apply_look.py -- --tools /workspace/job/src/wdi/Who-Did-It-reland/tools/blender --look /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_looks/wild_sea.json --views-file /workspace/job/src/wdi/Who-Did-It-reland/tools/blender/meshy_views/sea_exit.json --save /workspace/job/out/wdi/sea_exit/built.blend
+00:01.244  blend            | Read blend: "/workspace/job/out/wdi/sea_exit/build/sea_exit_base.blend"
+LOOK wild_sea applied; keys ['color', 'emissive', 'fog', 'lights', 'moon', 'name', 'post', 'render', 'sky', 'snow', 'snowfall', 'water']
+CAMERAS ['WDI_Cam_arch', 'WDI_Cam_se_overview']
+Info: Saved as "built.blend"
+SAVED /workspace/job/out/wdi/sea_exit/built.blend missing images: 0 []
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
++ /opt/blender/blender -b /workspace/job/out/wdi/sea_exit/built.blend --python-exit-code 1 --python /workspace/job/refine/wdi/contract.py -- dump /workspace/job/out/wdi/sea_exit/contract_built.json
+00:01.805  blend            | Read blend: "/workspace/job/out/wdi/sea_exit/built.blend"
+CONTRACT /workspace/job/out/wdi/sea_exit/contract_built.json {'nodes': 0, 'openings': 0, 'models': 185, 'meshy_tris': 27}
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

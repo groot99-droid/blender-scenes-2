@@ -1,0 +1,164 @@
+[
+{
+"path": "out/wdi/sea_exit/build.json",
+"size": 166,
+"sha256": "8c2b512590dbf4d2398508d9b5ee7f80ac643d4ed9533a5ece9716f55fbab65e",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/build.log",
+"size": 5825,
+"sha256": "8cfeb556fca9247a282d1a4169b84cfccda1e9688e0efc7f2d97c1c0be4e0ebf",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/contract_built.json",
+"size": 47724,
+"sha256": "2856f0385562e51995121baf29a8449d8c2f6d7b3624aa7dbed73765eeb531bf",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/build.log",
+"size": 198,
+"sha256": "2fdcac4d563bfd99928d6369745ba2a1c46931bc55412dfc4af16a2eaefabe1a",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/refine.log",
+"size": 2069,
+"sha256": "2a53da1a84df2194db190588978bd466ed89e049efe754df7c481a2d3938c713",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/sheet_r1.log",
+"size": 170,
+"sha256": "f956e38eb4a9b8d17dc9e2dfbbc2655a14aab161f61e76444eb6a3c1bb21f447",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/stills_r1.log",
+"size": 2729,
+"sha256": "8a83158143e253f5c61f032888402d79f7bf76dc856dd6109918285e63d35968",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/logs/support.log",
+"size": 1419,
+"sha256": "28e9fc273e28970819e8d66093e5f0c8e239aa432121e0744cbd24aaa9e3336f",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/refine.json",
+"size": 8713,
+"sha256": "1cea8ca508ecdf59f1e12ceae13a13732aab10175b5f01661a0f6a23bc99f917",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/refined.blend",
+"size": 52668011,
+"sha256": "aeb2d0ef0a6663c7d105a607e6bb2652756b600788a67acafcd7c39818eabcfb",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/sea_exit.ok",
+"size": 160,
+"sha256": "fa7d6193e654d59257a7077cb2c6df8dd5ca14a85d00ff05fd3b70be4b778767",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/sheet_r1.jpg",
+"size": 558315,
+"sha256": "00871bc1f55674613c265f072402ceea962b23eec05b6ed9ef3f0dfec7b584dc",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/shotlist.json",
+"size": 5597,
+"sha256": "f9b1a05ad10d38248ec05ea2003f4f6d1522c9bd2a71e1b3b15768d2cdf8e554",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/HM_StillCam.jpg",
+"size": 188261,
+"sha256": "64e54c6b76b6168d1d1ee6dec1818aa13c143c35401b16bd43547f5212536b5a",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Entrance.jpg",
+"size": 217319,
+"sha256": "0c803664d6b0c376136326fe19e4724b4aa9585db77727b3cc94ea2e452b9397",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_01_establishing.jpg",
+"size": 149525,
+"sha256": "36683f8c5a5a472cba399fd022b6326298f6692a59f027f2436b3d549dc366fd",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_02_entrance.jpg",
+"size": 351256,
+"sha256": "7745afdf4be80722db8b25abb125942a97ec7f643587b85b836a2d684d3f5861",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_03_insert.jpg",
+"size": 105972,
+"sha256": "29bcdad62df0ecf035de0230fc3c5b9323f14353ccfe8c36db6024fee80a0a22",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_04_insert.jpg",
+"size": 142089,
+"sha256": "a45ab59393ced01d6ad8f1f2b64f82f8b50a3b3f448625173cfd9f87b49e060f",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_05_silhouette.jpg",
+"size": 110561,
+"sha256": "d9fffe46771f90d064516b81fe32581a9535ff902d010692335b754e187925d6",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Story_06_low.jpg",
+"size": 190832,
+"sha256": "b992b4e610a8d9e330123d4261e3c4f720bd2e95f5eeae527b4153d9c6323e62",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/RF_Cam_Wide.jpg",
+"size": 155761,
+"sha256": "09c91009cb49d7a69fa379caa3ef6f8c90da62b927cb08e322891afd150bdfb4",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/WDI_Cam_arch.jpg",
+"size": 218709,
+"sha256": "8a5feafd6b0fb0cce7ff1b86e8810bd469ba90552084a07e17f1c8fd25f0654d",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/WDI_Cam_se_overview.jpg",
+"size": 185431,
+"sha256": "1509f7f3be228793a8d38003d76768227b20b9bccdc0975d4d8ce6c1e5e0876c",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/stills_r1/stills.json",
+"size": 1555,
+"sha256": "dd65a55dcda01bdcd9fc02fca4bd68338d2492b510124a8ae303af96c2c7d908",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/story.json",
+"size": 2881,
+"sha256": "5484c8ce5b049ae679c86539b7157517148c1f69e047d48f1b72e674f7245834",
+"parts": 0
+},
+{
+"path": "out/wdi/sea_exit/support.json",
+"size": 3732000,
+"sha256": "49cfa2b03b30cc94df4b8ab30078b3a6dbc8662afe1a69142cd03860aa96cd36",
+"parts": 0
+}
+]

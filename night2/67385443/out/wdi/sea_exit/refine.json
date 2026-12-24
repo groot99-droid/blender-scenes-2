@@ -1,0 +1,334 @@
+{
+ "status": "ok",
+ "reason": null,
+ "project": "wdi",
+ "project_name": "Who-Did-It",
+ "family": "woods",
+ "scene": "sea_exit",
+ "tag": "sea_exit",
+ "tier": 3,
+ "built": "/workspace/job/out/wdi/sea_exit/built.blend",
+ "blender": "5.2.1 LTS",
+ "started": "2026-12-23 23:15:33",
+ "seconds": {
+  "cleanup": 0.0,
+  "measure_before": 0.0,
+  "import_script": 0.0,
+  "refine": 8.3,
+  "measure_after": 0.1,
+  "checks": 0.6,
+  "patch": 0.0,
+  "pack": 0.0,
+  "save": 0.3,
+  "total": 9.4
+ },
+ "tris_before": {
+  "objects": 203,
+  "tris": 636397,
+  "tris_with_instances": 636397
+ },
+ "script": "/workspace/job/refine/wdi/woods/refine_woods.py",
+ "refine": {
+  "changed": [
+   {
+    "what": "view WDI_Cam_arch: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/sea_exit.json at (4.95, 0.0, 1.61)"
+   },
+   {
+    "what": "view WDI_Cam_se_overview: its eye was at (0.0, 0.0, 0.0) (under the ground: the flat-blue still); rebuilt from meshy_views/sea_exit.json at (-9.0, -25.5, 30.49)"
+   },
+   {
+    "what": "story round: 3 lore props placed and contact-checked (<= 5 mm), 0 period devices, 6 story cameras",
+    "objects": 7
+   },
+   {
+    "what": "a torn ground mist through the trees (the look's fog is kept)",
+    "objects": 1
+   }
+  ],
+  "kept": [
+   "cameras: HM_StillCam, WDI_Cam_arch, WDI_Cam_se_overview",
+   "every project object, spawn, portal, opening and collision mesh (none moved, renamed or deleted)"
+  ],
+  "cameras": [
+   {
+    "name": "RF_Cam_Entrance",
+    "eye": [
+     -12.25,
+     -0.75,
+     1.693
+    ],
+    "target": [
+     -0.25,
+     -0.75,
+     1.315
+    ],
+    "lens": 22.0
+   },
+   {
+    "name": "RF_Cam_Wide",
+    "eye": [
+     8.25,
+     -0.75,
+     1.573
+    ],
+    "target": [
+     -9.75,
+     2.25,
+     1.273
+    ],
+    "lens": 18.0
+   },
+   "RF_Cam_Story_01_entrance",
+   "RF_Cam_Story_02_low"
+  ],
+  "lights": [
+   {
+    "name": "RF_Seaexit_L_Story_kickfill_StoryW_01_insert",
+    "watts": 1.5,
+    "at": [
+     7.109,
+     1.006,
+     0.348
+    ]
+   },
+   {
+    "name": "RF_Seaexit_L_Story_kickfill_StoryW_02_insert",
+    "watts": 1.5,
+    "at": [
+     11.739,
+     0.592,
+     1.256
+    ]
+   }
+  ],
+  "notes": [
+   "cave-biome woods scene: no trees or undergrowth added under the rock",
+   "story: not placed: keel (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+   "light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+   "triangles in the project's meshes before: 1017458",
+   "the walk GLBs of the wild scenes are written by the project's meshy_wild_walk.py from its own export: nothing here can move their portals, spawns or collision",
+   "project cameras moved or re-lensed: WDI_Cam_arch (moved or lens changed), WDI_Cam_se_overview (moved or lens changed)"
+  ]
+ },
+ "cameras_moved": [
+  "WDI_Cam_arch (moved or lens changed)",
+  "WDI_Cam_se_overview (moved or lens changed)"
+ ],
+ "added_objects": 21,
+ "cameras": {
+  "kept": [
+   "HM_StillCam",
+   "WDI_Cam_arch",
+   "WDI_Cam_se_overview"
+  ],
+  "added": [
+   "RF_Cam_Entrance",
+   "RF_Cam_Story_01_establishing",
+   "RF_Cam_Story_02_entrance",
+   "RF_Cam_Story_03_insert",
+   "RF_Cam_Story_04_insert",
+   "RF_Cam_Story_05_silhouette",
+   "RF_Cam_Story_06_low",
+   "RF_Cam_Wide"
+  ]
+ },
+ "tris_after": {
+  "objects": 211,
+  "tris": 637465,
+  "tris_with_instances": 637465
+ },
+ "checks": {
+  "cameras": {
+   "blank_share": 0.85,
+   "blank_share_own": 0.97,
+   "checked": 11,
+   "reaimed": [],
+   "skipped": [],
+   "unskipped": null,
+   "views": {
+    "RF_Cam_Entrance": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "HM_Rock",
+     "top_share": 0.542,
+     "plane_share": 0.444,
+     "thing_share": 0.542,
+     "one_plane": false,
+     "median_m": 8.31
+    },
+    "RF_Cam_Wide": {
+     "miss": 0.0,
+     "objects": 8,
+     "top_object": "HM_Rock",
+     "top_share": 0.562,
+     "plane_share": 0.438,
+     "thing_share": 0.562,
+     "one_plane": false,
+     "median_m": 7.77
+    },
+    "HM_StillCam": {
+     "miss": 0.0,
+     "objects": 14,
+     "top_object": "HM_CutLand",
+     "top_share": 0.285,
+     "plane_share": 0.694,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 42.93
+    },
+    "RF_Cam_Story_01_establishing": {
+     "miss": 0.0,
+     "objects": 7,
+     "top_object": "HM_Mere",
+     "top_share": 0.826,
+     "plane_share": 0.986,
+     "thing_share": 0.826,
+     "one_plane": true,
+     "median_m": 5.42
+    },
+    "RF_Cam_Story_02_entrance": {
+     "miss": 0.319,
+     "objects": 21,
+     "top_object": "HM_Mere",
+     "top_share": 0.257,
+     "plane_share": 0.542,
+     "thing_share": 0.257,
+     "one_plane": false,
+     "median_m": 13.53
+    },
+    "RF_Cam_Story_03_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "HM_Mere",
+     "top_share": 0.944,
+     "plane_share": 1.0,
+     "thing_share": 0.944,
+     "one_plane": true,
+     "median_m": 0.22,
+     "nearly_blank": "one object (HM_Mere) fills 94% of the frame"
+    },
+    "RF_Cam_Story_04_insert": {
+     "miss": 0.0,
+     "objects": 2,
+     "top_object": "HM_Mere",
+     "top_share": 0.91,
+     "plane_share": 1.0,
+     "thing_share": 0.91,
+     "one_plane": true,
+     "median_m": 4.13,
+     "nearly_blank": "one object (HM_Mere) fills 91% of the frame"
+    },
+    "RF_Cam_Story_05_silhouette": {
+     "miss": 0.66,
+     "objects": 1,
+     "top_object": "HM_Rock_face",
+     "top_share": 0.34,
+     "plane_share": 0.34,
+     "thing_share": 0.34,
+     "one_plane": true,
+     "median_m": 14.98
+    },
+    "RF_Cam_Story_06_low": {
+     "miss": 0.542,
+     "objects": 17,
+     "top_object": "HM_Rock_face",
+     "top_share": 0.333,
+     "plane_share": 0.333,
+     "thing_share": 0.333,
+     "one_plane": false,
+     "median_m": 12.9
+    },
+    "WDI_Cam_arch": {
+     "miss": 0.007,
+     "objects": 12,
+     "top_object": "HM_Rock",
+     "top_share": 0.535,
+     "plane_share": 0.396,
+     "thing_share": 0.535,
+     "one_plane": false,
+     "median_m": 7.81
+    },
+    "WDI_Cam_se_overview": {
+     "miss": 0.0,
+     "objects": 15,
+     "top_object": "HM_CutLand",
+     "top_share": 0.292,
+     "plane_share": 0.618,
+     "thing_share": 0.188,
+     "one_plane": false,
+     "median_m": 40.99
+    }
+   }
+  },
+  "materials": {
+   "objects": 211,
+   "materials": 33,
+   "fallback_given": {
+    "count": 0,
+    "list": []
+   },
+   "no_material": {
+    "count": 0,
+    "list": []
+   },
+   "empty_slots": {
+    "count": 0,
+    "list": []
+   },
+   "images_relinked": {
+    "count": 0,
+    "list": []
+   },
+   "images_missing": {
+    "count": 0,
+    "list": []
+   },
+   "image_nodes_without_image": {
+    "count": 0,
+    "list": []
+   },
+   "black_materials": {
+    "count": 0,
+    "list": []
+   },
+   "missing_attributes": {
+    "count": 0,
+    "list": []
+   }
+  },
+  "warnings": [],
+  "seconds": {
+   "materials": 0.1,
+   "cameras": 0.5
+  }
+ },
+ "unpacked_images": [],
+ "linked_libraries": [],
+ "refined_bytes": 52668011,
+ "polyhaven": [],
+ "props_used": [],
+ "warnings": [],
+ "log": [
+  "0s built scene: 262 objects, 636397 triangles, 3 cameras",
+  "0s scene sea_exit (cave): map 18 x 10, 122 standing things, 3 still cameras",
+  "0s step ok: rubble",
+  "0s note: cave-biome woods scene: no trees or undergrowth added under the rock",
+  "1s step ok: cameras",
+  "1s view HM_StillCam: eye (-9.0, -25.5, 32.0), first hit 2.71 m (HM_Fog), open 2.5 m, inside volumes [], clip 0.08-900",
+  "1s view WDI_Cam_arch: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "1s view WDI_Cam_se_overview: eye (0.0, 0.0, 0.0), first hit 0.00 m (HM_Ground), open 0.0 m, inside volumes ['HM_Fog'], clip 0.08-900",
+  "1s step ok: project views",
+  "7s interface: found 0 devices: ",
+  "7s storycam: plan: 3 shots (6 cameras kept: RF_Cam_Entrance, RF_Cam_StoryW_01_insert, RF_Cam_StoryW_02_insert, RF_Cam_StoryW_03_silhouette, RF_Cam_StoryW_04_establishing, RF_Cam_Wide)",
+  "8s storycam: set 133.4 x 166.4 x 28.4 m, exterior, floor -0.06; 8 doors, 0 entries, 5 lights, 0 lamps, 0 mirrors",
+  "8s storycam: placed 2 of 2 shots (11444 rays)",
+  "8s note: story: not placed: keel (rejected: pen 0.0 mm into , gap 1000.0 mm)",
+  "8s step ok: story",
+  "8s step ok: mist",
+  "8s note: light: the look's moon, fog and lamps are kept; the mist catches the moon between the trunks",
+  "9s project cameras moved or re-lensed by the refinement (allowed since section 4a): WDI_Cam_arch (moved or lens changed), WDI_Cam_se_overview (moved or lens changed)",
+  "9s checks: 11 cameras looked through, 0 re-aimed, 0 left out",
+  "9s checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials",
+  "9s saved refined.blend: 636397 -> 637465 triangles, 21 objects added"
+ ]
+}
