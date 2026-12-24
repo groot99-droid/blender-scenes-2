@@ -1,0 +1,92 @@
+[
+{
+"path": "out/lot/endless_hills/endless_hills.final.ok",
+"size": 70,
+"sha256": "ff8d6744e39481622a83e62cad4bc4f41b1908de113e797c1db83ce1eb7e2869",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/sheet.log",
+"size": 172,
+"sha256": "8c9eee6471026a86f7423dd123be59cace4a9fe13be29e1d17b8468ce8c8cccd",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/logs/stills_final.log",
+"size": 2592,
+"sha256": "1ae72e8e1e320539e402ccd61efda90c9bab3962be1b5cd295623f880af3e50b",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/sheet.jpg",
+"size": 1791740,
+"sha256": "51e08d9d1bf8360221fd6cd4e939bb29c17e802c6d5a1e8294785a992a0ca30f",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Entrance.jpg",
+"size": 691624,
+"sha256": "c6a4620643d8ab0cb038052ab4a542ca00f0acd65fc3f33a1e1b96d86ac4a78e",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Fix_Gates.jpg",
+"size": 745215,
+"sha256": "717db977f2f82de22a256af741d6ec6f3fd949403cd58a0241283d987fec4586",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Fix_Lamp.jpg",
+"size": 764760,
+"sha256": "788603e64124029e465709bd2adbea52e20911a1241f0daa6200ab41788aa748",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 689528,
+"sha256": "6a0c60eb4b9bdef5d48a5f3b1dc3bbfd8b73364657019d9318c015964630c263",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_02_reveal.jpg",
+"size": 542523,
+"sha256": "196de6f137835d0e1176ea0bd62bd0672041e67d53facbafb355e2b4999d698b",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_03_high.jpg",
+"size": 944166,
+"sha256": "dc3fe6ccb52e1622dcba8332fdaaf376f3a13cb1d9fb2458a7b2bbcc1cf7515a",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_04_insert.jpg",
+"size": 714855,
+"sha256": "549c510d9d8d1b8a37cd6b78b053c9f53c105530cf69104f6a63c3707ac71560",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_05_high.jpg",
+"size": 672343,
+"sha256": "9575e36406d45e685349d67bc87e7cbb8234d9fb78290fbb52d9eabe32a82843",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 547518,
+"sha256": "889f085405d9341385292b5bd2fac96b7a93435feee4c019d92c88bd747453f1",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/RF_Cam_Wide.jpg",
+"size": 739915,
+"sha256": "707a00aae0e947ac9d767287b6a00d0d616955a1bc74e41bc96deb89534b827f",
+"parts": 0
+},
+{
+"path": "out/lot/endless_hills/stills_final/stills.json",
+"size": 1440,
+"sha256": "b286102ca2f78a384bad7e7fce6c457010b3e64c33ef3bb0007e5bfbda15bb5f",
+"parts": 0
+}
+]

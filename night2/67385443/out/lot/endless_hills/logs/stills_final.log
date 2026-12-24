@@ -1,0 +1,37 @@
+00:00.514  blend            | Read blend: "/workspace/job/out/lot/endless_hills/refined.blend"
+00:01.519  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:04.685  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+00:15.043  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Entrance.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Entrance in 14s
+00:16.165  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+00:26.361  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Fix_Gates.jpg'
+RENDERED RF_Cam_Fix_Gates in 11s
+00:27.557  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+00:37.974  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Fix_Lamp.jpg'
+RENDERED RF_Cam_Fix_Lamp in 12s
+00:39.116  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+00:48.924  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 11s
+00:50.077  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+01:01.936  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_02_reveal.jpg'
+RENDERED RF_Cam_Story_02_reveal in 13s
+01:03.132  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+01:16.450  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 15s
+01:17.585  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+01:30.132  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 14s
+01:31.238  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+01:42.292  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_05_high.jpg'
+RENDERED RF_Cam_Story_05_high in 12s
+01:44.036  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+01:59.761  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 17s
+02:01.734  render           | Saved: '/tmp/cat_probe_vhf4ubsj/probe.jpg'
+02:37.973  render           | Saved: '/workspace/job/out/lot/endless_hills/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 38s
+CAT DONE /workspace/job/out/lot/endless_hills/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
