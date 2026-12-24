@@ -1,0 +1,30 @@
+{
+ "status": "ok",
+ "project": "wdi",
+ "family": "port_au_levain",
+ "scene": "pal_wharf",
+ "notes": [
+  "refine.json written by pal_job.sh: this builder writes none"
+ ],
+ "script": "/workspace/job/refine/wdi/port_au_levain/build_pal_wharf.py",
+ "warnings": [],
+ "patch": {
+  "file": "/workspace/job/refine/patches/wdi/pal_wharf.json",
+  "ops": 4,
+  "done": 4,
+  "failed": [],
+  "notes": [],
+  "cameras_rendering": [
+   "RF_Cam_Story_01_down_the_wharf_steps",
+   "RF_Cam_Story_02_twelve",
+   "RF_Cam_Story_03_the_silver_piece",
+   "RF_Cam_Story_04_the_ledger",
+   "RF_Cam_Story_05_the_morning_ferry",
+   "RF_Cam_Story_06_the_lamps",
+   "RF_Cam_Story_07_foot_of_the_steps",
+   "RF_Cam_Story_08_the_water_stairs",
+   "RF_Cam_Story_09_1793__the_crate"
+  ],
+  "seconds": 0.2
+ }
+}

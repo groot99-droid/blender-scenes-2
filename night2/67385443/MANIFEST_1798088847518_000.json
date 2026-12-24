@@ -1,0 +1,278 @@
+[
+{
+"path": "out/wdi/pal_wharf/.redo",
+"size": 2,
+"sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/logs/build.log",
+"size": 504,
+"sha256": "178c8ee33656ea83127e5f0c1c5d78264bf42424cdfe03a5afa2c4175da04c5b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/logs/patch.log",
+"size": 617,
+"sha256": "522a55b868d7e69a0e9598bb5a007a8f1445eb63dacdcd7e9a3976518873a9bc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/logs/stills_r1.log",
+"size": 2497,
+"sha256": "bfd2691ff4b554009a0c691e5fd475ff112ad20aab642cdd08628d018eb75f4f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/logs/support.log",
+"size": 4811,
+"sha256": "e272241db0575835674cd8a37f03c516136a4ee2d834f164eef3f913be19a21b",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/pal_report.json",
+"size": 92,
+"sha256": "af74cd225885f417585f89df0d6784d66fe95d1c541fc6b34e294678e727615c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/pal_wharf.ok",
+"size": 98,
+"sha256": "81e4b84171890a03d01ca343409ec432e27ec7a3dc74e8cb02ccd9ed0f89fc90",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/refine.json",
+"size": 774,
+"sha256": "73c4d5555ac881512c3585da40065ef2b6d615d5bef27de031cb5a92821794bc",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/refined.blend",
+"size": 61917080,
+"sha256": "d3ff219650edc295ee1682a6fe97e94ee261c7e5c565cb9b0a5b93b9e4d86505",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/sheet_r1.jpg",
+"size": 957225,
+"sha256": "48de7596afb486989ecf2e549ac8647c30c2f2b345cb609ae9f8a1ba483060f9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_01_down_the_wharf_steps.jpg",
+"size": 590693,
+"sha256": "e96782ca49dc9e9d1345d0dfb58f596745a2f82bd7c391e0578288d6f12605de",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_02_twelve.jpg",
+"size": 366890,
+"sha256": "6ec312f9a33fb4fa6909368319095e3e2a629d3255bdc1547b1234fabb36d103",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_03_the_silver_piece.jpg",
+"size": 333946,
+"sha256": "7bf95eff3b1b741b8fef369e4cac15f705a0d8d3d678b2f3c739e6bfb2711224",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_04_the_ledger.jpg",
+"size": 225693,
+"sha256": "4134ec72abcbb0e5c7f823a306ce0906850c4ab4c21aab2f5d6d8be21fb05ce7",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_05_the_morning_ferry.jpg",
+"size": 238144,
+"sha256": "45d136d40aed08d436c557a851d9a95f8d635b28814fa94111ab4adeb9107ad5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_06_the_lamps.jpg",
+"size": 290998,
+"sha256": "a89a2096b19a5826e62abb4356c0c90e444163313af7d23a17c19a88f99b7102",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_07_foot_of_the_steps.jpg",
+"size": 397337,
+"sha256": "3fc1dfa119f8fad158cc3bda4395034ef2393e019a6235d8dd25cfd7176abca9",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_08_the_water_stairs.jpg",
+"size": 300701,
+"sha256": "ba1dc7e65839b2af7492fcb6baf665fcca7147d2639055648160f508c869b57a",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/RF_Cam_Story_09_1793__the_crate.jpg",
+"size": 508812,
+"sha256": "a2c5144e2c11f047d79fa081350a3fe9858714f469dba740a3572ecc22d3ed5f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/stills_r1/stills.json",
+"size": 1400,
+"sha256": "4bee80f2971d28365fe28a3c2ecf075426ff51dcec9cd7a659734de2a8b89445",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support.json",
+"size": 293597,
+"sha256": "e4ceb126eb6fc634c8a51ed71aa1953f502c9c269683bf749dda04a497d7bafe",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_sheet.png",
+"size": 3828369,
+"sha256": "d012f16f86be796922ed85a4a9d2ede5dd6b93aa684f559a2478595efd81070d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s00.png",
+"size": 151734,
+"sha256": "d0f5916d1d208ab512d39dd1c6f680eb5c793db4209ec8fd2c27c772083fafed",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s01.png",
+"size": 165911,
+"sha256": "4313ce6bb2895a693ee6916e23bbf344793b82606cb5a5b721e6226bef505648",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s02.png",
+"size": 160456,
+"sha256": "ff9a3aff670ab3251e5c79373625aa39524012228b99b3ec98e11ba2a26dae17",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s03.png",
+"size": 216639,
+"sha256": "bdb6c8a239897428e62e296f21b1e739de2ee3b903daec0f94261344c2c1a3a5",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s04.png",
+"size": 159834,
+"sha256": "af1a22b5465d8f0ddabdfd4bbdf34edc37be59983c7979d38a39f5e124a98bd8",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s05.png",
+"size": 160525,
+"sha256": "48f2e51970428567d5fa420ee5906fa8e093a4a6d6c03d6b0e094e9952d5aa18",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s06.png",
+"size": 163415,
+"sha256": "ddd00fb87679d74f2ae7794ea26122deca1bc14aec14c6aeae263f405dac1b55",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s07.png",
+"size": 168659,
+"sha256": "724d67735244cd91c51c4bf3717020e53cd78da554bec63a883de00ebc1b380f",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s08.png",
+"size": 201979,
+"sha256": "a17e9063b7c978db6845254f8d28fc9bda28c1ea63244e649e1ac7e2c4d14453",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s09.png",
+"size": 130912,
+"sha256": "61c0a54fecb50533783398c1ad63180419b8de26b3663831e185612cc7c2e2ca",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s10.png",
+"size": 69553,
+"sha256": "a058559aac289e62532f39fc4d7b96622347da551b96ab05f5c7a554e450e209",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s11.png",
+"size": 157338,
+"sha256": "ff8ed7beb05ca8deb15b2a7d387e93b88e2179a0631c195140540e5efffe46a6",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s12.png",
+"size": 98817,
+"sha256": "dad5cfa42b3b21afa18999bbd80c45144a24d02c3854dadf709cdcc8d89ceb64",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s13.png",
+"size": 172093,
+"sha256": "8b42c8769252f1d20a5d4fbc6f42be82737f0518e2673e6a0e35450ef1c84a6e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s14.png",
+"size": 138809,
+"sha256": "cba7af94d89514bd34928f298702ed209bb451271319346ba7f746551fbe4f38",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s15.png",
+"size": 136890,
+"sha256": "c1bdb48c720f9a57a740f01a33ebdb2a026c4669df41debaa5fa3b174c0186ba",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s16.png",
+"size": 173488,
+"sha256": "3526536db803a7521d537ec673212b7e9b8590c4b5ec7a5fe24c626f4e19200c",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s17.png",
+"size": 93850,
+"sha256": "5907c651e3c04081cce2226aa962a6e6c75513e713bdcd00b674edc0b96ac73d",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s18.png",
+"size": 166468,
+"sha256": "b5c9c056e67bde748ee8f672cc405abb0724004910800e5173520cf95f481e08",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s19.png",
+"size": 168812,
+"sha256": "e12737df3f0dda948ed316a5f8518275d98cdfe836b7e19621216b6cf2b7ab52",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s20.png",
+"size": 88774,
+"sha256": "78dd6f6a46a0a85c01023fda607099fbc31b1292aa053ed4519def80930cda0e",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s21.png",
+"size": 179580,
+"sha256": "3944adcd36c6c96a264aa02f4fcfbf528cf5a874ef1b7527b6c2ecd1c153d869",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s22.png",
+"size": 176214,
+"sha256": "538c5a434e9969e15646cb7c79488fb44eba5c33d1a30aabdd0f2020ba96f858",
+"parts": 0
+},
+{
+"path": "out/wdi/pal_wharf/support_stills/s23.png",
+"size": 173251,
+"sha256": "57979550ea88f5acbf392575ca5fa686a156ba26cdf1bdbb0d74af1393a2f9b8",
+"parts": 0
+}
+]

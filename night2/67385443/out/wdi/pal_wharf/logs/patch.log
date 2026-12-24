@@ -1,0 +1,11 @@
+00:00.531  blend            | Read blend: "/workspace/job/out/wdi/pal_wharf/refined.blend"
+[rf    0s] patch 0 duplicate 2 copies of PAL_Wharf_GangPost: RF_Fix_SternPost_1, RF_Fix_SternPost_2
+[rf    0s] patch 1 duplicate 1 copies of PAL_Wharf_GangPost: RF_Fix_SternBar_1
+[rf    0s] patch 2 scale RF_Fix_SternBar_1 by [1.0, 1.0, 0.7]
+[rf    0s] patch 3 rotate RF_Fix_SternBar_1 euler [90, 0, 0]
+[rf    0s] patch pal_wharf.json: 4 of 4 ops done, 0 failed
+Info: Saved copy as "refined.tmp.blend"
+PAL PATCH OK pal_wharf: 4 of 4 ops done in 1 s
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit

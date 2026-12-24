@@ -1,0 +1,14 @@
+00:00.970  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+PAL [    0.4s] start pal_wharf
+PAL [    0.6s] ground
+PAL [    2.0s] walls
+PAL [    2.2s] pier + ferry
+PAL [    3.5s] shed + store
+PAL [    5.2s] town
+PAL [   12.0s] built 907 objects, 3,220,506 tris in 12s
+Info: Saved as "refined.blend"
+PAL [   12.4s] saved /workspace/job/out/wdi/pal_wharf/refined.blend
+PAL [   12.4s] done
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
