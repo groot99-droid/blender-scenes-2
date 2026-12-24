@@ -1,0 +1,49 @@
+00:00.620  blend            | Read blend: "/workspace/job/out/esc/wrymwretch/starlit-priory/refined.blend"
+00:01.259  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.098  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+02:16.069  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 135s
+02:19.716  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+05:25.634  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 190s
+05:28.875  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+06:13.638  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Fix_Forest.jpg'
+RENDERED RF_Cam_Fix_Forest in 48s
+06:17.000  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+09:09.761  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Fix_Orrery.jpg'
+RENDERED RF_Cam_Fix_Orrery in 176s
+09:13.428  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+12:14.332  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Fix_Selene.jpg'
+RENDERED RF_Cam_Fix_Selene in 185s
+12:18.385  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+15:40.682  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 206s
+15:44.380  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+18:39.597  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_02_entrance.jpg'
+RENDERED RF_Cam_Story_02_entrance in 179s
+18:44.198  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+21:44.026  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 184s
+21:47.619  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+24:52.641  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_04_insert.jpg'
+RENDERED RF_Cam_Story_04_insert in 189s
+24:56.129  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+27:38.510  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_05_leading.jpg'
+RENDERED RF_Cam_Story_05_leading in 166s
+27:42.444  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+31:26.700  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Story_06_insert.jpg'
+RENDERED RF_Cam_Story_06_insert in 228s
+31:29.865  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+34:47.154  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 200s
+34:50.149  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+35:37.740  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/s_crystal_forest.jpg'
+RENDERED s_crystal_forest in 51s
+35:41.088  render           | Saved: '/tmp/cat_probe_nrjvkr5y/probe.jpg'
+38:54.963  render           | Saved: '/workspace/job/out/esc/wrymwretch/starlit-priory/stills_final/s_priory_halls.jpg'
+RENDERED s_priory_halls in 197s
+CAT DONE /workspace/job/out/esc/wrymwretch/starlit-priory/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
