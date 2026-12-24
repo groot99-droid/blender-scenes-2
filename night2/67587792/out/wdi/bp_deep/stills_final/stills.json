@@ -1,0 +1,82 @@
+{
+ "cameras": {
+  "RF_Cam_DeadMansLamp": {
+   "mean_luma": 0.2128,
+   "dark_share": 0.238,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_DrownedAdit": {
+   "mean_luma": 0.2021,
+   "dark_share": 0.1772,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_OldWorkings": {
+   "mean_luma": 0.1555,
+   "dark_share": 0.0993,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Refuge": {
+   "mean_luma": 0.1836,
+   "dark_share": 0.1362,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Stope": {
+   "mean_luma": 0.2169,
+   "dark_share": 0.2497,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Sump": {
+   "mean_luma": 0.1372,
+   "dark_share": 0.3118,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_VaneCrate": {
+   "mean_luma": 0.1407,
+   "dark_share": 0.1701,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Walkway": {
+   "mean_luma": 0.1709,
+   "dark_share": 0.1865,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_Wide": {
+   "mean_luma": 0.1704,
+   "dark_share": 0.2878,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "RF_Cam_WinzeLanding": {
+   "mean_luma": 0.1615,
+   "dark_share": 0.0854,
+   "exposure_added": 0.0,
+   "skipped": false,
+   "why": ""
+  },
+  "BP_Cam_Bpdeep_Overview": {
+   "mean_luma": null,
+   "dark_share": null,
+   "exposure_added": 0.0,
+   "skipped": true,
+   "why": "fix: plan view from outside the cave: roofless shell in a void"
+  }
+ },
+ "warnings": []
+}

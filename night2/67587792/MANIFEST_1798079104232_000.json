@@ -1,0 +1,92 @@
+[
+{
+"path": "out/wdi/bp_deep/bp_deep.final.ok",
+"size": 70,
+"sha256": "52929e176edcfe5066efbb5af65f8c5a1eab02fe9300a73427f22379ad40f771",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/logs/sheet.log",
+"size": 166,
+"sha256": "6c0d5bb4c74497f0c4d8be5c0f835ae24506f5993cf475df36686d713c91108c",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/logs/stills_final.log",
+"size": 2539,
+"sha256": "06444d8f7c15c08489f1bf5de3ea821694be24c07bde44e38ec6b3a457b6b0b5",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/sheet.jpg",
+"size": 1402142,
+"sha256": "733c999f846d48d4f84754b3efd4d677ca8b99832e117afb00c2a58aa5ba5707",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_DeadMansLamp.jpg",
+"size": 602457,
+"sha256": "dbc65b48227f11cc8b357a5a699bb5275d4ff57bfe704b2cdbc2bee8bfb8b235",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_DrownedAdit.jpg",
+"size": 643537,
+"sha256": "1264356100be10d20c1a2a6b41b40e9d992a470639293332ef315f086d51af29",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_OldWorkings.jpg",
+"size": 492844,
+"sha256": "d2c9a76422a93a1f7f73149f314fa6da4e90d026222f824e52f53325d2752b51",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_Refuge.jpg",
+"size": 630404,
+"sha256": "1d287689f2d39cba78755fd6bedfec30e0a1d44f69019d0cd09c94866d8bc4e9",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_Stope.jpg",
+"size": 555811,
+"sha256": "28e73c95c63b111cdbcef58c467abf862b9baa73a39f2454e6da544b26def2b6",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_Sump.jpg",
+"size": 464624,
+"sha256": "ea57aebe6049750f7ab626c93a1973da80583a9e42927eed367d753ec2427416",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_VaneCrate.jpg",
+"size": 691572,
+"sha256": "f3bf902ea2d67561e15b6a4722457811a104feb1ade569cec9d936828fcbde27",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_Walkway.jpg",
+"size": 474913,
+"sha256": "418951298b0053f1270629079523bbeaf76c325136825340880710dd4a545af5",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_Wide.jpg",
+"size": 629927,
+"sha256": "971e3dd85dc294610ff35f8617b1a4418724241f1d6abf6e69209e2143c930df",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/RF_Cam_WinzeLanding.jpg",
+"size": 659773,
+"sha256": "5d4669b6adc4353df13b60b6746513e2ea628beca02df8e3fd2af0891254b43f",
+"parts": 0
+},
+{
+"path": "out/wdi/bp_deep/stills_final/stills.json",
+"size": 1608,
+"sha256": "10d6cfff8adc28d82a5202e27851dd789af213c52d272bddbec1753d337e4193",
+"parts": 0
+}
+]
