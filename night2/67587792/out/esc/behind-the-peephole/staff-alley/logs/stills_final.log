@@ -1,0 +1,41 @@
+00:00.871  blend            | Read blend: "/workspace/job/out/esc/behind-the-peephole/staff-alley/refined.blend"
+00:03.007  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.454  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+02:52.848  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 170s
+03:01.882  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+05:16.331  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 143s
+05:24.999  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+07:21.853  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 126s
+07:31.578  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+09:40.900  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 139s
+09:50.234  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+11:47.208  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_02_low.jpg'
+RENDERED RF_Cam_Story_02_low in 126s
+11:53.714  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+13:37.253  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 110s
+13:44.231  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+15:21.846  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 105s
+15:28.280  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+16:59.147  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_05_silhouette.jpg'
+RENDERED RF_Cam_Story_05_silhouette in 97s
+17:06.992  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+18:40.421  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 101s
+SKIPPED RF_Cam_Story_07_low: fix: plain step blocks of the bare back stair seen from below
+18:47.818  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+20:46.777  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 126s
+20:53.044  render           | Saved: '/tmp/cat_probe_599n19qm/probe.jpg'
+22:48.379  render           | Saved: '/workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final/n1_arrival.jpg'
+RENDERED n1_arrival in 122s
+CAT DONE /workspace/job/out/esc/behind-the-peephole/staff-alley/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
