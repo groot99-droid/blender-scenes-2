@@ -1,0 +1,98 @@
+[
+{
+"path": "out/wdi/tavern_back/logs/sheet.log",
+"size": 170,
+"sha256": "977bf687ab85ff42ceb0f3af0f2b4264f2f01824bcf9f5502c955cd55b7c3c07",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/logs/stills_final.log",
+"size": 3324,
+"sha256": "5d6d401104206c96f88d6eb9ebd73af2cf1eb871bfa5ca704b0a2cec06540629",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/sheet.jpg",
+"size": 982461,
+"sha256": "75b834e594e1bafb13656564f1a1e567625918b7ddafeba862fafb6a949afa05",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Detail.jpg",
+"size": 367144,
+"sha256": "16252f8b88ac606cdc4dcc5292c36c0fb570b2003d7115c8a82107cc41f75265",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Entrance.jpg",
+"size": 289773,
+"sha256": "a3cb042a243238105f22711055f10ba0e24efc081ab19ed8dc4cc88c6e191bf8",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Group.jpg",
+"size": 386638,
+"sha256": "71d6edf9a69146c454cc1fed874ef766b27ede7d5f7f6520f5987862d1491955",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_01_establishing.jpg",
+"size": 374056,
+"sha256": "8f36e738378ef0195d0f3ce0f501458a16ce59d38690efb75e025ef0eb014d80",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_02_insert.jpg",
+"size": 221008,
+"sha256": "a2c522df3204522087ef14ab3d74fbbf7e281eb6ae675a2670aa802c279b8f6a",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_03_low.jpg",
+"size": 237780,
+"sha256": "79f79646837b64112db74c42d406d24cbb71104f694c0be808aa6704f557a0b1",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_04_reveal.jpg",
+"size": 294265,
+"sha256": "2fa232e604a9d9244638b7f932beb86e9ab904fb39c408c1ffca9abca40821d4",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_05_insert.jpg",
+"size": 156325,
+"sha256": "e3983813a6fd411fdb4e20db752218cea08bcf76f302b4f3ef6ae82d9a89b5cd",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_06_high.jpg",
+"size": 311109,
+"sha256": "be87ba6a5e4b04d8179a68805d63afade14ea82994399e232c88958b22f8e4c5",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Story_07_dutch.jpg",
+"size": 295725,
+"sha256": "4265e48c294e2a12fc29bc69b1da096a4f3e1ee5c1fa704fdc54599d890048f6",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/RF_Cam_Wide.jpg",
+"size": 363973,
+"sha256": "13232fea870e893b3e912acf4bd0014a9c91882e2f851738f12f6f647714e8f1",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/stills_final/stills.json",
+"size": 1582,
+"sha256": "39d7d1c2d786290a2e886521884c78221312837cf52421f044a3bf5d72d5a785",
+"parts": 0
+},
+{
+"path": "out/wdi/tavern_back/tavern_back.final.ok",
+"size": 70,
+"sha256": "b5b12e3c3a2a3aa713af28c02068a159d97b81e4893d4aa7cd29205f285dabfe",
+"parts": 0
+}
+]

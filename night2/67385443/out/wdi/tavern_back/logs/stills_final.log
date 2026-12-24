@@ -1,0 +1,48 @@
+00:01.028  blend            | Read blend: "/workspace/job/out/wdi/tavern_back/refined.blend"
+00:07.428  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:26.724  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+00:37.832  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+EXPOSURE RF_Cam_Detail: mean 0.088, +1.73 EV gives 0.188
+04:49.187  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 282s
+04:59.008  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+08:46.726  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 238s
+08:55.743  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+09:05.281  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+EXPOSURE RF_Cam_Group: mean 0.092, +1.64 EV gives 0.192
+13:09.863  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 263s
+13:19.802  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+13:30.235  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+EXPOSURE RF_Cam_Story_01_establishing: mean 0.084, +1.81 EV gives 0.197
+17:03.116  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_01_establishing.jpg'
+RENDERED RF_Cam_Story_01_establishing in 233s
+17:11.558  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+19:31.828  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 149s
+19:40.351  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+22:20.263  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_03_low.jpg'
+RENDERED RF_Cam_Story_03_low in 168s
+22:28.067  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+24:17.719  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_04_reveal.jpg'
+RENDERED RF_Cam_Story_04_reveal in 117s
+24:26.474  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+30:03.626  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_05_insert.jpg'
+RENDERED RF_Cam_Story_05_insert in 346s
+30:11.506  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+31:40.957  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_06_high.jpg'
+RENDERED RF_Cam_Story_06_high in 97s
+31:49.308  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+33:22.665  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Story_07_dutch.jpg'
+RENDERED RF_Cam_Story_07_dutch in 102s
+33:29.475  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+33:35.761  render           | Saved: '/tmp/cat_probe_rfm1on6_/probe.jpg'
+EXPOSURE RF_Cam_Wide: mean 0.089, +1.69 EV gives 0.198
+36:23.551  render           | Saved: '/workspace/job/out/wdi/tavern_back/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 181s
+CAT DONE /workspace/job/out/wdi/tavern_back/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
