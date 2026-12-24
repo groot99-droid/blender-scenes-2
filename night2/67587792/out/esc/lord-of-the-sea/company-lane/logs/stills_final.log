@@ -1,0 +1,37 @@
+00:00.733  blend            | Read blend: "/workspace/job/out/esc/lord-of-the-sea/company-lane/refined.blend"
+00:01.202  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:03.928  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+00:32.165  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Detail.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED RF_Cam_Detail in 31s
+00:33.300  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+00:49.168  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 17s
+00:50.363  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+01:03.669  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Fix_Convoy.jpg'
+RENDERED RF_Cam_Fix_Convoy in 14s
+01:04.394  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+01:13.024  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Fix_Patrol.jpg'
+RENDERED RF_Cam_Fix_Patrol in 9s
+01:14.279  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+01:33.524  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Story_01_low.jpg'
+RENDERED RF_Cam_Story_01_low in 20s
+01:34.824  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+01:57.545  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Story_02_insert.jpg'
+RENDERED RF_Cam_Story_02_insert in 24s
+01:58.682  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+02:14.958  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Story_03_high.jpg'
+RENDERED RF_Cam_Story_03_high in 17s
+02:16.104  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+02:30.080  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Story_04_low.jpg'
+RENDERED RF_Cam_Story_04_low in 15s
+02:31.628  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+02:48.072  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 18s
+02:49.140  render           | Saved: '/tmp/cat_probe_3nak7wf6/probe.jpg'
+03:06.096  render           | Saved: '/workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final/s-company-lane.jpg'
+RENDERED s-company-lane in 18s
+CAT DONE /workspace/job/out/esc/lord-of-the-sea/company-lane/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
