@@ -1,0 +1,43 @@
+00:02.088  blend            | Read blend: "/workspace/job/out/wdi/under_reach/built.blend"
+[rf    0s] built scene: 46 objects, 430481 triangles, 0 cameras
+[rf    0s] shell steps: 65% of the vertices of 6 chunks lie on a 0.125 m level in z (about 4 % would by chance)
+[rf    5s] step ok: smooth shell
+[rf    8s] section reach (lakeclay): 22 shell chunks, 24 solid objects, 4 spawns, 3 portals, 2 traverse zones, 0 mouths
+[rf    8s] step ok: relight
+/workspace/job/refine/run_refine.py:659: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True                             # a no-op from Blender 5.0, needed before it
+[rf    8s] ph_texture seaside_rock: ao, arm, diff, disp, nor_gl, rough
+[rf    8s] ph_texture brown_mud_rocks_01: ao, arm, diff, disp, nor_gl, rough
+[rf   14s] step ok: cave materials
+[rf   14s] formation object um_reach_form_rock_lakeclay: 207 pieces
+[rf   14s] um_reach_form_rock_lakeclay: 816 vertices of flat pools turned to still water
+[rf   14s] formation object um_reach_form_speleothem_flowstone: 274 pieces
+[rf   20s] um_reach_form_speleothem_flowstone: 188 vertices of flat pools turned to still water
+[rf   20s] step ok: formations
+[rf   20s] step ok: rubble
+[rf   20s] note: straws: no calcite roof between 2.7 and 11 m over a walking floor
+[rf   20s] step ok: straws
+[rf   20s] step ok: drift timber
+[rf   20s] note: leftovers: a natural section away from the gates and the mine: none (the story puts nobody here)
+[rf   20s] step ok: leftovers
+[rf   21s] step ok: lamps
+[rf   21s] step ok: project lights
+[rf   28s] note: camera Wide: no view open for 10 m; the most open is 5.1 m
+[rf   28s] step ok: cameras
+[rf   36s] step ok: displacement
+[rf   36s] interface: found 0 devices: 
+[rf   39s] storycam: plan: 2 shots (8 cameras kept: RF_Cam_Detail, RF_Cam_Entrance, RF_Cam_Group, RF_Cam_StoryW_01_silhouette, RF_Cam_StoryW_02_leading, RF_Cam_StoryW_03_ots, RF_Cam_StoryW_04_low, RF_Cam_Wide)
+[rf   39s] storycam: set 129.7 x 36.4 x 35.9 m, exterior, floor -35.40; 0 doors, 4 entries, 0 lights, 4 lamps, 0 mirrors
+[rf   40s] storycam: placed 0 of 2 shots (863 rays)
+[rf   40s] note: story: not placed: slick (lost)
+[rf   40s] step ok: story
+[rf   40s] step ok: haze
+[rf   41s] checks: 8 cameras looked through, 0 re-aimed, 0 left out
+[rf   41s] checks: 0 images relinked, 0 missing, 0 objects given a fallback material, 0 black materials
+Info: Packed 10 file(s)
+Info: Saved copy as "refined.tmp.blend"
+[rf   42s] saved refined.blend: 430481 -> 662086 triangles, 47 objects added
+[rf   42s] REFINE OK under_reach in 42s 
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
