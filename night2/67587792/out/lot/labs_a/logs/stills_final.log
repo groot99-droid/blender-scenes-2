@@ -1,0 +1,48 @@
+00:00.779  blend            | Read blend: "/workspace/job/out/lot/labs_a/refined.blend"
+00:02.224  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.118  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+03:37.844  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/1_arrival.jpg'
+DEVICE OPTIX ['NVIDIA GeForce RTX 3090']
+RENDERED 1_arrival in 216s
+03:44.753  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+06:47.405  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/2_wide.jpg'
+RENDERED 2_wide in 190s
+06:54.875  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+10:00.825  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/3_detail.jpg'
+RENDERED 3_detail in 193s
+10:06.932  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+13:26.650  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/4_alarm.jpg'
+RENDERED 4_alarm in 206s
+13:34.206  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+16:54.139  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Detail.jpg'
+RENDERED RF_Cam_Detail in 207s
+17:01.351  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+19:51.242  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Entrance.jpg'
+RENDERED RF_Cam_Entrance in 177s
+19:58.514  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+22:44.298  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Fix_Consoles.jpg'
+RENDERED RF_Cam_Fix_Consoles in 173s
+22:52.698  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+25:48.914  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Fix_Vats.jpg'
+RENDERED RF_Cam_Fix_Vats in 184s
+25:56.684  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+29:01.109  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Group.jpg'
+RENDERED RF_Cam_Group in 192s
+SKIPPED RF_Cam_Story_01_low: fix: plain cylinder, blank hood end, plan of the ceiling, or blocked by the new dressing
+29:08.928  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+32:32.467  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Story_02_silhouette.jpg'
+RENDERED RF_Cam_Story_02_silhouette in 211s
+32:40.510  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+35:57.732  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Story_03_insert.jpg'
+RENDERED RF_Cam_Story_03_insert in 205s
+SKIPPED RF_Cam_Story_04_reveal: fix: plain cylinder, blank hood end, plan of the ceiling, or blocked by the new dressing
+SKIPPED RF_Cam_Story_05_insert: fix: plain cylinder, blank hood end, plan of the ceiling, or blocked by the new dressing
+SKIPPED RF_Cam_Story_06_leading: fix: plain cylinder, blank hood end, plan of the ceiling, or blocked by the new dressing
+36:05.218  render           | Saved: '/tmp/cat_probe_yuvudgb6/probe.jpg'
+39:21.581  render           | Saved: '/workspace/job/out/lot/labs_a/stills_final/RF_Cam_Wide.jpg'
+RENDERED RF_Cam_Wide in 204s
+SKIPPED plan: fix: plain cylinder, blank hood end, plan of the ceiling, or blocked by the new dressing
+CAT DONE /workspace/job/out/lot/labs_a/stills_final
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 02:12:34)
+
+Blender quit
